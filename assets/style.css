@@ -40,12 +40,13 @@ a:hover { color: var(--teal); }
 .bar nav a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 10px; font-weight: 600; text-decoration: none; }
 
 /* Hero: the answer, over a sunset */
-.hero { position: relative; overflow: hidden; padding: 120px 0 clamp(190px, 25vw, 310px); background: linear-gradient(180deg, #1c0a3a 0%, #3d1263 28%, #8f2470 55%, #e2456c 76%, #ff9a5c 100%); }
+.hero { position: relative; overflow: hidden; padding: 120px 0 clamp(190px, 25vw, max(310px, 21.6vw)); background: linear-gradient(180deg, #1c0a3a 0%, #3d1263 28%, #8f2470 55%, #e2456c 76%, #ff9a5c 100%); }
 .hero h1 { font-size: clamp(1.2rem, 2.6vw, 1.5rem); font-weight: 600; }
 .verdict { margin-top: 6px; font-family: var(--display); font-size: clamp(4.75rem, 19vw, 12rem); line-height: .95; text-transform: uppercase; text-shadow: .055em .055em 0 var(--tone); }
 .lede { max-width: 40ch; margin-top: 24px; font-size: clamp(1.15rem, 2.4vw, 1.4rem); font-weight: 600; text-wrap: pretty; }
 .stamp { margin-top: 12px; }
-.skyline { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(170px, 24vw, 300px); }
+/* Past 1440px wide the art (4.8:1) needs more than 300px tall, or "slice" chops the palm tops; 20.84vw keeps it whole. */
+.skyline { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(170px, 24vw, max(300px, 20.84vw)); }
 
 /* Sections */
 .section { padding-block: 64px; }
