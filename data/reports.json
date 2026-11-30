@@ -3,8 +3,8 @@
   "trustno1-coder/VIctory-NVIDIA"
  ],
  "reports": [
+  { "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4400", "gpu": "RTX 3070", "ram": 16, "fps": 11.4, "build": "v2026.11.30.03", "date": "2026-11-30" },
   { "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4284", "gpu": "RTX 3090 Ti", "ram": null, "fps": 14, "build": null, "date": "2026-11-30" },
-  { "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4270", "gpu": "RTX 3070", "ram": 16, "fps": 13.9, "build": "v2026.11.30.01", "date": "2026-11-30" },
   { "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4268", "gpu": "RTX 4070 Ti", "ram": null, "fps": 18.5, "build": "v2026.11.30.01", "date": "2026-11-30" },
   { "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4248", "gpu": "RTX 5090 Laptop", "ram": 32, "fps": 26.8, "build": "v2026.11.30.02", "date": "2026-11-30" },
   { "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4163", "gpu": "RTX 3080 Laptop", "ram": null, "fps": 10.4, "build": "v2026.11.30.01", "date": "2026-11-30" },
@@ -62,6 +62,7 @@
   { "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/191", "gpu": "RTX 5080", "ram": 32, "fps": 28, "build": null, "date": "2026-11-27" }
  ],
  "ignore": [
+  "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4270",
   "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4309",
   "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4304",
   "https://github.com/trustno1-coder/VIctory-NVIDIA/issues/4094",

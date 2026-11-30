@@ -97,6 +97,9 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .pc-form { display: flex; flex-wrap: wrap; gap: 16px 24px; margin-top: 28px; }
 .pc-form label { display: grid; gap: 6px; font-weight: 600; }
 .pc-form select { min-height: 48px; min-width: min(16rem, 100%); padding: 0 12px; border: 2px solid var(--line); border-radius: 6px; background: var(--night-up); color: var(--text); font: inherit; }
+/* Chrome's own list flips upward whenever there's more room above; this opens it downward unless under 10rem fits. Other browsers keep their native list. */
+.pc-form select, .pc-form select::picker(select) { appearance: base-select; }
+.pc-form select::picker(select) { position-try-order: normal; min-block-size: min(10rem, 50vh); border: 2px solid var(--line); border-radius: 6px; background: var(--night-up); color: var(--text); }
 .pc-detected { margin-top: 10px; font-size: 1rem; color: var(--muted); }
 .pc-word { margin-top: 28px; font-family: var(--display); font-size: clamp(2.6rem, 9vw, 5rem); line-height: 1; text-transform: uppercase; color: var(--pink); }
 .pc-word[data-tone="sortof"] { color: var(--gold); }
