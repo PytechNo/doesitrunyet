@@ -15,6 +15,9 @@ function ago(iso) {
     if (Math.abs(s) >= sec) return rtf.format(Math.round(s / sec), unit);
   return 'just now';
 }
+// Umami loads before this module; it's absent when a blocker stops it, so every call is optional.
+const track = (name, data) => window.umami?.track(name, data);
+
 const DOWN = { gone: 'Repo gone', dmca: 'Taken down (DMCA)', archived: 'Archived' };
 
 // Five wanted-level stars, filled up to the level the README earns.
@@ -48,7 +51,7 @@ function row(p, i) {
   return h('li', { class: alive(p) ? 'port' : 'port down' },
     h('span', { class: 'rank', 'aria-hidden': 'true' }, String(i + 1)),
     h('div', { class: 'port-main' },
-      h('h3', { class: 'port-name' }, h('a', { href: `https://github.com/${p.repo}` }, p.name)),
+      h('h3', { class: 'port-name' }, h('a', { href: `https://github.com/${p.repo}`, 'data-umami-event': 'port-repo', 'data-umami-event-repo': p.repo, 'data-umami-event-rank': i + 1 }, p.name)),
       h('p', { class: 'port-approach' }, p.approach,
         DOWN[p.state] && h('span', { class: 'tag tag-down' }, DOWN[p.state]),
         stale && h('span', { class: 'tag' }, 'README changed, re-check due')),
@@ -57,7 +60,7 @@ function row(p, i) {
     h('div', { class: 'port-level' },
       stars(n),
       h('p', { class: 'level-text' }, levelText(n)),
-      p.proof && h('a', { class: 'proof-link', href: p.proof }, `Watch the ${p.name} video`)));
+      p.proof && h('a', { class: 'proof-link', href: p.proof, 'data-umami-event': 'port-video', 'data-umami-event-repo': p.repo }, `Watch the ${p.name} video`)));
 }
 
 function showVerdict(list, updated) {
@@ -65,6 +68,7 @@ function showVerdict(list, updated) {
   $('verdict-word').textContent = word;
   document.documentElement.dataset.verdict = level === 5 ? 'yes' : level >= 2 ? 'sortof' : 'no';
   const next = WANTED[level];
+  track('verdict', { word, level, top: top?.repo ?? 'none' });
   $('verdict-line').textContent = [
     top && level ? `Furthest along: ${top.name}.` : 'No project claims to boot yet.',
     top?.fps && `Its README says ${top.fps}.`,
@@ -77,6 +81,14 @@ function showVerdict(list, updated) {
   ].filter(Boolean).join(' ');
 }
 
+// Scroll depth: one event per section, the first time its top passes 60% of the screen.
+const seen = new IntersectionObserver(entries => entries.forEach(e => {
+  if (!e.isIntersecting) return;
+  seen.unobserve(e.target);
+  track('section-view', { section: e.target.id });
+}), { rootMargin: '0px 0px -40% 0px' });
+document.querySelectorAll('main .section').forEach(s => seen.observe(s));
+
 $('ladder').append(...WANTED.map((s, i) =>
   h('li', {}, stars(i + 1), h('h3', {}, `${i + 1} ${i ? 'stars' : 'star'}: ${s.label}`), h('p', {}, s.means))));
 
@@ -88,6 +100,7 @@ try {
   $('ports').replaceChildren(...list.map(row));
 } catch (e) {
   console.error(e);
+  track('board-error', { message: e.message });
   $('verdict-word').textContent = 'Offline';
   $('verdict-line').textContent = "Couldn't load the board. Try again in a minute.";
   $('ports').replaceChildren(h('li', { class: 'empty' }, 'No data.'));

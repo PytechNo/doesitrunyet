@@ -14,18 +14,19 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="db6cf766-8b99-4144-97fd-e89cac06c8fc"></script>
   <script type="module" src="assets/app.js"></script>
 </head>
 <body>
-  <a class="skip" href="#answer">Skip to the answer</a>
+  <a class="skip" href="#answer" data-umami-event="skip-to-answer">Skip to the answer</a>
 
   <header class="bar">
     <div class="wrap bar-inner">
-      <a class="logo" href="./">Does It Run Yet?</a>
+      <a class="logo" href="./" data-umami-event="nav" data-umami-event-to="home">Does It Run Yet?</a>
       <nav aria-label="Sections">
-        <a href="#board">Board</a>
-        <a href="#rules">Rules</a>
-        <a href="https://github.com/PytechNo/doesitrunyet">Source</a>
+        <a href="#board" data-umami-event="nav" data-umami-event-to="board">Board</a>
+        <a href="#rules" data-umami-event="nav" data-umami-event-to="rules">Rules</a>
+        <a href="https://github.com/PytechNo/doesitrunyet" data-umami-event="nav" data-umami-event-to="source">Source</a>
       </nav>
     </div>
   </header>
@@ -102,7 +103,7 @@
             <div><h3>Stars come from the README</h3><p>We read each project's README and score what it says it does. We don't run the builds, so every number on the board is the project's own. Where there's a video, we link it.</p></div>
             <div><h3>Frame rates are theirs, on their PC</h3><p>One project tests on an RTX 3060, another on an RTX 5090, so the numbers don't compare across projects. That's why a tie goes to GitHub stars, not fps. The answer at the top is the best project's stars: "Barely", "Sort of", "Almost", then "Yes" at five.</p></div>
             <div><h3>No game files, ever</h3><p>We link project pages and videos. Never game files, keys, executables or download mirrors.</p></div>
-            <div><h3>No ads, no affiliate links, no trackers</h3><p>Nothing here is for sale. The code is MIT-licensed, so if we ever sell out, fork us.</p></div>
+            <div><h3>No ads, no affiliate links, no cookies</h3><p>Nothing here is for sale. We count visits and clicks with Umami, which sets no cookies. The code is MIT-licensed, so if we ever sell out, fork us.</p></div>
           </div>
         </div>
       </div>
@@ -112,8 +113,8 @@
       <div class="wrap">
         <h2 id="proof-title">Know a port we missed?</h2>
         <p>Send the repo, and the part of its README that says how far it gets and how fast. A video helps, but it isn't needed.</p>
-        <a class="button" href="https://github.com/PytechNo/doesitrunyet/issues/new?template=port.yml">Suggest a port</a>
-        <a class="text-link" href="https://github.com/PytechNo/doesitrunyet/issues/new">Report a wrong entry</a>
+        <a class="button" href="https://github.com/PytechNo/doesitrunyet/issues/new?template=port.yml" data-umami-event="suggest-port">Suggest a port</a>
+        <a class="text-link" href="https://github.com/PytechNo/doesitrunyet/issues/new" data-umami-event="report-entry">Report a wrong entry</a>
       </div>
     </section>
   </main>
@@ -121,7 +122,7 @@
   <footer class="foot">
     <div class="wrap">
       <p>Fan-made and unofficial. Not affiliated with Rockstar Games, Take-Two Interactive or Microsoft. Grand Theft Auto is their trademark. No affiliate codes were harmed in the making of this page.</p>
-      <p>Stats refresh every 3 hours. Raw data: <a href="data/projects.json">projects.json</a> and <a href="data/status.json">status.json</a>. Fonts: Anton and Barlow, <a href="assets/fonts/OFL-Anton.txt">SIL Open Font License</a>.</p>
+      <p>Stats refresh every 3 hours. Raw data: <a href="data/projects.json" data-umami-event="raw-data" data-umami-event-file="projects.json">projects.json</a> and <a href="data/status.json" data-umami-event="raw-data" data-umami-event-file="status.json">status.json</a>. Fonts: Anton and Barlow, <a href="assets/fonts/OFL-Anton.txt" data-umami-event="font-license">SIL Open Font License</a>.</p>
     </div>
   </footer>
 </body>

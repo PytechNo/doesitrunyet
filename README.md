@@ -5,7 +5,7 @@
 - 1 star: boots. 2: you control the player in the open world. 3: 15+ fps there. 4: 25+ fps. 5: a story mission finished at 30+ fps.
 - Same stars? More GitHub stars goes first. Frame rates come from each project's own PC, so they don't compare across projects.
 - The answer at the top is the best project's level: Not yet, Barely, Sort of, Almost, Yes. Video links are shown where a project has one.
-- **No ads, no affiliate links, no trackers, no game files.** MIT-licensed: if this site ever sells out, fork it.
+- **No ads, no affiliate links, no cookies, no game files.** Visits and clicks are counted with cookie-free [Umami](https://umami.is). MIT-licensed: if this site ever sells out, fork it.
 
 ## How it works
 
