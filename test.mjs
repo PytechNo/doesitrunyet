@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { REACH, POWER, REF_CARD, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, cardSlug, cardRows } from './assets/board.js';
 import { looksLikeSpam, parseReport, labCards } from './scripts/scout.mjs';
-import { cardPage, cardPages, sitemap } from './scripts/build.mjs';
+import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 
 const p = (repo, claimed, fps, extra) => ({ repo, claimed, fps, ...extra });
 
@@ -215,5 +215,10 @@ assert.match(page, /href="\.\.\/rx-7800-xt\/"/);
 assert.match(page, /median of 31 tests at PortWatch Lab, another site \(80 there in all\)/);
 assert.ok(!page.includes('Own <b>') && page.includes('Own &#60;b&#62;'), 'port names are escaped');
 assert.match(sitemap([{ key: 'RX 7800 XT' }]), /<loc>https:\/\/doesitrunyet\.com\/gpu\/rx-7800-xt\/<\/loc>/);
+const list = cardIndex([{ key: 'RTX 5070' }, { key: 'RX 7800 XT' }], '2026-11-30T19:54:18Z');
+assert.match(list, /<link rel="canonical" href="https:\/\/doesitrunyet\.com\/gpu\/">/);
+assert.match(list, /href="rx-7800-xt\/"/);
+assert.match(list, /href="\.\.\/assets\/style\.css"/);
+assert.match(readFileSync(new URL('index.html', import.meta.url), 'utf8'), /href="gpu\/"/); // the home page links the list, not only the sitemap
 
 console.log('ok');
