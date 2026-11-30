@@ -3,13 +3,13 @@
 // How far a project's README says it got. Each step implies the ones before it.
 export const REACH = ['boots', 'menu', 'ingame', 'mission'];
 
-// The wanted level: five stars, scored from what the README says.
+// The wanted level: five stars, scored from what the README says, and from testers for the top two.
 export const WANTED = [
   { label: 'Boots', means: 'The game starts and draws its first screens.' },
   { label: 'In the world', means: 'You take control of the player in the open world.' },
   { label: 'Playable', means: '15 fps or more in the world.' },
-  { label: 'Smooth', means: '25 fps or more in the world.' },
-  { label: 'Story mode', means: 'A story mission finished, at 30 fps or more.' },
+  { label: 'Smooth', means: '25 fps or more in the world, measured by testers.' },
+  { label: 'Story mode', means: 'A story mission finished, and 30 fps or more measured by testers.' },
 ];
 
 export const alive = p => p.state !== 'gone' && p.state !== 'dmca';
@@ -21,16 +21,35 @@ export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:[–-]\d+)?\s*fps/i.exec(p.f
 // The fps half of the wanted level: 15 playable, 25 smooth, 30 for the top star.
 const fpsLevel = fps => (fps >= 30 ? 5 : fps >= 25 ? 4 : fps >= 15 ? 3 : 2);
 
+// The card the board measures ports on: PortWatch Lab's most-tested card. Everyone there plays at the same
+// settings (1440p upscaled to 4K, no frame generation), so one card's medians compare across ports.
+// shortcut: one NVIDIA card, so AMD-only ports stay on their README; add an AMD card if the Lab ever tests one port on both.
+export const REF_CARD = 'RTX 5070';
+
+// A port's measured frame rate: its Lab median on REF_CARD, once enough testers ran it there (status.json → lab).
+export function measuredFps(lab, repo) {
+  const c = lab?.ports?.find(p => p.repo === repo)?.cards[REF_CARD];
+  return c?.n >= MIN_REPORTS ? c : null;
+}
+
+// Measured beats claimed: the stars read the Lab's frame rate when there is one, else the README's.
+export const fpsFor = p => p.measured?.fps ?? fpsOf(p);
+
 export function wanted(p) {
   const reach = REACH.indexOf(p.claimed);
   if (reach < 2) return reach < 0 ? 0 : 1;
-  return Math.min(fpsLevel(fpsOf(p)), reach >= 3 ? 5 : 4); // the top star also needs a mission
+  // A README's own frame rate earns up to 3 stars: READMEs run about twice what testers measure on the same card.
+  // 4 and 5 need the measured frame rate, and the top star also needs a mission.
+  return Math.min(fpsLevel(fpsFor(p)), !p.measured ? 3 : reach >= 3 ? 5 : 4);
 }
 
-// Live projects first, then wanted level. Frame rates come from different PCs, so a tie goes to GitHub stars.
+// Live projects first, then wanted level. Within a level, measured ports go first, fastest first:
+// their frame rates come from one card at the same settings. README frame rates come from different PCs,
+// so the rest go by GitHub stars.
 export const byProgress = (a, b) =>
   alive(b) - alive(a) ||
   wanted(b) - wanted(a) ||
+  (b.measured?.fps ?? -1) - (a.measured?.fps ?? -1) ||
   (b.stars ?? 0) - (a.stars ?? 0);
 
 // How fast each test card is, as a percentage of an RTX 5090: Tom's Hardware GPU Benchmarks Hierarchy,

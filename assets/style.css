@@ -81,6 +81,8 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .port-level { display: grid; justify-items: end; align-content: start; gap: 6px; text-align: right; }
 .port-level .stars { width: 140px; height: 28px; }
 .level-text { font-size: 1rem; font-weight: 600; }
+.level-src { font-size: .9rem; color: var(--muted); }
+.level-src.measured { font-weight: 600; color: var(--teal); }
 .proof-link { font-weight: 600; color: var(--teal); }
 .tag { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 4px; background: var(--gold); color: var(--night); font-size: .8rem; font-weight: 600; }
 .tag-down { background: var(--pink); }

@@ -1,9 +1,10 @@
 # Does It Run Yet?
 
-**Does GTA VI run on PC yet?** A one-page board of every serious port project, ranked on five wanted-level stars by **what its own README says it can do**.
+**Does GTA VI run on PC yet?** A one-page board of every serious port project, ranked on five wanted-level stars by **how far its own README says it gets, and how fast testers measure it**.
 
-- 1 star: boots. 2: you control the player in the open world. 3: 15+ fps there. 4: 25+ fps. 5: a story mission finished at 30+ fps.
-- Same stars? More GitHub stars goes first. Frame rates come from each project's own PC, so they don't compare across projects.
+- 1 star: boots. 2: you control the player in the open world. 3: 15+ fps there. 4: 25+ fps, measured. 5: a story mission finished and 30+ fps, measured.
+- Measured beats claimed: once 3 PortWatch Lab testers have run a port on an RTX 5070 (`REF_CARD` in `assets/board.js`), its stars use their median frame rate instead of the README's. A README's own frame rate earns up to 3 stars, because READMEs claim about twice what testers get on the same card.
+- Same stars? Measured ports go first, fastest first, then the rest by GitHub stars. README frame rates come from each project's own PC, so they don't compare across projects.
 - The answer at the top is the best project's level: Not yet, Barely, Sort of, Almost, Yes. Video links are shown where a project has one.
 - **No ads, no affiliate links, no cookies, no game files.** Visits and clicks are counted with cookie-free [Umami](https://umami.is). MIT-licensed: if this site ever sells out, fork it.
 
