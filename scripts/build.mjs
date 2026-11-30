@@ -59,8 +59,8 @@ const shell = ({ up, url, title, ogTitle, description, verdict, noindex, hash, r
       <a class="logo" href="${up}" data-umami-event="nav" data-umami-event-to="home">Does It Run Yet?</a>
       <nav aria-label="Site">
         <a href="${up}#board" data-umami-event="nav" data-umami-event-to="board">Board</a>
-        <a href="${up}#${hash}" data-umami-event="nav" data-umami-event-to="mypc">My PC</a>
-        <a href="${up}gpu/"${from === 'cards' ? ' aria-current="page"' : ''} data-umami-event="nav" data-umami-event-to="gpus">GPUs</a>
+        <a href="${up}#${hash}" data-umami-event="nav" data-umami-event-to="mypc">Can my PC run it?</a>
+        <a href="${up}gpu/"${from === 'cards' ? ' aria-current="page"' : ''} data-umami-event="nav" data-umami-event-to="gpus">FPS by GPU</a>
         <a href="${up}#rules" data-umami-event="nav" data-umami-event-to="rules">Rules</a>
         <a class="nav-cta" href="${esc(run)}" data-umami-event="submit-run" data-umami-event-from="${from}-nav">Submit a run</a>
       </nav>
