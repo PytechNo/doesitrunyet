@@ -136,9 +136,10 @@ function setupPc(reports) {
       h('strong', {}, `${num(r.fps)} fps`),
       ` · ${r.ram ? `${r.ram} GB RAM` : 'RAM not given'} · ${r.build ?? 'build not given'} · ${day.format(new Date(r.date))} · `,
       h('a', { href: r.url, 'data-umami-event': 'mypc-report' }, `Report #${r.url.split('/').pop()}`))));
-    track('my-pc', { gpu: v.key ?? 'none', ram: ram || 'unset', word });
+    return { gpu: v.key ?? 'none', ram: ram || 'unset', word };
   };
-  $('pc-form').addEventListener('change', show);
+  // Track only picks: the first show() runs on every page load.
+  $('pc-form').addEventListener('change', () => track('my-pc', show()));
   show();
 }
 
