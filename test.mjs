@@ -1,25 +1,29 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { REACH, POWER, wanted, verdict, byProgress, byOptimized, optimized, gpuKey, pcVerdict, fastestPorts } from './assets/board.js';
+import { REACH, POWER, REF_CARD, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts } from './assets/board.js';
 import { looksLikeSpam, parseReport, labCards } from './scripts/scout.mjs';
 
 const p = (repo, claimed, fps, extra) => ({ repo, claimed, fps, ...extra });
 
-// The wanted level: how far the README says it gets, then how fast.
+// The wanted level: how far the README says it gets, then how fast. A README's own frame rate stops at 3 stars.
+const m = fps => ({ measured: { n: 31, fps } });
 assert.equal(wanted(p('a', null)), 0);
 assert.equal(wanted(p('a', 'menu', '30 fps in menus')), 1);
 assert.equal(wanted(p('a', 'ingame', 'About 1 fps in the world')), 2);
 assert.equal(wanted(p('a', 'ingame', '16–17 fps standing')), 3);
-assert.equal(wanted(p('a', 'ingame', '26-30 fps rendered')), 4);
-assert.equal(wanted(p('a', 'ingame', '33 fps at 1440p')), 4); // fast, but no mission finished
+assert.equal(wanted(p('a', 'ingame', '26-30 fps rendered')), 3); // claimed, not measured
+assert.equal(wanted(p('a', 'mission', '30 fps')), 3);
+assert.equal(wanted(p('a', 'ingame', '', m(26))), 4);
+assert.equal(wanted(p('a', 'ingame', '', m(33))), 4); // fast, but no mission finished
 assert.equal(wanted(p('a', 'mission', 'About 10 fps in the first mission')), 2);
-assert.equal(wanted(p('a', 'mission', '30 fps')), 5);
+assert.equal(wanted(p('a', 'mission', '', m(30))), 5);
 
 assert.equal(verdict([p('a', 'ingame', '5 fps')]).word, 'Barely');
-assert.equal(verdict([p('a', 'ingame', '26 fps'), p('b', 'mission', '2 fps')]).word, 'Almost');
-assert.equal(verdict([p('a', 'mission', '31 fps')]).word, 'Yes');
+assert.equal(verdict([p('a', 'ingame', '26 fps'), p('b', 'mission', '2 fps')]).word, 'Sort of');
+assert.equal(verdict([p('a', 'ingame', '', m(26)), p('b', 'mission', '2 fps')]).word, 'Almost');
+assert.equal(verdict([p('a', 'mission', '', m(31))]).word, 'Yes');
 // A taken-down repo can't carry the verdict.
-assert.equal(verdict([p('a', 'mission', '31 fps', { state: 'dmca' })]).word, 'Not yet');
+assert.equal(verdict([p('a', 'mission', '', { state: 'dmca', ...m(31) })]).word, 'Not yet');
 
 // Gone repos sink; the wanted level beats GitHub stars; a tie goes to GitHub stars, not fps.
 const order = [
@@ -29,6 +33,28 @@ const order = [
   p('fast-many-stars', 'ingame', '26 fps', { stars: 10651 }),
 ].sort(byProgress).map(x => x.repo);
 assert.deepEqual(order, ['fast-many-stars', 'fast-few-stars', 'popular-slow', 'gone']);
+
+// Measured beats claimed: the Lab's frame rate sets the stars both ways.
+assert.equal(wanted(p('a', 'ingame', '26–30 fps on an RTX 5070', m(15))), 3);
+assert.equal(wanted(p('a', 'ingame', '10 fps', m(26))), 4);
+assert.equal(wanted(p('a', 'ingame', '20 fps', m(9))), 2);
+assert.equal(wanted(p('a', 'menu', '30 fps in menus', m(40))), 1); // reach still comes from the README
+// Measured ports go first among equal stars, fastest first, then the rest by GitHub stars,
+// so a bigger README claim can't pass a measured port.
+const measuredOrder = [
+  p('popular', 'ingame', '16 fps', { stars: 10000 }),
+  p('big-claim', 'ingame', '30 fps', { stars: 264 }),
+  p('slow-measured', 'ingame', '30 fps', { stars: 5, ...m(15) }),
+  p('fast-measured', 'ingame', '20 fps', { stars: 1, ...m(17) }),
+].sort(byProgress).map(x => x.repo);
+assert.deepEqual(measuredOrder, ['fast-measured', 'slow-measured', 'popular', 'big-claim']);
+// The Lab median on the reference card counts from 3 testers up.
+const labRef = { ports: [{ repo: 'a/x', cards: { [REF_CARD]: { n: 3, fps: 15 } } }, { repo: 'b/y', cards: { [REF_CARD]: { n: 2, fps: 30 } } }] };
+assert.deepEqual(measuredFps(labRef, 'a/x'), { n: 3, fps: 15 });
+assert.equal(measuredFps(labRef, 'b/y'), null);
+assert.equal(measuredFps(labRef, 'c/z'), null);
+assert.equal(measuredFps(undefined, 'a/x'), null);
+assert.equal(gpuKey(REF_CARD), REF_CARD);
 
 // The optimized score: fps scaled up to an RTX 5090, so a weaker test card counts for more.
 assert.equal(optimized(p('a', 'ingame', 'About 22 fps on an RTX 3060', { gpu: 'RTX 3060' })), 88);

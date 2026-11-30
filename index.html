@@ -72,7 +72,7 @@
       <div class="wrap">
         <div class="board-head">
           <h2 id="board-title">Every port, ranked by what it can do</h2>
-          <p>Each project earns up to five stars from what its own README says: how far into the game it gets, and how fast it runs there. Same stars? The one with more GitHub stars goes first, because every project measures its frame rate on a different PC. Most optimized ranks them instead by how much frame rate each gets out of its test card.</p>
+          <p>Each project earns up to five stars: how far into the game its README says it gets, and how fast it runs there. A README's own frame rate earns up to three stars. Four and five need PortWatch Lab testers to measure it on an RTX 5070. Measured ports go first among equal stars, fastest first. The rest go by GitHub stars, because every README measures its frame rate on a different PC. Most optimized ranks them instead by how much frame rate each gets out of its test card.</p>
           <div class="sort" role="group" aria-label="Rank the ports by">
             <button type="button" data-sort="stars" aria-pressed="true" data-umami-event="board-sort" data-umami-event-by="stars">Best performance</button>
             <button type="button" data-sort="optimized" aria-pressed="false" data-umami-event="board-sort" data-umami-event-by="optimized">Most optimized</button>
@@ -127,8 +127,8 @@
         <div class="rules-grid">
           <ol class="ladder" id="ladder" aria-label="The five stars"></ol>
           <div class="principles">
-            <div><h3>Stars come from the README</h3><p>We read each project's README and score what it says it does. We don't run the builds, so every number on the board is the project's own. Where there's a video, we link it.</p></div>
-            <div><h3>Frame rates are theirs, on their PC</h3><p>One project tests on an RTX 3060, another on an RTX 5090, so the numbers don't compare across projects. That's why a tie goes to GitHub stars, not fps. The answer at the top is the best project's stars: "Barely", "Sort of", "Almost", then "Yes" at five.</p></div>
+            <div><h3>How far: from the README</h3><p>We read each project's README and score how far it says it gets. We don't run the builds. Where there's a video, we link it.</p></div>
+            <div><h3>How fast: measured beats claimed</h3><p>PortWatch Lab, another site, has testers run ports at the same settings, 1440p upscaled to 4K without frame generation. Once 3 of them have run a port on an RTX 5070, its stars use their median frame rate, and it goes ahead of unmeasured ports with the same stars. Otherwise the stars use the README's frame rate, up to three stars: READMEs claim about twice what testers get on the same card. One README tests on an RTX 3060, another on an RTX 5090, so those numbers don't compare, and a tie goes to GitHub stars. The answer at the top is the best project's stars: "Barely", "Sort of", "Almost", then "Yes" at five.</p></div>
             <div><h3>Most optimized: frame rate for the card</h3><p>22 fps on an RTX 3060 does more with less than 24 fps on an RTX 5090. The optimized score scales each README's frame rate up to an RTX 5090, using <a href="https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html" data-umami-event="gpu-source">Tom's Hardware's GPU benchmarks</a> at 1440p: an RTX 3060 has a quarter of a 5090's speed, so 22 fps on it scores 88. It's rough: it ignores resolution, upscaling and the CPU. A port gets no score until its README names the card, and the card is in that table.</p></div>
             <div><h3>No game files, ever</h3><p>We link project pages and videos. Never game files, keys, executables or download mirrors.</p></div>
             <div><h3>No ads, no affiliate links, no cookies</h3><p>Nothing here is for sale. We count visits and clicks with Umami, which sets no cookies. The code is MIT-licensed, so if we ever sell out, fork us.</p></div>

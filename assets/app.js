@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, wanted, verdict, byProgress, byOptimized, optimized, gpuKey, pcVerdict, fastestPorts } from './board.js';
+import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, REF_CARD, alive, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -44,7 +44,8 @@ function row(p, i) {
   const stale = p.readmeChangedAt && p.readmeChangedAt > p.checked;
   const n = wanted(p), score = optimized(p);
   const facts = [
-    p.fps && `${p.fps}.`,
+    p.measured && `PortWatch Lab testers on an ${REF_CARD}: ${num(p.measured.fps)} fps, median of ${p.measured.n}.`,
+    p.fps && `README: ${p.fps}.`,
     p.stars != null && `${p.stars.toLocaleString('en')} GitHub stars.`,
     p.pushedAt && `Last push ${ago(p.pushedAt)}.`,
   ].filter(Boolean).join(' ');
@@ -60,6 +61,7 @@ function row(p, i) {
     h('div', { class: 'port-level' },
       stars(n),
       h('p', { class: 'level-text' }, levelText(n)),
+      n > 0 && h('p', { class: p.measured ? 'level-src measured' : 'level-src' }, p.measured ? 'Frame rate measured by testers' : 'From its README'),
       score != null && h('p', { class: 'opt-score' }, `Optimized score ${score}`),
       p.proof && h('a', { class: 'proof-link', href: p.proof, 'data-umami-event': 'port-video', 'data-umami-event-repo': p.repo }, `Watch the ${p.name} video`)));
 }
@@ -72,7 +74,7 @@ function showVerdict(list, updated) {
   track('verdict', { word, level, top: top?.repo ?? 'none' });
   $('verdict-line').textContent = [
     top && level ? `Furthest along: ${top.name}.` : 'No project claims to boot yet.',
-    top?.fps && `Its README says ${top.fps}.`,
+    top?.measured ? `PortWatch Lab testers get ${num(top.measured.fps)} fps on an ${REF_CARD}.` : top?.fps && `Its README says ${top.fps}.`,
     next && `Next star: ${next.means.charAt(0).toLowerCase()}${next.means.slice(1)}`,
   ].filter(Boolean).join(' ');
   $('stamp').textContent = [
@@ -161,7 +163,7 @@ Promise.all([get('data/reports.json'), statusLoad]).then(([d, s]) => setupPc(d.r
 });
 try {
   const [data, status] = await Promise.all([get('data/projects.json'), statusLoad]);
-  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo] }));
+  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo], measured: measuredFps(status.lab, p.repo) }));
   showVerdict(list, status.updated);
   const sortBy = by => {
     $('ports').replaceChildren(...[...list].sort(by === 'optimized' ? byOptimized : byProgress).map(row));
