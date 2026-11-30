@@ -1,4 +1,4 @@
-import { WANTED, alive, wanted, verdict, byProgress } from './board.js';
+import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, wanted, verdict, byProgress, gpuKey, pcVerdict } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -92,7 +92,61 @@ document.querySelectorAll('main .section').forEach(s => seen.observe(s));
 $('ladder').append(...WANTED.map((s, i) =>
   h('li', {}, stars(i + 1), h('h3', {}, `${i + 1} ${i ? 'stars' : 'star'}: ${s.label}`), h('p', {}, s.means))));
 
+// Can my PC run it? The browser names the card through WebGL; the visitor picks RAM, since browsers report 8 GB at most.
+function detectGpu() {
+  try {
+    const gl = document.createElement('canvas').getContext('webgl');
+    const ext = gl.getExtension('WEBGL_debug_renderer_info');
+    return gl.getParameter(ext ? ext.UNMASKED_RENDERER_WEBGL : gl.RENDERER);
+  } catch { return ''; }
+}
+
+const num = x => x.toLocaleString('en', { maximumFractionDigits: 1 });
+const day = new Intl.DateTimeFormat('en', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+
+function pcAnswer(v) {
+  const n = v.reports.length, fps = v.reports.map(r => num(r.fps));
+  if (!v.key) return ['Pick your card', 'Choose your graphics card to see what people with the same card got.'];
+  if (!n) return ['No reports yet', `Nobody has reported a frame rate with ${v.key} yet.`];
+  if (v.level == null) return ['Too few reports', `${n === 1 ? 'One report' : `${n} reports`} so far: ${fps.join(' and ')} fps. The answer needs at least ${MIN_REPORTS}.`];
+  return [WORDS[v.level], `${n} reports with ${v.key}: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}.`];
+}
+
+function setupPc(reports) {
+  const detected = gpuKey(detectGpu());
+  const cards = [...new Set([detected, ...reports.map(r => gpuKey(r.gpu))].filter(Boolean))].sort();
+  $('pc-gpu').replaceChildren(h('option', { value: '' }, 'Pick your card'), ...cards.map(k => h('option', { value: k }, k)));
+  $('pc-gpu').value = detected ?? '';
+  $('pc-detected').textContent = detected
+    ? `Your browser says your card is ${detected}. Change it if that's wrong.`
+    : "Your browser didn't name your graphics card, so pick it from the list.";
+  const show = () => {
+    const ram = Number($('pc-ram').value);
+    const v = pcVerdict(reports, $('pc-gpu').value, ram);
+    const [word, line] = pcAnswer(v);
+    $('pc-word').textContent = word;
+    $('pc-word').dataset.tone = v.level == null ? 'none' : v.level === 5 ? 'yes' : v.level >= 3 ? 'sortof' : 'no';
+    $('pc-line').textContent = line;
+    $('pc-warn').textContent = [
+      v.key && !v.rtx && `Its README asks for an NVIDIA RTX card, and ${v.key} isn't one.`,
+      v.lowRam && `Its README asks for ${MIN_RAM} GB of RAM, and you picked ${ram} GB.`,
+    ].filter(Boolean).join(' ');
+    $('pc-reports').replaceChildren(...[...v.reports].sort((a, b) => b.date.localeCompare(a.date)).map(r => h('li', {},
+      h('strong', {}, `${num(r.fps)} fps`),
+      ` · ${r.ram ? `${r.ram} GB RAM` : 'RAM not given'} · ${r.build ?? 'build not given'} · ${day.format(new Date(r.date))} · `,
+      h('a', { href: r.url, 'data-umami-event': 'mypc-report' }, `Report #${r.url.split('/').pop()}`))));
+    track('my-pc', { gpu: v.key ?? 'none', ram: ram || 'unset', word });
+  };
+  $('pc-form').addEventListener('change', show);
+  show();
+}
+
 const get = url => fetch(url, { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error(`${url}: HTTP ${r.status}`))));
+get('data/reports.json').then(d => setupPc(d.reports)).catch(e => {
+  console.error(e);
+  $('pc-word').textContent = 'Offline';
+  $('pc-line').textContent = "Couldn't load the reports. Try again in a minute.";
+});
 try {
   const [data, status] = await Promise.all([get('data/projects.json'), get('data/status.json').catch(() => ({}))]);
   const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo] })).sort(byProgress);

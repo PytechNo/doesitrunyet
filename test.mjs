@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { REACH, wanted, verdict, byProgress } from './assets/board.js';
-import { looksLikeSpam } from './scripts/scout.mjs';
+import { REACH, wanted, verdict, byProgress, gpuKey, pcVerdict } from './assets/board.js';
+import { looksLikeSpam, parseReport } from './scripts/scout.mjs';
 
 const p = (repo, claimed, fps, extra) => ({ repo, claimed, fps, ...extra });
 
@@ -39,5 +39,52 @@ for (const x of JSON.parse(readFileSync(new URL('data/projects.json', import.met
   assert.ok(x.claimed == null || REACH.includes(x.claimed), `${x.repo}: unknown claimed "${x.claimed}"`);
   assert.ok(!x.proof || /^https:\/\//.test(x.proof), `${x.repo}: proof link isn't https`);
 }
+
+// One name per card, from WebGL renderer strings and from how people type it.
+assert.equal(gpuKey('ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 (0x00002786) Direct3D11 vs_5_0 ps_5_0, D3D11)'), 'RTX 4070');
+assert.equal(gpuKey('ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002820) Direct3D11 vs_5_0 ps_5_0, D3D11)'), 'RTX 4070 Laptop');
+assert.equal(gpuKey('ANGLE (AMD, AMD Radeon RX 7900 XTX (0x0000744C) Direct3D11 vs_5_0 ps_5_0, D3D11)'), 'RX 7900 XTX');
+assert.equal(gpuKey('ANGLE (Intel, Intel(R) Arc(TM) A770 Graphics (0x000056A0) Direct3D11)'), 'Arc A770');
+assert.equal(gpuKey('ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00003E92) Direct3D11)'), null);
+assert.equal(gpuKey('ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)'), null);
+assert.equal(gpuKey('rtx 4070ti super, driver 610.88'), 'RTX 4070 Ti Super');
+assert.equal(gpuKey('RTX 4070 SUPER 12 GB'), 'RTX 4070 Super');
+assert.equal(gpuKey('RTX 4070S'), 'RTX 4070 Super');
+assert.equal(gpuKey('RTX 5070 TI 16GB'), 'RTX 5070 Ti');
+assert.equal(gpuKey('rx 6700xt'), 'RX 6700 XT');
+
+// The scout reads an issue form; RAM never comes from VRAM, and "FPS" counts in capitals too.
+const issue = parseReport({
+  html_url: 'https://github.com/o/r/issues/1', title: 'Low FPS', created_at: '2026-11-30T10:00:00Z', user: { login: 'me' },
+  body: '### Results\n\nAbout 14 FPS in the city.\n\n### GPU and driver\n\nRTX 3060 12 GB VRAM, 616.56\n\n### CPU, RAM and Windows version\n\nRyzen 5 5600, 16GB DDR4, Windows 11\n\n### VIctory release or commit\n\nv2026.11.30.01 (c71899d9)',
+});
+assert.deepEqual(issue, { url: 'https://github.com/o/r/issues/1', by: 'me', title: 'Low FPS', gpu: 'RTX 3060', ram: 16, fps: 14, build: 'v2026.11.30.01', date: '2026-11-30' });
+assert.equal(parseReport({ html_url: 'u', title: 't', created_at: '2026-11-30', body: 'RTX 2080 with 8 GB VRAM, RAM: **16 GB**, 19 fps' }).ram, 16);
+assert.equal(parseReport({ html_url: 'u', title: 't', created_at: '2026-11-30', body: 'RTX 2080 8 GB VRAM, 19 fps' }).ram, null);
+
+// Your PC's answer: the median of reports for the same card, from three reports up, on the board's fps steps.
+const r = (gpu, fps, ram = 32) => ({ gpu, fps, ram, date: '2026-11-30', url: 'u' });
+const rs = [r('RTX 3060', 12), r('RTX 3060', 14), r('RTX 3060', 30), r('RTX 3060', 16), r('RTX 3060 Laptop', 40), r('RX 7800 XT', 16)];
+assert.equal(pcVerdict(rs, 'NVIDIA GeForce RTX 3060', 32).median, 15);
+assert.equal(pcVerdict(rs, 'RTX 3060', 32).level, 3);
+assert.equal(pcVerdict(rs, 'RTX 3060 Laptop GPU', 32).level, null); // one report isn't enough
+assert.equal(pcVerdict(rs, 'RTX 3060', 16).lowRam, true);
+assert.equal(pcVerdict(rs, 'RTX 3060', 0).lowRam, false); // RAM not picked
+assert.equal(pcVerdict(rs, 'RX 7800 XT', 32).rtx, false);
+assert.equal(pcVerdict(rs, 'Intel UHD 630', 32).key, null);
+
+// Every approved report names a card the page can match, a frame rate and a GitHub issue.
+const reports = JSON.parse(readFileSync(new URL('data/reports.json', import.meta.url)));
+const urls = new Set();
+for (const x of reports.reports) {
+  assert.equal(gpuKey(x.gpu), x.gpu, `${x.url}: write the card as gpuKey gives it`);
+  assert.ok(x.fps > 0 && x.fps < 200, `${x.url}: fps ${x.fps}`);
+  assert.ok(x.ram == null || x.ram >= 4, `${x.url}: ram ${x.ram}`);
+  assert.match(x.url, /^https:\/\/github\.com\/[^/]+\/[^/]+\/issues\/\d+$/);
+  assert.match(x.date, /^\d{4}-\d\d-\d\d$/);
+  assert.ok(!urls.has(x.url), `${x.url}: listed twice`);
+  urls.add(x.url);
+}
+for (const u of reports.ignore) assert.ok(!urls.has(u), `${u}: both approved and ignored`);
 
 console.log('ok');

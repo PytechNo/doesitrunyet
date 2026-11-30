@@ -12,7 +12,8 @@
 | File | What it is | Who edits it |
 |---|---|---|
 | `data/projects.json` | Tracked projects, their claims and proof links, plus scout search terms and ignored repos | A human |
-| `data/status.json` | Stars, last push, takedowns, README changes, new candidate repos | The scout |
+| `data/reports.json` | Frame rates people reported for their graphics card, for "Can my PC run it?" | A human |
+| `data/status.json` | Stars, last push, takedowns, README changes, new candidate repos and reports | The scout |
 | `scripts/scout.mjs` | Refreshes `status.json` from the GitHub API | — |
 | `assets/board.js` | Ranking and verdict rules | — |
 
@@ -23,6 +24,18 @@ The scout never edits claims. When a tracked README changes, the board shows "RE
 ### Steps
 
 Set `claimed` to the furthest step the README states: `boots` → `menu` → `ingame` → `mission`. Put the frame rate the README gives for open-world play first in `fps` (the stars read the first number). `proof` is an optional video URL. `assets/board.js` turns these into stars.
+
+### Can my PC run it?
+
+The page reads the visitor's graphics card from WebGL (Chrome and Edge name it; other browsers fall back to a list) and asks for RAM. It answers from `data/reports.json`: the median frame rate of reports for the same card, on the same fps steps as the stars. It needs 3 reports for a card before it gives an answer.
+
+The scout reads the `report` and `performance` issues of each repo in `sources` and lists the ones naming a card and a frame rate in `status.json` → `reportCandidates`. To approve one, copy it into `reports` (drop `by` and `title`) and check it against the issue:
+
+- `fps` is the frame rate in the game world with frame generation off. Use the median or average the issue gives, else the middle of its range. Skip menu-only, cutscene-only, frame-generation-only and broken-picture numbers.
+- One report per person per card: keep their latest.
+- `gpu` is written the way `gpuKey` gives it (`npm test` checks this).
+
+Put the URLs you reject in `ignore`.
 
 ## Deploy
 

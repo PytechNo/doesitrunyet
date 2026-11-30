@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:39:12.512Z",
+ "updated": "2026-11-30T19:24:54.217Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "ok",
@@ -20,14 +20,14 @@
   "kylepelham/El1xr": {
    "state": "ok",
    "stars": 35,
-   "pushedAt": "2026-11-30T18:35:01Z",
+   "pushedAt": "2026-11-30T19:20:55Z",
    "license": "GPL-3.0",
    "readmeHash": "ba8b99dc0093ebd5",
    "readmeChangedAt": null
   },
   "trustno1-coder/VIctory-NVIDIA": {
    "state": "ok",
-   "stars": 10643,
+   "stars": 10684,
    "pushedAt": "2026-11-30T18:19:28Z",
    "license": "GPL-3.0",
    "readmeHash": "1788c8264df77a63",
@@ -43,31 +43,31 @@
   },
   "ProjectLeonida/mandy": {
    "state": "ok",
-   "stars": 3698,
-   "pushedAt": "2026-11-30T18:28:27Z",
+   "stars": 3702,
+   "pushedAt": "2026-11-30T19:20:00Z",
    "license": "GPL-3.0",
    "readmeHash": "2b58db63b980f571",
    "readmeChangedAt": null
   },
   "ZigZagBoi1/ScarlettPort": {
    "state": "ok",
-   "stars": 1812,
-   "pushedAt": "2026-11-30T18:36:25Z",
+   "stars": 1822,
+   "pushedAt": "2026-11-30T19:23:59Z",
    "license": "NOASSERTION",
-   "readmeHash": "316aab5b5e367703",
-   "readmeChangedAt": null
+   "readmeHash": "16664a9c9355ee73",
+   "readmeChangedAt": "2026-11-30T19:19:56.185Z"
   },
   "TaynanGT/Vice-Tay": {
    "state": "ok",
    "stars": 469,
-   "pushedAt": "2026-11-30T18:30:25Z",
+   "pushedAt": "2026-11-30T18:43:00Z",
    "license": "GPL-3.0",
-   "readmeHash": "e6f87a48c22fa77c",
-   "readmeChangedAt": null
+   "readmeHash": "12f693421cdfb2f6",
+   "readmeChangedAt": "2026-11-30T19:19:56.709Z"
   },
   "OBERON-gg/miranda": {
    "state": "ok",
-   "stars": 50,
+   "stars": 55,
    "pushedAt": "2026-11-29T19:20:42Z",
    "license": "GPL-3.0",
    "readmeHash": "c0845fa3f6aa355c",
@@ -76,10 +76,10 @@
   "voidopcode/vilocity": {
    "state": "ok",
    "stars": 70,
-   "pushedAt": "2026-11-30T18:26:14Z",
+   "pushedAt": "2026-11-30T19:07:01Z",
    "license": null,
-   "readmeHash": "32ea40b5ff8476c2",
-   "readmeChangedAt": "2026-11-30T18:38:57.657Z"
+   "readmeHash": "0dafd526d5a1bdd0",
+   "readmeChangedAt": "2026-11-30T19:19:58.034Z"
   },
   "KyleS98/VIctory-Neo": {
    "state": "ok",
@@ -91,7 +91,7 @@
   },
   "LooperSalty/AnyXboxX": {
    "state": "ok",
-   "stars": 593,
+   "stars": 594,
    "pushedAt": "2026-11-30T11:33:57Z",
    "license": "GPL-3.0",
    "readmeHash": "0bad477715b36aba",
@@ -99,7 +99,7 @@
   },
   "Slaktarn700/SlaktarnVI": {
    "state": "ok",
-   "stars": 262,
+   "stars": 263,
    "pushedAt": "2026-11-30T18:12:00Z",
    "license": "GPL-3.0",
    "readmeHash": "4ae03680072fa7ed",
@@ -123,8 +123,8 @@
   },
   "PastiiJay/klbf-lab": {
    "state": "ok",
-   "stars": 501,
-   "pushedAt": "2026-11-30T18:25:43Z",
+   "stars": 504,
+   "pushedAt": "2026-11-30T19:19:16Z",
    "license": "GPL-3.0",
    "readmeHash": "6640c33b8699c24e",
    "readmeChangedAt": null
@@ -132,14 +132,14 @@
   "ThatRecompDev/five-star-recomp": {
    "state": "ok",
    "stars": 233,
-   "pushedAt": "2026-11-30T18:21:34Z",
+   "pushedAt": "2026-11-30T18:49:13Z",
    "license": "GPL-3.0",
    "readmeHash": "391bd480515b92c5",
    "readmeChangedAt": null
   },
   "halfwave50/VIctory-macOS-halfwave50": {
    "state": "ok",
-   "stars": 104,
+   "stars": 106,
    "pushedAt": "2026-11-30T04:30:17Z",
    "license": "GPL-3.0",
    "readmeHash": "4f4910f10d1a3a03",
@@ -147,7 +147,7 @@
   },
   "Marvisak/VIctory": {
    "state": "ok",
-   "stars": 14569,
+   "stars": 14572,
    "pushedAt": "2026-11-25T23:27:48Z",
    "license": "GPL-3.0",
    "readmeHash": "7aa3bf9a409402b3",
@@ -155,8 +155,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1471,
-   "pushedAt": "2026-11-30T18:38:40Z",
+   "stars": 1472,
+   "pushedAt": "2026-11-30T19:21:51Z",
    "license": "GPL-3.0",
    "readmeHash": "3a9d90221a3afa6c",
    "readmeChangedAt": null
@@ -165,19 +165,19 @@
  "candidates": [
   {
    "repo": "DoubleGhosty/cool_fox",
-   "stars": 1217,
+   "stars": 1216,
    "pushedAt": "2026-11-30T14:38:45Z",
    "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV"
   },
   {
    "repo": "pragyaangaur/VIctory-macOS",
-   "stars": 414,
+   "stars": 416,
    "pushedAt": "2026-11-30T15:50:20Z",
    "description": "Attempting to run GTA VI on macOS."
   },
   {
    "repo": "eikkapine/victory-amd",
-   "stars": 334,
+   "stars": 348,
    "pushedAt": "2026-11-30T18:13:39Z",
    "description": "AMD Radeon (RDNA2/3/4)-tuned fork of the VIctory Xbox Series compatibility layer. GPL-3.0. No game content."
   },
@@ -194,6 +194,12 @@
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
+   "repo": "tshadofr/Leila",
+   "stars": 138,
+   "pushedAt": "2026-11-30T15:31:16Z",
+   "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher."
+  },
+  {
    "repo": "ka1qux/BRVIctory-ka1qux",
    "stars": 135,
    "pushedAt": "2026-11-26T15:17:36Z",
@@ -204,12 +210,6 @@
    "stars": 131,
    "pushedAt": "2026-11-28T09:50:32Z",
    "description": "Unofficial community-driven PC port of Grand Theft Auto VI for Windows 10/11. Fully complete with stable 60+ FPS, optimized memory management, and broad hardwar"
-  },
-  {
-   "repo": "tshadofr/Leila",
-   "stars": 130,
-   "pushedAt": "2026-11-30T15:31:16Z",
-   "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher."
   },
   {
    "repo": "drycheetah84/TomBox",
@@ -242,20 +242,20 @@
    "description": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables"
   },
   {
-   "repo": "felicienradio/cold-project-vi",
-   "stars": 41,
-   "pushedAt": "2026-11-30T15:57:27Z",
-   "description": "Cold Project VI : faire tourner un jeu Xbox Series sous Windows, avec un lanceur en Rust (fork de VIctory, GPL-3.0). Aucun fichier du jeu."
-  },
-  {
    "repo": "emelin2004/rpcs3-xbox",
    "stars": 40,
    "pushedAt": "2026-11-18T14:52:36Z",
    "description": "Unofficial proof-of-concept port of the RPCS3 PS3 emulator to Xbox Series X|S (UWP, Dev Mode)"
   },
   {
+   "repo": "felicienradio/cold-project-vi",
+   "stars": 40,
+   "pushedAt": "2026-11-30T18:48:31Z",
+   "description": "Cold Project VI : faire tourner un jeu Xbox Series sous Windows, avec un lanceur en Rust (fork de VIctory, GPL-3.0). Aucun fichier du jeu."
+  },
+  {
    "repo": "caiocpl/victory-low-end",
-   "stars": 35,
+   "stars": 37,
    "pushedAt": "2026-11-30T05:08:55Z",
    "description": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)"
   },
@@ -322,13 +322,19 @@
   {
    "repo": "didgori-1121/VIctory-Lite",
    "stars": 21,
-   "pushedAt": "2026-11-30T18:25:11Z",
+   "pushedAt": "2026-11-30T18:45:03Z",
    "description": "VIctory fork for low-memory PCs: Xbox Series compatibility layer on Windows, tuned for 16 GB RAM and 6 GB NVIDIA cards (RTX 2060). GTA VI from your own copy, 10"
+  },
+  {
+   "repo": "ProjectLeonida/Mandy-MacOS",
+   "stars": 20,
+   "pushedAt": "2026-11-28T05:03:54Z",
+   "description": "VIctory-based MacOS port of GTA VI. Contains no game files."
   },
   {
    "repo": "real69xaros/victory-lowend-guide",
    "stars": 20,
-   "pushedAt": "2026-11-30T17:39:52Z",
+   "pushedAt": "2026-11-30T18:56:38Z",
    "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
   },
   {
@@ -336,12 +342,6 @@
    "stars": 19,
    "pushedAt": "2026-11-27T19:01:52Z",
    "description": "Translation layer for Xbox Series (GDK) x86-64 applications on Apple Silicon Macs, through Wine, Rosetta 2 and D3DMetal. Fork of pragyaangaur/VIctory-macOS."
-  },
-  {
-   "repo": "ProjectLeonida/Mandy-MacOS",
-   "stars": 18,
-   "pushedAt": "2026-11-28T05:03:54Z",
-   "description": "VIctory-based MacOS port of GTA VI. Contains no game files."
   },
   {
    "repo": "Dathinel/victory-4gb",
@@ -385,5 +385,6 @@
    "pushedAt": "2026-11-23T18:20:58Z",
    "description": "An independent Rust toolkit for recompiling Xbox Series XIS files, inspecting open streams, and running static compatibility pre-checks. It is being developed a"
   }
- ]
+ ],
+ "reportCandidates": []
 }

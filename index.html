@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Does GTA VI Run on PC Yet? Every PC port, ranked</title>
-  <meta name="description" content="Does the Xbox Series build of GTA VI run on PC yet? Every port project, ranked on five stars by how far and how fast its own README says it runs. No ads.">
+  <meta name="description" content="Does the Xbox Series build of GTA VI run on PC yet? Every port project, ranked on five stars by how far and how fast its own README says it runs, and what frame rate people get on your graphics card. No ads.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Does GTA VI run on PC yet?">
   <meta property="og:description" content="Every GTA VI PC port, ranked by how far and how fast it says it runs. No ads, no affiliate links, open source.">
@@ -25,6 +25,7 @@
       <a class="logo" href="./" data-umami-event="nav" data-umami-event-to="home">Does It Run Yet?</a>
       <nav aria-label="Sections">
         <a href="#board" data-umami-event="nav" data-umami-event-to="board">Board</a>
+        <a href="#mypc" data-umami-event="nav" data-umami-event-to="mypc">My PC</a>
         <a href="#rules" data-umami-event="nav" data-umami-event-to="rules">Rules</a>
         <a href="https://github.com/PytechNo/doesitrunyet" data-umami-event="nav" data-umami-event-to="source">Source</a>
       </nav>
@@ -82,6 +83,27 @@
       </div>
     </section>
 
+    <section class="section mypc" id="mypc" aria-labelledby="mypc-title">
+      <div class="wrap">
+        <h2 id="mypc-title">Can my PC run it?</h2>
+        <p class="mypc-intro">Frame rates people reported on GitHub for <a href="https://github.com/trustno1-coder/VIctory-NVIDIA" data-umami-event="mypc-port">VIctory on NVIDIA</a>, the most-starred port, on the same graphics card as yours. Each is the frame rate in the game world without frame generation, one report per person, and links to the report. Its README asks for an NVIDIA RTX card and 32 GB of RAM.</p>
+        <form class="pc-form" id="pc-form">
+          <label>Graphics card <select id="pc-gpu"><option value="">Loading</option></select></label>
+          <label>RAM <select id="pc-ram">
+            <option value="">Pick one</option><option value="8">8 GB</option><option value="16">16 GB</option><option value="24">24 GB</option>
+            <option value="32">32 GB</option><option value="48">48 GB</option><option value="64">64 GB or more</option>
+          </select></label>
+        </form>
+        <p class="pc-detected" id="pc-detected"></p>
+        <div class="pc-result" aria-live="polite">
+          <p class="pc-word" id="pc-word"></p>
+          <p class="pc-line" id="pc-line"></p>
+          <p class="pc-warn" id="pc-warn"></p>
+          <ul class="pc-reports" id="pc-reports"></ul>
+        </div>
+      </div>
+    </section>
+
     <section class="section sellout" id="sponsor" aria-labelledby="sellout-title">
       <div class="wrap sellout-grid">
         <div class="sellout-text">
@@ -122,7 +144,7 @@
   <footer class="foot">
     <div class="wrap">
       <p>Fan-made and unofficial. Not affiliated with Rockstar Games, Take-Two Interactive or Microsoft. Grand Theft Auto is their trademark. No affiliate codes were harmed in the making of this page.</p>
-      <p>Stats refresh every 3 hours. Raw data: <a href="data/projects.json" data-umami-event="raw-data" data-umami-event-file="projects.json">projects.json</a> and <a href="data/status.json" data-umami-event="raw-data" data-umami-event-file="status.json">status.json</a>. Fonts: Anton and Barlow, <a href="assets/fonts/OFL-Anton.txt" data-umami-event="font-license">SIL Open Font License</a>.</p>
+      <p>Stats refresh every 3 hours. Raw data: <a href="data/projects.json" data-umami-event="raw-data" data-umami-event-file="projects.json">projects.json</a>, <a href="data/reports.json" data-umami-event="raw-data" data-umami-event-file="reports.json">reports.json</a> and <a href="data/status.json" data-umami-event="raw-data" data-umami-event-file="status.json">status.json</a>. Fonts: Anton and Barlow, <a href="assets/fonts/OFL-Anton.txt" data-umami-event="font-license">SIL Open Font License</a>.</p>
     </div>
   </footer>
 </body>

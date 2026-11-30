@@ -84,6 +84,25 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .earned { fill: var(--gold); }
 .unreached { fill: var(--dim); }
 
+/* Can my PC run it */
+.mypc { border-top: 1px solid var(--line); }
+.mypc-intro { max-width: 62ch; margin-top: 14px; color: var(--muted); }
+.mypc-intro a { color: var(--text); }
+.pc-form { display: flex; flex-wrap: wrap; gap: 16px 24px; margin-top: 28px; }
+.pc-form label { display: grid; gap: 6px; font-weight: 600; }
+.pc-form select { min-height: 48px; min-width: min(16rem, 100%); padding: 0 12px; border: 2px solid var(--line); border-radius: 6px; background: var(--night-up); color: var(--text); font: inherit; }
+.pc-detected { margin-top: 10px; font-size: 1rem; color: var(--muted); }
+.pc-word { margin-top: 28px; font-family: var(--display); font-size: clamp(2.6rem, 9vw, 5rem); line-height: 1; text-transform: uppercase; color: var(--pink); }
+.pc-word[data-tone="sortof"] { color: var(--gold); }
+.pc-word[data-tone="yes"] { color: var(--teal); }
+.pc-word[data-tone="none"] { color: var(--muted); }
+.pc-line { max-width: 56ch; margin-top: 12px; font-weight: 600; }
+.pc-warn { max-width: 56ch; margin-top: 8px; color: var(--gold); }
+.pc-warn:empty { display: none; }
+.pc-reports { display: grid; gap: 8px; margin: 20px 0 0; padding: 0; list-style: none; }
+.pc-reports li { padding: 12px 16px; border-radius: 10px; background: var(--night-up); font-size: 1rem; }
+.pc-reports a { font-weight: 600; color: var(--teal); }
+
 /* Sponsored by nobody */
 .sellout { padding-block: 88px; background: var(--night-up); }
 .sellout-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: 48px; }

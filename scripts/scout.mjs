@@ -4,6 +4,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
+import { fpsOf, gpuKey } from '../assets/board.js';
 
 const DATA = new URL('../data/', import.meta.url);
 const API = 'https://api.github.com';
@@ -48,8 +49,47 @@ async function discover(queries, known) {
   return [...found.values()].sort((a, b) => b.stars - a.stars);
 }
 
+// Hardware reports: issues where people say how fast a port ran on their PC.
+// The scout only suggests them; a human checks each one and copies it into data/reports.json.
+const REPORT_LABELS = ['report', 'performance'];
+// The first line under an issue-form heading such as "### GPU and driver".
+const field = (text, name) => new RegExp(`^###\\s*${name}[^\\n]*\\n+([^\\n]+)`, 'im').exec(text)?.[1].trim();
+// "RAM: **16 GB**", "32 GB DDR5", "64GB of RAM"; never VRAM.
+const RAM = /\bRAM\W{0,6}(\d{1,3})\s*GB|(\d{1,3})\s*GB\W{0,6}(?:of\s+)?(?:RAM|DDR\d)\b/i;
+
+export function parseReport({ html_url, title, body, created_at, user }) {
+  const text = `${body ?? ''}\n${title}`;
+  const sys = field(text, 'CPU, RAM');
+  const m = RAM.exec(sys ?? text) ?? (sys && /(\d{1,3})\s*GB/i.exec(sys));
+  const ram = m ? Number(m.slice(1).find(Boolean)) : null;
+  return {
+    url: html_url,
+    by: user?.login ?? null, // so the reviewer keeps one report per person per card
+    title: title.slice(0, 120),
+    gpu: gpuKey(field(text, 'GPU') ?? text),
+    ram: ram >= 4 && ram <= 512 ? ram : null,
+    fps: fpsOf({ fps: text }) || null,
+    build: /v20\d\d\.\d\d\.\d\d\.\d\d/.exec(field(text, 'VIctory release') ?? text)?.[0] ?? null,
+    date: created_at.slice(0, 10),
+  };
+}
+
+async function findReports(sources, known) {
+  const found = new Map();
+  for (const repo of sources) for (const label of REPORT_LABELS) for (let page = 1; page <= 20; page++) {
+    const res = await gh(`/repos/${repo}/issues?labels=${label}&state=all&per_page=100&page=${page}`);
+    if (!res.ok) throw new Error(`${repo} issues: HTTP ${res.status}`);
+    const items = await res.json();
+    for (const i of items) if (!i.pull_request && !known.has(i.html_url)) found.set(i.html_url, parseReport(i));
+    if (items.length < 100) break;
+  }
+  // A report the page can use needs a card and a frame rate.
+  return [...found.values()].filter(r => r.gpu && r.fps).sort((a, b) => b.date.localeCompare(a.date));
+}
+
 async function main() {
   const { projects, ignore, queries } = JSON.parse(await readFile(new URL('projects.json', DATA), 'utf8'));
+  const reports = JSON.parse(await readFile(new URL('reports.json', DATA), 'utf8'));
   const old = JSON.parse(await readFile(new URL('status.json', DATA), 'utf8').catch(() => '{}'));
   const repos = {};
   for (const { repo } of projects) {
@@ -59,10 +99,14 @@ async function main() {
   }
   const known = new Set([...projects.map(p => p.repo), ...ignore].map(s => s.toLowerCase()));
   const candidates = await discover(queries, known);
-  const status = { updated: new Date().toISOString(), repos, candidates };
+  const reviewed = new Set([...reports.reports.map(r => r.url), ...reports.ignore]);
+  let reportCandidates;
+  try { reportCandidates = await findReports(reports.sources, reviewed); }
+  catch (e) { console.warn(e.message); reportCandidates = old.reportCandidates ?? []; }
+  const status = { updated: new Date().toISOString(), repos, candidates, reportCandidates };
   await writeFile(new URL('status.json', DATA), JSON.stringify(status, null, 1) + '\n');
   const down = Object.entries(repos).filter(([, r]) => r.state === 'gone' || r.state === 'dmca').map(([k]) => k);
-  console.log(`Refreshed ${projects.length} repos, ${candidates.length} candidates.${down.length ? ` Down: ${down.join(', ')}` : ''}`);
+  console.log(`Refreshed ${projects.length} repos, ${candidates.length} candidates, ${reportCandidates.length} reports to review.${down.length ? ` Down: ${down.join(', ')}` : ''}`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) await main();
