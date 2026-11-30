@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { REACH, POWER, REF_CARD, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts } from './assets/board.js';
+import { REACH, POWER, REF_CARD, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, cardSlug, cardRows } from './assets/board.js';
 import { looksLikeSpam, parseReport, labCards } from './scripts/scout.mjs';
+import { cardPage, cardPages, sitemap } from './scripts/build.mjs';
 
 const p = (repo, claimed, fps, extra) => ({ repo, claimed, fps, ...extra });
 
@@ -194,5 +195,24 @@ assert.deepEqual(fastestPorts(lab, 'RTX 4060'), []); // under 3 reports
 assert.deepEqual(fastestPorts(undefined, 'RTX 5070'), []); // scout hasn't fetched it yet
 const status = JSON.parse(readFileSync(new URL('data/status.json', import.meta.url)));
 for (const p of status.lab?.ports ?? []) for (const k of Object.keys(p.cards)) assert.equal(gpuKey(k), k, `${p.repo}: lab card ${k}`);
+
+// Card pages: every port measured on one card, fixed-test medians first, fastest first; dead ports and thin rows drop out.
+assert.equal(cardSlug('RTX 4070 Ti Super Laptop'), 'rtx-4070-ti-super-laptop');
+const cardProjects = [{ repo: 'a/slow', name: 'Slow' }, { repo: 'b/fast', name: 'Fast' }, { repo: 'c/own', name: 'Own <b>' }, { repo: 'd/dead', name: 'Dead' }];
+const cardStatus = { repos: { 'd/dead': { state: 'dmca' } }, lab: { ports: [...lab.ports, { repo: 'd/dead', cards: { 'RTX 5070': { n: 9, fps: 40 } } }] } };
+const own = fps => ({ port: 'c/own', gpu: 'RTX 5070', fps, url: 'https://github.com/c/own/issues/1' });
+const cardReports = [own(25), own(26), own(27), { ...own(99), port: 'b/fast' }];
+const rows = cardRows('RTX 5070', cardReports, cardStatus, cardProjects);
+assert.deepEqual(rows.map(x => [x.repo, x.source, x.fixed]), [['b/fast', 'lab', true], ['a/slow', 'lab', true], ['c/own', 'ours', false]]);
+assert.equal(rows[2].fps, 26);
+assert.deepEqual(cardRows('RTX 4060', cardReports, cardStatus, cardProjects), []); // 2 Lab tests and no reports
+assert.deepEqual(cardPages(cardReports, cardStatus, cardProjects).map(x => x.key), ['RTX 5070']);
+const page = cardPage({ key: 'RTX 5070', rows }, [{ key: 'RTX 5070' }, { key: 'RX 7800 XT' }], '2026-11-30T19:54:18Z');
+assert.match(page, /<link rel="canonical" href="https:\/\/doesitrunyet\.com\/gpu\/rtx-5070\/">/);
+assert.match(page, /Can an RTX 5070 run GTA VI on PC\?/);
+assert.match(page, /<p class="verdict">Sort of<\/p>/); // Fast's 18 fps leads; c/own's 26 is at its testers' own settings
+assert.match(page, /href="\.\.\/rx-7800-xt\/"/);
+assert.ok(!page.includes('Own <b>') && page.includes('Own &#60;b&#62;'), 'port names are escaped');
+assert.match(sitemap([{ key: 'RX 7800 XT' }]), /<loc>https:\/\/doesitrunyet\.com\/gpu\/rx-7800-xt\/<\/loc>/);
 
 console.log('ok');

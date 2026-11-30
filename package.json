@@ -6,6 +6,7 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "scout": "node scripts/scout.mjs",
-    "test": "node test.mjs"
+    "test": "node test.mjs",
+    "build": "node scripts/build.mjs"
   }
 }

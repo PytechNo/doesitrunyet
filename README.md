@@ -55,6 +55,12 @@ Put the URLs you reject in `ignore`.
 
 Under the answer, the page names the fastest port on the visitor's card, from PortWatch Lab (credited in plain text, not linked: see "Sponsored by nobody"). Everyone there plays at 1440p upscaled to 4K without frame generation, so one card's numbers compare across ports. The scout reads each build's public stats (`/api/lab/stats/<build>`: the last 30 days, ray tracing off, the 12 most-reported cards per build) into `status.json` → `lab`. It keeps only builds whose repo is a live project in `projects.json`, so an untracked or torrent-only build never shows. A port needs 3 reports on a card to be listed.
 
+### Card links and card pages
+
+Picking a card puts its link in the address bar (`#rtx-3060`), and opening that link picks the card and scrolls to the answer, so an answer can be shared.
+
+`npm run build` (`scripts/build.mjs`) writes one page per card to `gpu/<card>/index.html`, like "Can an RTX 3060 run GTA VI on PC?", plus `sitemap.xml` listing them. A card gets a page once one live port has 3 reports on it here, or 3 tests at PortWatch Lab (`cardRows` in `assets/board.js`). Each row is one port's median. Fixed-test rows come first, and rows from our reports link every issue behind them. The deploy builds after the scout, so pages follow the data every 3 hours. `gpu/` and `sitemap.xml` are build output and aren't committed.
+
 ## Deploy
 
 1. Push this folder to a GitHub repo named `doesitrunyet` (or change the GitHub links in `index.html`).
@@ -67,6 +73,7 @@ Under the answer, the page names the fastest port on the visitor's card, from Po
 ```sh
 npm test
 GITHUB_TOKEN=$(gh auth token) npm run scout   # optional: refresh data
+npm run build                                 # card pages and sitemap.xml
 python -m http.server 8000                    # then open http://localhost:8000
 ```
 

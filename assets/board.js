@@ -19,7 +19,7 @@ export const alive = p => p.state !== 'gone' && p.state !== 'dmca';
 export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:[–-]\d+)?\s*fps/i.exec(p.fps ?? '')?.[1] ?? 0);
 
 // The fps half of the wanted level: 15 playable, 25 smooth, 30 for the top star.
-const fpsLevel = fps => (fps >= 30 ? 5 : fps >= 25 ? 4 : fps >= 15 ? 3 : 2);
+export const fpsLevel = fps => (fps >= 30 ? 5 : fps >= 25 ? 4 : fps >= 15 ? 3 : 2);
 
 // The card the board measures ports on: PortWatch Lab's most-tested card. Our "Submit a run" form and the Lab
 // use the same fixed test (1440p upscaled to 4K, no frame generation, no ray tracing), so one card's medians compare across ports.
@@ -117,6 +117,26 @@ export function pcVerdict(reports, gpu, ram) {
     level: n >= MIN_REPORTS ? fpsLevel(median) : null,
   };
 }
+
+// A card's name in links: "RTX 4070 Ti Super" → "rtx-4070-ti-super", for #rtx-4070-ti-super and gpu/rtx-4070-ti-super/.
+export const cardSlug = key => key.toLowerCase().replace(/ /g, '-');
+
+// Every live port measured on one card, for its card page: our reports' median per port and PortWatch Lab's median,
+// each from MIN_REPORTS up. Fixed-test medians go first, fastest first, since only they compare across ports.
+export function cardRows(key, reports, status, projects) {
+  return projects.filter(p => alive({ ...status?.repos?.[p.repo] })).flatMap(p => {
+    const ours = pcVerdict(reports.filter(r => r.port === p.repo), key);
+    const lab = status?.lab?.ports?.find(l => l.repo === p.repo)?.cards[key];
+    return [
+      ours.level != null && { repo: p.repo, name: p.name, n: ours.reports.length, fps: ours.median, source: 'ours', fixed: ours.reports.every(r => r.standard), reports: ours.reports },
+      lab?.n >= MIN_REPORTS && { repo: p.repo, name: p.name, n: lab.n, fps: lab.fps, source: 'lab', fixed: true },
+    ].filter(Boolean);
+  }).sort((a, b) => b.fixed - a.fixed || b.fps - a.fps);
+}
+
+// The run form on GitHub, with the port and card filled in (issue forms read field ids from the query string).
+export const runUrl = (repo, name, gpu) => 'https://github.com/PytechNo/doesitrunyet/issues/new?' +
+  new URLSearchParams({ template: 'run.yml', title: `Run: ${[name, gpu].filter(Boolean).join(' on ')}`, ...(repo && { port: repo }), ...(gpu && { gpu }) });
 
 // Ports with enough PortWatch Lab reports on this card (status.json → lab), fastest first.
 export const fastestPorts = (lab, key) => (lab?.ports ?? [])

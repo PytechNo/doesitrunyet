@@ -45,6 +45,9 @@ jobs:
             git push
           fi
 
+      # Card pages and sitemap.xml, from the data just committed (not committed themselves).
+      - run: npm run build
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

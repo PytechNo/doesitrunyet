@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, REF_CARD, alive, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts } from './board.js';
+import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, REF_CARD, alive, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, cardSlug, cardRows, runUrl } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -36,10 +36,6 @@ function stars(n) {
   });
   return svg;
 }
-
-// The run form on GitHub, with the port and card filled in (issue forms read field ids from the query string).
-const runUrl = (repo, name, gpu) => 'https://github.com/PytechNo/doesitrunyet/issues/new?' +
-  new URLSearchParams({ template: 'run.yml', title: `Run: ${[name, gpu].filter(Boolean).join(' on ')}`, ...(repo && { port: repo }), ...(gpu && { gpu }) });
 
 // Whose fixed-test median the stars use (board.js measuredFps).
 const WHO = { ours: 'doesitrunyet testers', lab: 'PortWatch Lab testers' };
@@ -125,7 +121,8 @@ function pcAnswer(v, port) {
 // The port whose README asks for an NVIDIA RTX card and MIN_RAM, so only its answer warns about them.
 const VICTORY = 'trustno1-coder/VIctory-NVIDIA';
 
-function setupPc(reports, lab, projects) {
+function setupPc(reports, status, projects) {
+  const lab = status.lab;
   // One port at a time, so each answer is one port's numbers: the ports with approved reports, most reported first.
   const count = repo => reports.filter(r => r.port === repo).length;
   const ports = projects.filter(p => count(p.repo)).sort((a, b) => count(b.repo) - count(a.repo));
@@ -134,10 +131,13 @@ function setupPc(reports, lab, projects) {
   const labCards = (lab?.ports ?? []).flatMap(p => Object.keys(p.cards));
   const cards = [...new Set([detected, ...reports.map(r => gpuKey(r.gpu)), ...labCards].filter(Boolean))].sort();
   $('pc-gpu').replaceChildren(h('option', { value: '' }, 'Pick your card'), ...cards.map(k => h('option', { value: k }, k)));
-  $('pc-gpu').value = detected ?? '';
-  $('pc-detected').textContent = detected
-    ? `Your browser says your card is ${detected}. Change it if that's wrong.`
+  // A card link (#rtx-3060) beats the detected card, so a shared answer opens on the card it was shared for.
+  const linked = cards.find(k => `#${cardSlug(k)}` === location.hash);
+  $('pc-gpu').value = linked ?? detected ?? '';
+  const detectedLine = detected ? `Your browser says your card is ${detected}. Change it if that's wrong.`
     : "Your browser didn't name your graphics card, so pick it from the list.";
+  $('pc-detected').textContent = linked ? `Showing ${linked}, from the link. Pick your own card to see yours.` : detectedLine;
+  if (linked) $('mypc').scrollIntoView();
   const show = () => {
     const ram = Number($('pc-ram').value), port = $('pc-port').value;
     const v = pcVerdict(reports.filter(r => r.port === port), $('pc-gpu').value, ram);
@@ -148,6 +148,9 @@ function setupPc(reports, lab, projects) {
     $('pc-word').textContent = word;
     $('pc-word').dataset.tone = v.level == null ? 'none' : v.level === 5 ? 'yes' : v.level >= 3 ? 'sortof' : 'no';
     $('pc-line').textContent = line;
+    // The card's own page, which the build makes for every card with a row (scripts/build.mjs).
+    $('pc-page').replaceChildren(...(v.key && cardRows(v.key, reports, status, projects).length
+      ? [h('a', { href: `gpu/${cardSlug(v.key)}/`, 'data-umami-event': 'mypc-card-page' }, `Every port tested on ${v.key}`)] : []));
     $('pc-warn').textContent = port !== VICTORY ? '' : [
       v.key && !v.rtx && `Its README asks for an NVIDIA RTX card, and ${v.key} isn't one.`,
       v.lowRam && `Its README asks for ${MIN_RAM} GB of RAM, and you picked ${ram} GB.`,
@@ -167,14 +170,20 @@ function setupPc(reports, lab, projects) {
     return { port: port || 'none', gpu: v.key ?? 'none', ram: ram || 'unset', word };
   };
   // Track only picks: the first show() runs on every page load.
-  $('pc-form').addEventListener('change', () => track('my-pc', show()));
+  $('pc-form').addEventListener('change', () => {
+    const v = show();
+    $('pc-detected').textContent = detectedLine;
+    // The address bar becomes the card link to share; only on a pick, so a plain visit keeps its URL.
+    history.replaceState(null, '', v.gpu === 'none' ? location.pathname + location.search : `#${cardSlug(v.gpu)}`);
+    track('my-pc', v);
+  });
   show();
 }
 
 const get = url => fetch(url, { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error(`${url}: HTTP ${r.status}`))));
 const statusLoad = get('data/status.json').catch(() => ({}));
 const projectsLoad = get('data/projects.json'), reportsLoad = get('data/reports.json');
-Promise.all([reportsLoad, statusLoad, projectsLoad]).then(([d, s, pr]) => setupPc(d.reports, s.lab, pr.projects)).catch(e => {
+Promise.all([reportsLoad, statusLoad, projectsLoad]).then(([d, s, pr]) => setupPc(d.reports, s, pr.projects)).catch(e => {
   console.error(e);
   $('pc-word').textContent = 'Offline';
   $('pc-line').textContent = "Couldn't load the reports. Try again in a minute.";

@@ -128,6 +128,9 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .pc-line { max-width: 56ch; margin-top: 12px; font-weight: 600; }
 .pc-warn { max-width: 56ch; margin-top: 8px; color: var(--gold); }
 .pc-warn:empty { display: none; }
+.pc-page { margin-top: 8px; font-weight: 600; }
+.pc-page:empty { display: none; }
+.pc-page a { color: var(--teal); }
 .pc-submit { margin-top: 16px; }
 .pc-fastest { max-width: 56ch; margin-top: 12px; }
 .pc-fastest:empty { display: none; }
@@ -135,6 +138,11 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .pc-reports { display: grid; gap: 8px; margin: 20px 0 0; padding: 0; list-style: none; }
 .pc-reports li { padding: 12px 16px; border-radius: 10px; background: var(--night-up); font-size: 1rem; }
 .pc-reports a { font-weight: 600; color: var(--teal); }
+
+/* Card pages (scripts/build.mjs): the main hero without the skyline. */
+.card-hero { padding-bottom: 72px; }
+.card-list { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 20px; font-weight: 600; }
+.card-list a { display: inline-flex; align-items: center; min-height: 44px; color: var(--teal); }
 
 /* Sponsored by nobody */
 .sellout { padding-block: 88px; background: var(--night-up); }
