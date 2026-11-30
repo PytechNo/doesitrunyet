@@ -1,0 +1,78 @@
+name: Submit a run
+description: How fast a port ran on your PC, measured with our fixed test.
+title: "Run: "
+labels: [run]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **The test.** Everyone runs the same test, so runs compare across ports and with PortWatch Lab's.
+
+        1. Set the game to render at 1440p and upscale to 4K: DLSS or FSR on Quality, or XeSS on Ultra Quality. Frame generation off, ray tracing off.
+        2. Load into the open world and play for a minute first, so shaders finish loading.
+        3. Drive a car through the city streets in daytime for 60 seconds. No menus, cutscenes or loading screens.
+        4. Record those 60 seconds with a tool that gives the average fps: CapFrameX, PresentMon, or MSI Afterburner's benchmark. No such tool? Read your fps overlay every 10 seconds and give the average of the six numbers.
+  - type: input
+    id: port
+    attributes:
+      label: Port repo
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Port build or commit
+      placeholder: v2026.11.30.03 or c71899d9
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU and driver
+      placeholder: RTX 5070, driver 616.56
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: CPU, RAM and Windows version
+      placeholder: Ryzen 7 7700X, 32 GB DDR5, Windows 11 24H2
+  - type: input
+    id: fps
+    attributes:
+      label: Average fps in the game world
+      description: The average over the 60-second drive, as a number.
+      placeholder: "17.4"
+    validations:
+      required: true
+  - type: checkboxes
+    id: settings
+    attributes:
+      label: Test settings
+      options:
+        - label: Rendered at 1440p and upscaled to 4K (DLSS or FSR Quality, or XeSS Ultra Quality).
+          required: true
+        - label: Frame generation off.
+          required: true
+        - label: Ray tracing off.
+          required: true
+        - label: I drove for 60 seconds in the open world and gave the average.
+          required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot with an fps overlay
+      description: Drag in a screenshot from the drive with the fps counter showing.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything odd, like stutters, broken textures or a crash.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: This issue contains no game files, keys, executables or download links.
+          required: true

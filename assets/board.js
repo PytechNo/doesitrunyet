@@ -21,18 +21,21 @@ export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:[–-]\d+)?\s*fps/i.exec(p.f
 // The fps half of the wanted level: 15 playable, 25 smooth, 30 for the top star.
 const fpsLevel = fps => (fps >= 30 ? 5 : fps >= 25 ? 4 : fps >= 15 ? 3 : 2);
 
-// The card the board measures ports on: PortWatch Lab's most-tested card. Everyone there plays at the same
-// settings (1440p upscaled to 4K, no frame generation), so one card's medians compare across ports.
-// shortcut: one NVIDIA card, so AMD-only ports stay on their README; add an AMD card if the Lab ever tests one port on both.
+// The card the board measures ports on: PortWatch Lab's most-tested card. Our "Submit a run" form and the Lab
+// use the same fixed test (1440p upscaled to 4K, no frame generation, no ray tracing), so one card's medians compare across ports.
+// shortcut: one NVIDIA card, so AMD-only ports stay on their README; add an AMD card if testers ever run one port on both.
 export const REF_CARD = 'RTX 5070';
 
-// A port's measured frame rate: its Lab median on REF_CARD, once enough testers ran it there (status.json → lab).
-export function measuredFps(lab, repo) {
+// A port's measured frame rate on REF_CARD, once enough testers ran it there: the median of our own fixed-test runs
+// (reports.json, standard: true), else PortWatch Lab's median (status.json → lab). source says whose it is.
+export function measuredFps(reports, lab, repo) {
+  const ours = pcVerdict((reports ?? []).filter(r => r.standard && r.port === repo), REF_CARD);
+  if (ours.reports.length >= MIN_REPORTS) return { n: ours.reports.length, fps: ours.median, source: 'ours' };
   const c = lab?.ports?.find(p => p.repo === repo)?.cards[REF_CARD];
-  return c?.n >= MIN_REPORTS ? c : null;
+  return c?.n >= MIN_REPORTS ? { ...c, source: 'lab' } : null;
 }
 
-// Measured beats claimed: the stars read the Lab's frame rate when there is one, else the README's.
+// Measured beats claimed: the stars read the testers' frame rate when there is one, else the README's.
 export const fpsFor = p => p.measured?.fps ?? fpsOf(p);
 
 export function wanted(p) {
@@ -96,8 +99,8 @@ export function gpuKey(s) {
   return [brand, m[2].toUpperCase(), ...suffix, /laptop|mobile|max-q/i.test(text) && 'Laptop'].filter(Boolean).join(' ');
 }
 
-// Can my PC run it? The frame rates people with the same card reported for VIctory on NVIDIA.
-// Its README asks for an NVIDIA RTX card and 32 GB of RAM; those only add a warning,
+// Can my PC run it? The frame rates people with the same card reported for one port (the page filters by port).
+// VIctory on NVIDIA's README asks for an NVIDIA RTX card and 32 GB of RAM; those only add a warning,
 // because some people report it running on AMD cards and 16 GB.
 export const MIN_RAM = 32;
 export const MIN_REPORTS = 3;

@@ -49,32 +49,45 @@ async function discover(queries, known) {
   return [...found.values()].sort((a, b) => b.stars - a.stars);
 }
 
-// Hardware reports: issues where people say how fast a port ran on their PC.
+// Hardware reports: issues where people say how fast a port ran on their PC, from the port's own repo
+// or from our "Submit a run" form (.github/ISSUE_TEMPLATE/run.yml, label "run").
 // The scout only suggests them; a human checks each one and copies it into data/reports.json.
-const REPORT_LABELS = ['report', 'performance'];
-// The first line under an issue-form heading such as "### GPU and driver".
-const field = (text, name) => new RegExp(`^###\\s*${name}[^\\n]*\\n+([^\\n]+)`, 'im').exec(text)?.[1].trim();
+const REPORT_LABELS = ['report', 'performance', 'run'];
+const SITE_REPO = 'PytechNo/doesitrunyet';
+// The first line under an issue-form heading such as "### GPU and driver"; GitHub writes "_No response_" for a skipped field.
+const field = (text, name) => new RegExp(`^###\\s*${name}[^\\n]*\\n+([^\\n]+)`, 'im').exec(text)?.[1].trim().replace(/^_No response_$/, '') || undefined;
+// "owner/name" from "owner/name", "https://github.com/owner/name.git" or an issue URL.
+const repoOf = s => /(?:github\.com\/)?([\w.-]+\/[\w.-]+)/.exec(s ?? '')?.[1].replace(/\.git$/, '');
 // "RAM: **16 GB**", "32 GB DDR5", "64GB of RAM"; never VRAM.
 const RAM = /\bRAM\W{0,6}(\d{1,3})\s*GB|(\d{1,3})\s*GB\W{0,6}(?:of\s+)?(?:RAM|DDR\d)\b/i;
+// The fixed test's boxes in run.yml, each of which must be ticked: 1440p upscaled to 4K, no frame generation, no ray tracing, the 60-second drive.
+const TEST = ['Rendered at 1440p', 'Frame generation off', 'Ray tracing off', 'I drove for 60 seconds'];
 
 export function parseReport({ html_url, title, body, created_at, user }) {
   const text = `${body ?? ''}\n${title}`;
   const sys = field(text, 'CPU, RAM');
   const m = RAM.exec(sys ?? text) ?? (sys && /(\d{1,3})\s*GB/i.exec(sys));
   const ram = m ? Number(m.slice(1).find(Boolean)) : null;
+  const home = repoOf(html_url), ours = home?.toLowerCase() === SITE_REPO.toLowerCase();
+  const avg = Number(/\d+(?:\.\d+)?/.exec(field(text, 'Average fps') ?? '')?.[0]);
+  const build = field(text, 'VIctory release') ?? field(text, 'Port build');
   return {
     url: html_url,
     by: user?.login ?? null, // so the reviewer keeps one report per person per card
     title: title.slice(0, 120),
+    // Runs from our form name their port; a port's own issues are about that port.
+    port: ours ? repoOf(field(text, 'Port repo')) ?? null : home ?? null,
     gpu: gpuKey(field(text, 'GPU') ?? text),
     ram: ram >= 4 && ram <= 512 ? ram : null,
-    fps: fpsOf({ fps: text }) || null,
-    build: /v20\d\d\.\d\d\.\d\d\.\d\d/.exec(field(text, 'VIctory release') ?? text)?.[0] ?? null,
+    fps: avg || fpsOf({ fps: text }) || null,
+    build: /v20\d\d\.\d\d\.\d\d\.\d\d/.exec(build ?? text)?.[0] ?? build?.slice(0, 40) ?? null,
     date: created_at.slice(0, 10),
+    // Only our form's runs with every test box ticked count for the ranking.
+    standard: ours && TEST.every(t => new RegExp(`^- \\[x\\] ${t}`, 'im').test(text)),
   };
 }
 
-async function findReports(sources, known) {
+async function findReports(sources, known, tracked) {
   const found = new Map();
   for (const repo of sources) for (const label of REPORT_LABELS) for (let page = 1; page <= 20; page++) {
     const res = await gh(`/repos/${repo}/issues?labels=${label}&state=all&per_page=100&page=${page}`);
@@ -83,8 +96,9 @@ async function findReports(sources, known) {
     for (const i of items) if (!i.pull_request && !known.has(i.html_url)) found.set(i.html_url, parseReport(i));
     if (items.length < 100) break;
   }
-  // A report the page can use needs a card and a frame rate.
-  return [...found.values()].filter(r => r.gpu && r.fps).sort((a, b) => b.date.localeCompare(a.date));
+  // A report the page can use needs a card, a frame rate and a live tracked port, spelled as projects.json spells it.
+  return [...found.values()].map(r => ({ ...r, port: tracked.get(r.port?.toLowerCase())?.repo }))
+    .filter(r => r.gpu && r.fps && r.port).sort((a, b) => b.date.localeCompare(a.date));
 }
 
 // PortWatch Lab: every tester there plays at 1440p upscaled to 4K without frame generation,
@@ -103,10 +117,9 @@ export function labCards(byCard) {
   return cards;
 }
 
-async function findLab(projects, repos) {
+async function findLab(tracked) {
   const lab = path => fetch(LAB + path, { headers: { 'User-Agent': HEADERS['User-Agent'] } })
     .then(r => (r.ok ? r.json() : Promise.reject(new Error(`PortWatch ${path}: HTTP ${r.status}`))));
-  const tracked = new Map(projects.filter(p => alive(repos[p.repo] ?? {})).map(p => [p.repo.toLowerCase(), p]));
   const ports = [];
   for (const b of (await lab('builds')).builds) {
     const p = b.status === 'testing' && tracked.get(String(b.repo).toLowerCase());
@@ -131,10 +144,11 @@ async function main() {
   const candidates = await discover(queries, known);
   const reviewed = new Set([...reports.reports.map(r => r.url), ...reports.ignore]);
   let reportCandidates;
-  try { reportCandidates = await findReports(reports.sources, reviewed); }
+  const live = new Map(projects.filter(p => alive(repos[p.repo] ?? {})).map(p => [p.repo.toLowerCase(), p]));
+  try { reportCandidates = await findReports(reports.sources, reviewed, live); }
   catch (e) { console.warn(e.message); reportCandidates = old.reportCandidates ?? []; }
   let lab;
-  try { lab = await findLab(projects, repos); }
+  try { lab = await findLab(live); }
   catch (e) { console.warn(e.message); lab = old.lab ?? null; }
   const status = { updated: new Date().toISOString(), repos, candidates, reportCandidates, lab };
   await writeFile(new URL('status.json', DATA), JSON.stringify(status, null, 1) + '\n');

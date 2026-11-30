@@ -50,10 +50,17 @@ const measuredOrder = [
 assert.deepEqual(measuredOrder, ['fast-measured', 'slow-measured', 'popular', 'big-claim']);
 // The Lab median on the reference card counts from 3 testers up.
 const labRef = { ports: [{ repo: 'a/x', cards: { [REF_CARD]: { n: 3, fps: 15 } } }, { repo: 'b/y', cards: { [REF_CARD]: { n: 2, fps: 30 } } }] };
-assert.deepEqual(measuredFps(labRef, 'a/x'), { n: 3, fps: 15 });
-assert.equal(measuredFps(labRef, 'b/y'), null);
-assert.equal(measuredFps(labRef, 'c/z'), null);
-assert.equal(measuredFps(undefined, 'a/x'), null);
+assert.deepEqual(measuredFps([], labRef, 'a/x'), { n: 3, fps: 15, source: 'lab' });
+assert.equal(measuredFps([], labRef, 'b/y'), null);
+assert.equal(measuredFps([], labRef, 'c/z'), null);
+assert.equal(measuredFps(undefined, undefined, 'a/x'), null);
+// Our own fixed-test runs on the reference card beat the Lab from 3 runs up. Free-settings reports,
+// other cards and other ports' runs don't count.
+const run = (port, fps, extra) => ({ port, gpu: REF_CARD, fps, standard: true, ...extra });
+const runs = [run('a/x', 20), run('a/x', 22), run('a/x', 30), run('a/x', 90, { standard: false }), run('a/x', 90, { gpu: 'RTX 5090' }), run('b/y', 90)];
+assert.deepEqual(measuredFps(runs, labRef, 'a/x'), { n: 3, fps: 22, source: 'ours' });
+assert.deepEqual(measuredFps(runs.slice(1), labRef, 'a/x'), { n: 3, fps: 15, source: 'lab' }); // 2 runs: the Lab still counts
+assert.equal(measuredFps(runs, labRef, 'b/y'), null); // one run, and the Lab has 2
 assert.equal(gpuKey(REF_CARD), REF_CARD);
 
 // The optimized score: fps scaled up to an RTX 5090, so a weaker test card counts for more.
@@ -100,9 +107,48 @@ const issue = parseReport({
   html_url: 'https://github.com/o/r/issues/1', title: 'Low FPS', created_at: '2026-11-30T10:00:00Z', user: { login: 'me' },
   body: '### Results\n\nAbout 14 FPS in the city.\n\n### GPU and driver\n\nRTX 3060 12 GB VRAM, 616.56\n\n### CPU, RAM and Windows version\n\nRyzen 5 5600, 16GB DDR4, Windows 11\n\n### VIctory release or commit\n\nv2026.11.30.01 (c71899d9)',
 });
-assert.deepEqual(issue, { url: 'https://github.com/o/r/issues/1', by: 'me', title: 'Low FPS', gpu: 'RTX 3060', ram: 16, fps: 14, build: 'v2026.11.30.01', date: '2026-11-30' });
+assert.deepEqual(issue, { url: 'https://github.com/o/r/issues/1', by: 'me', title: 'Low FPS', port: 'o/r', gpu: 'RTX 3060', ram: 16, fps: 14, build: 'v2026.11.30.01', date: '2026-11-30', standard: false });
 assert.equal(parseReport({ html_url: 'u', title: 't', created_at: '2026-11-30', body: 'RTX 2080 with 8 GB VRAM, RAM: **16 GB**, 19 fps' }).ram, 16);
 assert.equal(parseReport({ html_url: 'u', title: 't', created_at: '2026-11-30', body: 'RTX 2080 8 GB VRAM, 19 fps' }).ram, null);
+
+// A run from our form (.github/ISSUE_TEMPLATE/run.yml) names its port, and counts for the ranking only with every test box ticked.
+const form = (ticks = 'XXXX', extra = '') => `### Port repo
+
+https://github.com/readmet3xt-lab/foxhound
+
+### Port build or commit
+
+c71899d9
+
+### GPU and driver
+
+RTX 5070, 616.56
+
+### CPU, RAM and Windows version
+
+_No response_
+
+### Average fps in the game world
+
+17.4
+
+### Test settings
+
+- [${ticks[0]}] Rendered at 1440p and upscaled to 4K (DLSS or FSR Quality, or XeSS Ultra Quality).
+- [${ticks[1]}] Frame generation off.
+- [${ticks[2]}] Ray tracing off.
+- [${ticks[3]}] I drove for 60 seconds in the open world and gave the average.
+
+### Screenshot with an fps overlay
+
+![shot](https://example.com/a.png)${extra}`;
+const siteRun = (body, url = 'https://github.com/PytechNo/doesitrunyet/issues/7') => parseReport({ html_url: url, title: 'Run: foxhound', created_at: '2026-12-01T10:00:00Z', user: { login: 'me' }, body });
+assert.deepEqual(siteRun(form()), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'me', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', ram: null, fps: 17.4, build: 'c71899d9', date: '2026-12-01', standard: true });
+assert.equal(siteRun(form('XX X')).standard, false); // ray tracing box unticked by editing the issue
+assert.equal(siteRun(form(), 'https://github.com/readmet3xt-lab/foxhound/issues/3').standard, false); // a port's own issues are free settings
+assert.equal(siteRun(form(), 'https://github.com/readmet3xt-lab/foxhound/issues/3').port, 'readmet3xt-lab/foxhound');
+assert.equal(siteRun(form('XXXX', '\n\n### Notes\n\n60 fps in menus')).fps, 17.4); // the fps field wins over numbers in notes
+assert.equal(siteRun(form().replace('https://github.com/readmet3xt-lab/foxhound', 'foxhound')).port, null); // not owner/name
 
 // Your PC's answer: the median of reports for the same card, from three reports up, on the board's fps steps.
 const r = (gpu, fps, ram = 32) => ({ gpu, fps, ram, date: '2026-11-30', url: 'u' });
@@ -115,10 +161,14 @@ assert.equal(pcVerdict(rs, 'RTX 3060', 0).lowRam, false); // RAM not picked
 assert.equal(pcVerdict(rs, 'RX 7800 XT', 32).rtx, false);
 assert.equal(pcVerdict(rs, 'Intel UHD 630', 32).key, null);
 
-// Every approved report names a card the page can match, a frame rate and a GitHub issue.
+// Every approved report names a tracked port, a card the page can match, a frame rate and a GitHub issue.
 const reports = JSON.parse(readFileSync(new URL('data/reports.json', import.meta.url)));
+const tracked = new Set(JSON.parse(readFileSync(new URL('data/projects.json', import.meta.url))).projects.map(x => x.repo));
 const urls = new Set();
 for (const x of reports.reports) {
+  assert.ok(tracked.has(x.port), `${x.url}: port "${x.port}" isn't a repo in projects.json`);
+  // Only our own form asks for the fixed test, so only its runs can be standard.
+  assert.ok(!x.standard || x.url.startsWith('https://github.com/PytechNo/doesitrunyet/issues/'), `${x.url}: standard runs come from our run form`);
   assert.equal(gpuKey(x.gpu), x.gpu, `${x.url}: write the card as gpuKey gives it`);
   assert.ok(x.fps > 0 && x.fps < 200, `${x.url}: fps ${x.fps}`);
   assert.ok(x.ram == null || x.ram >= 4, `${x.url}: ram ${x.ram}`);
