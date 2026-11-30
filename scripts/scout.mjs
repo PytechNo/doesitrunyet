@@ -4,7 +4,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
-import { fpsOf, gpuKey } from '../assets/board.js';
+import { fpsOf, gpuKey, alive } from '../assets/board.js';
 
 const DATA = new URL('../data/', import.meta.url);
 const API = 'https://api.github.com';
@@ -87,6 +87,36 @@ async function findReports(sources, known) {
   return [...found.values()].filter(r => r.gpu && r.fps).sort((a, b) => b.date.localeCompare(a.date));
 }
 
+// PortWatch Lab: every tester there plays at 1440p upscaled to 4K without frame generation,
+// so one card's frame rates compare across ports. Only tracked, live projects are kept.
+const LAB = 'https://portwatch-vi.xyz/api/lab/';
+
+// [{ card, n, median }] from the Lab's stats (frame rates in the game world, ray tracing off) → { "RTX 3060": { n, fps } }.
+export function labCards(byCard) {
+  const cards = {};
+  for (const x of byCard) {
+    const key = gpuKey(x.card), n = Number(x.n), fps = Number(x.median), c = cards[key];
+    if (!key || !(n > 0) || !(fps > 0 && fps < 1000)) continue;
+    // shortcut: "RTX 3060 12GB" and "8GB" share a key, so their medians are averaged by report count; fetch raw reports if that ever matters.
+    cards[key] = c ? { n: c.n + n, fps: Math.round(((c.fps * c.n + fps * n) / (c.n + n)) * 10) / 10 } : { n, fps };
+  }
+  return cards;
+}
+
+async function findLab(projects, repos) {
+  const lab = path => fetch(LAB + path, { headers: { 'User-Agent': HEADERS['User-Agent'] } })
+    .then(r => (r.ok ? r.json() : Promise.reject(new Error(`PortWatch ${path}: HTTP ${r.status}`))));
+  const tracked = new Map(projects.filter(p => alive(repos[p.repo] ?? {})).map(p => [p.repo.toLowerCase(), p]));
+  const ports = [];
+  for (const b of (await lab('builds')).builds) {
+    const p = b.status === 'testing' && tracked.get(String(b.repo).toLowerCase());
+    if (!p) continue;
+    const stats = await lab(`stats/${encodeURIComponent(b.id)}`);
+    ports.push({ repo: p.repo, name: p.name, cards: labCards(stats.modes?.off?.fps?.byCard ?? []) });
+  }
+  return { updated: new Date().toISOString(), ports };
+}
+
 async function main() {
   const { projects, ignore, queries } = JSON.parse(await readFile(new URL('projects.json', DATA), 'utf8'));
   const reports = JSON.parse(await readFile(new URL('reports.json', DATA), 'utf8'));
@@ -103,10 +133,13 @@ async function main() {
   let reportCandidates;
   try { reportCandidates = await findReports(reports.sources, reviewed); }
   catch (e) { console.warn(e.message); reportCandidates = old.reportCandidates ?? []; }
-  const status = { updated: new Date().toISOString(), repos, candidates, reportCandidates };
+  let lab;
+  try { lab = await findLab(projects, repos); }
+  catch (e) { console.warn(e.message); lab = old.lab ?? null; }
+  const status = { updated: new Date().toISOString(), repos, candidates, reportCandidates, lab };
   await writeFile(new URL('status.json', DATA), JSON.stringify(status, null, 1) + '\n');
   const down = Object.entries(repos).filter(([, r]) => r.state === 'gone' || r.state === 'dmca').map(([k]) => k);
-  console.log(`Refreshed ${projects.length} repos, ${candidates.length} candidates, ${reportCandidates.length} reports to review.${down.length ? ` Down: ${down.join(', ')}` : ''}`);
+  console.log(`Refreshed ${projects.length} repos, ${candidates.length} candidates, ${reportCandidates.length} reports to review, ${lab?.ports.length ?? 0} ports from PortWatch Lab.${down.length ? ` Down: ${down.join(', ')}` : ''}`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) await main();

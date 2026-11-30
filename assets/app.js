@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, wanted, verdict, byProgress, byOptimized, optimized, gpuKey, pcVerdict } from './board.js';
+import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, wanted, verdict, byProgress, byOptimized, optimized, gpuKey, pcVerdict, fastestPorts } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -113,9 +113,10 @@ function pcAnswer(v) {
   return [WORDS[v.level], `${n} reports with ${v.key}: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}.`];
 }
 
-function setupPc(reports) {
+function setupPc(reports, lab) {
   const detected = gpuKey(detectGpu());
-  const cards = [...new Set([detected, ...reports.map(r => gpuKey(r.gpu))].filter(Boolean))].sort();
+  const labCards = (lab?.ports ?? []).flatMap(p => Object.keys(p.cards));
+  const cards = [...new Set([detected, ...reports.map(r => gpuKey(r.gpu)), ...labCards].filter(Boolean))].sort();
   $('pc-gpu').replaceChildren(h('option', { value: '' }, 'Pick your card'), ...cards.map(k => h('option', { value: k }, k)));
   $('pc-gpu').value = detected ?? '';
   $('pc-detected').textContent = detected
@@ -132,6 +133,14 @@ function setupPc(reports) {
       v.key && !v.rtx && `Its README asks for an NVIDIA RTX card, and ${v.key} isn't one.`,
       v.lowRam && `Its README asks for ${MIN_RAM} GB of RAM, and you picked ${ram} GB.`,
     ].filter(Boolean).join(' ');
+    const fast = fastestPorts(lab, v.key);
+    $('pc-fastest').replaceChildren(...(fast.length ? [
+      `${fast.length > 1 ? 'Fastest port' : 'Port'} on ${v.key} at PortWatch Lab: `,
+      ...fast.flatMap((p, i) => [i ? ', then ' : '',
+        h('a', { href: `https://github.com/${p.repo}`, 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': p.repo }, p.name),
+        ` ${num(p.fps)} fps (${p.n} reports)`]),
+      '. Everyone there plays at 1440p upscaled to 4K without frame generation.',
+    ] : []));
     $('pc-reports').replaceChildren(...[...v.reports].sort((a, b) => b.date.localeCompare(a.date)).map(r => h('li', {},
       h('strong', {}, `${num(r.fps)} fps`),
       ` · ${r.ram ? `${r.ram} GB RAM` : 'RAM not given'} · ${r.build ?? 'build not given'} · ${day.format(new Date(r.date))} · `,
@@ -144,13 +153,14 @@ function setupPc(reports) {
 }
 
 const get = url => fetch(url, { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error(`${url}: HTTP ${r.status}`))));
-get('data/reports.json').then(d => setupPc(d.reports)).catch(e => {
+const statusLoad = get('data/status.json').catch(() => ({}));
+Promise.all([get('data/reports.json'), statusLoad]).then(([d, s]) => setupPc(d.reports, s.lab)).catch(e => {
   console.error(e);
   $('pc-word').textContent = 'Offline';
   $('pc-line').textContent = "Couldn't load the reports. Try again in a minute.";
 });
 try {
-  const [data, status] = await Promise.all([get('data/projects.json'), get('data/status.json').catch(() => ({}))]);
+  const [data, status] = await Promise.all([get('data/projects.json'), statusLoad]);
   const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo] }));
   showVerdict(list, status.updated);
   const sortBy = by => {

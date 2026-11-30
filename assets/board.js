@@ -95,3 +95,9 @@ export function pcVerdict(reports, gpu, ram) {
     level: n >= MIN_REPORTS ? fpsLevel(median) : null,
   };
 }
+
+// Ports with enough PortWatch Lab reports on this card (status.json → lab), fastest first.
+export const fastestPorts = (lab, key) => (lab?.ports ?? [])
+  .map(p => ({ repo: p.repo, name: p.name, ...p.cards[key] }))
+  .filter(p => p.n >= MIN_REPORTS)
+  .sort((a, b) => b.fps - a.fps);

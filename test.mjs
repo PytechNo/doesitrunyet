@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { REACH, POWER, wanted, verdict, byProgress, byOptimized, optimized, gpuKey, pcVerdict } from './assets/board.js';
-import { looksLikeSpam, parseReport } from './scripts/scout.mjs';
+import { REACH, POWER, wanted, verdict, byProgress, byOptimized, optimized, gpuKey, pcVerdict, fastestPorts } from './assets/board.js';
+import { looksLikeSpam, parseReport, labCards } from './scripts/scout.mjs';
 
 const p = (repo, claimed, fps, extra) => ({ repo, claimed, fps, ...extra });
 
@@ -102,5 +102,21 @@ for (const x of reports.reports) {
   urls.add(x.url);
 }
 for (const u of reports.ignore) assert.ok(!urls.has(u), `${u}: both approved and ignored`);
+
+// PortWatch Lab: card names become gpuKey names, memory variants merge by report count, junk is dropped.
+assert.deepEqual(labCards([
+  { card: 'RTX 3060 12GB', n: 6, median: 8 }, { card: 'RTX 3060 8GB', n: 2, median: 4 },
+  { card: 'RX 9060 XT 16GB', n: 5, median: 17 }, { card: 'Some iGPU', n: 9, median: 5 },
+  { card: 'RTX 4060', n: 0, median: 12 }, { card: 'RTX 4070', n: 3, median: '<b>' },
+]), { 'RTX 3060': { n: 8, fps: 7 }, 'RX 9060 XT': { n: 5, fps: 17 } });
+const lab = { ports: [
+  { repo: 'a/slow', name: 'Slow', cards: { 'RTX 5070': { n: 31, fps: 15 } } },
+  { repo: 'b/fast', name: 'Fast', cards: { 'RTX 5070': { n: 18, fps: 18 }, 'RTX 4060': { n: 2, fps: 12 } } },
+] };
+assert.deepEqual(fastestPorts(lab, 'RTX 5070').map(p => p.repo), ['b/fast', 'a/slow']);
+assert.deepEqual(fastestPorts(lab, 'RTX 4060'), []); // under 3 reports
+assert.deepEqual(fastestPorts(undefined, 'RTX 5070'), []); // scout hasn't fetched it yet
+const status = JSON.parse(readFileSync(new URL('data/status.json', import.meta.url)));
+for (const p of status.lab?.ports ?? []) for (const k of Object.keys(p.cards)) assert.equal(gpuKey(k), k, `${p.repo}: lab card ${k}`);
 
 console.log('ok');

@@ -2,7 +2,7 @@
   "projects": [
     {
       "repo": "edsuuu/VI-BR-PORT", "name": "VI-BR-PORT", "approach": "VIctory build for 8 GB cards",
-      "claimed": "ingame", "proof": "https://youtu.be/HI7cEpJPhP4",
+      "claimed": "ingame",
       "gpu": "RTX 4060 Ti", "fps": "27–30 fps at 1080p on an RTX 4060 Ti 8 GB",
       "note": "13 of 16 test runs in the world ended without a crash (28–29 Nov).",
       "checked": "2026-11-30"
@@ -33,6 +33,12 @@
       "claimed": "ingame",
       "gpu": "RTX 4070 Super", "fps": "30 fps median over 20 minutes of driving at 1440p on an RTX 4070 SUPER, DLSS Quality, no frame generation",
       "note": "Says it isn't a stable 30 fps yet: heavier scenes past the first boat ride ran at 16–21 fps. Ray tracing is off.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "eikkapine/victory-amd", "name": "VIctory AMD", "approach": "VIctory fork tuned for AMD Radeon cards",
+      "claimed": "ingame",
+      "note": "Radeon RX 6000 or newer only; NVIDIA and Intel aren't supported. A launcher picks settings for your hardware. Its README gives no frame rate.",
       "checked": "2026-11-30"
     },
     {
