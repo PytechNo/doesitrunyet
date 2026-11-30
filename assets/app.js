@@ -37,6 +37,8 @@ function stars(n) {
   return svg;
 }
 
+// Whose fixed-test median the stars use (board.js measuredFps).
+const WHO = { ours: 'doesitrunyet testers', lab: 'PortWatch Lab testers' };
 const levelText = n => (n ? `${n} of 5: ${WANTED[n - 1].label}` : 'No claims yet');
 
 function row(p, i) {
@@ -44,7 +46,7 @@ function row(p, i) {
   const stale = p.readmeChangedAt && p.readmeChangedAt > p.checked;
   const n = wanted(p), score = optimized(p);
   const facts = [
-    p.measured && `PortWatch Lab testers on an ${REF_CARD}: ${num(p.measured.fps)} fps, median of ${p.measured.n}.`,
+    p.measured && `On an ${REF_CARD}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}.`,
     p.fps && `README: ${p.fps}.`,
     p.stars != null && `${p.stars.toLocaleString('en')} GitHub stars.`,
     p.pushedAt && `Last push ${ago(p.pushedAt)}.`,
@@ -74,7 +76,7 @@ function showVerdict(list, updated) {
   track('verdict', { word, level, top: top?.repo ?? 'none' });
   $('verdict-line').textContent = [
     top && level ? `Furthest along: ${top.name}.` : 'No project claims to boot yet.',
-    top?.measured ? `PortWatch Lab testers get ${num(top.measured.fps)} fps on an ${REF_CARD}.` : top?.fps && `Its README says ${top.fps}.`,
+    top?.measured ? `On an ${REF_CARD}, ${WHO[top.measured.source]} get ${num(top.measured.fps)} fps.` : top?.fps && `Its README says ${top.fps}.`,
     next && `Next star: ${next.means.charAt(0).toLowerCase()}${next.means.slice(1)}`,
   ].filter(Boolean).join(' ');
   $('stamp').textContent = [
@@ -107,15 +109,22 @@ function detectGpu() {
 const num = x => x.toLocaleString('en', { maximumFractionDigits: 1 });
 const day = new Intl.DateTimeFormat('en', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 
-function pcAnswer(v) {
+function pcAnswer(v, port) {
   const n = v.reports.length, fps = v.reports.map(r => num(r.fps));
   if (!v.key) return ['Pick your card', 'Choose your graphics card to see what people with the same card got.'];
-  if (!n) return ['No reports yet', `Nobody has reported a frame rate with ${v.key} on GitHub yet.`];
-  if (v.level == null) return ['Too few reports', `${n === 1 ? 'One GitHub report' : `${n} GitHub reports`} with ${v.key} so far: ${fps.join(' and ')} fps. The answer needs at least ${MIN_REPORTS}.`];
-  return [WORDS[v.level], `On GitHub, ${n} people with ${v.key} reported VIctory on NVIDIA: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}. Their reports are listed below.`];
+  if (!n) return ['No reports yet', `Nobody has reported a frame rate for ${port} with ${v.key} yet.`];
+  if (v.level == null) return ['Too few reports', `${n === 1 ? 'One report' : `${n} reports`} for ${port} with ${v.key} so far: ${fps.join(' and ')} fps. The answer needs at least ${MIN_REPORTS}.`];
+  return [WORDS[v.level], `${n} people with ${v.key} reported ${port}: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}. Their reports are listed below.`];
 }
 
-function setupPc(reports, lab) {
+// The port whose README asks for an NVIDIA RTX card and MIN_RAM, so only its answer warns about them.
+const VICTORY = 'trustno1-coder/VIctory-NVIDIA';
+
+function setupPc(reports, lab, projects) {
+  // One port at a time, so each answer is one port's numbers: the ports with approved reports, most reported first.
+  const count = repo => reports.filter(r => r.port === repo).length;
+  const ports = projects.filter(p => count(p.repo)).sort((a, b) => count(b.repo) - count(a.repo));
+  $('pc-port').replaceChildren(...ports.map(p => h('option', { value: p.repo }, p.name)));
   const detected = gpuKey(detectGpu());
   const labCards = (lab?.ports ?? []).flatMap(p => Object.keys(p.cards));
   const cards = [...new Set([detected, ...reports.map(r => gpuKey(r.gpu)), ...labCards].filter(Boolean))].sort();
@@ -125,13 +134,13 @@ function setupPc(reports, lab) {
     ? `Your browser says your card is ${detected}. Change it if that's wrong.`
     : "Your browser didn't name your graphics card, so pick it from the list.";
   const show = () => {
-    const ram = Number($('pc-ram').value);
-    const v = pcVerdict(reports, $('pc-gpu').value, ram);
-    const [word, line] = pcAnswer(v);
+    const ram = Number($('pc-ram').value), port = $('pc-port').value;
+    const v = pcVerdict(reports.filter(r => r.port === port), $('pc-gpu').value, ram);
+    const [word, line] = pcAnswer(v, $('pc-port').selectedOptions[0]?.text ?? 'this port');
     $('pc-word').textContent = word;
     $('pc-word').dataset.tone = v.level == null ? 'none' : v.level === 5 ? 'yes' : v.level >= 3 ? 'sortof' : 'no';
     $('pc-line').textContent = line;
-    $('pc-warn').textContent = [
+    $('pc-warn').textContent = port !== VICTORY ? '' : [
       v.key && !v.rtx && `Its README asks for an NVIDIA RTX card, and ${v.key} isn't one.`,
       v.lowRam && `Its README asks for ${MIN_RAM} GB of RAM, and you picked ${ram} GB.`,
     ].filter(Boolean).join(' ');
@@ -141,13 +150,13 @@ function setupPc(reports, lab) {
       ...fast.flatMap((p, i) => [i ? ', then ' : '',
         h('a', { href: `https://github.com/${p.repo}`, 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': p.repo }, p.name),
         ` ${num(p.fps)} fps (median of ${p.n} tests)`]),
-      ". They all play at 1440p upscaled to 4K, so don't compare these numbers with the GitHub reports. PortWatch Lab publishes only these medians, so its tests aren't listed here.",
+      ". They all run the fixed test, 1440p upscaled to 4K, so compare them only with reports marked fixed test. PortWatch Lab publishes only these medians, so its tests aren't listed here.",
     ] : []));
     $('pc-reports').replaceChildren(...[...v.reports].sort((a, b) => b.date.localeCompare(a.date)).map(r => h('li', {},
       h('strong', {}, `${num(r.fps)} fps`),
-      ` · ${r.ram ? `${r.ram} GB RAM` : 'RAM not given'} · ${r.build ?? 'build not given'} · ${day.format(new Date(r.date))} · `,
+      ` · ${r.standard ? 'fixed test' : 'own settings'} · ${r.ram ? `${r.ram} GB RAM` : 'RAM not given'} · ${r.build ?? 'build not given'} · ${day.format(new Date(r.date))} · `,
       h('a', { href: r.url, 'data-umami-event': 'mypc-report' }, `Report #${r.url.split('/').pop()}`))));
-    return { gpu: v.key ?? 'none', ram: ram || 'unset', word };
+    return { port: port || 'none', gpu: v.key ?? 'none', ram: ram || 'unset', word };
   };
   // Track only picks: the first show() runs on every page load.
   $('pc-form').addEventListener('change', () => track('my-pc', show()));
@@ -156,14 +165,16 @@ function setupPc(reports, lab) {
 
 const get = url => fetch(url, { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error(`${url}: HTTP ${r.status}`))));
 const statusLoad = get('data/status.json').catch(() => ({}));
-Promise.all([get('data/reports.json'), statusLoad]).then(([d, s]) => setupPc(d.reports, s.lab)).catch(e => {
+const projectsLoad = get('data/projects.json'), reportsLoad = get('data/reports.json');
+Promise.all([reportsLoad, statusLoad, projectsLoad]).then(([d, s, pr]) => setupPc(d.reports, s.lab, pr.projects)).catch(e => {
   console.error(e);
   $('pc-word').textContent = 'Offline';
   $('pc-line').textContent = "Couldn't load the reports. Try again in a minute.";
 });
 try {
-  const [data, status] = await Promise.all([get('data/projects.json'), statusLoad]);
-  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo], measured: measuredFps(status.lab, p.repo) }));
+  // Without reports the board still ranks, on PortWatch Lab's numbers alone.
+  const [data, status, { reports }] = await Promise.all([projectsLoad, statusLoad, reportsLoad.catch(() => ({ reports: [] }))]);
+  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo], measured: measuredFps(reports, status.lab, p.repo) }));
   showVerdict(list, status.updated);
   const sortBy = by => {
     $('ports').replaceChildren(...[...list].sort(by === 'optimized' ? byOptimized : byProgress).map(row));

@@ -3,7 +3,7 @@
 **Does GTA VI run on PC yet?** A one-page board of every serious port project, ranked on five wanted-level stars by **how far its own README says it gets, and how fast testers measure it**.
 
 - 1 star: boots. 2: you control the player in the open world. 3: 15+ fps there. 4: 25+ fps, measured. 5: a story mission finished and 30+ fps, measured.
-- Measured beats claimed: once 3 PortWatch Lab testers have run a port on an RTX 5070 (`REF_CARD` in `assets/board.js`), its stars use their median frame rate instead of the README's. A README's own frame rate earns up to 3 stars, because READMEs claim about twice what testers get on the same card.
+- Measured beats claimed: testers [submit runs](https://github.com/PytechNo/doesitrunyet/issues/new?template=run.yml) with one fixed test (below). Once 3 runs of a port on an RTX 5070 (`REF_CARD` in `assets/board.js`) are approved, its stars use their median frame rate instead of the README's. Until then they use PortWatch Lab's median, once 3 of its testers have run it on that card: it's another site whose testers play at the same settings. A README's own frame rate earns up to 3 stars, because READMEs claim about twice what testers get on the same card.
 - Same stars? Measured ports go first, fastest first, then the rest by GitHub stars. README frame rates come from each project's own PC, so they don't compare across projects.
 - The answer at the top is the best project's level: Not yet, Barely, Sort of, Almost, Yes. Video links are shown where a project has one.
 - **No ads, no affiliate links, no cookies, no game files.** Visits and clicks are counted with cookie-free [Umami](https://umami.is). MIT-licensed: if this site ever sells out, fork it.
@@ -13,8 +13,9 @@
 | File | What it is | Who edits it |
 |---|---|---|
 | `data/projects.json` | Tracked projects, their claims and proof links, plus scout search terms and ignored repos | A human |
-| `data/reports.json` | Frame rates people reported for their graphics card, for "Can my PC run it?" | A human |
+| `data/reports.json` | Approved runs and reports: port, graphics card, frame rate, and whether it used the fixed test. They feed "Can my PC run it?", and fixed-test runs on the RTX 5070 feed the stars | A human |
 | `data/status.json` | Stars, last push, takedowns, README changes, new candidate repos and reports, PortWatch Lab frame rates per card | The scout |
+| `.github/ISSUE_TEMPLATE/run.yml` | The "Submit a run" form, with the fixed test | — |
 | `scripts/scout.mjs` | Refreshes `status.json` from the GitHub API | — |
 | `assets/board.js` | Ranking and verdict rules | — |
 
@@ -28,15 +29,27 @@ Set `claimed` to the furthest step the README states: `boots` → `menu` → `in
 
 `gpu` is the card that frame rate was measured on, written the way `gpuKey` gives it (`RTX 4070 Super`). It feeds the optimized score: the fps scaled up to an RTX 5090 with `POWER` in `assets/board.js`, from Tom's Hardware's rasterization table at 1440p Ultra. A card missing from `POWER` gets no score until you add its number from that table. Leave `gpu` out when the README doesn't say which card its frame rate is from.
 
+### Submit a run: the fixed test
+
+Testers submit runs through the [run form]({RUN}) (label `run`; create that label in the repo, or GitHub won't add it). Every run uses one test, so runs compare across ports and with PortWatch Lab's:
+
+- Rendered at 1440p and upscaled to 4K: DLSS or FSR Quality, or XeSS Ultra Quality.
+- Frame generation off, ray tracing off.
+- After a minute in the open world, drive a car through the city in daytime for 60 seconds, and give the average fps over those 60 seconds from CapFrameX, PresentMon or MSI Afterburner's benchmark (or the average of six overlay readings, one every 10 seconds).
+- A screenshot with an fps overlay is required.
+
+Each setting, and the drive, is a required checkbox. A run from the form with every box still ticked comes out of the scout as `standard: true`. Reports from a port's own issues are never standard: their testers pick their own settings.
+
 ### Can my PC run it?
 
-The page reads the visitor's graphics card from WebGL (Chrome and Edge name it; other browsers fall back to a list) and asks for RAM. It answers from `data/reports.json`: the median frame rate of reports for the same card, on the same fps steps as the stars. It needs 3 reports for a card before it gives an answer.
+The page reads the visitor's graphics card from WebGL (Chrome and Edge name it; other browsers fall back to a list) and asks for RAM. The visitor picks a port too (the ports with approved reports, most reported first), so one port's numbers never mix with another's. It answers from `data/reports.json`: the median frame rate of that port's reports for the same card, fixed test or not, on the same fps steps as the stars. It needs 3 reports for a card before it gives an answer. VIctory on NVIDIA's README asks for an RTX card and 32 GB of RAM, so only its answer warns about those.
 
-The scout reads the `report` and `performance` issues of each repo in `sources` and lists the ones naming a card and a frame rate in `status.json` → `reportCandidates`. To approve one, copy it into `reports` (drop `by` and `title`) and check it against the issue:
+The scout reads the `report`, `performance` and `run` issues of each repo in `sources` (VIctory on NVIDIA's repo and this one). It lists the ones naming a card, a frame rate and a live port from `projects.json` in `status.json` → `reportCandidates`. `port` comes from the run form, or is the repo the issue is on. To approve one, copy it into `reports` (drop `by` and `title`) and check it against the issue:
 
 - `fps` is the frame rate in the game world with frame generation off. Use the median or average the issue gives, else the middle of its range. Skip menu-only, cutscene-only, frame-generation-only and broken-picture numbers.
-- One report per person per card: keep their latest.
-- `gpu` is written the way `gpuKey` gives it (`npm test` checks this).
+- For a run from the form, check the screenshot: the overlay should show about the frame rate given, in the open world. If it doesn't look like the fixed test, approve it with `standard` set to `false`, or reject it.
+- One report per person per card and port: keep their latest.
+- `gpu` is written the way `gpuKey` gives it, and `port` is a repo in `projects.json` (`npm test` checks both, and that only this repo's issues are `standard`).
 
 Put the URLs you reject in `ignore`.
 
