@@ -59,8 +59,8 @@ export const byProgress = (a, b) =>
 // "Rasterization GPU Benchmarks Rankings 2026", 1440p Ultra (updated 18 Nov 2026); 8 GB rows where it splits a card.
 // https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html. When a project names a new card, add it from that table.
 export const POWER = {
-  'RTX 5090': 100, 'RTX 4090': 85.7, 'RTX 5080': 76.7, 'RTX 3090 Ti': 59.7, 'RTX 5070': 57.6,
-  'RTX 4070 Super': 54.5, 'RTX 3080': 49, 'RTX 4070': 46.5, 'RTX 4060 Ti': 35.2, 'RTX 3060': 25,
+  'RTX 5090': 100, 'RTX 4090': 85.7, 'RTX 5080': 76.7, 'RX 7900 XTX': 73.1, 'RTX 3090 Ti': 59.7, 'RTX 5070': 57.6,
+  'RTX 4070 Super': 54.5, 'RTX 3080': 49, 'RTX 4070': 46.5, 'RX 9060 XT': 37.3, 'RTX 4060 Ti': 35.2, 'RTX 3060': 25,
 };
 
 // The optimized score: the README's frame rate scaled up to an RTX 5090, so the same fps on a weaker card scores more.
