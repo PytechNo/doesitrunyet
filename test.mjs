@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { REACH, wanted, verdict, byProgress, gpuKey, pcVerdict } from './assets/board.js';
+import { REACH, POWER, wanted, verdict, byProgress, byOptimized, optimized, gpuKey, pcVerdict } from './assets/board.js';
 import { looksLikeSpam, parseReport } from './scripts/scout.mjs';
 
 const p = (repo, claimed, fps, extra) => ({ repo, claimed, fps, ...extra });
@@ -30,6 +30,20 @@ const order = [
 ].sort(byProgress).map(x => x.repo);
 assert.deepEqual(order, ['fast-many-stars', 'fast-few-stars', 'popular-slow', 'gone']);
 
+// The optimized score: fps scaled up to an RTX 5090, so a weaker test card counts for more.
+assert.equal(optimized(p('a', 'ingame', 'About 22 fps on an RTX 3060', { gpu: 'RTX 3060' })), 88);
+assert.equal(optimized(p('a', 'mission', '24 fps', { gpu: 'RTX 5090' })), 24);
+assert.equal(optimized(p('a', 'ingame', '22 fps')), null); // no test card named
+assert.equal(optimized(p('a', 'ingame', '14 fps', { gpu: 'RX 6800' })), null); // card not in the table
+assert.equal(optimized(p('a', 'menu', '30 fps in menus', { gpu: 'RTX 3060' })), null); // not in the world
+const opt = [
+  p('fast-big-card', 'mission', '24 fps', { gpu: 'RTX 5090', stars: 35 }),
+  p('no-card', 'ingame', '25 fps', { stars: 50 }),
+  p('gone', 'ingame', '30 fps', { gpu: 'RTX 3060', state: 'gone' }),
+  p('small-card', 'ingame', '16 fps', { gpu: 'RTX 3060', stars: 1800 }),
+].sort(byOptimized).map(x => x.repo);
+assert.deepEqual(opt, ['small-card', 'fast-big-card', 'no-card', 'gone']);
+
 assert.ok(looksLikeSpam({ full_name: 'x/GTA6-NVIDIA-PC-STABLE' }));
 assert.ok(looksLikeSpam({ full_name: 'x/y', description: 'Free PS5 emulator fork. Play GTA VI on Windows' }));
 assert.ok(!looksLikeSpam({ full_name: 'voidopcode/vilocity', description: 'Xbox Series X|S games running natively on Windows.' }));
@@ -38,7 +52,9 @@ assert.ok(!looksLikeSpam({ full_name: 'voidopcode/vilocity', description: 'Xbox 
 for (const x of JSON.parse(readFileSync(new URL('data/projects.json', import.meta.url))).projects) {
   assert.ok(x.claimed == null || REACH.includes(x.claimed), `${x.repo}: unknown claimed "${x.claimed}"`);
   assert.ok(!x.proof || /^https:\/\//.test(x.proof), `${x.repo}: proof link isn't https`);
+  assert.ok(x.gpu == null || gpuKey(x.gpu) === x.gpu, `${x.repo}: write gpu the way gpuKey gives it`);
 }
+for (const k of Object.keys(POWER)) assert.equal(gpuKey(k), k, `POWER key ${k}`);
 
 // One name per card, from WebGL renderer strings and from how people type it.
 assert.equal(gpuKey('ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 (0x00002786) Direct3D11 vs_5_0 ps_5_0, D3D11)'), 'RTX 4070');

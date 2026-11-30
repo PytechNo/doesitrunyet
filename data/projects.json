@@ -3,29 +3,36 @@
     {
       "repo": "edsuuu/VI-BR-PORT", "name": "VI-BR-PORT", "approach": "VIctory build for 8 GB cards",
       "claimed": "ingame", "proof": "https://youtu.be/HI7cEpJPhP4",
-      "fps": "27–30 fps at 1080p on an RTX 4060 Ti 8 GB",
+      "gpu": "RTX 4060 Ti", "fps": "27–30 fps at 1080p on an RTX 4060 Ti 8 GB",
       "note": "13 of 16 test runs in the world ended without a crash (28–29 Nov).",
       "checked": "2026-11-30"
     },
     {
       "repo": "realblastex/flamingo", "name": "flamingo", "approach": "Built on VIctory and victory-fork",
       "claimed": "mission",
-      "fps": "About 10 fps in the first mission on an RTX 4070",
+      "gpu": "RTX 4070", "fps": "About 10 fps in the first mission on an RTX 4070",
       "note": "Says the prologue is cleared and play goes on into the first mission.",
       "checked": "2026-11-30"
     },
     {
       "repo": "kylepelham/El1xr", "name": "El1xr", "approach": "Native code + D3D12 runtime",
       "claimed": "mission",
-      "fps": "About 24 fps at 1440p on an RTX 5090",
+      "gpu": "RTX 5090", "fps": "About 24 fps at 1440p on an RTX 5090",
       "note": "Says a contributor finished the first two missions, at about 2 fps on an RTX 4070 SUPER.",
       "checked": "2026-11-30"
     },
     {
       "repo": "trustno1-coder/VIctory-NVIDIA", "name": "VIctory on NVIDIA", "approach": "VIctory fork tuned for NVIDIA cards",
       "claimed": "ingame",
-      "fps": "26–30 fps rendered at 1440p on an RTX 5070, 30 on the first boat ride",
+      "gpu": "RTX 5070", "fps": "26–30 fps rendered at 1440p on an RTX 5070, 30 on the first boat ride",
       "note": "No crashes in its measured runs, one-file download, frame generation up to 6x on top. The most-starred fork: ScarlettPort and others build on its engine.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "readmet3xt-lab/foxhound", "name": "foxhound", "approach": "VIctory fork with DLSS for NVIDIA RTX cards",
+      "claimed": "ingame",
+      "gpu": "RTX 4070 Super", "fps": "30 fps median over 20 minutes of driving at 1440p on an RTX 4070 SUPER, DLSS Quality, no frame generation",
+      "note": "Says it isn't a stable 30 fps yet: heavier scenes past the first boat ride ran at 16–21 fps. Ray tracing is off.",
       "checked": "2026-11-30"
     },
     {
@@ -38,21 +45,21 @@
     {
       "repo": "ProjectLeonida/mandy", "name": "Mandy (Project Leonida)", "approach": "Native code + D3D12 runtime",
       "claimed": "ingame",
-      "fps": "14–16 fps downtown on an RX 6800",
+      "gpu": "RX 6800", "fps": "14–16 fps downtown on an RX 6800",
       "note": "Walking, driving, the phone, the map and saves work. Story progress isn't measured.",
       "checked": "2026-11-30"
     },
     {
       "repo": "ZigZagBoi1/ScarlettPort", "name": "ScarlettPort", "approach": "Native port layer on the VIctory on NVIDIA engine",
       "claimed": "ingame",
-      "fps": "16–17 fps standing, 11–13 walking, on an RTX 3060",
+      "gpu": "RTX 3060", "fps": "16–17 fps standing, 11–13 walking, on an RTX 3060",
       "note": "Full picture in the open world. Optional FSR 3 frame generation shows 29–32 fps on screen.",
       "checked": "2026-11-30"
     },
     {
       "repo": "TaynanGT/Vice-Tay", "name": "Vice-Tay", "approach": "VIctory tuned for an RTX 4090",
       "claimed": "ingame",
-      "fps": "21 fps median over a 30-minute playtest on an RTX 4090",
+      "gpu": "RTX 4090", "fps": "21 fps median over a 30-minute playtest on an RTX 4090",
       "note": "Played the prologue and the boat section. Checkpoints, HUD and mission prompts worked.",
       "checked": "2026-11-30"
     },
@@ -65,21 +72,21 @@
     {
       "repo": "voidopcode/vilocity", "name": "Vilocity", "approach": "Native code + DirectX 12 translation",
       "claimed": "ingame",
-      "fps": "25–33 fps at 1080p on an RTX 5080",
+      "gpu": "RTX 5080", "fps": "25–33 fps at 1080p on an RTX 5080",
       "note": "Picture looks right and runs 12+ minutes without a crash. Missions can't be finished yet.",
       "checked": "2026-11-30"
     },
     {
       "repo": "KyleS98/VIctory-Neo", "name": "VIctory-Neo", "approach": "VIctory build for smaller PCs",
       "claimed": "ingame",
-      "fps": "33 fps at 1440p in the opening on an RTX 3090 Ti",
+      "gpu": "RTX 3090 Ti", "fps": "33 fps at 1440p in the opening on an RTX 3090 Ti",
       "note": "Runs the opening and the prison cell. Some interiors drop to 6–12 fps.",
       "checked": "2026-11-30"
     },
     {
       "repo": "LooperSalty/AnyXboxX", "name": "AnyXboxX", "approach": "GDK runner built on VIctory",
       "claimed": "ingame",
-      "fps": "About 24 fps median at 1080p on an RTX 4070 SUPER",
+      "gpu": "RTX 4070 Super", "fps": "About 24 fps median at 1080p on an RTX 4070 SUPER",
       "note": "Mouse and keyboard play. Ray tracing is off, so interiors are dark. Wants 32 GB of RAM.",
       "checked": "2026-11-30"
     },
@@ -93,14 +100,14 @@
     {
       "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged",
       "claimed": "ingame",
-      "fps": "About 22 fps at 1080p with DLSS Performance on an RTX 3060",
+      "gpu": "RTX 3060", "fps": "About 22 fps at 1080p with DLSS Performance on an RTX 3060",
       "note": "Says it isn't ready for full playthroughs.",
       "checked": "2026-11-30"
     },
     {
       "repo": "ProjectLeonidaL/leonida", "name": "Leonida (ProjectLeonidaL)", "approach": "Continuation of Project Leonida",
       "claimed": "ingame",
-      "fps": "About 12 fps in play on an RTX 3080 12 GB",
+      "gpu": "RTX 3080", "fps": "About 12 fps in play on an RTX 3080 12 GB",
       "note": "Says it isn't playable yet: low frame rates and black shadows.",
       "checked": "2026-11-30"
     },
@@ -114,7 +121,7 @@
     {
       "repo": "ThatRecompDev/five-star-recomp", "name": "Five Star Recomp", "approach": "Shader translator + loader",
       "claimed": "ingame",
-      "fps": "About 4 fps on an RTX 4090",
+      "gpu": "RTX 4090", "fps": "About 4 fps on an RTX 4090",
       "note": "Reaches first control in the prison. Parts of the picture are still wrong. Strong asset tools.",
       "checked": "2026-11-30"
     },

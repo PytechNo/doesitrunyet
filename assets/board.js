@@ -33,6 +33,27 @@ export const byProgress = (a, b) =>
   wanted(b) - wanted(a) ||
   (b.stars ?? 0) - (a.stars ?? 0);
 
+// How fast each test card is, as a percentage of an RTX 5090: Tom's Hardware GPU Benchmarks Hierarchy,
+// "Rasterization GPU Benchmarks Rankings 2026", 1440p Ultra (updated 18 Nov 2026); 8 GB rows where it splits a card.
+// https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html. When a project names a new card, add it from that table.
+export const POWER = {
+  'RTX 5090': 100, 'RTX 4090': 85.7, 'RTX 5080': 76.7, 'RTX 3090 Ti': 59.7, 'RTX 5070': 57.6,
+  'RTX 4070 Super': 54.5, 'RTX 3080': 49, 'RTX 4070': 46.5, 'RTX 4060 Ti': 35.2, 'RTX 3060': 25,
+};
+
+// The optimized score: the README's frame rate scaled up to an RTX 5090, so the same fps on a weaker card scores more.
+// 22 fps on an RTX 3060 (25 % of a 5090) scores 88. Rough: it ignores resolution, upscaling and the CPU.
+export function optimized(p) {
+  const power = POWER[p.gpu];
+  return power && wanted(p) >= 2 ? Math.round(fpsOf(p) * 100 / power) : null;
+}
+
+// Most optimized first; projects without a score follow in stars order.
+export const byOptimized = (a, b) =>
+  alive(b) - alive(a) ||
+  (optimized(b) ?? -1) - (optimized(a) ?? -1) ||
+  byProgress(a, b);
+
 export const WORDS = ['Not yet', 'Not yet', 'Barely', 'Sort of', 'Almost', 'Yes'];
 
 // The answer at the top comes from the best live project.

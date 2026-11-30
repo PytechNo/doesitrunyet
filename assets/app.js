@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, wanted, verdict, byProgress, gpuKey, pcVerdict } from './board.js';
+import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, wanted, verdict, byProgress, byOptimized, optimized, gpuKey, pcVerdict } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -42,7 +42,7 @@ const levelText = n => (n ? `${n} of 5: ${WANTED[n - 1].label}` : 'No claims yet
 function row(p, i) {
   // ISO strings compare in time order; a change on the day we checked still flags, which errs safe.
   const stale = p.readmeChangedAt && p.readmeChangedAt > p.checked;
-  const n = wanted(p);
+  const n = wanted(p), score = optimized(p);
   const facts = [
     p.fps && `${p.fps}.`,
     p.stars != null && `${p.stars.toLocaleString('en')} GitHub stars.`,
@@ -60,6 +60,7 @@ function row(p, i) {
     h('div', { class: 'port-level' },
       stars(n),
       h('p', { class: 'level-text' }, levelText(n)),
+      score != null && h('p', { class: 'opt-score' }, `Optimized score ${score}`),
       p.proof && h('a', { class: 'proof-link', href: p.proof, 'data-umami-event': 'port-video', 'data-umami-event-repo': p.repo }, `Watch the ${p.name} video`)));
 }
 
@@ -149,9 +150,14 @@ get('data/reports.json').then(d => setupPc(d.reports)).catch(e => {
 });
 try {
   const [data, status] = await Promise.all([get('data/projects.json'), get('data/status.json').catch(() => ({}))]);
-  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo] })).sort(byProgress);
+  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo] }));
   showVerdict(list, status.updated);
-  $('ports').replaceChildren(...list.map(row));
+  const sortBy = by => {
+    $('ports').replaceChildren(...[...list].sort(by === 'optimized' ? byOptimized : byProgress).map(row));
+    document.querySelectorAll('[data-sort]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sort === by)));
+  };
+  document.querySelectorAll('[data-sort]').forEach(b => b.addEventListener('click', () => sortBy(b.dataset.sort)));
+  sortBy('stars');
 } catch (e) {
   console.error(e);
   track('board-error', { message: e.message });
