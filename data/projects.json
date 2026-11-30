@@ -2,7 +2,7 @@
   "projects": [
     {
       "repo": "edsuuu/VI-BR-PORT", "name": "VI-BR-PORT", "approach": "VIctory build for 8 GB cards",
-      "claimed": "ingame", "proven": "ingame", "proof": "https://youtu.be/HI7cEpJPhP4",
+      "claimed": "ingame", "proof": "https://youtu.be/HI7cEpJPhP4",
       "fps": "27–30 fps at 1080p on an RTX 4060 Ti 8 GB",
       "note": "13 of 16 test runs in the world ended without a crash (28–29 Nov).",
       "checked": "2026-11-30"
@@ -24,8 +24,8 @@
     {
       "repo": "trustno1-coder/VIctory-NVIDIA", "name": "VIctory on NVIDIA", "approach": "VIctory fork tuned for NVIDIA cards",
       "claimed": "ingame",
-      "fps": "26–30 fps rendered in the opening rooms",
-      "note": "The most-starred fork. ScarlettPort and others now build on its engine.",
+      "fps": "26–30 fps rendered at 1440p on an RTX 5070, 30 on the first boat ride",
+      "note": "No crashes in its measured runs, one-file download, frame generation up to 6x on top. The most-starred fork: ScarlettPort and others build on its engine.",
       "checked": "2026-11-30"
     },
     {

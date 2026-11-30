@@ -1,10 +1,10 @@
 # Does It Run Yet?
 
-**Does GTA VI run on PC yet?** A one-page board of every serious port project, ranked by what has been **shown on video**, not what has been claimed.
+**Does GTA VI run on PC yet?** A one-page board of every serious port project, ranked on five wanted-level stars by **what its own README says it can do**.
 
-- Each project gets up to five wanted-level stars: boots, main menu, in the world, a mission done, 30 fps.
-- **Claims** (outlined stars) come from each project's own README. They're shown, never counted.
-- **Proof** (gold stars) is a public video of the step happening. Only proof moves the answer at the top.
+- 1 star: boots. 2: you control the player in the open world. 3: 15+ fps there. 4: 25+ fps. 5: a story mission finished at 30+ fps.
+- Same stars? More GitHub stars goes first. Frame rates come from each project's own PC, so they don't compare across projects.
+- The answer at the top is the best project's level: Not yet, Barely, Sort of, Almost, Yes. Video links are shown where a project has one.
 - **No ads, no affiliate links, no trackers, no game files.** MIT-licensed: if this site ever sells out, fork it.
 
 ## How it works
@@ -22,7 +22,7 @@ The scout never edits claims. When a tracked README changes, the board shows "RE
 
 ### Steps
 
-`boots` → `menu` → `ingame` → `mission` → `fps30`. Set `claimed` to the furthest step the README states. Set `proven` and `proof` (a video URL) only after watching the video.
+Set `claimed` to the furthest step the README states: `boots` → `menu` → `ingame` → `mission`. Put the frame rate the README gives for open-world play first in `fps` (the stars read the first number). `proof` is an optional video URL. `assets/board.js` turns these into stars.
 
 ## Deploy
 

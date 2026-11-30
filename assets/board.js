@@ -1,37 +1,41 @@
 // Ranking and verdict logic, shared by the page and the tests. No DOM here.
 
-// The ladder. Each step implies the ones before it.
-export const STEPS = [
-  { id: 'boots', label: 'Boots', means: 'The game starts and draws its first screens.' },
-  { id: 'menu', label: 'Main menu', means: 'It reaches the main menu.' },
-  { id: 'ingame', label: 'In the world', means: 'A save loads into the open world.' },
-  { id: 'mission', label: 'Mission done', means: 'A story mission is played from start to finish.' },
-  { id: 'fps30', label: '30 fps', means: "It holds the console's 30 fps in the open world." },
-];
+// How far a project's README says it got. Each step implies the ones before it.
+export const REACH = ['boots', 'menu', 'ingame', 'mission'];
 
-export const level = id => STEPS.findIndex(s => s.id === id); // -1 when not reached
+// The wanted level: five stars, scored from what the README says.
+export const WANTED = [
+  { label: 'Boots', means: 'The game starts and draws its first screens.' },
+  { label: 'In the world', means: 'You take control of the player in the open world.' },
+  { label: 'Playable', means: '15 fps or more in the world.' },
+  { label: 'Smooth', means: '25 fps or more in the world.' },
+  { label: 'Story mode', means: 'A story mission finished, at 30 fps or more.' },
+];
 
 export const alive = p => p.state !== 'gone' && p.state !== 'dmca';
 
 // The first frame rate in the fps text: "16–17 fps standing" gives 16.
-// shortcut: hardware differs between projects, so this only breaks ties; add a benchmark field if ranking by speed matters.
-export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:–\d+)?\s*fps/.exec(p.fps ?? '')?.[1] ?? 0);
+// shortcut: reads the first number only, so put the frame rate that matters first in the fps text.
+export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:[–-]\d+)?\s*fps/.exec(p.fps ?? '')?.[1] ?? 0);
 
-// Live projects first, then furthest on video, then furthest claimed, then frame rate, then GitHub stars.
+export function wanted(p) {
+  const reach = REACH.indexOf(p.claimed), fps = fpsOf(p);
+  if (reach < 2) return reach < 0 ? 0 : 1;
+  if (reach >= 3 && fps >= 30) return 5;
+  return fps >= 25 ? 4 : fps >= 15 ? 3 : 2;
+}
+
+// Live projects first, then wanted level. Frame rates come from different PCs, so a tie goes to GitHub stars.
 export const byProgress = (a, b) =>
   alive(b) - alive(a) ||
-  level(b.proven) - level(a.proven) ||
-  level(b.claimed) - level(a.claimed) ||
-  fpsOf(b) - fpsOf(a) ||
+  wanted(b) - wanted(a) ||
   (b.stars ?? 0) - (a.stars ?? 0);
 
-// Only video proof moves the verdict. Claims are shown, never counted.
+const WORDS = ['Not yet', 'Not yet', 'Barely', 'Sort of', 'Almost', 'Yes'];
+
+// The answer at the top comes from the best live project.
 export function verdict(list) {
-  const live = list.filter(alive);
-  const top = key => live.reduce((best, p) => (level(p[key]) > level(best?.[key]) ? p : best), null);
-  const proven = top('proven');
-  const claimed = top('claimed');
-  const lv = level(proven?.proven);
-  const word = lv >= level('fps30') ? 'Yes' : lv >= level('mission') ? 'Sort of' : 'Not yet';
-  return { word, proven, claimed };
+  const top = list.filter(alive).sort(byProgress)[0] ?? null;
+  const level = top ? wanted(top) : 0;
+  return { word: WORDS[level], level, top };
 }

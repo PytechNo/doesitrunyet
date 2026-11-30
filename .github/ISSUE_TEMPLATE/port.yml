@@ -1,0 +1,42 @@
+name: Suggest a port
+description: A project we're missing, or one whose README now says it gets further.
+title: "Port: "
+labels: [port]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Project repo
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: dropdown
+    id: reach
+    attributes:
+      label: Furthest point its README claims
+      options: [Boots, Main menu, In the world, A story mission finished]
+    validations:
+      required: true
+  - type: input
+    id: fps
+    attributes:
+      label: Frame rate its README gives
+      placeholder: 26–30 fps at 1440p on an RTX 5070
+  - type: input
+    id: source
+    attributes:
+      label: Where the README says it
+      description: A link to the README section or release notes.
+    validations:
+      required: true
+  - type: input
+    id: video
+    attributes:
+      label: Video link (optional)
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: This issue contains no game files, keys, executables or download links.
+          required: true

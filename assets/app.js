@@ -1,4 +1,4 @@
-import { STEPS, level, alive, verdict, byProgress } from './board.js';
+import { WANTED, alive, wanted, verdict, byProgress } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -17,34 +17,29 @@ function ago(iso) {
 }
 const DOWN = { gone: 'Repo gone', dmca: 'Taken down (DMCA)', archived: 'Archived' };
 
-// Five wanted-level stars: filled up to what's on video, outlined up to what's claimed.
+// Five wanted-level stars, filled up to the level the README earns.
 const STAR = 'M12 2.6l2.8 6 6.6.7-4.9 4.5 1.4 6.5L12 17l-5.9 3.3 1.4-6.5L2.6 9.3l6.6-.7z';
-function stars(proven, claimed) {
+function stars(n) {
   const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
   svg.setAttribute('class', 'stars');
-  svg.setAttribute('viewBox', `0 0 ${STEPS.length * 24} 24`);
+  svg.setAttribute('viewBox', `0 0 ${WANTED.length * 24} 24`);
   svg.setAttribute('aria-hidden', 'true');
-  STEPS.forEach((_, i) => {
+  WANTED.forEach((_, i) => {
     const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
     path.setAttribute('d', STAR);
     path.setAttribute('transform', `translate(${i * 24} 0)`);
-    path.setAttribute('class', i <= proven ? 'on-video' : i <= claimed ? 'claimed' : 'unreached');
+    path.setAttribute('class', i < n ? 'earned' : 'unreached');
     svg.append(path);
   });
   return svg;
 }
 
-function levelText(p) {
-  const pv = level(p.proven), cl = level(p.claimed);
-  const parts = [];
-  if (pv >= 0) parts.push(`On video: ${STEPS[pv].label}`);
-  if (cl > pv) parts.push(`Claims: ${STEPS[cl].label}`);
-  return parts.join('. ') || 'No claims yet';
-}
+const levelText = n => (n ? `${n} of 5: ${WANTED[n - 1].label}` : 'No claims yet');
 
 function row(p, i) {
   // ISO strings compare in time order; a change on the day we checked still flags, which errs safe.
   const stale = p.readmeChangedAt && p.readmeChangedAt > p.checked;
+  const n = wanted(p);
   const facts = [
     p.fps && `${p.fps}.`,
     p.stars != null && `${p.stars.toLocaleString('en')} GitHub stars.`,
@@ -60,22 +55,21 @@ function row(p, i) {
       p.note && h('p', { class: 'port-note' }, p.note),
       facts && h('p', { class: 'port-facts' }, facts)),
     h('div', { class: 'port-level' },
-      stars(level(p.proven), level(p.claimed)),
-      h('p', { class: 'level-text' }, levelText(p)),
+      stars(n),
+      h('p', { class: 'level-text' }, levelText(n)),
       p.proof && h('a', { class: 'proof-link', href: p.proof }, `Watch the ${p.name} video`)));
 }
 
 function showVerdict(list, updated) {
-  const { word, proven, claimed } = verdict(list);
-  const step = id => STEPS[level(id)].label.toLowerCase();
+  const { word, level, top } = verdict(list);
   $('verdict-word').textContent = word;
-  document.documentElement.dataset.verdict = { Yes: 'yes', 'Sort of': 'sortof' }[word] ?? 'no';
-  const line = [proven
-    ? `Furthest on video: ${proven.name}, ${step(proven.proven)}${proven.fps ? ` (${proven.fps})` : ''}.`
-    : 'Nothing has been shown on video yet.'];
-  if (claimed && level(claimed.claimed) > level(proven?.proven))
-    line.push(`Furthest claim: ${claimed.name} says "${step(claimed.claimed)}", not on video yet.`);
-  $('verdict-line').textContent = line.join(' ');
+  document.documentElement.dataset.verdict = level === 5 ? 'yes' : level >= 2 ? 'sortof' : 'no';
+  const next = WANTED[level];
+  $('verdict-line').textContent = [
+    top && level ? `Furthest along: ${top.name}.` : 'No project claims to boot yet.',
+    top?.fps && `Its README says ${top.fps}.`,
+    next && `Next star: ${next.means.charAt(0).toLowerCase()}${next.means.slice(1)}`,
+  ].filter(Boolean).join(' ');
   $('stamp').textContent = [
     `${list.filter(alive).length} projects tracked.`,
     updated && `Stats checked ${ago(updated)}.`,
@@ -83,8 +77,8 @@ function showVerdict(list, updated) {
   ].filter(Boolean).join(' ');
 }
 
-$('ladder').append(...STEPS.map((s, i) =>
-  h('li', {}, stars(i, i), h('h3', {}, `${i + 1} ${i ? 'stars' : 'star'}: ${s.label}`), h('p', {}, s.means))));
+$('ladder').append(...WANTED.map((s, i) =>
+  h('li', {}, stars(i + 1), h('h3', {}, `${i + 1} ${i ? 'stars' : 'star'}: ${s.label}`), h('p', {}, s.means))));
 
 const get = url => fetch(url, { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error(`${url}: HTTP ${r.status}`))));
 try {
