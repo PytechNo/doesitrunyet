@@ -49,7 +49,11 @@ export function cardPage({ key, rows }, pages, updated) {
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1c0a3a">
   <meta name="color-scheme" content="dark">
+  <link rel="icon" href="../../favicon.ico" sizes="32x32">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <link rel="manifest" href="../../site.webmanifest">
   <link rel="stylesheet" href="../../assets/style.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="db6cf766-8b99-4144-97fd-e89cac06c8fc"></script>
 </head>
