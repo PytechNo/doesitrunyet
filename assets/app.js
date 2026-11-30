@@ -108,9 +108,9 @@ const day = new Intl.DateTimeFormat('en', { day: 'numeric', month: 'short', time
 function pcAnswer(v) {
   const n = v.reports.length, fps = v.reports.map(r => num(r.fps));
   if (!v.key) return ['Pick your card', 'Choose your graphics card to see what people with the same card got.'];
-  if (!n) return ['No reports yet', `Nobody has reported a frame rate with ${v.key} yet.`];
-  if (v.level == null) return ['Too few reports', `${n === 1 ? 'One report' : `${n} reports`} so far: ${fps.join(' and ')} fps. The answer needs at least ${MIN_REPORTS}.`];
-  return [WORDS[v.level], `${n} reports with ${v.key}: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}.`];
+  if (!n) return ['No reports yet', `Nobody has reported a frame rate with ${v.key} on GitHub yet.`];
+  if (v.level == null) return ['Too few reports', `${n === 1 ? 'One GitHub report' : `${n} GitHub reports`} with ${v.key} so far: ${fps.join(' and ')} fps. The answer needs at least ${MIN_REPORTS}.`];
+  return [WORDS[v.level], `On GitHub, ${n} people with ${v.key} reported VIctory on NVIDIA: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}. Their reports are listed below.`];
 }
 
 function setupPc(reports, lab) {
@@ -135,11 +135,11 @@ function setupPc(reports, lab) {
     ].filter(Boolean).join(' ');
     const fast = fastestPorts(lab, v.key);
     $('pc-fastest').replaceChildren(...(fast.length ? [
-      `${fast.length > 1 ? 'Fastest port' : 'Port'} on ${v.key} at PortWatch Lab: `,
+      `Separately, testers with ${v.key} at PortWatch Lab, another site, got: `,
       ...fast.flatMap((p, i) => [i ? ', then ' : '',
         h('a', { href: `https://github.com/${p.repo}`, 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': p.repo }, p.name),
-        ` ${num(p.fps)} fps (${p.n} reports)`]),
-      '. Everyone there plays at 1440p upscaled to 4K without frame generation.',
+        ` ${num(p.fps)} fps (median of ${p.n} tests)`]),
+      ". They all play at 1440p upscaled to 4K, so don't compare these numbers with the GitHub reports. PortWatch Lab publishes only these medians, so its tests aren't listed here.",
     ] : []));
     $('pc-reports').replaceChildren(...[...v.reports].sort((a, b) => b.date.localeCompare(a.date)).map(r => h('li', {},
       h('strong', {}, `${num(r.fps)} fps`),
