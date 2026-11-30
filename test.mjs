@@ -50,8 +50,8 @@ const measuredOrder = [
 ].sort(byProgress).map(x => x.repo);
 assert.deepEqual(measuredOrder, ['fast-measured', 'slow-measured', 'popular', 'big-claim']);
 // The Lab median on the reference card counts from 3 testers up.
-const labRef = { ports: [{ repo: 'a/x', cards: { [REF_CARD]: { n: 3, fps: 15 } } }, { repo: 'b/y', cards: { [REF_CARD]: { n: 2, fps: 30 } } }] };
-assert.deepEqual(measuredFps([], labRef, 'a/x'), { n: 3, fps: 15, source: 'lab' });
+const labRef = { ports: [{ repo: 'a/x', total: 50, cards: { [REF_CARD]: { n: 3, fps: 15 } } }, { repo: 'b/y', cards: { [REF_CARD]: { n: 2, fps: 30 } } }] };
+assert.deepEqual(measuredFps([], labRef, 'a/x'), { n: 3, fps: 15, total: 50, source: 'lab' }); // total: all its Lab tests
 assert.equal(measuredFps([], labRef, 'b/y'), null);
 assert.equal(measuredFps([], labRef, 'c/z'), null);
 assert.equal(measuredFps(undefined, undefined, 'a/x'), null);
@@ -60,7 +60,7 @@ assert.equal(measuredFps(undefined, undefined, 'a/x'), null);
 const run = (port, fps, extra) => ({ port, gpu: REF_CARD, fps, standard: true, ...extra });
 const runs = [run('a/x', 20), run('a/x', 22), run('a/x', 30), run('a/x', 90, { standard: false }), run('a/x', 90, { gpu: 'RTX 5090' }), run('b/y', 90)];
 assert.deepEqual(measuredFps(runs, labRef, 'a/x'), { n: 3, fps: 22, source: 'ours' });
-assert.deepEqual(measuredFps(runs.slice(1), labRef, 'a/x'), { n: 3, fps: 15, source: 'lab' }); // 2 runs: the Lab still counts
+assert.deepEqual(measuredFps(runs.slice(1), labRef, 'a/x'), { n: 3, fps: 15, total: 50, source: 'lab' }); // 2 runs: the Lab still counts
 assert.equal(measuredFps(runs, labRef, 'b/y'), null); // one run, and the Lab has 2
 assert.equal(gpuKey(REF_CARD), REF_CARD);
 
@@ -187,10 +187,10 @@ assert.deepEqual(labCards([
   { card: 'RTX 4060', n: 0, median: 12 }, { card: 'RTX 4070', n: 3, median: '<b>' },
 ]), { 'RTX 3060': { n: 8, fps: 7 }, 'RX 9060 XT': { n: 5, fps: 17 } });
 const lab = { ports: [
-  { repo: 'a/slow', name: 'Slow', cards: { 'RTX 5070': { n: 31, fps: 15 } } },
+  { repo: 'a/slow', name: 'Slow', total: 80, cards: { 'RTX 5070': { n: 31, fps: 15 } } },
   { repo: 'b/fast', name: 'Fast', cards: { 'RTX 5070': { n: 18, fps: 18 }, 'RTX 4060': { n: 2, fps: 12 } } },
 ] };
-assert.deepEqual(fastestPorts(lab, 'RTX 5070').map(p => p.repo), ['b/fast', 'a/slow']);
+assert.deepEqual(fastestPorts(lab, 'RTX 5070').map(p => [p.repo, p.total]), [['b/fast', undefined], ['a/slow', 80]]);
 assert.deepEqual(fastestPorts(lab, 'RTX 4060'), []); // under 3 reports
 assert.deepEqual(fastestPorts(undefined, 'RTX 5070'), []); // scout hasn't fetched it yet
 const status = JSON.parse(readFileSync(new URL('data/status.json', import.meta.url)));
@@ -212,6 +212,7 @@ assert.match(page, /<link rel="canonical" href="https:\/\/doesitrunyet\.com\/gpu
 assert.match(page, /Can an RTX 5070 run GTA VI on PC\?/);
 assert.match(page, /<p class="verdict">Sort of<\/p>/); // Fast's 18 fps leads; c/own's 26 is at its testers' own settings
 assert.match(page, /href="\.\.\/rx-7800-xt\/"/);
+assert.match(page, /median of 31 tests at PortWatch Lab, another site \(80 there in all\)/);
 assert.ok(!page.includes('Own <b>') && page.includes('Own &#60;b&#62;'), 'port names are escaped');
 assert.match(sitemap([{ key: 'RX 7800 XT' }]), /<loc>https:\/\/doesitrunyet\.com\/gpu\/rx-7800-xt\/<\/loc>/);
 

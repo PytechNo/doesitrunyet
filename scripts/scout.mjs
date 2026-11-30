@@ -39,10 +39,11 @@ async function refresh(repo, prev = {}) {
 async function discover(queries, known) {
   const found = new Map();
   for (const q of queries) {
-    const res = await gh(`/search/repositories?q=${encodeURIComponent(q)}&sort=stars&per_page=30`);
+    // GitHub search leaves forks out unless asked; most ports are VIctory forks, so take the popular ones.
+    const res = await gh(`/search/repositories?q=${encodeURIComponent(`${q} fork:true`)}&sort=stars&per_page=30`);
     if (!res.ok) { console.warn(`search "${q}": HTTP ${res.status}`); continue; }
     for (const r of (await res.json()).items) {
-      if (known.has(r.full_name.toLowerCase()) || r.fork || r.size < 1000 || r.stargazers_count < 10 || looksLikeSpam(r)) continue;
+      if (known.has(r.full_name.toLowerCase()) || (r.fork && r.stargazers_count < 100) || r.size < 1000 || r.stargazers_count < 10 || looksLikeSpam(r)) continue;
       found.set(r.full_name, { repo: r.full_name, stars: r.stargazers_count, pushedAt: r.pushed_at, description: (r.description ?? '').slice(0, 160) });
     }
   }
@@ -125,7 +126,8 @@ async function findLab(tracked) {
     const p = b.status === 'testing' && tracked.get(String(b.repo).toLowerCase());
     if (!p) continue;
     const stats = await lab(`stats/${encodeURIComponent(b.id)}`);
-    ports.push({ repo: p.repo, name: p.name, cards: labCards(stats.modes?.off?.fps?.byCard ?? []) });
+    // total: every report on this build there (30 days, any card, ray tracing on or off), shown beside its medians.
+    ports.push({ repo: p.repo, name: p.name, total: stats.totals?.reports, cards: labCards(stats.modes?.off?.fps?.byCard ?? []) });
   }
   return { updated: new Date().toISOString(), ports };
 }

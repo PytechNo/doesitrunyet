@@ -150,6 +150,20 @@
       "claimed": null,
       "note": "Makes no claims for any game. A launcher that installs the other runners.",
       "checked": "2026-11-30"
+    },
+    {
+      "repo": "DexNom/VIctory", "name": "DexNom RayTime", "approach": "VIctory fork for AMD Radeon cards, with ray tracing",
+      "claimed": "ingame", "gpu": "RX 7900 XTX",
+      "fps": "About 1 fps in the world on an RX 7900 XTX with ray tracing on, 1440p upscaled to 4K (1.1–1.3 once warm)",
+      "note": "Source only: you build it yourself with Rust and Visual Studio. Some materials still render black. NVIDIA is untested.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "crossducking/RAZDA4A-XEN", "name": "RAZDA4A XEN", "approach": "VIctory fork for AMD RDNA2+ cards, with a launcher",
+      "claimed": "ingame", "gpu": "RX 9060 XT",
+      "fps": "13–20 fps walking in the open-world city on an RX 9060 XT 16 GB with a Ryzen 5 5600, about 31 with a Ryzen 7 7800X3D",
+      "note": "Radeon RX 6000 or newer only; NVIDIA and Intel aren't supported. Prebuilt download, source on another branch. Frame generation doubles the displayed frame rate.",
+      "checked": "2026-11-30"
     }
   ],
   "ignore": [

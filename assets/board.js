@@ -31,8 +31,8 @@ export const REF_CARD = 'RTX 5070';
 export function measuredFps(reports, lab, repo) {
   const ours = pcVerdict((reports ?? []).filter(r => r.standard && r.port === repo), REF_CARD);
   if (ours.reports.length >= MIN_REPORTS) return { n: ours.reports.length, fps: ours.median, source: 'ours' };
-  const c = lab?.ports?.find(p => p.repo === repo)?.cards[REF_CARD];
-  return c?.n >= MIN_REPORTS ? { ...c, source: 'lab' } : null;
+  const l = lab?.ports?.find(p => p.repo === repo), c = l?.cards[REF_CARD];
+  return c?.n >= MIN_REPORTS ? { ...c, total: l.total, source: 'lab' } : null;
 }
 
 // Measured beats claimed: the stars read the testers' frame rate when there is one, else the README's.
@@ -126,10 +126,10 @@ export const cardSlug = key => key.toLowerCase().replace(/ /g, '-');
 export function cardRows(key, reports, status, projects) {
   return projects.filter(p => alive({ ...status?.repos?.[p.repo] })).flatMap(p => {
     const ours = pcVerdict(reports.filter(r => r.port === p.repo), key);
-    const lab = status?.lab?.ports?.find(l => l.repo === p.repo)?.cards[key];
+    const l = status?.lab?.ports?.find(l => l.repo === p.repo), lab = l?.cards[key];
     return [
       ours.level != null && { repo: p.repo, name: p.name, n: ours.reports.length, fps: ours.median, source: 'ours', fixed: ours.reports.every(r => r.standard), reports: ours.reports },
-      lab?.n >= MIN_REPORTS && { repo: p.repo, name: p.name, n: lab.n, fps: lab.fps, source: 'lab', fixed: true },
+      lab?.n >= MIN_REPORTS && { repo: p.repo, name: p.name, n: lab.n, fps: lab.fps, total: l.total, source: 'lab', fixed: true },
     ].filter(Boolean);
   }).sort((a, b) => b.fixed - a.fixed || b.fps - a.fps);
 }
@@ -140,6 +140,6 @@ export const runUrl = (repo, name, gpu) => 'https://github.com/PytechNo/doesitru
 
 // Ports with enough PortWatch Lab reports on this card (status.json → lab), fastest first.
 export const fastestPorts = (lab, key) => (lab?.ports ?? [])
-  .map(p => ({ repo: p.repo, name: p.name, ...p.cards[key] }))
+  .map(p => ({ repo: p.repo, name: p.name, total: p.total, ...p.cards[key] }))
   .filter(p => p.n >= MIN_REPORTS)
   .sort((a, b) => b.fps - a.fps);

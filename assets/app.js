@@ -46,7 +46,7 @@ function row(p, i) {
   const stale = p.readmeChangedAt && p.readmeChangedAt > p.checked;
   const n = wanted(p), score = optimized(p);
   const facts = [
-    p.measured && `On an ${REF_CARD}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}.`,
+    p.measured && `On an ${REF_CARD}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}${p.measured.total ? ` (${p.measured.total} tests there in all)` : ''}.`,
     p.fps && `README: ${p.fps}.`,
     p.stars != null && `${p.stars.toLocaleString('en')} GitHub stars.`,
     p.pushedAt && `Last push ${ago(p.pushedAt)}.`,
@@ -160,8 +160,8 @@ function setupPc(reports, status, projects) {
       `Separately, testers with ${v.key} at PortWatch Lab, another site, got: `,
       ...fast.flatMap((p, i) => [i ? ', then ' : '',
         h('a', { href: `https://github.com/${p.repo}`, 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': p.repo }, p.name),
-        ` ${num(p.fps)} fps (median of ${p.n} tests)`]),
-      ". They all run the fixed test, 1440p upscaled to 4K, so compare them only with reports marked fixed test. PortWatch Lab publishes only these medians, so its tests aren't listed here.",
+        ` ${num(p.fps)} fps (median of ${p.n} tests${p.total ? `, ${p.total} there in all` : ''})`]),
+      ". They all run the fixed test, 1440p upscaled to 4K, so compare them only with reports marked fixed test. PortWatch Lab publishes only these medians, so its tests aren't listed here. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.",
     ] : []));
     $('pc-reports').replaceChildren(...[...v.reports].sort((a, b) => b.date.localeCompare(a.date)).map(r => h('li', {},
       h('strong', {}, `${num(r.fps)} fps`),

@@ -17,7 +17,7 @@ const WHO = { ours: 'reports here', lab: 'tests at PortWatch Lab, another site' 
 const FIXED = '1440p upscaled to 4K, without frame generation or ray tracing';
 
 const row = r => `<li><strong>${num(r.fps)} fps</strong> · <a href="https://github.com/${esc(r.repo)}" data-umami-event="card-port" data-umami-event-repo="${esc(r.repo)}">${esc(r.name)}</a>` +
-  ` · median of ${r.n} ${WHO[r.source]} · ${r.fixed ? 'fixed test' : "testers' own settings"}` +
+  ` · median of ${r.n} ${WHO[r.source]}${r.total ? ` (${r.total} there in all)` : ''} · ${r.fixed ? 'fixed test' : "testers' own settings"}` +
   (r.reports ? ` · ${r.reports.map(x => `<a href="${esc(x.url)}" data-umami-event="card-report">#${esc(x.url.split('/').pop())}</a>`).join(' ')}` : '') + '</li>';
 
 // One card's page: the answer from its first row (fastest on the fixed test, if any), then every row.
@@ -81,7 +81,7 @@ export function cardPage({ key, rows }, pages, updated) {
     <section class="section" aria-labelledby="ports-title">
       <div class="wrap">
         <h2 id="ports-title">Every port on the ${esc(key)}</h2>
-        <p class="mypc-intro">Each row is one port's median frame rate in the game world on ${esc(an(key))}, without frame generation. Fixed-test rows come first, fastest first: everyone ran ${FIXED}, so they compare across ports. Rows at testers' own settings link to every report behind them. PortWatch Lab publishes only its medians.</p>
+        <p class="mypc-intro">Each row is one port's median frame rate in the game world on ${esc(an(key))}, without frame generation. Fixed-test rows come first, fastest first: everyone ran ${FIXED}, so they compare across ports. Rows at testers' own settings link to every report behind them. PortWatch Lab publishes only its medians. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.</p>
         <ol class="pc-reports">
           ${rows.map(row).join('\n          ')}
         </ol>

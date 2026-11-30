@@ -53,7 +53,7 @@ The scout reads the `report`, `performance` and `run` issues of each repo in `so
 
 Put the URLs you reject in `ignore`.
 
-Under the answer, the page names the fastest port on the visitor's card, from PortWatch Lab (credited in plain text, not linked: see "Sponsored by nobody"). Everyone there plays at 1440p upscaled to 4K without frame generation, so one card's numbers compare across ports. The scout reads each build's public stats (`/api/lab/stats/<build>`: the last 30 days, ray tracing off, the 12 most-reported cards per build) into `status.json` → `lab`. It keeps only builds whose repo is a live project in `projects.json`, so an untracked or torrent-only build never shows. A port needs 3 reports on a card to be listed.
+Under the answer, the page names the fastest port on the visitor's card, from PortWatch Lab (credited in plain text, not linked: see "Sponsored by nobody"). Everyone there plays at 1440p upscaled to 4K without frame generation, so one card's numbers compare across ports. The scout reads each build's public stats (`/api/lab/stats/<build>`: the last 30 days, ray tracing off, the 12 most-reported cards per build) into `status.json` → `lab`, plus `total`, every report on the build there, which the page shows beside each median so the gap with PortWatch's own count is visible. It keeps only builds whose repo is a live project in `projects.json`, so an untracked or torrent-only build never shows. A port needs 3 reports on a card to be listed.
 
 ### Card links and card pages
 
