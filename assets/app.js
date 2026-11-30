@@ -152,8 +152,8 @@ function setupPc(reports, status, projects) {
     $('pc-page').replaceChildren(...(v.key && cardRows(v.key, reports, status, projects).length
       ? [h('a', { href: `gpu/${cardSlug(v.key)}/`, 'data-umami-event': 'mypc-card-page' }, `Every port tested on ${v.key}`)] : []));
     $('pc-warn').textContent = port !== VICTORY ? '' : [
-      v.key && !v.rtx && `Its README asks for an NVIDIA RTX card, and ${v.key} isn't one.`,
-      v.lowRam && `Its README asks for ${MIN_RAM} GB of RAM, and you picked ${ram} GB.`,
+      v.key && !v.rtx && `${name}'s README asks for an NVIDIA RTX card, and ${v.key} isn't one.`,
+      v.lowRam && `${name}'s README asks for ${MIN_RAM} GB of RAM, and you picked ${ram} GB.`,
     ].filter(Boolean).join(' ');
     const fast = fastestPorts(lab, v.key);
     $('pc-fastest').replaceChildren(...(fast.length ? [
