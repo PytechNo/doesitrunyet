@@ -122,14 +122,14 @@ export function pcVerdict(reports, gpu, ram) {
 export const cardSlug = key => key.toLowerCase().replace(/ /g, '-');
 
 // Every live port measured on one card, for its card page: our reports' median per port and PortWatch Lab's median,
-// each from MIN_REPORTS up. Fixed-test medians go first, fastest first, since only they compare across ports.
-export function cardRows(key, reports, status, projects) {
+// each from min runs up (MIN_REPORTS for a verdict, 1 for every run). Fixed-test medians go first, fastest first, since only they compare across ports.
+export function cardRows(key, reports, status, projects, min = MIN_REPORTS) {
   return projects.filter(p => alive({ ...status?.repos?.[p.repo] })).flatMap(p => {
     const ours = pcVerdict(reports.filter(r => r.port === p.repo), key);
     const l = status?.lab?.ports?.find(l => l.repo === p.repo), lab = l?.cards[key];
     return [
-      ours.level != null && { repo: p.repo, name: p.name, n: ours.reports.length, fps: ours.median, source: 'ours', fixed: ours.reports.every(r => r.standard), reports: ours.reports },
-      lab?.n >= MIN_REPORTS && { repo: p.repo, name: p.name, n: lab.n, fps: lab.fps, total: l.total, source: 'lab', fixed: true },
+      ours.reports.length >= min && { repo: p.repo, name: p.name, n: ours.reports.length, fps: ours.median, source: 'ours', fixed: ours.reports.every(r => r.standard), reports: ours.reports },
+      lab?.n >= min && { repo: p.repo, name: p.name, n: lab.n, fps: lab.fps, total: l.total, source: 'lab', fixed: true },
     ].filter(Boolean);
   }).sort((a, b) => b.fixed - a.fixed || b.fps - a.fps);
 }

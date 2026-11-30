@@ -149,7 +149,7 @@ function setupPc(reports, status, projects) {
     $('pc-word').dataset.tone = v.level == null ? 'none' : v.level === 5 ? 'yes' : v.level >= 3 ? 'sortof' : 'no';
     $('pc-line').textContent = line;
     // The card's own page, which the build makes for every card with a row (scripts/build.mjs).
-    $('pc-page').replaceChildren(...(v.key && cardRows(v.key, reports, status, projects).length
+    $('pc-page').replaceChildren(...(v.key && cardRows(v.key, reports, status, projects, 1).length
       ? [h('a', { href: `gpu/${cardSlug(v.key)}/`, 'data-umami-event': 'mypc-card-page' }, `Every port tested on ${v.key}`)] : []));
     $('pc-warn').textContent = port !== VICTORY ? '' : [
       v.key && !v.rtx && `${name}'s README asks for an NVIDIA RTX card, and ${v.key} isn't one.`,

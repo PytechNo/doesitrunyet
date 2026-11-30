@@ -206,7 +206,13 @@ const rows = cardRows('RTX 5070', cardReports, cardStatus, cardProjects);
 assert.deepEqual(rows.map(x => [x.repo, x.source, x.fixed]), [['b/fast', 'lab', true], ['a/slow', 'lab', true], ['c/own', 'ours', false]]);
 assert.equal(rows[2].fps, 26);
 assert.deepEqual(cardRows('RTX 4060', cardReports, cardStatus, cardProjects), []); // 2 Lab tests and no reports
-assert.deepEqual(cardPages(cardReports, cardStatus, cardProjects).map(x => x.key), ['RTX 5070']);
+const cards = cardPages(cardReports, cardStatus, cardProjects);
+assert.deepEqual(cards.map(x => [x.key, x.rows.length, x.runs]), [['RTX 4060', 0, 2], ['RTX 5070', 3, 53]]); // every run counts, the dead port's 9 don't
+const thin = cardPage(cards[0], cards, '2026-11-30T19:54:18Z');
+assert.match(thin, /<p class="verdict">Too early<\/p>/);
+assert.match(thin, /<meta name="robots" content="noindex">/);
+assert.match(thin, /median of 2 tests at PortWatch Lab/);
+assert.match(cardPage({ ...cards[0], all: [{ ...rows[2], n: 1 }], runs: 1 }, cards, '2026-11-30T19:54:18Z'), /Only 1 run so far.*1 report here/s);
 const page = cardPage({ key: 'RTX 5070', rows }, [{ key: 'RTX 5070' }, { key: 'RX 7800 XT' }], '2026-11-30T19:54:18Z');
 assert.match(page, /<link rel="canonical" href="https:\/\/doesitrunyet\.com\/gpu\/rtx-5070\/">/);
 assert.match(page, /Can an RTX 5070 run GTA VI on PC\?/);
@@ -214,10 +220,13 @@ assert.match(page, /<p class="verdict">Sort of<\/p>/); // Fast's 18 fps leads; c
 assert.match(page, /href="\.\.\/rx-7800-xt\/"/);
 assert.match(page, /median of 31 tests at PortWatch Lab, another site \(80 there in all\)/);
 assert.ok(!page.includes('Own <b>') && page.includes('Own &#60;b&#62;'), 'port names are escaped');
-assert.match(sitemap([{ key: 'RX 7800 XT' }]), /<loc>https:\/\/doesitrunyet\.com\/gpu\/rx-7800-xt\/<\/loc>/);
-const list = cardIndex([{ key: 'RTX 5070' }, { key: 'RX 7800 XT' }], '2026-11-30T19:54:18Z');
+assert.ok(!page.includes('noindex'));
+assert.match(sitemap(cards), /<loc>https:\/\/doesitrunyet\.com\/gpu\/rtx-5070\/<\/loc>/);
+assert.ok(!sitemap(cards).includes('rtx-4060'), 'thin pages stay out of the sitemap');
+const list = cardIndex(cards, '2026-11-30T19:54:18Z');
 assert.match(list, /<link rel="canonical" href="https:\/\/doesitrunyet\.com\/gpu\/">/);
-assert.match(list, /href="rx-7800-xt\/"/);
+assert.match(list, /href="rtx-5070\/" data-verdict="sortof"[^]*<strong>53<\/strong> runs[^]*href="rtx-4060\/"[^]*<strong>2<\/strong> runs[^]*Too early/); // most runs first
+assert.match(list, /4 reports here and 51 tests at PortWatch Lab/);
 assert.match(list, /href="\.\.\/assets\/style\.css"/);
 assert.match(readFileSync(new URL('index.html', import.meta.url), 'utf8'), /href="gpu\/"/); // the home page links the list, not only the sitemap
 

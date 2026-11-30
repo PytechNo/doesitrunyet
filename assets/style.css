@@ -141,8 +141,25 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 
 /* Card pages (scripts/build.mjs): the main hero without the skyline. */
 .card-hero { padding-bottom: 72px; }
-.card-list { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 20px; font-weight: 600; }
-.card-list a { display: inline-flex; align-items: center; min-height: 44px; color: var(--teal); }
+.card-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; font-weight: 600; }
+.card-list a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--night-up); text-decoration: none; }
+.card-list a:hover { border-color: var(--teal); }
+
+/* The card list (gpu/): one tile per card, its top edge in the card page's verdict color. */
+.gpu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 14px; margin: 28px 0 24px; padding: 0; list-style: none; }
+.gpu-tile { --tone: var(--dim); position: relative; isolation: isolate; overflow: hidden; display: grid; align-content: start; gap: 2px; height: 100%; padding: 18px 20px 16px; border-top: 4px solid var(--tone); border-radius: 14px; background: linear-gradient(160deg, var(--night-up) 40%, var(--night)); text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.gpu-tile[data-verdict="no"] { --tone: var(--pink); }
+.gpu-tile[data-verdict="sortof"] { --tone: var(--gold); }
+.gpu-tile[data-verdict="yes"] { --tone: var(--teal); }
+.gpu-tile:hover { color: inherit; transform: translateY(-3px); box-shadow: 0 12px 28px -14px var(--tone), inset 0 0 0 1px var(--tone); }
+.gpu-num { position: absolute; z-index: -1; right: -4px; bottom: -18px; font-family: var(--display); font-size: 6.5rem; line-height: 1; color: transparent; -webkit-text-stroke: 1.5px var(--line); }
+.gpu-maker { font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.gpu-name { font-family: var(--display); font-size: 1.9rem; line-height: 1.05; text-transform: uppercase; }
+.gpu-runs { margin-top: 16px; color: var(--muted); }
+.gpu-runs strong { margin-right: 4px; font-family: var(--display); font-size: 2.4rem; font-weight: 400; line-height: 1; color: var(--text); }
+.gpu-word { font-weight: 600; color: var(--tone); }
+.gpu-tile:not([data-verdict]) .gpu-word { color: var(--muted); } /* --dim is too faint for text */
+@media (prefers-reduced-motion: reduce) { .gpu-tile { transition: none; } .gpu-tile:hover { transform: none; } }
 
 /* Sponsored by nobody */
 .sellout { padding-block: 88px; background: var(--night-up); }
@@ -186,4 +203,10 @@ h3 { font-size: 1.15rem; font-weight: 600; }
   .port-level { grid-column: 2; justify-items: start; margin-top: 6px; text-align: left; }
   .rank { font-size: 1.6rem; }
   .text-link { margin-left: 0; display: block; }
+  .gpu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } /* 49 tiles in one column is a long scroll */
+  .gpu-tile { padding: 14px 14px 12px; }
+  .gpu-name { font-size: 1.35rem; }
+  .gpu-num { font-size: 4.5rem; bottom: -12px; }
+  .gpu-runs strong { font-size: 1.9rem; }
+  .gpu-word { font-size: .9rem; }
 }
