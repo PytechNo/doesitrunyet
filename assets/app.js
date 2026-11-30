@@ -37,6 +37,10 @@ function stars(n) {
   return svg;
 }
 
+// The run form on GitHub, with the port and card filled in (issue forms read field ids from the query string).
+const runUrl = (repo, name, gpu) => 'https://github.com/PytechNo/doesitrunyet/issues/new?' +
+  new URLSearchParams({ template: 'run.yml', title: `Run: ${[name, gpu].filter(Boolean).join(' on ')}`, ...(repo && { port: repo }), ...(gpu && { gpu }) });
+
 // Whose fixed-test median the stars use (board.js measuredFps).
 const WHO = { ours: 'doesitrunyet testers', lab: 'PortWatch Lab testers' };
 const levelText = n => (n ? `${n} of 5: ${WANTED[n - 1].label}` : 'No claims yet');
@@ -65,7 +69,8 @@ function row(p, i) {
       h('p', { class: 'level-text' }, levelText(n)),
       n > 0 && h('p', { class: p.measured ? 'level-src measured' : 'level-src' }, p.measured ? 'Frame rate measured by testers' : 'From its README'),
       score != null && h('p', { class: 'opt-score' }, `Optimized score ${score}`),
-      p.proof && h('a', { class: 'proof-link', href: p.proof, 'data-umami-event': 'port-video', 'data-umami-event-repo': p.repo }, `Watch the ${p.name} video`)));
+      p.proof && h('a', { class: 'proof-link', href: p.proof, 'data-umami-event': 'port-video', 'data-umami-event-repo': p.repo }, `Watch the ${p.name} video`),
+      alive(p) && h('a', { class: 'run-link', href: runUrl(p.repo, p.name), 'data-umami-event': 'submit-run', 'data-umami-event-from': 'row', 'data-umami-event-repo': p.repo }, 'Submit a run')));
 }
 
 function showVerdict(list, updated) {
@@ -136,7 +141,10 @@ function setupPc(reports, lab, projects) {
   const show = () => {
     const ram = Number($('pc-ram').value), port = $('pc-port').value;
     const v = pcVerdict(reports.filter(r => r.port === port), $('pc-gpu').value, ram);
-    const [word, line] = pcAnswer(v, $('pc-port').selectedOptions[0]?.text ?? 'this port');
+    const name = $('pc-port').selectedOptions[0]?.text;
+    const [word, line] = pcAnswer(v, name ?? 'this port');
+    $('pc-submit').href = runUrl(port, name, v.key);
+    $('pc-submit').textContent = !v.key ? 'Submit your run' : v.reports.length ? `Add your ${v.key} run` : `Be the first with ${v.key}`;
     $('pc-word').textContent = word;
     $('pc-word').dataset.tone = v.level == null ? 'none' : v.level === 5 ? 'yes' : v.level >= 3 ? 'sortof' : 'no';
     $('pc-line').textContent = line;

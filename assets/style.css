@@ -38,6 +38,8 @@ a:hover { color: var(--teal); }
 .logo { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--display); font-size: 1.4rem; text-transform: uppercase; text-decoration: none; }
 .bar nav { display: flex; }
 .bar nav a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 10px; font-weight: 600; text-decoration: none; }
+.bar nav a.nav-cta { margin-left: 6px; padding-inline: 14px; border-radius: 6px; background: var(--pink); color: var(--night); }
+.bar nav a.nav-cta:hover { background: var(--pink-hover); color: var(--night); }
 
 /* Hero: the answer, over a sunset */
 .hero { position: relative; overflow: hidden; padding: 120px 0 clamp(190px, 25vw, max(310px, 21.6vw)); background: linear-gradient(180deg, #1c0a3a 0%, #3d1263 28%, #8f2470 55%, #e2456c 76%, #ff9a5c 100%); }
@@ -45,6 +47,7 @@ a:hover { color: var(--teal); }
 .verdict { margin-top: 6px; font-family: var(--display); font-size: clamp(4.75rem, 19vw, 12rem); line-height: .95; text-transform: uppercase; text-shadow: .055em .055em 0 var(--tone); }
 .lede { max-width: 40ch; margin-top: 24px; font-size: clamp(1.15rem, 2.4vw, 1.4rem); font-weight: 600; text-wrap: pretty; }
 .stamp { margin-top: 12px; }
+.hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 28px; font-weight: 600; }
 /* Past 1440px wide the art (4.8:1) needs more than 300px tall, or "slice" chops the palm tops; 20.84vw keeps it whole. */
 .skyline { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(170px, 24vw, max(300px, 20.84vw)); }
 
@@ -84,6 +87,7 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .level-src { font-size: .9rem; color: var(--muted); }
 .level-src.measured { font-weight: 600; color: var(--teal); }
 .proof-link { font-weight: 600; color: var(--teal); }
+.run-link { font-size: 1rem; font-weight: 600; color: var(--pink); }
 .tag { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 4px; background: var(--gold); color: var(--night); font-size: .8rem; font-weight: 600; }
 .tag-down { background: var(--pink); }
 .port.down { opacity: .7; }
@@ -92,6 +96,15 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 
 .earned { fill: var(--gold); }
 .unreached { fill: var(--dim); }
+
+/* Submit your run */
+.submit { background: var(--night-up); }
+.submit-intro { max-width: 62ch; margin-top: 14px; color: var(--muted); }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; margin: 28px 0; padding: 0; list-style: none; counter-reset: step; }
+.steps li { display: grid; gap: 6px; align-content: start; padding: 20px; border-radius: 12px; background: var(--night); counter-increment: step; }
+.steps li::before { content: counter(step); font-family: var(--display); font-size: 2.2rem; line-height: 1; color: var(--pink); }
+.steps p { font-size: 1rem; color: var(--muted); }
+.submit-note { max-width: 62ch; margin-top: 16px; font-size: 1rem; color: var(--muted); }
 
 /* Can my PC run it */
 .mypc { border-top: 1px solid var(--line); }
@@ -111,6 +124,7 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .pc-line { max-width: 56ch; margin-top: 12px; font-weight: 600; }
 .pc-warn { max-width: 56ch; margin-top: 8px; color: var(--gold); }
 .pc-warn:empty { display: none; }
+.pc-submit { margin-top: 16px; }
 .pc-fastest { max-width: 56ch; margin-top: 12px; }
 .pc-fastest:empty { display: none; }
 .pc-fastest a { font-weight: 600; color: var(--teal); }
@@ -153,6 +167,7 @@ h3 { font-size: 1.15rem; font-weight: 600; }
   body { font-size: 17px; }
   .logo { font-size: 1.15rem; }
   .bar nav a { padding-inline: 8px; }
+  .bar nav a.nav-cta { display: none; } /* no room under the logo; the hero button is on the first screen */
   .hero { padding-top: 124px; }
   .port { grid-template-columns: 2rem minmax(0, 1fr); gap: 6px 12px; padding: 16px; }
   .port-level { grid-column: 2; justify-items: start; margin-top: 6px; text-align: left; }
