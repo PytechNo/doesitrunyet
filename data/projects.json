@@ -1,0 +1,150 @@
+{
+  "projects": [
+    {
+      "repo": "edsuuu/VI-BR-PORT", "name": "VI-BR-PORT", "approach": "VIctory build for 8 GB cards",
+      "claimed": "ingame", "proven": "ingame", "proof": "https://youtu.be/HI7cEpJPhP4",
+      "fps": "27–30 fps at 1080p on an RTX 4060 Ti 8 GB",
+      "note": "13 of 16 test runs in the world ended without a crash (28–29 Nov).",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "realblastex/flamingo", "name": "flamingo", "approach": "Built on VIctory and victory-fork",
+      "claimed": "mission",
+      "fps": "About 10 fps in the first mission on an RTX 4070",
+      "note": "Says the prologue is cleared and play goes on into the first mission.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "kylepelham/El1xr", "name": "El1xr", "approach": "Native code + D3D12 runtime",
+      "claimed": "mission",
+      "fps": "About 24 fps at 1440p on an RTX 5090",
+      "note": "Says a contributor finished the first two missions, at about 2 fps on an RTX 4070 SUPER.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "trustno1-coder/VIctory-NVIDIA", "name": "VIctory on NVIDIA", "approach": "VIctory fork tuned for NVIDIA cards",
+      "claimed": "ingame",
+      "fps": "26–30 fps rendered in the opening rooms",
+      "note": "The most-starred fork. ScarlettPort and others now build on its engine.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "fxceless/victory-fork", "name": "victory-fork", "approach": "Work-in-progress VIctory fork",
+      "claimed": "ingame",
+      "fps": "About 17 fps in the open world at 1440p",
+      "note": "About 15 fps on the pier by the sea.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "ProjectLeonida/mandy", "name": "Mandy (Project Leonida)", "approach": "Native code + D3D12 runtime",
+      "claimed": "ingame",
+      "fps": "14–16 fps downtown on an RX 6800",
+      "note": "Walking, driving, the phone, the map and saves work. Story progress isn't measured.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "ZigZagBoi1/ScarlettPort", "name": "ScarlettPort", "approach": "Native port layer on the VIctory on NVIDIA engine",
+      "claimed": "ingame",
+      "fps": "16–17 fps standing, 11–13 walking, on an RTX 3060",
+      "note": "Full picture in the open world. Optional FSR 3 frame generation shows 29–32 fps on screen.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "TaynanGT/Vice-Tay", "name": "Vice-Tay", "approach": "VIctory tuned for an RTX 4090",
+      "claimed": "ingame",
+      "fps": "21 fps median over a 30-minute playtest on an RTX 4090",
+      "note": "Played the prologue and the boat section. Checkpoints, HUD and mission prompts worked.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "OBERON-gg/miranda", "name": "miranda", "approach": "VIctory tuned for NVIDIA RTX cards",
+      "claimed": "ingame",
+      "fps": "25–27 fps in play without frame generation",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "voidopcode/vilocity", "name": "Vilocity", "approach": "Native code + DirectX 12 translation",
+      "claimed": "ingame",
+      "fps": "25–33 fps at 1080p on an RTX 5080",
+      "note": "Picture looks right and runs 12+ minutes without a crash. Missions can't be finished yet.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "KyleS98/VIctory-Neo", "name": "VIctory-Neo", "approach": "VIctory build for smaller PCs",
+      "claimed": "ingame",
+      "fps": "33 fps at 1440p in the opening on an RTX 3090 Ti",
+      "note": "Runs the opening and the prison cell. Some interiors drop to 6–12 fps.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "LooperSalty/AnyXboxX", "name": "AnyXboxX", "approach": "GDK runner built on VIctory",
+      "claimed": "ingame",
+      "fps": "About 24 fps median at 1080p on an RTX 4070 SUPER",
+      "note": "Mouse and keyboard play. Ray tracing is off, so interiors are dark. Wants 32 GB of RAM.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "Slaktarn700/SlaktarnVI", "name": "Valhalla (SlaktarnVI)", "approach": "VIctory-based layer with presets",
+      "claimed": "ingame",
+      "fps": "About 18 fps in the open world, 36 with frame generation",
+      "note": "Ray tracing is off.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged",
+      "claimed": "ingame",
+      "fps": "About 22 fps at 1080p with DLSS Performance on an RTX 3060",
+      "note": "Says it isn't ready for full playthroughs.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "ProjectLeonidaL/leonida", "name": "Leonida (ProjectLeonidaL)", "approach": "Continuation of Project Leonida",
+      "claimed": "ingame",
+      "fps": "About 12 fps in play on an RTX 3080 12 GB",
+      "note": "Says it isn't playable yet: low frame rates and black shadows.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "PastiiJay/klbf-lab", "name": "KLBF Lab", "approach": "Compatibility layer with presets",
+      "claimed": "ingame",
+      "fps": "About 7 fps in the prologue on NVIDIA, 16 fps on the AMD beta (RX 9070 XT)",
+      "note": "Player in control from the prison prologue to the second character's first mission.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "ThatRecompDev/five-star-recomp", "name": "Five Star Recomp", "approach": "Shader translator + loader",
+      "claimed": "ingame",
+      "fps": "About 4 fps on an RTX 4090",
+      "note": "Reaches first control in the prison. Parts of the picture are still wrong. Strong asset tools.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "halfwave50/VIctory-macOS-halfwave50", "name": "VIctory for Mac", "approach": "VIctory on Apple Silicon",
+      "claimed": "ingame",
+      "fps": "2–5 fps on an M4 Pro",
+      "note": "Drives the boat in the first mission. On a Mac.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "Marvisak/VIctory", "name": "VIctory", "approach": "The original compatibility layer",
+      "claimed": "ingame",
+      "fps": "About 1 fps in the world",
+      "note": "The base most projects here build on. Boots and menus run at 30 fps.",
+      "checked": "2026-11-30"
+    },
+    {
+      "repo": "zortos293/XSEmu", "name": "XSEmu", "approach": "Launcher + runner built on XCL",
+      "claimed": null,
+      "note": "Makes no claims for any game. A launcher that installs the other runners.",
+      "checked": "2026-11-30"
+    }
+  ],
+  "ignore": [
+    "4lwayz/portwatch-vi", "vuyp/gta6-pc-race", "LuckyHead11/ViceLauncher", "Guernica4u/GTA6-PC-Port-Archive",
+    "omonkeyz/xbox-emulator", "Freminet/ScarlettX"
+  ],
+  "queries": [
+    "gta vi pc", "gta 6 pc port", "gta6 recomp", "gta vi xbox pc", "victory gta vi",
+    "xbox series emulator", "scarlett compatibility layer", "victory xbox series"
+  ]
+}

@@ -1,0 +1,389 @@
+{
+ "updated": "2026-11-30T18:39:12.512Z",
+ "repos": {
+  "edsuuu/VI-BR-PORT": {
+   "state": "ok",
+   "stars": 264,
+   "pushedAt": "2026-11-30T01:46:00Z",
+   "license": "GPL-3.0",
+   "readmeHash": "7a2d45946d46c257",
+   "readmeChangedAt": null
+  },
+  "realblastex/flamingo": {
+   "state": "ok",
+   "stars": 53,
+   "pushedAt": "2026-11-29T04:35:49Z",
+   "license": "GPL-3.0",
+   "readmeHash": "dd0a149a34cb1777",
+   "readmeChangedAt": null
+  },
+  "kylepelham/El1xr": {
+   "state": "ok",
+   "stars": 35,
+   "pushedAt": "2026-11-30T18:35:01Z",
+   "license": "GPL-3.0",
+   "readmeHash": "ba8b99dc0093ebd5",
+   "readmeChangedAt": null
+  },
+  "trustno1-coder/VIctory-NVIDIA": {
+   "state": "ok",
+   "stars": 10643,
+   "pushedAt": "2026-11-30T18:19:28Z",
+   "license": "GPL-3.0",
+   "readmeHash": "1788c8264df77a63",
+   "readmeChangedAt": null
+  },
+  "fxceless/victory-fork": {
+   "state": "ok",
+   "stars": 3398,
+   "pushedAt": "2026-11-28T13:25:51Z",
+   "license": "GPL-3.0",
+   "readmeHash": "b7c800f74842c1d2",
+   "readmeChangedAt": null
+  },
+  "ProjectLeonida/mandy": {
+   "state": "ok",
+   "stars": 3698,
+   "pushedAt": "2026-11-30T18:28:27Z",
+   "license": "GPL-3.0",
+   "readmeHash": "2b58db63b980f571",
+   "readmeChangedAt": null
+  },
+  "ZigZagBoi1/ScarlettPort": {
+   "state": "ok",
+   "stars": 1812,
+   "pushedAt": "2026-11-30T18:36:25Z",
+   "license": "NOASSERTION",
+   "readmeHash": "316aab5b5e367703",
+   "readmeChangedAt": null
+  },
+  "TaynanGT/Vice-Tay": {
+   "state": "ok",
+   "stars": 469,
+   "pushedAt": "2026-11-30T18:30:25Z",
+   "license": "GPL-3.0",
+   "readmeHash": "e6f87a48c22fa77c",
+   "readmeChangedAt": null
+  },
+  "OBERON-gg/miranda": {
+   "state": "ok",
+   "stars": 50,
+   "pushedAt": "2026-11-29T19:20:42Z",
+   "license": "GPL-3.0",
+   "readmeHash": "c0845fa3f6aa355c",
+   "readmeChangedAt": null
+  },
+  "voidopcode/vilocity": {
+   "state": "ok",
+   "stars": 70,
+   "pushedAt": "2026-11-30T18:26:14Z",
+   "license": null,
+   "readmeHash": "32ea40b5ff8476c2",
+   "readmeChangedAt": "2026-11-30T18:38:57.657Z"
+  },
+  "KyleS98/VIctory-Neo": {
+   "state": "ok",
+   "stars": 54,
+   "pushedAt": "2026-11-30T18:34:17Z",
+   "license": "GPL-3.0",
+   "readmeHash": "33d03bd763f0820c",
+   "readmeChangedAt": null
+  },
+  "LooperSalty/AnyXboxX": {
+   "state": "ok",
+   "stars": 593,
+   "pushedAt": "2026-11-30T11:33:57Z",
+   "license": "GPL-3.0",
+   "readmeHash": "0bad477715b36aba",
+   "readmeChangedAt": null
+  },
+  "Slaktarn700/SlaktarnVI": {
+   "state": "ok",
+   "stars": 262,
+   "pushedAt": "2026-11-30T18:12:00Z",
+   "license": "GPL-3.0",
+   "readmeHash": "4ae03680072fa7ed",
+   "readmeChangedAt": null
+  },
+  "ToLIManl/VIctory-Hydra": {
+   "state": "ok",
+   "stars": 113,
+   "pushedAt": "2026-11-30T13:05:27Z",
+   "license": "GPL-3.0",
+   "readmeHash": "4d72e0c7d3eac072",
+   "readmeChangedAt": null
+  },
+  "ProjectLeonidaL/leonida": {
+   "state": "ok",
+   "stars": 623,
+   "pushedAt": "2026-11-30T13:23:07Z",
+   "license": "GPL-3.0",
+   "readmeHash": "da1eafed059a1706",
+   "readmeChangedAt": null
+  },
+  "PastiiJay/klbf-lab": {
+   "state": "ok",
+   "stars": 501,
+   "pushedAt": "2026-11-30T18:25:43Z",
+   "license": "GPL-3.0",
+   "readmeHash": "6640c33b8699c24e",
+   "readmeChangedAt": null
+  },
+  "ThatRecompDev/five-star-recomp": {
+   "state": "ok",
+   "stars": 233,
+   "pushedAt": "2026-11-30T18:21:34Z",
+   "license": "GPL-3.0",
+   "readmeHash": "391bd480515b92c5",
+   "readmeChangedAt": null
+  },
+  "halfwave50/VIctory-macOS-halfwave50": {
+   "state": "ok",
+   "stars": 104,
+   "pushedAt": "2026-11-30T04:30:17Z",
+   "license": "GPL-3.0",
+   "readmeHash": "4f4910f10d1a3a03",
+   "readmeChangedAt": null
+  },
+  "Marvisak/VIctory": {
+   "state": "ok",
+   "stars": 14569,
+   "pushedAt": "2026-11-25T23:27:48Z",
+   "license": "GPL-3.0",
+   "readmeHash": "7aa3bf9a409402b3",
+   "readmeChangedAt": null
+  },
+  "zortos293/XSEmu": {
+   "state": "ok",
+   "stars": 1471,
+   "pushedAt": "2026-11-30T18:38:40Z",
+   "license": "GPL-3.0",
+   "readmeHash": "3a9d90221a3afa6c",
+   "readmeChangedAt": null
+  }
+ },
+ "candidates": [
+  {
+   "repo": "DoubleGhosty/cool_fox",
+   "stars": 1217,
+   "pushedAt": "2026-11-30T14:38:45Z",
+   "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV"
+  },
+  {
+   "repo": "pragyaangaur/VIctory-macOS",
+   "stars": 414,
+   "pushedAt": "2026-11-30T15:50:20Z",
+   "description": "Attempting to run GTA VI on macOS."
+  },
+  {
+   "repo": "eikkapine/victory-amd",
+   "stars": 334,
+   "pushedAt": "2026-11-30T18:13:39Z",
+   "description": "AMD Radeon (RDNA2/3/4)-tuned fork of the VIctory Xbox Series compatibility layer. GPL-3.0. No game content."
+  },
+  {
+   "repo": "sammwyy/xvalkyrie",
+   "stars": 245,
+   "pushedAt": "2026-11-30T01:52:28Z",
+   "description": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux"
+  },
+  {
+   "repo": "pixl27/ProjectReCity",
+   "stars": 173,
+   "pushedAt": "2026-11-29T17:23:01Z",
+   "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
+  },
+  {
+   "repo": "ka1qux/BRVIctory-ka1qux",
+   "stars": 135,
+   "pushedAt": "2026-11-26T15:17:36Z",
+   "description": "Runs an Xbox Series title natively on Windows: a compatibility layer. Fork of VIctory and victory-fork, developed and measured on an AMD Radeon RX 7800 XT."
+  },
+  {
+   "repo": "Mali34465/gta-vi-pc-port-leonida",
+   "stars": 131,
+   "pushedAt": "2026-11-28T09:50:32Z",
+   "description": "Unofficial community-driven PC port of Grand Theft Auto VI for Windows 10/11. Fully complete with stable 60+ FPS, optimized memory management, and broad hardwar"
+  },
+  {
+   "repo": "tshadofr/Leila",
+   "stars": 130,
+   "pushedAt": "2026-11-30T15:31:16Z",
+   "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher."
+  },
+  {
+   "repo": "drycheetah84/TomBox",
+   "stars": 99,
+   "pushedAt": "2026-11-22T22:42:07Z",
+   "description": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly"
+  },
+  {
+   "repo": "ploy5449/GTA-6-Port-available-now",
+   "stars": 94,
+   "pushedAt": "2026-11-27T18:49:02Z",
+   "description": "An independent community-driven PC port research and development project."
+  },
+  {
+   "repo": "rorodev6/victory",
+   "stars": 83,
+   "pushedAt": "2026-11-25T19:55:10Z",
+   "description": "GTA VI (Xbox Series) native runtime for Windows - no game data included"
+  },
+  {
+   "repo": "DesertGamer/VIPort",
+   "stars": 79,
+   "pushedAt": "2026-11-26T15:39:59Z",
+   "description": "VIPort: independent, community-built project on the VIctory codebase. Runs GTA VI (Xbox) on Windows. Not playable yet, reaches the first cutscene. No game data."
+  },
+  {
+   "repo": "jadeowaowa/scarlett-layer",
+   "stars": 46,
+   "pushedAt": "2026-11-24T00:30:36Z",
+   "description": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables"
+  },
+  {
+   "repo": "felicienradio/cold-project-vi",
+   "stars": 41,
+   "pushedAt": "2026-11-30T15:57:27Z",
+   "description": "Cold Project VI : faire tourner un jeu Xbox Series sous Windows, avec un lanceur en Rust (fork de VIctory, GPL-3.0). Aucun fichier du jeu."
+  },
+  {
+   "repo": "emelin2004/rpcs3-xbox",
+   "stars": 40,
+   "pushedAt": "2026-11-18T14:52:36Z",
+   "description": "Unofficial proof-of-concept port of the RPCS3 PS3 emulator to Xbox Series X|S (UWP, Dev Mode)"
+  },
+  {
+   "repo": "caiocpl/victory-low-end",
+   "stars": 35,
+   "pushedAt": "2026-11-30T05:08:55Z",
+   "description": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)"
+  },
+  {
+   "repo": "Dolberthi/neptune-dolberth-nvidia-8gb",
+   "stars": 31,
+   "pushedAt": "2026-11-26T23:36:49Z",
+   "description": "Neptune HyperEngine by Dolberth (VIctory Fork) - Xbox Series PE loader & D3D12 compatibility layer tuned for NVIDIA 8GB GPUs, 16GB RAM, Ryzen CPUs & Windows 10/"
+  },
+  {
+   "repo": "IAmNotSiob/leonida-ce",
+   "stars": 29,
+   "pushedAt": "2026-11-27T18:29:44Z",
+   "description": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3."
+  },
+  {
+   "repo": "davidkgriggs/XBOXSERIESish",
+   "stars": 29,
+   "pushedAt": "2022-11-23T09:30:04Z",
+   "description": "XBOXSERIESish is a Theme for Playnite that emulates the XBOX Series UI"
+  },
+  {
+   "repo": "shadany7824/LowVI",
+   "stars": 27,
+   "pushedAt": "2026-11-24T08:51:05Z",
+   "description": "A project that targeting GTA VI running on low end PC. Based entirely on VIctory."
+  },
+  {
+   "repo": "Pavl3000/cgbj-fork",
+   "stars": 27,
+   "pushedAt": "2026-11-26T10:00:18Z",
+   "description": "VIctory fork: an Xbox Series title (your own dump) on Windows. Based on codec-d/cool_fox at f4b48ad, with work taken in from avatarmanz/VIctory-7900XTX one comm"
+  },
+  {
+   "repo": "Itsbatt/victory-unified",
+   "stars": 26,
+   "pushedAt": "2026-11-26T22:45:01Z",
+   "description": "Unified GTA VI Xbox Series compatibility fork (fxceless/victory-fork + Belobug ambient/quads + DexNom shader/PSO fixes) tuned for NVIDIA RTX 3070 8 GB"
+  },
+  {
+   "repo": "mazenelnahal11/betterVIctory-Nvidia",
+   "stars": 25,
+   "pushedAt": "2026-11-27T15:06:23Z",
+   "description": "Enhanced fork of VIctory-NVIDIA: 3x/4x/6x GPU Optical-Flow Multi-Frame Gen on RTX 40, NVIDIA Reflex Low Latency + Boost, lit interiors, native GTA PC controls, "
+  },
+  {
+   "repo": "Corgansm/victory-corgi",
+   "stars": 25,
+   "pushedAt": "2026-11-30T02:02:27Z",
+   "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
+  },
+  {
+   "repo": "juanresendiz813/eden-xbox",
+   "stars": 23,
+   "pushedAt": "2026-06-17T19:51:40Z",
+   "description": "Eden (Nintendo Switch emulator) ported to UWP/WinRT for Xbox Series X|S Developer Mode. GPLv3. Fork of git.eden-emu.dev/eden-emu/eden."
+  },
+  {
+   "repo": "modpapi/scripthook-vi",
+   "stars": 22,
+   "pushedAt": "2026-11-30T10:52:56Z",
+   "description": "Script hook, C/C++ SDK, typed NativeDB and mod-menu toolkit for GTA VI story mode (offline only). Runs today on the Xbox build under a VIctory-based layer."
+  },
+  {
+   "repo": "didgori-1121/VIctory-Lite",
+   "stars": 21,
+   "pushedAt": "2026-11-30T18:25:11Z",
+   "description": "VIctory fork for low-memory PCs: Xbox Series compatibility layer on Windows, tuned for 16 GB RAM and 6 GB NVIDIA cards (RTX 2060). GTA VI from your own copy, 10"
+  },
+  {
+   "repo": "real69xaros/victory-lowend-guide",
+   "stars": 20,
+   "pushedAt": "2026-11-30T17:39:52Z",
+   "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
+  },
+  {
+   "repo": "64bitMango/VIctory-macOS",
+   "stars": 19,
+   "pushedAt": "2026-11-27T19:01:52Z",
+   "description": "Translation layer for Xbox Series (GDK) x86-64 applications on Apple Silicon Macs, through Wine, Rosetta 2 and D3DMetal. Fork of pragyaangaur/VIctory-macOS."
+  },
+  {
+   "repo": "ProjectLeonida/Mandy-MacOS",
+   "stars": 18,
+   "pushedAt": "2026-11-28T05:03:54Z",
+   "description": "VIctory-based MacOS port of GTA VI. Contains no game files."
+  },
+  {
+   "repo": "Dathinel/victory-4gb",
+   "stars": 16,
+   "pushedAt": "2026-11-30T12:28:13Z",
+   "description": "VIctory on a 4 GB laptop card: an Xbox Series (Scarlett) GDK compatibility layer for Windows with an RDNA2 shader recompiler, tuned and measured on an RTX 3050 "
+  },
+  {
+   "repo": "JozefDeTremmerie/CCS03",
+   "stars": 15,
+   "pushedAt": "2026-11-27T12:21:36Z",
+   "description": "GTA VI's Xbox Series build running on Windows PC (NVIDIA, 8 GB, laptops), built on victory-fork"
+  },
+  {
+   "repo": "FQY55kai/ZJOU-VICTORY",
+   "stars": 15,
+   "pushedAt": "2026-11-27T14:09:02Z",
+   "description": "GTA VI Xbox Series on Windows - fxceless fork + ported shader fixes (permlanex16, interpolation halves)"
+  },
+  {
+   "repo": "daeken/XSXEmu",
+   "stars": 15,
+   "pushedAt": "2026-11-27T17:36:19Z",
+   "description": "Experimental Xbox Series X|S Emulator for macOS"
+  },
+  {
+   "repo": "nirally/Vitox",
+   "stars": 13,
+   "pushedAt": "2026-11-30T17:33:06Z",
+   "description": "PlayStation Vita runtime for Xbox Series X|S (Vita3K core, UWP)"
+  },
+  {
+   "repo": "kalinizer/victory-polaris",
+   "stars": 11,
+   "pushedAt": "2026-11-30T12:36:17Z",
+   "description": "GTA VI Xbox emulator patches for AMD Polaris (RX 560 XT / GCN 4): mesh emulation, GFX10 shader translation, PresentX compositing, memory fixes. Source only - no"
+  },
+  {
+   "repo": "kry-vex-gta/XBOX-Inspector",
+   "stars": 10,
+   "pushedAt": "2026-11-23T18:20:58Z",
+   "description": "An independent Rust toolkit for recompiling Xbox Series XIS files, inspecting open streams, and running static compatibility pre-checks. It is being developed a"
+  }
+ ]
+}
