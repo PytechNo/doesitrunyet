@@ -253,6 +253,7 @@ assert.match(list, /<link rel="canonical" href="https:\/\/doesitrunyet\.com\/gpu
 assert.match(list, /href="rtx-5070\/" data-verdict="sortof"[^]*<strong>53<\/strong> runs[^]*href="rtx-4060\/"[^]*<strong>2<\/strong> runs[^]*Too early/); // most runs first
 assert.match(list, /4 reports here and 51 tests at PortWatch Lab/);
 assert.match(list, /href="\.\.\/assets\/style\.css"/);
+assert.match(list, /<input type="search" id="gpu-search"[^]*<ul class="gpu-grid">/); // the search box sits above the tiles
 assert.match(readFileSync(new URL('index.html', import.meta.url), 'utf8'), /href="gpu\/"/); // the home page links the list, not only the sitemap
 
 console.log('ok');

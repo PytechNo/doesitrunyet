@@ -168,10 +168,28 @@ export function cardIndex(pages, updated) {
       <div class="wrap">
         <h2 id="cards-title">Most runs first</h2>
         <p class="mypc-intro">The word on each card is its verdict from the fastest port with ${MIN_REPORTS} or more runs on it. Too early means no port has that many yet.</p>
+        <div class="pc-form" role="search" id="gpu-find" hidden>
+          <label>Find your card <input type="search" id="gpu-search" placeholder="RTX 3060, RX 7800 XT" autocomplete="off"></label>
+        </div>
+        <p class="pc-detected" id="gpu-count" aria-live="polite"></p>
         <ul class="gpu-grid">
           ${[...pages].sort((a, b) => b.runs - a.runs).map(tile).join('\n          ')}
         </ul>
         ${missing('cards')}
+        <script>
+          // Hides the tiles whose maker and name don't hold the search; spaces and case don't count, so "rtx3060ti" finds the RTX 3060 Ti.
+          // Shown only once this runs, so without scripts there's no box that does nothing.
+          const box = document.getElementById('gpu-search'), out = document.getElementById('gpu-count');
+          const flat = s => s.toLowerCase().replace(/\\s+/g, '');
+          const tiles = [...document.querySelectorAll('.gpu-grid li')].map(li => [li, flat(li.querySelector('.gpu-maker').textContent + li.querySelector('.gpu-name').textContent)]);
+          document.getElementById('gpu-find').hidden = false;
+          box.addEventListener('input', () => {
+            const q = flat(box.value);
+            let n = 0;
+            for (const [li, text] of tiles) n += !(li.hidden = !text.includes(q));
+            out.textContent = !q ? '' : n ? n + (n === 1 ? ' card' : ' cards') : 'No card matches "' + box.value.trim() + '".';
+          });
+        </script>
       </div>
     </section>`,
   });

@@ -116,7 +116,7 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .mypc-intro a { color: var(--text); }
 .pc-form { display: flex; flex-wrap: wrap; gap: 16px 24px; margin-top: 28px; }
 .pc-form label { display: grid; gap: 6px; font-weight: 600; }
-.pc-form select { min-height: 48px; min-width: min(16rem, 100%); padding: 0 12px; border: 2px solid var(--line); border-radius: 6px; background: var(--night-up); color: var(--text); font: inherit; }
+.pc-form select, .pc-form input { min-height: 48px; min-width: min(16rem, 100%); padding: 0 12px; border: 2px solid var(--line); border-radius: 6px; background: var(--night-up); color: var(--text); font: inherit; }
 /* Chrome's own list flips upward whenever there's more room above; this opens it downward unless under 10rem fits. Other browsers keep their native list. */
 .pc-form select, .pc-form select::picker(select) { appearance: base-select; }
 .pc-form select::picker(select) { position-try-order: normal; min-block-size: min(10rem, 50vh); border: 2px solid var(--line); border-radius: 6px; background: var(--night-up); color: var(--text); }
