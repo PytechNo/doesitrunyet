@@ -188,6 +188,11 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .send p { max-width: 56ch; margin: 14px 0 26px; }
 .button { display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 6px; background: var(--pink); color: var(--night); font-size: 1.1rem; font-weight: 600; text-decoration: none; }
 .button:hover { background: var(--pink-hover); color: var(--night); }
+/* Second-tier buttons under the hero's "Submit your run": outlined so the pink one stays first. */
+.hero-follow { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.button.ghost { gap: 8px; min-height: 44px; padding: 0 13px; border: 2px solid var(--text); background: rgb(20 10 38 / .3); color: var(--text); font-size: 1rem; }
+.button.ghost:hover { background: var(--text); color: var(--night); }
+.button.ghost svg { width: 18px; height: 18px; fill: currentColor; }
 .text-link { display: inline-block; margin: 12px 0 0 20px; font-weight: 600; }
 
 .foot { padding-block: 40px 56px; border-top: 1px solid var(--line); font-size: 1rem; color: var(--muted); }
