@@ -166,7 +166,7 @@ function setupPc(reports, status, projects) {
       ...fast.flatMap((p, i) => [i ? ', then ' : '',
         h('a', { href: `https://github.com/${p.repo}`, 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': p.repo }, p.name),
         ` ${num(p.fps)} fps (median of ${p.n} tests${p.total ? `, ${p.total} there in all` : ''})`]),
-      ". They all run the fixed test, 1440p upscaled to 4K, so compare them only with reports marked fixed test. PortWatch Lab publishes only these medians, so its tests aren't listed here. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.",
+      ". They all run the fixed test, 1440p upscaled to 4K, so compare them only with reports marked fixed test. PortWatch Lab publishes these medians but only its last 15 runs per port, so its tests aren't listed here. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.",
     ] : []));
     $('pc-reports').replaceChildren(...[...v.reports].sort((a, b) => b.date.localeCompare(a.date)).map(r => h('li', {},
       h('strong', {}, `${num(r.fps)} fps`),

@@ -117,7 +117,7 @@ export function cardPage({ key, rows, all = rows, runs }, pages, updated) {
     : top.fixed ? `On the fixed test, the fastest port is ${top.name}: ${num(top.fps)} fps, the ${who(top)}. That's ${FIXED}.`
     : `The fastest port is ${top.name}: ${num(top.fps)} fps, the median of ${top.n} reports here at the testers' own settings.`;
   const intro = top
-    ? `Each row is one port's median frame rate in the game world on ${esc(an(key))}, without frame generation. Fixed-test rows come first, fastest first: everyone ran ${FIXED}, so they compare across ports. Rows at testers' own settings link to every report behind them. PortWatch Lab publishes only its medians. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.`
+    ? `Each row is one port's median frame rate in the game world on ${esc(an(key))}, without frame generation. Fixed-test rows come first, fastest first: everyone ran ${FIXED}, so they compare across ports. Rows at testers' own settings link to every report behind them. PortWatch Lab publishes its medians but only its last 15 runs per port, so its rows link to no tests. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.`
     : `Each row is one port's frame rate in the game world on ${esc(an(key))}, without frame generation, from fewer than ${MIN_REPORTS} testers. Rows link to the reports behind them.`;
   const others = pages.filter(p => p.key !== key).map(p => `<a href="../${cardSlug(p.key)}/" data-find="${esc(findText(p.key))}" data-umami-event="card-other">${esc(p.key)}</a>`).join('\n          ');
   return shell({
