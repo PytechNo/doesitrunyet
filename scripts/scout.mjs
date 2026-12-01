@@ -118,6 +118,8 @@ async function findReports(sources, known, tracked) {
   const found = new Map();
   for (const repo of sources) for (const label of REPORT_LABELS) for (let page = 1; page <= 20; page++) {
     const res = await gh(`/repos/${repo}/issues?labels=${label}&state=all&per_page=100&page=${page}`);
+    // A taken-down or deleted source has no issues left: skip it, or every other source's new reports are lost too.
+    if (res.status === 404 || res.status === 451) break;
     if (!res.ok) throw new Error(`${repo} issues: HTTP ${res.status}`);
     const items = await res.json();
     for (const i of items) if (!i.pull_request && !known.has(i.html_url)) found.set(i.html_url, parseReport(i));

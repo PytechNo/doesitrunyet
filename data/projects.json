@@ -51,9 +51,9 @@
     {
       "repo": "ProjectLeonida/mandy", "name": "Mandy (Project Leonida)", "approach": "Native code + D3D12 runtime",
       "claimed": "ingame",
-      "gpu": "RX 6800", "fps": "14–16 fps downtown on an RX 6800",
+      "gpu": "RTX 4060 Ti", "fps": "16–18 fps standing in the open world on an RTX 4060 Ti 16 GB at its default Series X settings, 14–16 walking downtown on an RX 6800",
       "note": "Walking, driving, the phone, the map and saves work. Story progress isn't measured.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-01T19:16:00Z"
     },
     {
       "repo": "ZigZagBoi1/ScarlettPort", "name": "ScarlettPort", "approach": "Native port layer on the VIctory on NVIDIA engine",
@@ -170,6 +170,20 @@
       "fps": "13.7 fps over a 2-minute route on an RX 9060 XT 16 GB with a Ryzen 5 5600 and 16 GB of RAM, frame generation off",
       "note": "Prebuilt download; its source is a branch frozen before a clean-room rewrite. Says frames still redraw at times and some surfaces go missing. Wants a 32–48 GB page file.",
       "checked": "2026-12-01T12:45:00Z"
+    },
+    {
+      "repo": "ReTerryDavis/ReVIctory", "name": "ReVIctory", "approach": "VIctory fork for AMD RDNA 4 cards",
+      "claimed": "ingame", "gpu": "RX 9070 XT",
+      "fps": "25–30 fps while driving on an RX 9070 XT, 1440p upscaled to 4K, capped at 30",
+      "note": "Developed on an RX 9070 XT; other cards are untested. Source only: you build it yourself with Rust and Visual Studio. Wants 32 GB of RAM, 64 recommended. Ray tracing works, at about 15 fps.",
+      "checked": "2026-12-01T19:15:00Z"
+    },
+    {
+      "repo": "lobomfz/VIctory-xmem", "name": "VIctory-xmem", "approach": "VIctory on Linux for AMD cards",
+      "claimed": "ingame", "gpu": "RX 9070 XT",
+      "fps": "About 44 fps at 1080p on an RX 9070 XT, ray tracing off",
+      "note": "Linux only: a patched Mesa driver lets the card use the game's memory directly, the way the console shares it. Its setup script builds Mesa, vkd3d-proton and Wine for you. Measured on one PC on 27 November; its README doesn't say where in the game.",
+      "checked": "2026-12-01T19:15:00Z"
     }
   ],
   "ignore": [

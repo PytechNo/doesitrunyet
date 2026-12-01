@@ -188,7 +188,11 @@ function setupPc(reports, status, projects) {
 const get = url => fetch(url, { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error(`${url}: HTTP ${r.status}`))));
 const statusLoad = get('data/status.json').catch(() => ({}));
 const projectsLoad = get('data/projects.json'), reportsLoad = get('data/reports.json');
-Promise.all([reportsLoad, statusLoad, projectsLoad]).then(([d, s, pr]) => setupPc(d.reports, s, pr.projects)).catch(e => {
+Promise.all([reportsLoad, statusLoad, projectsLoad]).then(([d, s, pr]) => {
+  // Taken-down ports leave "Can my PC run it?" with their reports: nobody can get them, and their issue links are dead.
+  const live = pr.projects.filter(p => alive({ ...s.repos?.[p.repo] })), repos = new Set(live.map(p => p.repo));
+  setupPc(d.reports.filter(r => repos.has(r.port)), s, live);
+}).catch(e => {
   console.error(e);
   $('pc-word').textContent = 'Offline';
   $('pc-line').textContent = "Couldn't load the reports. Try again in a minute.";
