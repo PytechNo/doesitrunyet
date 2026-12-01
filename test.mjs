@@ -112,11 +112,8 @@ for (const x of JSON.parse(readFileSync(new URL('data/projects.json', import.met
   assert.ok(x.claimed == null || REACH.includes(x.claimed), `${x.repo}: unknown claimed "${x.claimed}"`);
   assert.ok(!x.proof || /^https:\/\//.test(x.proof), `${x.repo}: proof link isn't https`);
   assert.ok(x.gpu == null || gpuKey(x.gpu) === x.gpu, `${x.repo}: write gpu the way gpuKey gives it`);
-}
-// Private builds have no repo, so nothing scouts, ranks or reports them; each links its author's public post.
-for (const x of JSON.parse(readFileSync(new URL('data/projects.json', import.meta.url))).private ?? []) {
-  assert.ok(x.name && !x.repo, `private build "${x.name}": needs a name and no repo`);
-  assert.ok(/^https:\/\//.test(x.link) && !isNaN(Date.parse(x.checked)), `${x.name}: needs an https link and a checked date`);
+  // A private build has no repo, so its row links the author's public post instead.
+  assert.ok(x.repo ? !x.link : /^https:\/\//.test(x.link), `${x.repo ?? x.name}: give a repo, or an https link and no repo`);
 }
 for (const k of Object.keys(POWER)) assert.equal(gpuKey(k), k, `POWER key ${k}`);
 

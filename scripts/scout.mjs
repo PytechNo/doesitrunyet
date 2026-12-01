@@ -161,7 +161,8 @@ async function findLab(tracked) {
 }
 
 async function main() {
-  const { projects, ignore, queries } = JSON.parse(await readFile(new URL('projects.json', DATA), 'utf8'));
+  const data = JSON.parse(await readFile(new URL('projects.json', DATA), 'utf8')), { ignore, queries } = data;
+  const projects = data.projects.filter(p => p.repo); // a private build links a post instead: no repo to scout
   const reports = JSON.parse(await readFile(new URL('reports.json', DATA), 'utf8'));
   const old = JSON.parse(await readFile(new URL('status.json', DATA), 'utf8').catch(() => '{}'));
   const repos = {};

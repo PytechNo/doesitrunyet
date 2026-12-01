@@ -184,13 +184,12 @@
       "fps": "About 44 fps at 1080p on an RX 9070 XT, ray tracing off",
       "note": "Linux only: a patched Mesa driver lets the card use the game's memory directly, the way the console shares it. Its setup script builds Mesa, vkd3d-proton and Wine for you. Measured on one PC on 27 November; its README doesn't say where in the game.",
       "checked": "2026-12-01T19:15:00Z"
-    }
-  ],
-  "private": [
+    },
     {
       "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",
       "approach": "Its own translation layer, written from scratch, not based on VIctory",
-      "note": "Boots, plays the intro and videos with sound, gets through the menus and loading screens, and reaches the prologue's opening title card. The 3D world doesn't draw yet. Says about 76% of the game's pipelines translate so far, on a Ryzen 7 9800X3D and an RTX 5080. Its author says it won't be released for now because it needs files that can't be shared.",
+      "claimed": "menu",
+      "note":"Boots, plays the intro and videos with sound, gets through the menus and loading screens, and reaches the prologue's opening title card. The 3D world doesn't draw yet. Says about 76% of the game's pipelines translate so far, on a Ryzen 7 9800X3D and an RTX 5080. Its author says it won't be released for now because it needs files that can't be shared.",
       "checked": "2026-12-01"
     }
   ],

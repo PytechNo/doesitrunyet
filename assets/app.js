@@ -54,8 +54,9 @@ function row(p, i) {
   return h('li', { class: alive(p) ? 'port' : 'port down' },
     h('span', { class: 'rank', 'aria-hidden': 'true' }, String(i + 1)),
     h('div', { class: 'port-main' },
-      h('h3', { class: 'port-name' }, h('a', { href: `https://github.com/${p.repo}`, 'data-umami-event': 'port-repo', 'data-umami-event-repo': p.repo, 'data-umami-event-rank': i + 1 }, p.name)),
+      h('h3', { class: 'port-name' }, h('a', { href: p.link ?? `https://github.com/${p.repo}`, 'data-umami-event': 'port-repo', 'data-umami-event-repo': p.repo ?? p.name, 'data-umami-event-rank': i + 1 }, p.name)),
       h('p', { class: 'port-approach' }, p.approach,
+        !p.repo && h('span', { class: 'tag' }, 'Not released'),
         DOWN[p.state] && h('span', { class: 'tag tag-down' }, DOWN[p.state]),
         stale && h('span', { class: 'tag' }, 'README changed, re-check due')),
       p.note && h('p', { class: 'port-note' }, p.note),
@@ -63,19 +64,11 @@ function row(p, i) {
     h('div', { class: 'port-level' },
       stars(n),
       h('p', { class: 'level-text' }, levelText(n)),
-      n > 0 && h('p', { class: p.measured ? 'level-src measured' : 'level-src' }, p.measured ? 'Frame rate measured by testers' : 'From its README'),
+      n > 0 && h('p', { class: p.measured ? 'level-src measured' : 'level-src' }, p.measured ? 'Frame rate measured by testers' : p.repo ? 'From its README' : "From its author's post"),
       score != null && h('p', { class: 'opt-score' }, `Optimized score ${score}`),
       p.proof && h('a', { class: 'proof-link', href: p.proof, 'data-umami-event': 'port-video', 'data-umami-event-repo': p.repo }, `Watch the ${p.name} video`),
-      alive(p) && h('a', { class: 'run-link', href: runUrl(p.repo, p.name), 'data-umami-event': 'submit-run', 'data-umami-event-from': 'row', 'data-umami-event-repo': p.repo }, 'Submit a run')));
+      alive(p) && p.repo && h('a', { class: 'run-link', href: runUrl(p.repo, p.name), 'data-umami-event': 'submit-run', 'data-umami-event-from': 'row', 'data-umami-event-repo': p.repo }, 'Submit a run')));
 }
-
-// A build with no public repo or release (projects.json → private): no stars, no runs, never in the answer.
-const privateRow = p => h('li', { class: 'port private' },
-  h('div', { class: 'port-main' },
-    h('h4', { class: 'port-name' }, h('a', { href: p.link, 'data-umami-event': 'private-build', 'data-umami-event-name': p.name }, p.name)),
-    h('p', { class: 'port-approach' }, p.approach, h('span', { class: 'tag' }, 'Not released')),
-    p.note && h('p', { class: 'port-note' }, p.note),
-    h('p', { class: 'port-facts' }, `From its author's public post, checked ${day.format(new Date(p.checked))}.`)));
 
 function showVerdict(list, updated) {
   const { word, level, top } = verdict(list);
@@ -216,8 +209,6 @@ try {
   };
   document.querySelectorAll('[data-sort]').forEach(b => b.addEventListener('click', () => sortBy(b.dataset.sort)));
   sortBy('stars');
-  $('private').replaceChildren(...(data.private ?? []).map(privateRow));
-  $('private-builds').hidden = !data.private?.length;
 } catch (e) {
   console.error(e);
   track('board-error', { message: e.message });
