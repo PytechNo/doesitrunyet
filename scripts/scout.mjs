@@ -87,8 +87,8 @@ const field = (text, name) => new RegExp(`^###\\s*${name}[^\\n]*\\n+([^\\n]+)`, 
 const repoOf = s => /(?:github\.com\/)?([\w.-]+\/[\w.-]+)/.exec(s ?? '')?.[1].replace(/\.git$/, '');
 // "RAM: **16 GB**", "32 GB DDR5", "64GB of RAM"; never VRAM.
 const RAM = /\bRAM\W{0,6}(\d{1,3})\s*GB|(\d{1,3})\s*GB\W{0,6}(?:of\s+)?(?:RAM|DDR\d)\b/i;
-// The fixed test's boxes in run.yml, each of which must be ticked: 1440p upscaled to 4K, no frame generation, no ray tracing, the 60-second drive.
-const TEST = ['Rendered at 1440p', 'Frame generation off', 'Ray tracing off', 'I drove for 60 seconds'];
+// The fixed test's boxes in run.yml, each of which must be ticked: 1440p upscaled to 4K, no frame generation, no ray tracing, 60 seconds outdoors.
+const TEST = ['Rendered at 1440p', 'Frame generation off', 'Ray tracing off', 'I spent 60 seconds'];
 
 export function parseReport({ html_url, title, body, created_at, user }) {
   const text = `${body ?? ''}\n${title}`;

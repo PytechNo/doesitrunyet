@@ -10,7 +10,7 @@ body:
 
         1. Set the game to render at 1440p and upscale to 4K: DLSS or FSR on Quality, or XeSS on Ultra Quality. Frame generation off, ray tracing off.
         2. Load into the open world and play for a minute first, so shaders finish loading.
-        3. Drive a car through the city streets in daytime for 60 seconds. No menus, cutscenes or loading screens.
+        3. Spend 60 seconds outdoors in the open world in daytime: drive a car if the port lets you, otherwise walk, or just turn the camera if that's all it allows. No menus, cutscenes or loading screens.
         4. Record those 60 seconds with a tool that gives the average fps: CapFrameX, PresentMon, or MSI Afterburner's benchmark. No such tool? Read your fps overlay every 10 seconds and give the average of the six numbers.
   - type: input
     id: port
@@ -40,8 +40,18 @@ body:
     id: fps
     attributes:
       label: Average fps in the game world
-      description: The average over the 60-second drive, as a number.
+      description: The average over those 60 seconds, as a number.
       placeholder: "17.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: activity
+    attributes:
+      label: What you did for the 60 seconds
+      options:
+        - Drove a car
+        - Walked or ran
+        - Stood still and turned the camera
     validations:
       required: true
   - type: checkboxes
@@ -55,13 +65,13 @@ body:
           required: true
         - label: Ray tracing off.
           required: true
-        - label: I drove for 60 seconds in the open world and gave the average.
+        - label: I spent 60 seconds outdoors in the open world and gave the average.
           required: true
   - type: textarea
     id: screenshot
     attributes:
       label: Screenshot with an fps overlay
-      description: Drag in a screenshot from the drive with the fps counter showing.
+      description: Drag in a screenshot from those 60 seconds with the fps counter showing.
     validations:
       required: true
   - type: textarea

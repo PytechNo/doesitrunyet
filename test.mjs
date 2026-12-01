@@ -163,7 +163,7 @@ _No response_
 - [${ticks[0]}] Rendered at 1440p and upscaled to 4K (DLSS or FSR Quality, or XeSS Ultra Quality).
 - [${ticks[1]}] Frame generation off.
 - [${ticks[2]}] Ray tracing off.
-- [${ticks[3]}] I drove for 60 seconds in the open world and gave the average.
+- [${ticks[3]}] I spent 60 seconds outdoors in the open world and gave the average.
 
 ### Screenshot with an fps overlay
 
