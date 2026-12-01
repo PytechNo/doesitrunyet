@@ -67,7 +67,7 @@ function row(p, i) {
       n > 0 && h('p', { class: p.measured ? 'level-src measured' : 'level-src' }, p.measured ? 'Frame rate measured by testers' : p.repo ? 'From its README' : "From its author's post"),
       score != null && h('p', { class: 'opt-score' }, `Optimized score ${score}`),
       p.proof && h('a', { class: 'proof-link', href: p.proof, 'data-umami-event': 'port-video', 'data-umami-event-repo': p.repo }, `Watch the ${p.name} video`),
-      alive(p) && p.repo && h('a', { class: 'run-link', href: runUrl(p.repo, p.name), 'data-umami-event': 'submit-run', 'data-umami-event-from': 'row', 'data-umami-event-repo': p.repo }, 'Submit a run')));
+      alive(p) && p.repo && h('a', { class: 'run-link', href: '#submit', 'data-run-port': p.repo, 'data-umami-event': 'submit-run', 'data-umami-event-from': 'row', 'data-umami-event-repo': p.repo }, 'Submit a run')));
 }
 
 function showVerdict(list, updated) {
@@ -149,7 +149,7 @@ function setupPc(reports, status, projects) {
     const v = pcVerdict(reports.filter(r => r.port === port), key, ram, labOf(port)?.cards);
     const name = ports.find(p => p.repo === port)?.name;
     const [word, line] = pcAnswer(v, name);
-    $('pc-submit').href = runUrl(port, name, v.key);
+    Object.assign($('pc-submit').dataset, { runPort: port, runGpu: v.key ?? '' });
     $('pc-submit').textContent = !v.key ? 'Submit your run' : v.reports.length || v.lab ? `Add your ${v.key} run` : `Be the first with ${v.key}`;
     $('pc-word').textContent = word;
     $('pc-word').dataset.tone = v.level == null ? 'none' : v.level === 5 ? 'yes' : v.level >= 3 ? 'sortof' : 'no';
@@ -186,6 +186,44 @@ function setupPc(reports, status, projects) {
   show();
 }
 
+// Submit your run: the worker (worker/index.js) files each run as a GitHub issue for review, so testers need no account.
+const RUN_API = 'https://api.doesitrunyet.com/run';
+function setupRun(live) {
+  const form = $('run-form'), status = $('run-status'), button = form.querySelector('button');
+  const ports = live.filter(p => p.repo).sort((a, b) => a.name.localeCompare(b.name));
+  $('run-port').replaceChildren(h('option', { value: '' }, 'Pick the port'), ...ports.map(p => h('option', { value: p.repo }, p.name)));
+  $('run-gpu').value ||= gpuKey(detectGpu()) ?? '';
+  // "Submit a run" links on the board and in the My PC answer fill in their port and card.
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-run-port]');
+    if (!a) return;
+    if (ports.some(p => p.repo === a.dataset.runPort)) $('run-port').value = a.dataset.runPort;
+    if (a.dataset.runGpu) $('run-gpu').value = a.dataset.runGpu;
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const data = new FormData(form), port = data.get('port');
+    button.disabled = true;
+    status.textContent = 'Sending your run.';
+    try {
+      const res = await fetch(RUN_API, { method: 'POST', body: data }).catch(() => null);
+      const out = await res?.json().catch(() => ({}));
+      if (!res?.ok) throw new Error(out?.error ?? "The form isn't answering right now.");
+      form.reset();
+      $('run-gpu').value = data.get('gpu');
+      status.replaceChildren('Thanks, your run is in. ', out.url ? h('a', { href: out.url }, 'See it on GitHub') : '',
+        out.url ? '. ' : '', 'We check every run by hand before it counts.');
+      track('run-sent', { port, gpu: gpuKey(data.get('gpu')) ?? 'other' });
+    } catch (err) {
+      const name = ports.find(p => p.repo === port)?.name;
+      status.replaceChildren(`${err.message} `, h('a', { href: runUrl(port, name, gpuKey(data.get('gpu'))) }, 'Send it on GitHub instead'), '.');
+      track('run-failed', { error: err.message });
+    } finally {
+      button.disabled = false;
+    }
+  });
+}
+
 const get = url => fetch(url, { cache: 'no-cache' }).then(r => (r.ok ? r.json() : Promise.reject(new Error(`${url}: HTTP ${r.status}`))));
 const statusLoad = get('data/status.json').catch(() => ({}));
 const projectsLoad = get('data/projects.json'), reportsLoad = get('data/reports.json');
@@ -193,6 +231,7 @@ Promise.all([reportsLoad, statusLoad, projectsLoad]).then(([d, s, pr]) => {
   // Taken-down ports leave "Can my PC run it?" with their reports: nobody can get them, and their issue links are dead.
   const live = pr.projects.filter(p => alive({ ...s.repos?.[p.repo] })), repos = new Set(live.map(p => p.repo));
   setupPc(d.reports.filter(r => repos.has(r.port)), s, live);
+  setupRun(live);
 }).catch(e => {
   console.error(e);
   $('pc-word').textContent = 'Offline';

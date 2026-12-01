@@ -114,6 +114,22 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .steps li::before { content: counter(step); font-family: var(--display); font-size: 2.2rem; line-height: 1; color: var(--pink); }
 .steps p { font-size: 1rem; color: var(--muted); }
 .submit-note { max-width: 62ch; margin-top: 16px; font-size: 1rem; color: var(--muted); }
+.submit-note a { color: var(--text); }
+/* The run form reuses .pc-form's fields, on the darker ground since this section is already --night-up. */
+.pc-form.run-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); align-items: end; max-width: 60rem; }
+.run-form .run-wide, .run-hint { grid-column: 1 / -1; }
+.run-form input, .run-form select, .run-form textarea { background: var(--night); }
+.run-form textarea { min-height: 6rem; padding: 10px 12px; border: 2px solid var(--line); border-radius: 6px; color: var(--text); font: inherit; resize: vertical; }
+.run-hint { margin-top: -8px; max-width: 62ch; font-size: .95rem; color: var(--muted); }
+.run-form summary { padding: 10px 0; font-weight: 600; cursor: pointer; }
+.run-more { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 16px 24px; margin-top: 8px; }
+.run-form .run-check { display: flex; grid-column: 1 / -1; gap: 12px; align-items: start; font-weight: 400; }
+.run-form .run-check input { flex: none; width: 24px; height: 24px; min-width: 0; min-height: 0; margin: 2px 0 0; accent-color: var(--pink); }
+.run-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.run-form button { justify-self: start; border: 0; font-family: inherit; cursor: pointer; }
+.run-form button:disabled { opacity: .6; cursor: progress; }
+.run-status { min-height: 1.5em; font-size: 1rem; color: var(--muted); }
+.run-status a { color: var(--text); }
 
 /* Can my PC run it */
 .mypc { border-top: 1px solid var(--line); }

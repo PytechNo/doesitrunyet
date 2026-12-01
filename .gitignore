@@ -1,3 +1,4 @@
 # Build output (scripts/build.mjs); the deploy makes them fresh.
 /gpu/
 /sitemap.xml
+.wrangler/

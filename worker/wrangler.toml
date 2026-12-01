@@ -1,0 +1,13 @@
+# The run form's endpoint (index.js). Deploy from this folder: npx wrangler deploy.
+# Secret: GITHUB_TOKEN, a fine-grained token with Issues: read and write on PytechNo/doesitrunyet only (npx wrangler secret put GITHUB_TOKEN).
+name = "doesitrunyet-runs"
+main = "index.js"
+compatibility_date = "2026-10-01"
+# Its own subdomain: the site itself is DNS-only to GitHub Pages, so a route on doesitrunyet.com would never run.
+routes = [{ pattern = "api.doesitrunyet.com", custom_domain = true }]
+
+# One address may send 3 runs a minute.
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "1001"
+simple = { limit = 3, period = 60 }

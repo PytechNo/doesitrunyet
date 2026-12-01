@@ -15,7 +15,8 @@
 | `data/projects.json` | Tracked projects, their claims and proof links, plus scout search terms and ignored repos | A human |
 | `data/reports.json` | Approved runs and reports: port, graphics card, frame rate, and whether it used the fixed test. They feed "Can my PC run it?", and fixed-test runs on the RTX 5070 and RX 9070 XT feed the stars | A human |
 | `data/status.json` | Stars, last push, takedowns, README changes, new candidate repos and reports, PortWatch Lab frame rates per card | The scout |
-| `.github/ISSUE_TEMPLATE/run.yml` | The "Submit a run" form, with the fixed test | — |
+| `.github/ISSUE_TEMPLATE/run.yml` | The "Submit a run" form on GitHub, with the fixed test | — |
+| `worker/` | The endpoint behind the page's own run form: files each run as an issue (Cloudflare Worker) | — |
 | `scripts/scout.mjs` | Refreshes `status.json` from the GitHub API | — |
 | `assets/board.js` | Ranking and verdict rules | — |
 
@@ -35,14 +36,24 @@ A build with no public repo or download goes in `projects` with `link` (the auth
 
 ### Submit a run: the fixed test
 
-Testers submit runs through the [run form]({RUN}) (label `run`; create that label in the repo, or GitHub won't add it). Every run uses one test, so runs compare across ports and with PortWatch Lab's:
+Testers send runs from the form on the page (`#submit`, no account needed), or from the [GitHub issue form]({RUN}) (label `run`; create that label in the repo, or GitHub won't add it). Both ask for the same test, so runs compare across ports and with PortWatch Lab's:
 
 - Rendered at 1440p and upscaled to 4K: DLSS or FSR Quality, or XeSS Ultra Quality.
 - Frame generation off, ray tracing off.
-- After a minute in the open world, spend 60 seconds outdoors in daytime, driving a car if the port lets you, otherwise walking or just turning the camera, and give the average fps over those 60 seconds from CapFrameX, PresentMon or MSI Afterburner's benchmark (or the average of six overlay readings, one every 10 seconds).
-- A screenshot with an fps overlay is required. A link to a video of the run is optional, for the reviewer; the scout doesn't read it.
+- After a minute in the open world, 60 seconds outdoors, driving if the port lets you, otherwise walking or turning the camera, as at PortWatch Lab. The average fps over those 60 seconds comes from CapFrameX, PresentMon or Afterburner, or six overlay readings, one every 10 seconds.
 
-Each setting, and the 60 seconds outdoors, is a required checkbox. Driving needs a port that lets you control a character and get a car, which most can't yet, so walking or turning the camera counts too, as at PortWatch Lab, where any play in the world counts. A required dropdown says which the tester did, for the reviewer; the scout doesn't read it. A run from the form with every box still ticked comes out of the scout as `standard: true`. Reports from a port's own issues are never standard: their testers pick their own settings.
+Both forms ask for only the port, the card, the fps and one box saying the tester followed the test; the GitHub form adds a box for "no game files". A screenshot with the fps overlay is optional: a run from either form comes out of the scout as `standard: true` only with the box ticked and a screenshot, so only those feed the stars. Without one, a run can still go into "Can my PC run it?". Reports from a port's own issues are never standard: their testers pick their own settings.
+
+### Runs from the site's form
+
+The page posts the form to a Cloudflare Worker (`worker/index.js`) at `api.doesitrunyet.com`. It checks the run (a port in `projects.json`, a card `gpuKey` can read, an fps from 0 to 500, the test box, a screenshot link that starts with `https://`) and files it as an issue labelled `run`, with the same headings as the GitHub form, so the scout reads it the same way. The issue's author is the token's owner, so the scout takes `by` from its "Your name" field. Hidden from people, a `website` field catches bots, and one address may send 3 runs a minute. If the Worker can't take a run, the page offers the GitHub form with the port and card filled in.
+
+To deploy it, once:
+
+1. Create a fine-grained GitHub token: repository access to `PytechNo/doesitrunyet` only, permission Issues: read and write.
+2. From `worker/`: `npx wrangler deploy` (it claims `api.doesitrunyet.com` in the Cloudflare zone), then `npx wrangler secret put GITHUB_TOKEN` and paste the token.
+
+Until it's deployed, sending a run from the page fails and the page points to the GitHub form instead.
 
 ### Can my PC run it?
 
@@ -51,7 +62,7 @@ The page reads the visitor's graphics card from WebGL (Chrome and Edge name it; 
 The scout reads the `report`, `performance` and `run` issues of each repo in `sources` (VIctory on NVIDIA's repo and this one), skipping one that's taken down or deleted. Ports taken down, and their reports, leave "Can my PC run it?"; the reports stay in `reports.json` in case the repo comes back. It lists the ones naming a card, a frame rate and a live port from `projects.json` in `status.json` → `reportCandidates`. `port` comes from the run form, or is the repo the issue is on. To approve one, copy it into `reports` (drop `by` and `title`) and check it against the issue:
 
 - `fps` is the frame rate in the game world with frame generation off. Use the median or average the issue gives, else the middle of its range. Skip menu-only, cutscene-only, frame-generation-only and broken-picture numbers.
-- For a run from the form, check the screenshot: the overlay should show about the frame rate given, in the open world. If it doesn't look like the fixed test, approve it with `standard` set to `false`, or reject it.
+- For a run from either form, check the screenshot: the overlay should show about the frame rate given, in the open world. If it doesn't look like the fixed test, approve it with `standard` set to `false`, or reject it. A run without a screenshot comes in as `standard: false`.
 - One report per person per card and port: keep their latest.
 - `gpu` is written the way `gpuKey` gives it, and `port` is a repo in `projects.json` (`npm test` checks both, and that only this repo's issues are `standard`).
 

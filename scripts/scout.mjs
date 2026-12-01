@@ -87,8 +87,9 @@ const field = (text, name) => new RegExp(`^###\\s*${name}[^\\n]*\\n+([^\\n]+)`, 
 const repoOf = s => /(?:github\.com\/)?([\w.-]+\/[\w.-]+)/.exec(s ?? '')?.[1].replace(/\.git$/, '');
 // "RAM: **16 GB**", "32 GB DDR5", "64GB of RAM"; never VRAM.
 const RAM = /\bRAM\W{0,6}(\d{1,3})\s*GB|(\d{1,3})\s*GB\W{0,6}(?:of\s+)?(?:RAM|DDR\d)\b/i;
-// The fixed test's boxes in run.yml, each of which must be ticked: 1440p upscaled to 4K, no frame generation, no ray tracing, 60 seconds outdoors.
-const TEST = ['Rendered at 1440p', 'Frame generation off', 'Ray tracing off', 'I spent 60 seconds'];
+// The fixed test's box in run.yml (and the site's form, worker/index.js): 1440p upscaled to 4K, no frame generation,
+// no ray tracing, 60 seconds outdoors.
+const TEST = /^- \[x\] I followed the test/im;
 
 export function parseReport({ html_url, title, body, created_at, user }) {
   const text = `${body ?? ''}\n${title}`;
@@ -100,7 +101,8 @@ export function parseReport({ html_url, title, body, created_at, user }) {
   const build = field(text, 'VIctory release') ?? field(text, 'Port build');
   return {
     url: html_url,
-    by: user?.login ?? null, // so the reviewer keeps one report per person per card
+    // So the reviewer keeps one report per person per card. Runs from the site's form are all filed by one token, so they name the tester.
+    by: (ours && field(text, 'Your name')) || (user?.login ?? null),
     title: title.slice(0, 120),
     // Runs from our form name their port; a port's own issues are about that port.
     port: ours ? repoOf(field(text, 'Port repo')) ?? null : home ?? null,
@@ -109,8 +111,8 @@ export function parseReport({ html_url, title, body, created_at, user }) {
     fps: avg || fpsOf({ fps: text }) || null,
     build: /v20\d\d\.\d\d\.\d\d\.\d\d/.exec(build ?? text)?.[0] ?? build?.slice(0, 40) ?? null,
     date: created_at.slice(0, 10),
-    // Only our form's runs with every test box ticked count for the ranking.
-    standard: ours && TEST.every(t => new RegExp(`^- \\[x\\] ${t}`, 'im').test(text)),
+    // Only our forms' runs with the test box ticked and a screenshot count for the ranking.
+    standard: ours && TEST.test(text) && !!field(text, 'Screenshot'),
   };
 }
 

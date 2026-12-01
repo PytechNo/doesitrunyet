@@ -101,7 +101,7 @@
       <div class="wrap">
         <div class="board-head">
           <h2 id="board-title">Every port, ranked by what it can do</h2>
-          <p>Each project earns up to five stars: how far into the game its README says it gets, and how fast it runs there. A README's own frame rate earns up to three stars. Four and five need testers to measure it on an RTX 5070 or RX 9070 XT with the same fixed test: our own runs once 3 are in, else PortWatch Lab's. Measured ports go first among equal stars, fastest first. The rest go by GitHub stars, because every README measures its frame rate on a different PC. Most optimized ranks them instead by how much frame rate each gets out of its test card. Tested a port? <a href="https://github.com/PytechNo/doesitrunyet/issues/new?template=run.yml" data-umami-event="submit-run" data-umami-event-from="board">Submit a run</a>.</p>
+          <p>Each project earns up to five stars: how far into the game its README says it gets, and how fast it runs there. A README's own frame rate earns up to three stars. Four and five need testers to measure it on an RTX 5070 or RX 9070 XT with the same fixed test: our own runs once 3 are in, else PortWatch Lab's. Measured ports go first among equal stars, fastest first. The rest go by GitHub stars, because every README measures its frame rate on a different PC. Most optimized ranks them instead by how much frame rate each gets out of its test card. Tested a port? <a href="#submit" data-umami-event="submit-run" data-umami-event-from="board">Submit a run</a>.</p>
           <div class="sort" role="group" aria-label="Rank the ports by">
             <button type="button" data-sort="stars" aria-pressed="true" data-umami-event="board-sort" data-umami-event-by="stars">Best performance</button>
             <button type="button" data-sort="optimized" aria-pressed="false" data-umami-event="board-sort" data-umami-event-by="optimized">Most optimized</button>
@@ -123,18 +123,37 @@
         <ol class="steps">
           <li><h3>Set the test</h3><p>Render at 1440p and upscale to 4K: DLSS or FSR Quality, or XeSS Ultra Quality. Frame generation and ray tracing off.</p></li>
           <li><h3>Play 60 seconds outdoors</h3><p>After a minute in the open world, spend 60 seconds outdoors in daytime: drive if the port lets you, otherwise walk or turn the camera. No menus or cutscenes.</p></li>
-          <li><h3>Note the average</h3><p>Get the average fps from CapFrameX, PresentMon or MSI Afterburner, and take a screenshot with the fps overlay.</p></li>
-          <li><h3>Post it</h3><p>Fill in the form on GitHub. It takes two minutes and a free GitHub account.</p></li>
+          <li><h3>Note the average</h3><p>Get the average fps from CapFrameX, PresentMon or Afterburner, or read your fps overlay every 10 seconds and average the six numbers.</p></li>
+          <li><h3>Send it</h3><p>Fill in the form below. No account needed. A screenshot with the fps overlay lets your run count toward the stars.</p></li>
         </ol>
-        <a class="button" href="https://github.com/PytechNo/doesitrunyet/issues/new?template=run.yml" data-umami-event="submit-run" data-umami-event-from="section">Submit a run on GitHub</a>
-        <p class="submit-note">We check every run by hand before it counts. Every port on the board has its own "Submit a run" link that fills in the port for you.</p>
+        <form class="pc-form run-form" id="run-form">
+          <label>Port <select name="port" id="run-port" required><option value="">Loading</option></select></label>
+          <label>Graphics card <input name="gpu" id="run-gpu" required maxlength="80" placeholder="RTX 5070" autocomplete="off"></label>
+          <label>Average fps <input name="fps" type="number" inputmode="decimal" min="0.1" max="500" step="0.1" required placeholder="17.4"></label>
+          <label class="run-wide">Screenshot link, optional <input name="screenshot" type="url" maxlength="300" placeholder="https://i.imgur.com/…" aria-describedby="run-shot-hint"></label>
+          <p class="run-hint" id="run-shot-hint">A public link to a screenshot from your 60 seconds, with the fps overlay showing. Only runs with one count toward the stars; the rest still go into "Can my PC run it?".</p>
+          <details class="run-wide">
+            <summary>More about your run, optional</summary>
+            <div class="run-more">
+              <label>CPU, RAM and Windows <input name="system" maxlength="120" placeholder="Ryzen 7 7700X, 32 GB, Windows 11"></label>
+              <label>Port build or commit <input name="build" maxlength="60" placeholder="v2026.11.30.03"></label>
+              <label>Your name <input name="name" maxlength="40" placeholder="Shown on the report" autocomplete="nickname"></label>
+              <label class="run-wide">Notes <textarea name="notes" maxlength="1000" rows="3" placeholder="Stutters, broken textures, a crash…"></textarea></label>
+            </div>
+          </details>
+          <label class="run-check"><input type="checkbox" name="test" required> I followed the test: 1440p upscaled to 4K, no frame generation, no ray tracing, 60 seconds outdoors.</label>
+          <input class="run-trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="button" type="submit">Send your run</button>
+          <p class="run-status run-wide" id="run-status" role="status"></p>
+        </form>
+        <p class="submit-note">Each run becomes an issue on GitHub, and we check it by hand before it counts. No game files, keys or download links. Prefer GitHub? <a href="https://github.com/PytechNo/doesitrunyet/issues/new?template=run.yml" data-umami-event="submit-run" data-umami-event-from="section">Use the issue form</a>.</p>
       </div>
     </section>
 
     <section class="section mypc" id="mypc" aria-labelledby="mypc-title">
       <div class="wrap">
         <h2 id="mypc-title">Can my PC run it?</h2>
-        <p class="mypc-intro">Frame rates people reported for a port on the same graphics card as yours. Each is the frame rate in the game world without frame generation, one report per person, and links to the report. Ports taken down on GitHub leave this list, with their reports. Runs submitted here use a fixed test, 1440p upscaled to 4K, like PortWatch Lab, another site, which publishes medians but only its last 15 runs per port. When a port has too few reports here, PortWatch Lab's median for your card answers instead, and its fastest ports on your card show under the answer. <a href="https://github.com/PytechNo/doesitrunyet/issues/new?template=run.yml" data-umami-event="submit-run" data-umami-event-from="mypc">Submit a run</a>. <a href="gpu/" data-umami-event="mypc-cards">Every card tested</a> has its own page.</p>
+        <p class="mypc-intro">Frame rates people reported for a port on the same graphics card as yours. Each is the frame rate in the game world without frame generation, one report per person, and links to the report. Ports taken down on GitHub leave this list, with their reports. Runs submitted here use a fixed test, 1440p upscaled to 4K, like PortWatch Lab, another site, which publishes medians but only its last 15 runs per port. When a port has too few reports here, PortWatch Lab's median for your card answers instead, and its fastest ports on your card show under the answer. <a href="#submit" data-umami-event="submit-run" data-umami-event-from="mypc">Submit a run</a>. <a href="gpu/" data-umami-event="mypc-cards">Every card tested</a> has its own page.</p>
         <form class="pc-form" id="pc-form">
           <label>Graphics card <select id="pc-gpu"><option value="">Loading</option></select></label>
           <label>Port <select id="pc-port"><option value="">Loading</option></select></label>
@@ -149,7 +168,7 @@
           <p class="pc-line" id="pc-line"></p>
           <p class="pc-page" id="pc-page"></p>
           <p class="pc-warn" id="pc-warn"></p>
-          <a class="button pc-submit" id="pc-submit" href="https://github.com/PytechNo/doesitrunyet/issues/new?template=run.yml" data-umami-event="submit-run" data-umami-event-from="mypc-answer">Submit your run</a>
+          <a class="button pc-submit" id="pc-submit" href="#submit" data-umami-event="submit-run" data-umami-event-from="mypc-answer">Submit your run</a>
           <p class="pc-fastest" id="pc-fastest"></p>
           <ul class="pc-reports" id="pc-reports"></ul>
         </div>
@@ -175,7 +194,7 @@
           <ol class="ladder" id="ladder" aria-label="The five stars"></ol>
           <div class="principles">
             <div><h3>How far: from the README</h3><p>We read each project's README and score how far it says it gets. We don't run the builds. Where there's a video, we link it.</p></div>
-            <div><h3>How fast: measured beats claimed</h3><p>Testers run each port with one fixed test: 60 seconds outdoors in the open world, driving if the port allows it, rendered at 1440p and upscaled to 4K, without frame generation or ray tracing. Once 3 people have <a href="https://github.com/PytechNo/doesitrunyet/issues/new?template=run.yml" data-umami-event="submit-run" data-umami-event-from="rules">submitted runs</a> of a port on an RTX 5070 or RX 9070 XT here, its stars use their median frame rate. Until then they use the median from PortWatch Lab, another site with the same settings, if 3 of its testers have run it on one of those cards. With numbers on both, the RTX 5070's count. A measured port goes ahead of unmeasured ports with the same stars. Without either, the stars use the README's frame rate, up to three stars: READMEs claim about twice what testers get on the same card. One README tests on an RTX 3060, another on an RTX 5090, so those numbers don't compare, and a tie goes to GitHub stars. The answer at the top is the best project's stars: "Barely", "Sort of", "Almost", then "Yes" at five.</p></div>
+            <div><h3>How fast: measured beats claimed</h3><p>Testers run each port with one fixed test: 60 seconds outdoors in the open world, driving if the port allows it, rendered at 1440p and upscaled to 4K, without frame generation or ray tracing. Once 3 people have <a href="#submit" data-umami-event="submit-run" data-umami-event-from="rules">submitted runs</a> of a port on an RTX 5070 or RX 9070 XT here, its stars use their median frame rate. Until then they use the median from PortWatch Lab, another site with the same settings, if 3 of its testers have run it on one of those cards. With numbers on both, the RTX 5070's count. A measured port goes ahead of unmeasured ports with the same stars. Without either, the stars use the README's frame rate, up to three stars: READMEs claim about twice what testers get on the same card. One README tests on an RTX 3060, another on an RTX 5090, so those numbers don't compare, and a tie goes to GitHub stars. The answer at the top is the best project's stars: "Barely", "Sort of", "Almost", then "Yes" at five.</p></div>
             <div><h3>Most optimized: frame rate for the card</h3><p>22 fps on an RTX 3060 does more with less than 24 fps on an RTX 5090. The optimized score scales each README's frame rate up to an RTX 5090, using <a href="https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html" data-umami-event="gpu-source">Tom's Hardware's GPU benchmarks</a> at 1440p: an RTX 3060 has a quarter of a 5090's speed, so 22 fps on it scores 88. It's rough: it ignores resolution, upscaling and the CPU. A port gets no score until its README names the card, and the card is in that table.</p></div>
             <div><h3>No game files, ever</h3><p>We link project pages and videos. Never game files, keys, executables or download mirrors.</p></div>
             <div><h3>No ads, no affiliate links, no cookies</h3><p>Nothing here is for sale. We count visits and clicks with Umami, which sets no cookies. The code is MIT-licensed, so if we ever sell out, fork us.</p></div>

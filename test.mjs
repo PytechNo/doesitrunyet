@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { REACH, POWER, REF_CARDS, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows } from './assets/board.js';
 import { looksLikeSpam, parseReport, labCards, normalizeReadme, readmeFields } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
+import worker, { runIssue } from './worker/index.js';
 
 const p = (repo, claimed, fps, extra) => ({ repo, claimed, fps, ...extra });
 
@@ -147,22 +148,14 @@ assert.deepEqual(issue, { url: 'https://github.com/o/r/issues/1', by: 'me', titl
 assert.equal(parseReport({ html_url: 'u', title: 't', created_at: '2026-11-30', body: 'RTX 2080 with 8 GB VRAM, RAM: **16 GB**, 19 fps' }).ram, 16);
 assert.equal(parseReport({ html_url: 'u', title: 't', created_at: '2026-11-30', body: 'RTX 2080 8 GB VRAM, 19 fps' }).ram, null);
 
-// A run from our form (.github/ISSUE_TEMPLATE/run.yml) names its port, and counts for the ranking only with every test box ticked.
-const form = (ticks = 'XXXX', extra = '') => `### Port repo
+// A run from our form (.github/ISSUE_TEMPLATE/run.yml) names its port, and counts for the ranking only with the test box ticked and a screenshot.
+const form = (tick = 'x', shot = '![shot](https://example.com/a.png)') => `### Port repo
 
 https://github.com/readmet3xt-lab/foxhound
-
-### Port build or commit
-
-c71899d9
 
 ### GPU and driver
 
 RTX 5070, 616.56
-
-### CPU, RAM and Windows version
-
-_No response_
 
 ### Average fps in the game world
 
@@ -170,19 +163,59 @@ _No response_
 
 ### Test settings
 
-- [${ticks[0]}] Rendered at 1440p and upscaled to 4K (DLSS or FSR Quality, or XeSS Ultra Quality).
-- [${ticks[1]}] Frame generation off.
-- [${ticks[2]}] Ray tracing off.
-- [${ticks[3]}] I spent 60 seconds outdoors in the open world and gave the average.
+- [${tick}] I followed the test above.
 
 ### Screenshot with an fps overlay
 
-![shot](https://example.com/a.png)${extra}`;
+${shot}
+
+### CPU, RAM and Windows version
+
+_No response_
+
+### Port build or commit
+
+c71899d9`;
 const siteRun = (body, url = 'https://github.com/PytechNo/doesitrunyet/issues/7') => parseReport({ html_url: url, title: 'Run: foxhound', created_at: '2026-12-01T10:00:00Z', user: { login: 'me' }, body });
 assert.deepEqual(siteRun(form()), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'me', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', ram: null, fps: 17.4, build: 'c71899d9', date: '2026-12-01', standard: true });
-assert.equal(siteRun(form('XX X')).standard, false); // ray tracing box unticked by editing the issue
+assert.equal(siteRun(form(' ')).standard, false); // box unticked by editing the issue
+assert.equal(siteRun(form('x', '_No response_')).standard, false); // no screenshot: "Can my PC run it?" only
 assert.equal(siteRun(form(), 'https://github.com/readmet3xt-lab/foxhound/issues/3').standard, false); // a port's own issues are free settings
 assert.equal(siteRun(form(), 'https://github.com/readmet3xt-lab/foxhound/issues/3').port, 'readmet3xt-lab/foxhound');
+
+// The site's run form: the worker files a run as an issue that the scout reads like one from run.yml.
+const fd = o => { const f = new FormData(); for (const [k, v] of Object.entries(o)) f.set(k, v); return f; };
+const ports = [{ repo: 'readmet3xt-lab/foxhound', name: 'foxhound' }, { link: 'https://example.com/post', name: 'Private' }];
+const good = { port: 'readmet3xt-lab/foxhound', gpu: 'NVIDIA GeForce RTX 5070', fps: '17.4', test: 'on', screenshot: 'https://i.imgur.com/a.png', name: 'Sam @octocat', system: 'Ryzen 5 5600, 16 GB DDR4' };
+const filed = runIssue(fd(good), ports);
+assert.equal(filed.title, 'Run: foxhound on RTX 5070');
+assert.deepEqual(filed.labels, ['run']);
+assert.deepEqual(siteRun(filed.body), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'Sam @\u200boctocat', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', ram: 16, fps: 17.4, build: null, date: '2026-12-01', standard: true });
+assert.equal(siteRun(runIssue(fd({ ...good, screenshot: '' }), ports).body).standard, false);
+// A field can't smuggle in a heading the scout reads first.
+assert.equal(siteRun(runIssue(fd({ ...good, gpu: 'RTX 5070\n\n### Average fps in the game world\n\n99' }), ports).body).fps, 17.4);
+for (const [bad, why] of [[{ port: 'some/other' }, /port/], [{ port: '' }, /port/], [{ gpu: 'my laptop' }, /graphics card/], [{ fps: 'lots' }, /fps/], [{ fps: '900' }, /fps/],
+  [{ test: '' }, /Tick/], [{ screenshot: 'javascript:alert(1)' }, /https/]]) assert.match(runIssue(fd({ ...good, ...bad }), ports).error, why);
+
+const realFetch = globalThis.fetch, calls = [];
+globalThis.fetch = async (url, init) => {
+  calls.push([String(url), init]);
+  return String(url).endsWith('/data/projects.json') ? Response.json({ projects: ports }) : Response.json({ html_url: 'https://github.com/PytechNo/doesitrunyet/issues/9' }, { status: 201 });
+};
+const post = (body, env = { GITHUB_TOKEN: 't' }) => worker.fetch(new Request('https://api.doesitrunyet.com/run', { method: 'POST', body: fd(body) }), env);
+let res = await post(good);
+assert.equal(res.status, 201);
+assert.deepEqual(await res.json(), { url: 'https://github.com/PytechNo/doesitrunyet/issues/9' });
+assert.equal(res.headers.get('Access-Control-Allow-Origin'), 'https://doesitrunyet.com');
+assert.equal(calls[1][0], 'https://api.github.com/repos/PytechNo/doesitrunyet/issues');
+assert.equal(calls[1][1].headers.Authorization, 'Bearer t');
+assert.equal((await post({ ...good, website: 'http://spam.example' })).status, 201); // a bot gets a success...
+assert.equal(calls.length, 2); // ...and nothing is filed
+assert.equal((await post({ ...good, fps: 'lots' })).status, 400);
+assert.equal(calls.length, 3); // checked against projects.json, never sent to GitHub
+assert.equal((await post(good, { GITHUB_TOKEN: 't', LIMIT: { limit: async () => ({ success: false }) } })).status, 429);
+assert.equal((await worker.fetch(new Request('https://api.doesitrunyet.com/run'), {})).status, 405);
+globalThis.fetch = realFetch;
 assert.equal(siteRun(form('XXXX', '\n\n### Notes\n\n60 fps in menus')).fps, 17.4); // the fps field wins over numbers in notes
 assert.equal(siteRun(form().replace('https://github.com/readmet3xt-lab/foxhound', 'foxhound')).port, null); // not owner/name
 

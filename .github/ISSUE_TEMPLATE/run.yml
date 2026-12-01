@@ -1,17 +1,14 @@
 name: Submit a run
-description: How fast a port ran on your PC, measured with our fixed test.
+description: How fast a port ran on your PC, with our fixed test. Takes a minute.
 title: "Run: "
 labels: [run]
 body:
   - type: markdown
     attributes:
       value: |
-        **The test.** Everyone runs the same test, so runs compare across ports and with PortWatch Lab's.
+        **The test**, the same as PortWatch Lab's, so runs compare across ports: render at 1440p and upscale to 4K (DLSS or FSR Quality, or XeSS Ultra Quality), frame generation and ray tracing off. After a minute in the open world, play 60 seconds outdoors and note the average fps: from CapFrameX, PresentMon or Afterburner, or read your fps overlay every 10 seconds and average the six numbers.
 
-        1. Set the game to render at 1440p and upscale to 4K: DLSS or FSR on Quality, or XeSS on Ultra Quality. Frame generation off, ray tracing off.
-        2. Load into the open world and play for a minute first, so shaders finish loading.
-        3. Spend 60 seconds outdoors in the open world in daytime: drive a car if the port lets you, otherwise walk, or just turn the camera if that's all it allows. No menus, cutscenes or loading screens.
-        4. Record those 60 seconds with a tool that gives the average fps: CapFrameX, PresentMon, or MSI Afterburner's benchmark. No such tool? Read your fps overlay every 10 seconds and give the average of the six numbers.
+        Prefer not to use GitHub? Send it from the form on [doesitrunyet.com](https://doesitrunyet.com/#submit).
   - type: input
     id: port
     attributes:
@@ -20,11 +17,6 @@ body:
     validations:
       required: true
   - type: input
-    id: build
-    attributes:
-      label: Port build or commit
-      placeholder: v2026.11.30.03 or c71899d9
-  - type: input
     id: gpu
     attributes:
       label: GPU and driver
@@ -32,26 +24,10 @@ body:
     validations:
       required: true
   - type: input
-    id: system
-    attributes:
-      label: CPU, RAM and Windows version
-      placeholder: Ryzen 7 7700X, 32 GB DDR5, Windows 11 24H2
-  - type: input
     id: fps
     attributes:
       label: Average fps in the game world
-      description: The average over those 60 seconds, as a number.
       placeholder: "17.4"
-    validations:
-      required: true
-  - type: dropdown
-    id: activity
-    attributes:
-      label: What you did for the 60 seconds
-      options:
-        - Drove a car
-        - Walked or ran
-        - Stood still and turned the camera
     validations:
       required: true
   - type: checkboxes
@@ -59,27 +35,23 @@ body:
     attributes:
       label: Test settings
       options:
-        - label: Rendered at 1440p and upscaled to 4K (DLSS or FSR Quality, or XeSS Ultra Quality).
-          required: true
-        - label: Frame generation off.
-          required: true
-        - label: Ray tracing off.
-          required: true
-        - label: I spent 60 seconds outdoors in the open world and gave the average.
+        - label: I followed the test above.
           required: true
   - type: textarea
     id: screenshot
     attributes:
       label: Screenshot with an fps overlay
-      description: Drag in a screenshot from those 60 seconds with the fps counter showing.
-    validations:
-      required: true
+      description: Optional, but only runs with one count toward the stars. Without one, your run still goes into "Can my PC run it?".
   - type: input
-    id: video
+    id: system
     attributes:
-      label: Video of the run
-      description: Optional, but it makes your run easy to trust. A link to a video of those 60 seconds with the fps counter showing, on YouTube, Streamable or similar.
-      placeholder: https://youtu.be/…
+      label: CPU, RAM and Windows version
+      placeholder: Ryzen 7 7700X, 32 GB DDR5, Windows 11 24H2
+  - type: input
+    id: build
+    attributes:
+      label: Port build or commit
+      placeholder: v2026.11.30.03 or c71899d9
   - type: textarea
     id: notes
     attributes:
