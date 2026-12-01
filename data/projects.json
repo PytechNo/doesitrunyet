@@ -29,6 +29,13 @@
       "checked": "2026-12-01T12:45:00Z"
     },
     {
+      "repo": "SandBar-developer/VIctory-SandBar", "name": "VIctory-SandBar", "approach": "VIctory on NVIDIA fork with its own memory model",
+      "claimed": "ingame",
+      "gpu": "RTX 3080", "fps": "26 fps on an RTX 3080 10 GB at the game's Series S settings, 1280x720, no DLSS or frame generation; about 21 at its Series X settings with DLSS Performance to 1440p",
+      "note": "Picks up VIctory on NVIDIA's work from 30 November and places part of the game's memory in the card's own memory, which needs resizable BAR on. Tested on one card so far; its README doesn't say where in the game it measured.",
+      "checked": "2026-12-01T21:41:00Z"
+    },
+    {
       "repo": "readmet3xt-lab/foxhound", "name": "foxhound", "approach": "VIctory fork with DLSS for NVIDIA RTX cards",
       "claimed": "ingame",
       "gpu": "RTX 4070 Super", "fps": "30 fps median over 20 minutes of driving at 1440p on an RTX 4070 SUPER, DLSS Quality, no frame generation",
