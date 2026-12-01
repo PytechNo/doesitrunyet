@@ -120,6 +120,14 @@ export function pcVerdict(reports, gpu, ram, labCards) {
   };
 }
 
+// Can my PC run it? picks the card first, then a port tested on it at least once, here or at PortWatch Lab, most tested first.
+// With no card picked, every port with a test on any card.
+export function portsOn(key, reports, lab, projects) {
+  const tests = repo => reports.filter(r => r.port === repo && (!key || gpuKey(r.gpu) === key)).length +
+    Object.entries(lab?.ports?.find(p => p.repo === repo)?.cards ?? {}).reduce((n, [k, c]) => n + (!key || k === key ? c.n : 0), 0);
+  return projects.filter(p => tests(p.repo)).sort((a, b) => tests(b.repo) - tests(a.repo));
+}
+
 // A card's name in links: "RTX 4070 Ti Super" → "rtx-4070-ti-super", for #rtx-4070-ti-super and gpu/rtx-4070-ti-super/.
 export const cardSlug = key => key.toLowerCase().replace(/ /g, '-');
 

@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, REF_CARD, alive, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, cardSlug, cardRows, runUrl } from './board.js';
+import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, REF_CARD, alive, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows, runUrl } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -114,7 +114,7 @@ function pcAnswer(v, port) {
   const n = v.reports.length, fps = v.reports.map(r => num(r.fps)), lab = v.lab;
   if (!v.key) return ['Pick your card', 'Choose your graphics card to see what people with the same card got.'];
   if (n >= MIN_REPORTS) return [WORDS[v.level], `${n} people with ${v.key} reported ${port}: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}. Their reports are listed below.`];
-  if (!n && !lab) return ['No reports yet', `Nobody has reported a frame rate for ${port} with ${v.key} yet.`];
+  if (!port) return ['Not tested yet', `Nobody has reported a frame rate with ${v.key} on any port yet, here or at PortWatch Lab, another site.`];
   // Too few reports here, so PortWatch Lab's median answers when it has enough tests (board.js pcVerdict).
   const ours = n && `${n === 1 ? 'One report' : `${n} reports`} for ${port} with ${v.key} here so far: ${fps.join(' and ')} fps.`;
   const there = lab && `PortWatch Lab, another site, has ${lab.n === 1 ? 'one test' : `${lab.n} tests`} of ${port} with ${v.key} at the fixed test, 1440p upscaled to 4K: ${num(lab.fps)} fps${lab.n > 1 ? ' is the median' : ''}.`;
@@ -127,11 +127,7 @@ const VICTORY = 'trustno1-coder/VIctory-NVIDIA';
 
 function setupPc(reports, status, projects) {
   const lab = status.lab;
-  // One port at a time, so each answer is one port's numbers: the ports with approved reports or PortWatch Lab tests, most tested first.
   const labOf = repo => lab?.ports?.find(p => p.repo === repo);
-  const count = repo => reports.filter(r => r.port === repo).length + (labOf(repo)?.total ?? 0);
-  const ports = projects.filter(p => count(p.repo) || labOf(p.repo)).sort((a, b) => count(b.repo) - count(a.repo));
-  $('pc-port').replaceChildren(...ports.map(p => h('option', { value: p.repo }, p.name)));
   const detected = gpuKey(detectGpu());
   const labCards = (lab?.ports ?? []).flatMap(p => Object.keys(p.cards));
   const cards = [...new Set([detected, ...reports.map(r => gpuKey(r.gpu)), ...labCards].filter(Boolean))].sort();
@@ -144,10 +140,14 @@ function setupPc(reports, status, projects) {
   $('pc-detected').textContent = linked ? `Showing ${linked}, from the link. Pick your own card to see yours.` : detectedLine;
   if (linked) $('mypc').scrollIntoView();
   const show = () => {
+    // Card first, then only the ports tested on it, so each answer is one port's numbers; a port the new card has stays picked.
+    const key = gpuKey($('pc-gpu').value), was = $('pc-port').value, ports = portsOn(key, reports, lab, projects);
+    $('pc-port').replaceChildren(...(ports.length ? ports.map(p => h('option', { value: p.repo }, p.name)) : [h('option', { value: '' }, 'None tested yet')]));
+    if (ports.some(p => p.repo === was)) $('pc-port').value = was;
     const ram = Number($('pc-ram').value), port = $('pc-port').value;
-    const v = pcVerdict(reports.filter(r => r.port === port), $('pc-gpu').value, ram, labOf(port)?.cards);
-    const name = $('pc-port').selectedOptions[0]?.text;
-    const [word, line] = pcAnswer(v, name ?? 'this port');
+    const v = pcVerdict(reports.filter(r => r.port === port), key, ram, labOf(port)?.cards);
+    const name = ports.find(p => p.repo === port)?.name;
+    const [word, line] = pcAnswer(v, name);
     $('pc-submit').href = runUrl(port, name, v.key);
     $('pc-submit').textContent = !v.key ? 'Submit your run' : v.reports.length || v.lab ? `Add your ${v.key} run` : `Be the first with ${v.key}`;
     $('pc-word').textContent = word;

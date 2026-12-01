@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { REACH, POWER, REF_CARD, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, cardSlug, cardRows } from './assets/board.js';
+import { REACH, POWER, REF_CARD, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows } from './assets/board.js';
 import { looksLikeSpam, parseReport, labCards, normalizeReadme, readmeFields } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 
@@ -224,6 +224,12 @@ const lab = { ports: [
 assert.deepEqual(fastestPorts(lab, 'RTX 5070').map(p => [p.repo, p.total]), [['b/fast', undefined], ['a/slow', 80]]);
 assert.deepEqual(fastestPorts(lab, 'RTX 4060'), []); // under 3 reports
 assert.deepEqual(fastestPorts(undefined, 'RTX 5070'), []); // scout hasn't fetched it yet
+// The port list for a card: ports tested on it at least once, here or at the Lab, most tested first.
+const projs = [{ repo: 'a/slow' }, { repo: 'b/fast' }, { repo: 'c/none' }], one = [{ port: 'a/slow', gpu: 'RTX 4060', fps: 9 }];
+assert.deepEqual(portsOn('RTX 4060', one, lab, projs).map(p => p.repo), ['b/fast', 'a/slow']); // 2 Lab tests beat 1 report
+assert.deepEqual(portsOn('RTX 5070', one, lab, projs).map(p => p.repo), ['a/slow', 'b/fast']);
+assert.deepEqual(portsOn('GTX 1050 Ti', one, lab, projs), []);
+assert.deepEqual(portsOn(null, one, undefined, projs).map(p => p.repo), ['a/slow']); // no card, no Lab data yet
 const status = JSON.parse(readFileSync(new URL('data/status.json', import.meta.url)));
 for (const p of status.lab?.ports ?? []) for (const k of Object.keys(p.cards)) assert.equal(gpuKey(k), k, `${p.repo}: lab card ${k}`);
 
