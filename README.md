@@ -36,7 +36,7 @@ Testers submit runs through the [run form]({RUN}) (label `run`; create that labe
 - Rendered at 1440p and upscaled to 4K: DLSS or FSR Quality, or XeSS Ultra Quality.
 - Frame generation off, ray tracing off.
 - After a minute in the open world, spend 60 seconds outdoors in daytime, driving a car if the port lets you, otherwise walking or just turning the camera, and give the average fps over those 60 seconds from CapFrameX, PresentMon or MSI Afterburner's benchmark (or the average of six overlay readings, one every 10 seconds).
-- A screenshot with an fps overlay is required.
+- A screenshot with an fps overlay is required. A link to a video of the run is optional, for the reviewer; the scout doesn't read it.
 
 Each setting, and the 60 seconds outdoors, is a required checkbox. Driving needs a port that lets you control a character and get a car, which most can't yet, so walking or turning the camera counts too, as at PortWatch Lab, where any play in the world counts. A required dropdown says which the tester did, for the reviewer; the scout doesn't read it. A run from the form with every box still ticked comes out of the scout as `standard: true`. Reports from a port's own issues are never standard: their testers pick their own settings.
 

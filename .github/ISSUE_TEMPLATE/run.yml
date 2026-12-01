@@ -74,6 +74,12 @@ body:
       description: Drag in a screenshot from those 60 seconds with the fps counter showing.
     validations:
       required: true
+  - type: input
+    id: video
+    attributes:
+      label: Video of the run
+      description: Optional, but it makes your run easy to trust. A link to a video of those 60 seconds with the fps counter showing, on YouTube, Streamable or similar.
+      placeholder: https://youtu.be/…
   - type: textarea
     id: notes
     attributes:
