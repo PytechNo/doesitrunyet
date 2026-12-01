@@ -186,6 +186,12 @@ assert.equal(pcVerdict(rs, 'RTX 3060', 16).lowRam, true);
 assert.equal(pcVerdict(rs, 'RTX 3060', 0).lowRam, false); // RAM not picked
 assert.equal(pcVerdict(rs, 'RX 7800 XT', 32).rtx, false);
 assert.equal(pcVerdict(rs, 'Intel UHD 630', 32).key, null);
+// With too few of our reports, the port's PortWatch Lab median answers; ours win once there are enough.
+const labRs = { 'RTX 3060': { n: 36, fps: 8.9 }, 'RTX 3060 Laptop': { n: 30, fps: 26 }, 'RX 7800 XT': { n: 2, fps: 20 } };
+assert.equal(pcVerdict(rs, 'RTX 3060 Laptop', 32, labRs).level, 4);
+assert.equal(pcVerdict(rs, 'RTX 3060', 32, labRs).level, 3); // our 4 reports beat the Lab's 8.9 fps
+assert.equal(pcVerdict(rs, 'RX 7800 XT', 32, labRs).level, null); // 2 Lab tests aren't enough either
+assert.equal(pcVerdict([], 'Intel UHD 630', 32, labRs).lab, null);
 
 // Every approved report names a tracked port, a card the page can match, a frame rate and a GitHub issue.
 const reports = JSON.parse(readFileSync(new URL('data/reports.json', import.meta.url)));

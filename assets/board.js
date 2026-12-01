@@ -105,16 +105,18 @@ export function gpuKey(s) {
 export const MIN_RAM = 32;
 export const MIN_REPORTS = 3;
 
-export function pcVerdict(reports, gpu, ram) {
+// labCards is the port's PortWatch Lab cards (status.json → lab): with too few of our reports, its median answers instead.
+export function pcVerdict(reports, gpu, ram, labCards) {
   const key = gpuKey(gpu);
   const mine = key ? reports.filter(r => gpuKey(r.gpu) === key).sort((a, b) => a.fps - b.fps) : [];
   const n = mine.length;
   const median = n ? (mine[(n - 1) >> 1].fps + mine[n >> 1].fps) / 2 : null;
+  const lab = (key && labCards?.[key]) || null;
   return {
-    key, reports: mine, median,
+    key, reports: mine, median, lab,
     rtx: !!key?.startsWith('RTX'),
     lowRam: ram > 0 && ram < MIN_RAM,
-    level: n >= MIN_REPORTS ? fpsLevel(median) : null,
+    level: n >= MIN_REPORTS ? fpsLevel(median) : lab?.n >= MIN_REPORTS ? fpsLevel(lab.fps) : null,
   };
 }
 

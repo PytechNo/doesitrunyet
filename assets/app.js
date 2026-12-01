@@ -111,11 +111,15 @@ const num = x => x.toLocaleString('en', { maximumFractionDigits: 1 });
 const day = new Intl.DateTimeFormat('en', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 
 function pcAnswer(v, port) {
-  const n = v.reports.length, fps = v.reports.map(r => num(r.fps));
+  const n = v.reports.length, fps = v.reports.map(r => num(r.fps)), lab = v.lab;
   if (!v.key) return ['Pick your card', 'Choose your graphics card to see what people with the same card got.'];
-  if (!n) return ['No reports yet', `Nobody has reported a frame rate for ${port} with ${v.key} yet.`];
-  if (v.level == null) return ['Too few reports', `${n === 1 ? 'One report' : `${n} reports`} for ${port} with ${v.key} so far: ${fps.join(' and ')} fps. The answer needs at least ${MIN_REPORTS}.`];
-  return [WORDS[v.level], `${n} people with ${v.key} reported ${port}: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}. Their reports are listed below.`];
+  if (n >= MIN_REPORTS) return [WORDS[v.level], `${n} people with ${v.key} reported ${port}: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}. Their reports are listed below.`];
+  if (!n && !lab) return ['No reports yet', `Nobody has reported a frame rate for ${port} with ${v.key} yet.`];
+  // Too few reports here, so PortWatch Lab's median answers when it has enough tests (board.js pcVerdict).
+  const ours = n && `${n === 1 ? 'One report' : `${n} reports`} for ${port} with ${v.key} here so far: ${fps.join(' and ')} fps.`;
+  const there = lab && `PortWatch Lab, another site, has ${lab.n === 1 ? 'one test' : `${lab.n} tests`} of ${port} with ${v.key} at the fixed test, 1440p upscaled to 4K: ${num(lab.fps)} fps${lab.n > 1 ? ' is the median' : ''}.`;
+  return v.level == null ? ['Too few reports', [ours, there, `The answer needs at least ${MIN_REPORTS}.`].filter(Boolean).join(' ')]
+    : [WORDS[v.level], [there, ours].filter(Boolean).join(' ')];
 }
 
 // The port whose README asks for an NVIDIA RTX card and MIN_RAM, so only its answer warns about them.
@@ -123,9 +127,10 @@ const VICTORY = 'trustno1-coder/VIctory-NVIDIA';
 
 function setupPc(reports, status, projects) {
   const lab = status.lab;
-  // One port at a time, so each answer is one port's numbers: the ports with approved reports, most reported first.
-  const count = repo => reports.filter(r => r.port === repo).length;
-  const ports = projects.filter(p => count(p.repo)).sort((a, b) => count(b.repo) - count(a.repo));
+  // One port at a time, so each answer is one port's numbers: the ports with approved reports or PortWatch Lab tests, most tested first.
+  const labOf = repo => lab?.ports?.find(p => p.repo === repo);
+  const count = repo => reports.filter(r => r.port === repo).length + (labOf(repo)?.total ?? 0);
+  const ports = projects.filter(p => count(p.repo) || labOf(p.repo)).sort((a, b) => count(b.repo) - count(a.repo));
   $('pc-port').replaceChildren(...ports.map(p => h('option', { value: p.repo }, p.name)));
   const detected = gpuKey(detectGpu());
   const labCards = (lab?.ports ?? []).flatMap(p => Object.keys(p.cards));
@@ -140,11 +145,11 @@ function setupPc(reports, status, projects) {
   if (linked) $('mypc').scrollIntoView();
   const show = () => {
     const ram = Number($('pc-ram').value), port = $('pc-port').value;
-    const v = pcVerdict(reports.filter(r => r.port === port), $('pc-gpu').value, ram);
+    const v = pcVerdict(reports.filter(r => r.port === port), $('pc-gpu').value, ram, labOf(port)?.cards);
     const name = $('pc-port').selectedOptions[0]?.text;
     const [word, line] = pcAnswer(v, name ?? 'this port');
     $('pc-submit').href = runUrl(port, name, v.key);
-    $('pc-submit').textContent = !v.key ? 'Submit your run' : v.reports.length ? `Add your ${v.key} run` : `Be the first with ${v.key}`;
+    $('pc-submit').textContent = !v.key ? 'Submit your run' : v.reports.length || v.lab ? `Add your ${v.key} run` : `Be the first with ${v.key}`;
     $('pc-word').textContent = word;
     $('pc-word').dataset.tone = v.level == null ? 'none' : v.level === 5 ? 'yes' : v.level >= 3 ? 'sortof' : 'no';
     $('pc-line').textContent = line;
