@@ -21,7 +21,7 @@
 
 The `Scout and deploy` workflow runs every 3 hours: tests, scout, commit `status.json`, deploy to GitHub Pages. A push to `main` just redeploys.
 
-The scout never edits claims. When a tracked README changes, the board shows "README changed, re-check due" until someone re-reads it and updates `checked` in `projects.json` (a date, or a UTC time like `2026-12-01T00:40:00Z` when the README changed that same day). New repos land in `status.json` → `candidates`. They aren't shown or linked until a human moves them into `projects`, or into `ignore`.
+The scout never edits claims. When a tracked README changes, the board shows "README changed, re-check due" until someone re-reads it and updates `checked` in `projects.json` (a date, or a UTC time like `2026-12-01T00:40:00Z` when the README changed that same day). Parts a project's own scripts rewrite on every commit don't count as a change: blocks between `<!-- name:start -->` and `<!-- name:end -->` (or `name-start` / `name-end`, but not `prettier-ignore`), and lines listing 10 or more GitHub profiles, like a thank-you list. A claim inside one of those flags nothing, so a re-check reads the whole README. New repos land in `status.json` → `candidates`. They aren't shown or linked until a human moves them into `projects`, or into `ignore`.
 
 ### Steps
 

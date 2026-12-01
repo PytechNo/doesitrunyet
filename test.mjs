@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { REACH, POWER, REF_CARD, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, cardSlug, cardRows } from './assets/board.js';
-import { looksLikeSpam, parseReport, labCards } from './scripts/scout.mjs';
+import { looksLikeSpam, parseReport, labCards, normalizeReadme, readmeFields } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 
 const p = (repo, claimed, fps, extra) => ({ repo, claimed, fps, ...extra });
@@ -81,6 +82,30 @@ assert.deepEqual(opt, ['small-card', 'fast-big-card', 'no-card', 'gone']);
 assert.ok(looksLikeSpam({ full_name: 'x/GTA6-NVIDIA-PC-STABLE' }));
 assert.ok(looksLikeSpam({ full_name: 'x/y', description: 'Free PS5 emulator fork. Play GTA VI on Windows' }));
 assert.ok(!looksLikeSpam({ full_name: 'voidopcode/vilocity', description: 'Xbox Series X|S games running natively on Windows.' }));
+
+// README re-checks: parts a project's scripts rewrite on every commit don't count as a change; claims do.
+const thanks = n => `**Thanks (${n}):** ` + Array.from({ length: n }, (_, i) => `[u${i}](https://github.com/u${i})`).join(', ');
+const readme = (fps, run, wall, live) => [
+  '# Port', `| Frame rate | ${fps} fps at 1080p |`,
+  '<!-- status:start (written by a script on every commit; edits here are overwritten) -->',
+  `| Latest run | ${run} fps |`, '<!-- status:end -->',
+  '<!-- community:start -->', `## Community (${wall})`, '<!-- community:end -->',
+  '<!-- live-start -->', `Median ${live} fps, still running`, '<!-- live-end -->',
+  'Thanks to [a](https://github.com/a) and [b](https://github.com/b) for the fix.', thanks(wall),
+].join('\r\n');
+const base = readme(25, 17.8, 219, 14.5);
+assert.equal(normalizeReadme(base), '# Port\n| Frame rate | 25 fps at 1080p |\n\n\n\nThanks to [a](https://github.com/a) and [b](https://github.com/b) for the fix.');
+const now = '2026-12-01T03:00:00.000Z', v2 = readmeFields(base, {}, now);
+assert.equal(v2.readmeChangedAt, null); // the first time a README is seen
+assert.equal(readmeFields(readme(25, 26.6, 222, 15.1), v2, now).readmeChangedAt, null); // only the auto parts moved
+assert.equal(readmeFields(readme(30, 17.8, 219, 14.5), v2, now).readmeChangedAt, now); // the claim moved
+assert.equal(readmeFields(null, v2, now).readmeChangedAt, now); // the README went away
+const table = '<!-- prettier-ignore-start -->\n| 20 fps |\n<!-- prettier-ignore-end -->';
+assert.equal(normalizeReadme(table), table); // a hand-written table people keep from their formatter
+// The first run after a rule change compares raw hashes, the way the last run stored them.
+const v1 = { readmeHash: createHash('sha256').update(base).digest('hex').slice(0, 16), readmeChangedAt: '2026-11-30T21:00:00.000Z' };
+assert.equal(readmeFields(base, v1, now).readmeChangedAt, '2026-11-30T21:00:00.000Z');
+assert.equal(readmeFields(readme(25, 26.6, 219, 14.5), v1, now).readmeChangedAt, now);
 
 // Every hand-written claim uses a real step, and any video link is https.
 for (const x of JSON.parse(readFileSync(new URL('data/projects.json', import.meta.url))).projects) {

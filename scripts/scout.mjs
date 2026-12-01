@@ -16,6 +16,35 @@ const SPAM = /download|free|crack|torrent|installer|\bapk\b|stable[-_ ]?pc|pc[-_
 export const looksLikeSpam = r => SPAM.test(`${r.full_name} ${r.description ?? ''}`);
 
 const gh = (path, accept) => fetch(API + path, { headers: accept ? { ...HEADERS, Accept: accept } : HEADERS });
+const sha = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
+
+// README parts a project's own scripts rewrite on every commit, which say nothing new about how far it gets:
+// blocks between <!-- name:start --> and <!-- name:end --> (or name-start / name-end), such as Vilocity's
+// latest-run table and KLBF Lab's community wall, and lines listing 10 or more GitHub profiles (thank-you lists).
+// prettier-ignore blocks stay in: people wrap their own tables in them.
+// shortcut: a claim a maintainer puts inside such a block flags no re-check, so a re-check reads the whole README.
+const AUTO_BLOCK = /<!--\s*(?!prettier-ignore)([\w-]+)[:-]start\b[^>]*-->[\s\S]*?<!--\s*\1[:-]end\s*-->/gi;
+const PROFILE = /\]\(https:\/\/github\.com\/[\w-]+\/?\)/g;
+export const normalizeReadme = text => text.replace(/\r\n?/g, '\n').replace(AUTO_BLOCK, '')
+  .split('\n').filter(line => (line.match(PROFILE) ?? []).length < 10).join('\n');
+
+// Bump when normalizeReadme changes. The first run after a bump compares raw hashes, so a rule change alone flags nothing.
+const README_RULES = 2;
+
+// text: the README, or null when the repo has none.
+export function readmeFields(text, prev = {}, now = new Date().toISOString()) {
+  const raw = text == null ? null : sha(text), hash = text == null ? null : sha(normalizeReadme(text));
+  // Rule 1 stored the raw hash as readmeHash.
+  const prevRaw = prev.readmeRawHash ?? (prev.readmeRules == null ? prev.readmeHash : undefined);
+  const changed = prev.readmeHash != null && (prev.readmeRules === README_RULES ? hash !== prev.readmeHash : raw !== prevRaw);
+  return {
+    readmeHash: hash,
+    readmeRawHash: raw,
+    readmeRules: README_RULES,
+    // Tells the page the claims we wrote may be stale until someone re-reads the README.
+    readmeChangedAt: changed ? now : prev.readmeChangedAt ?? null,
+  };
+}
 
 async function refresh(repo, prev = {}) {
   const res = await gh(`/repos/${repo}`);
@@ -24,15 +53,12 @@ async function refresh(repo, prev = {}) {
   if (!res.ok) throw new Error(`${repo}: HTTP ${res.status}`);
   const r = await res.json();
   const readme = await gh(`/repos/${repo}/readme`, 'application/vnd.github.raw');
-  const hash = readme.ok ? createHash('sha256').update(await readme.text()).digest('hex').slice(0, 16) : null;
   return {
     state: r.archived ? 'archived' : 'ok',
     stars: r.stargazers_count,
     pushedAt: r.pushed_at,
     license: r.license?.spdx_id ?? null,
-    readmeHash: hash,
-    // Tells the page the claims we wrote may be stale until someone re-reads the README.
-    readmeChangedAt: prev.readmeHash && hash !== prev.readmeHash ? new Date().toISOString() : prev.readmeChangedAt ?? null,
+    ...readmeFields(readme.ok ? await readme.text() : null, prev),
   };
 }
 
