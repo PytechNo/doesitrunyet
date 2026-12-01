@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- X header (1500x500), drawn from the hero. Re-render: open at 1500x500 and screenshot, or see x-header-1500x500.png. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>X header</title>
+<style>
+  @font-face { font-family: Anton; src: url("../fonts/anton-400.woff2") format("woff2"); }
+  @font-face { font-family: Barlow; src: url("../fonts/barlow-600.woff2") format("woff2"); font-weight: 600; }
+  html, body, p { margin: 0; }
+  .banner { position: relative; overflow: hidden; width: 1500px; height: 500px; color: #fbeefb;
+    background: linear-gradient(180deg, #1c0a3a 0%, #3d1263 28%, #8f2470 55%, #e2456c 76%, #ff9a5c 100%); }
+  /* Text sits centred and above the skyline: X puts the avatar over the bottom-left corner. */
+  .copy { position: absolute; inset: 22px 0 auto; text-align: center; }
+  .ask { font: 600 34px Barlow, sans-serif; }
+  .name { margin-top: 4px; font: 128px/1 Anton, Impact, sans-serif; text-transform: uppercase; text-shadow: 7px 7px 0 #ff4fa3; }
+  .url { margin-top: 18px; font: 600 28px Barlow, sans-serif; letter-spacing: .02em; }
+  svg { position: absolute; bottom: 0; height: 312px; }
+  .skyline { left: 0; width: 1500px; }
+  .palms { left: 0; }
+  .palms-r { left: auto; right: 0; }
+</style>
+</head>
+<body>
+<div class="banner">
+  <svg class="skyline" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="1060" cy="215" r="112" fill="#ffcf7a"/>
+    <g fill="#24103f">
+      <rect x="0" y="212" width="60" height="50"/><rect x="62" y="192" width="40" height="70"/><rect x="104" y="222" width="50" height="40"/>
+      <rect x="330" y="167" width="40" height="95"/><rect x="372" y="132" width="28" height="130"/><rect x="402" y="182" width="46" height="80"/>
+      <rect x="450" y="97" width="34" height="165"/><rect x="486" y="152" width="52" height="110"/><rect x="540" y="122" width="30" height="140"/>
+      <rect x="572" y="172" width="60" height="90"/><rect x="634" y="77" width="26" height="185"/><rect x="644" y="57" width="6" height="22"/>
+      <rect x="662" y="142" width="48" height="120"/><rect x="712" y="112" width="36" height="150"/><rect x="750" y="162" width="70" height="100"/>
+      <rect x="822" y="87" width="30" height="175"/><rect x="854" y="137" width="44" height="125"/><rect x="900" y="167" width="56" height="95"/>
+      <rect x="958" y="117" width="32" height="145"/><rect x="992" y="152" width="50" height="110"/><rect x="1044" y="102" width="28" height="160"/>
+      <rect x="1074" y="177" width="60" height="85"/><rect x="1136" y="142" width="40" height="120"/><rect x="1178" y="192" width="34" height="70"/>
+      <rect x="1214" y="207" width="50" height="55"/><rect x="1380" y="217" width="60" height="45"/>
+    </g>
+    <rect x="0" y="262" width="1440" height="48" fill="#140a26"/>
+    <g fill="#ffcf7a" opacity=".55">
+      <rect x="985" y="271" width="150" height="3"/><rect x="1010" y="281" width="100" height="2"/><rect x="1035" y="291" width="50" height="2"/>
+    </g>
+  </svg>
+  <svg class="palms" viewBox="0 0 350 300" aria-hidden="true">
+    <g fill="none" stroke="#140a26" stroke-linecap="round">
+      <path d="M160 266C170 200 148 140 172 70" stroke-width="10"/>
+      <path d="M172 70C140 50 105 55 80 88M172 70C150 35 115 25 90 32M172 70C182 35 207 22 238 30M172 70C205 50 240 62 262 94M172 70C196 66 220 86 228 120M172 70C150 72 126 92 118 124" stroke-width="7"/>
+      <path d="M268 266C274 222 262 185 280 140" stroke-width="7"/>
+      <path d="M280 140C258 126 236 130 220 150M280 140C266 116 244 110 228 114M280 140C288 116 306 108 326 114M280 140C302 128 324 136 338 156M280 140C296 140 310 154 314 174" stroke-width="5"/>
+    </g>
+  </svg>
+  <svg class="palms palms-r" viewBox="1200 0 240 300" aria-hidden="true">
+    <g fill="none" stroke="#140a26" stroke-linecap="round">
+      <path d="M1326 266C1318 196 1340 140 1312 64" stroke-width="10"/>
+      <path d="M1312 64C1344 44 1380 50 1404 82M1312 64C1336 30 1370 20 1394 26M1312 64C1302 30 1278 16 1248 24M1312 64C1280 44 1244 56 1222 88M1312 64C1290 60 1266 80 1258 114M1312 64C1336 66 1358 86 1366 118" stroke-width="7"/>
+    </g>
+  </svg>
+  <div class="copy">
+    <p class="ask">Every GTA VI PC port, ranked</p>
+    <p class="name">Does it run yet?</p>
+    <p class="url">doesitrunyet.com</p>
+  </div>
+</div>
+</body>
+</html>

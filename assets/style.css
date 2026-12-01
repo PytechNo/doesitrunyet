@@ -39,6 +39,10 @@ a:hover { color: var(--teal); }
 .logo { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--display); font-size: 1.4rem; text-transform: uppercase; text-decoration: none; }
 .bar nav { display: flex; }
 .bar nav a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 10px; font-weight: 600; text-decoration: none; }
+/* Auto margin keeps the icons on the logo's row when the nav wraps under it (phones, tablets). */
+.social { display: flex; margin-left: auto; }
+.nav-icon { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 44px; }
+.nav-icon svg { width: 18px; height: 18px; fill: currentColor; }
 .bar nav a.nav-cta { margin-left: 6px; padding-inline: 14px; border-radius: 6px; background: var(--pink); color: var(--night); }
 .bar nav a.nav-cta:hover { background: var(--pink-hover); color: var(--night); }
 
