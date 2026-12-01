@@ -19,27 +19,27 @@
       "claimed": "mission",
       "gpu": "RTX 5090", "fps": "About 24 fps at 1440p on an RTX 5090",
       "note": "Says a contributor finished the first two missions, at about 2 fps on an RTX 4070 SUPER.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-01T01:04:24Z"
     },
     {
       "repo": "trustno1-coder/VIctory-NVIDIA", "name": "VIctory on NVIDIA", "approach": "VIctory fork tuned for NVIDIA cards",
       "claimed": "ingame",
       "gpu": "RTX 5070", "fps": "26–30 fps rendered at 1440p on an RTX 5070, 30 on the first boat ride",
       "note": "No crashes in its measured runs, one-file download, frame generation up to 6x on top. The most-starred fork: ScarlettPort and others build on its engine.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-01T01:04:24Z"
     },
     {
       "repo": "readmet3xt-lab/foxhound", "name": "foxhound", "approach": "VIctory fork with DLSS for NVIDIA RTX cards",
       "claimed": "ingame",
       "gpu": "RTX 4070 Super", "fps": "30 fps median over 20 minutes of driving at 1440p on an RTX 4070 SUPER, DLSS Quality, no frame generation",
-      "note": "Says it isn't a stable 30 fps yet: heavier scenes past the first boat ride ran at 16–21 fps. Ray tracing is off.",
-      "checked": "2026-11-30"
+      "note": "Says it isn't a stable 30 fps yet: heavier scenes later on ran at 16–21 fps. Ray tracing is off.",
+      "checked": "2026-12-01T01:04:24Z"
     },
     {
       "repo": "eikkapine/victory-amd", "name": "VIctory AMD", "approach": "VIctory fork tuned for AMD Radeon cards",
       "claimed": "ingame",
       "note": "Radeon RX 6000 or newer only; NVIDIA and Intel aren't supported. A launcher picks settings for your hardware. Its README gives no frame rate.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-01T01:04:24Z"
     },
     {
       "repo": "fxceless/victory-fork", "name": "victory-fork", "approach": "Work-in-progress VIctory fork",
@@ -60,14 +60,13 @@
       "claimed": "ingame",
       "gpu": "RTX 3060", "fps": "16–17 fps standing, 11–13 walking, on an RTX 3060",
       "note": "Full picture in the open world. Optional FSR 3 frame generation shows 29–32 fps on screen.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-01T01:04:24Z"
     },
     {
       "repo": "TaynanGT/Vice-Tay", "name": "Vice-Tay", "approach": "VIctory tuned for an RTX 4090",
       "claimed": "ingame",
-      "gpu": "RTX 4090", "fps": "21 fps median over a 30-minute playtest on an RTX 4090",
-      "note": "Played the prologue and the boat section. Checkpoints, HUD and mission prompts worked.",
-      "checked": "2026-11-30"
+      "note": "Rebuilt as a new line on 30 November; its README has no frame rate for it yet. The earlier line measured 21 fps median over a 30-minute playtest on an RTX 4090, from the prologue through the boat section.",
+      "checked": "2026-12-01T01:04:24Z"
     },
     {
       "repo": "OBERON-gg/miranda", "name": "miranda", "approach": "VIctory tuned for NVIDIA RTX cards",
@@ -80,7 +79,7 @@
       "claimed": "ingame",
       "gpu": "RTX 5080", "fps": "25–33 fps at 1080p on an RTX 5080",
       "note": "Picture looks right and runs 12+ minutes without a crash. Missions can't be finished yet.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-01T01:04:24Z"
     },
     {
       "repo": "KyleS98/VIctory-Neo", "name": "VIctory-Neo", "approach": "VIctory build for smaller PCs",
@@ -119,17 +118,17 @@
     },
     {
       "repo": "PastiiJay/klbf-lab", "name": "KLBF Lab", "approach": "Compatibility layer with presets",
-      "claimed": "ingame",
-      "fps": "About 7 fps in the prologue on NVIDIA, 16 fps on the AMD beta (RX 9070 XT)",
-      "note": "Player in control from the prison prologue to the second character's first mission.",
-      "checked": "2026-11-30"
+      "claimed": "mission",
+      "gpu": "RX 9070 XT", "fps": "14.5 fps median over 37 minutes on foot and driving, on an RX 9070 XT (test build)",
+      "note": "Says it finished the prologue and the second character's first mission in a 77-minute session, on a test build. The older stable code ran about 7 fps in the prison cell.",
+      "checked": "2026-12-01T01:04:24Z"
     },
     {
       "repo": "ThatRecompDev/five-star-recomp", "name": "Five Star Recomp", "approach": "Shader translator + loader",
       "claimed": "ingame",
-      "gpu": "RTX 4090", "fps": "About 4 fps on an RTX 4090",
+      "gpu": "RTX 4090", "fps": "About 5 fps on an RTX 4090",
       "note": "Reaches first control in the prison. Parts of the picture are still wrong. Strong asset tools.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-01T01:04:24Z"
     },
     {
       "repo": "halfwave50/VIctory-macOS-halfwave50", "name": "VIctory for Mac", "approach": "VIctory on Apple Silicon",
