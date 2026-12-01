@@ -242,7 +242,8 @@ const page = cardPage({ key: 'RTX 5070', rows }, [{ key: 'RTX 5070' }, { key: 'R
 assert.match(page, /<link rel="canonical" href="https:\/\/doesitrunyet\.com\/gpu\/rtx-5070\/">/);
 assert.match(page, /Can an RTX 5070 run GTA VI on PC\?/);
 assert.match(page, /<p class="verdict">Sort of<\/p>/); // Fast's 18 fps leads; c/own's 26 is at its testers' own settings
-assert.match(page, /href="\.\.\/rx-7800-xt\/"/);
+assert.match(page, /href="\.\.\/rx-7800-xt\/" data-find="AMD Radeon RX 7800 XT"/);
+assert.match(page, /<input type="search" id="gpu-search"[^]*<p class="card-list">/); // the search box sits above the other cards
 assert.match(page, /median of 31 tests at PortWatch Lab, another site \(80 there in all\)/);
 assert.ok(!page.includes('Own <b>') && page.includes('Own &#60;b&#62;'), 'port names are escaped');
 assert.ok(!page.includes('noindex'));
@@ -250,7 +251,7 @@ assert.match(sitemap(cards), /<loc>https:\/\/doesitrunyet\.com\/gpu\/rtx-5070\/<
 assert.ok(!sitemap(cards).includes('rtx-4060'), 'thin pages stay out of the sitemap');
 const list = cardIndex(cards, '2026-11-30T19:54:18Z');
 assert.match(list, /<link rel="canonical" href="https:\/\/doesitrunyet\.com\/gpu\/">/);
-assert.match(list, /href="rtx-5070\/" data-verdict="sortof"[^]*<strong>53<\/strong> runs[^]*href="rtx-4060\/"[^]*<strong>2<\/strong> runs[^]*Too early/); // most runs first
+assert.match(list, /<li data-find="NVIDIA GeForce RTX 5070"><a class="gpu-tile" href="rtx-5070\/" data-verdict="sortof"[^]*<strong>53<\/strong> runs[^]*href="rtx-4060\/"[^]*<strong>2<\/strong> runs[^]*Too early/); // most runs first
 assert.match(list, /4 reports here and 51 tests at PortWatch Lab/);
 assert.match(list, /href="\.\.\/assets\/style\.css"/);
 assert.match(list, /<input type="search" id="gpu-search"[^]*<ul class="gpu-grid">/); // the search box sits above the tiles

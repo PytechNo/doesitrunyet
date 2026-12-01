@@ -80,6 +80,30 @@ const shell = ({ up, url, title, ogTitle, description, verdict, noindex, hash, r
 </html>
 `;
 
+// What the card search matches: maker and name, so "Radeon" finds every AMD card.
+const findText = key => `${MAKER[key.split(' ')[0]] ?? ''} ${key}`;
+
+// A search box over a list of cards: hides each [data-find] item whose text doesn't hold the search.
+// Spaces and case don't count, so "rtx3060ti" finds the RTX 3060 Ti. Shown only once its script runs,
+// so without scripts there's no box that does nothing.
+const finder = list => `<div class="pc-form" role="search" id="gpu-find" hidden>
+          <label>Find your card <input type="search" id="gpu-search" placeholder="RTX 3060, RX 7800 XT" autocomplete="off"></label>
+        </div>
+        <p class="pc-detected" id="gpu-count" aria-live="polite"></p>
+        ${list}
+        <script>
+          const box = document.getElementById('gpu-search'), out = document.getElementById('gpu-count');
+          const flat = s => s.toLowerCase().replace(/\\s+/g, '');
+          const items = [...document.querySelectorAll('[data-find]')].map(el => [el, flat(el.dataset.find)]);
+          document.getElementById('gpu-find').hidden = false;
+          box.addEventListener('input', () => {
+            const q = flat(box.value);
+            let n = 0;
+            for (const [el, text] of items) n += !(el.hidden = !text.includes(q));
+            out.textContent = !q ? '' : n ? n + (n === 1 ? ' card' : ' cards') : 'No card matches "' + box.value.trim() + '".';
+          });
+        </script>`;
+
 const missing = from => `<p class="mypc-intro">Card not here? Nobody has run GTA VI on it yet. <a href="${esc(runUrl())}" data-umami-event="submit-run" data-umami-event-from="${from}-missing">Submit a run</a>.</p>`;
 const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
@@ -95,7 +119,7 @@ export function cardPage({ key, rows, all = rows, runs }, pages, updated) {
   const intro = top
     ? `Each row is one port's median frame rate in the game world on ${esc(an(key))}, without frame generation. Fixed-test rows come first, fastest first: everyone ran ${FIXED}, so they compare across ports. Rows at testers' own settings link to every report behind them. PortWatch Lab publishes only its medians. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.`
     : `Each row is one port's frame rate in the game world on ${esc(an(key))}, without frame generation, from fewer than ${MIN_REPORTS} testers. Rows link to the reports behind them.`;
-  const others = pages.filter(p => p.key !== key).map(p => `<a href="../${cardSlug(p.key)}/" data-umami-event="card-other">${esc(p.key)}</a>`).join('\n          ');
+  const others = pages.filter(p => p.key !== key).map(p => `<a href="../${cardSlug(p.key)}/" data-find="${esc(findText(p.key))}" data-umami-event="card-other">${esc(p.key)}</a>`).join('\n          ');
   return shell({
     up: '../../', url: `${SITE}gpu/${slug}/`, title: `${question} Every port, measured`, ogTitle: question, description,
     verdict: top && tone(level), noindex: !top, hash: slug, run: runUrl(null, null, key), from: 'card', main: `
@@ -125,9 +149,9 @@ export function cardPage({ key, rows, all = rows, runs }, pages, updated) {
     <section class="section mypc" aria-labelledby="cards-title">
       <div class="wrap">
         <h2 id="cards-title">Other cards</h2>
-        <p class="card-list">
+        ${finder(`<p class="card-list">
           ${others}
-        </p>
+        </p>`)}
         <p class="mypc-intro"><a href="../" data-umami-event="card-all">See every card with its run count</a>.</p>
         ${missing('card')}
       </div>
@@ -138,7 +162,7 @@ export function cardPage({ key, rows, all = rows, runs }, pages, updated) {
 // One card in the list: maker, name, run count and its verdict word, colored like the card page's.
 const tile = p => {
   const top = p.rows[0], level = top && fpsLevel(top.fps), [brand, number] = p.key.split(' ');
-  return `<li><a class="gpu-tile" href="${cardSlug(p.key)}/"${top ? ` data-verdict="${tone(level)}"` : ''} data-umami-event="cards-card">
+  return `<li data-find="${esc(findText(p.key))}"><a class="gpu-tile" href="${cardSlug(p.key)}/"${top ? ` data-verdict="${tone(level)}"` : ''} data-umami-event="cards-card">
             <span class="gpu-num" aria-hidden="true">${esc(number)}</span>
             <span class="gpu-maker">${MAKER[brand] ?? ''}</span>
             <span class="gpu-name">${esc(p.key)}</span>
@@ -168,28 +192,10 @@ export function cardIndex(pages, updated) {
       <div class="wrap">
         <h2 id="cards-title">Most runs first</h2>
         <p class="mypc-intro">The word on each card is its verdict from the fastest port with ${MIN_REPORTS} or more runs on it. Too early means no port has that many yet.</p>
-        <div class="pc-form" role="search" id="gpu-find" hidden>
-          <label>Find your card <input type="search" id="gpu-search" placeholder="RTX 3060, RX 7800 XT" autocomplete="off"></label>
-        </div>
-        <p class="pc-detected" id="gpu-count" aria-live="polite"></p>
-        <ul class="gpu-grid">
+        ${finder(`<ul class="gpu-grid">
           ${[...pages].sort((a, b) => b.runs - a.runs).map(tile).join('\n          ')}
-        </ul>
+        </ul>`)}
         ${missing('cards')}
-        <script>
-          // Hides the tiles whose maker and name don't hold the search; spaces and case don't count, so "rtx3060ti" finds the RTX 3060 Ti.
-          // Shown only once this runs, so without scripts there's no box that does nothing.
-          const box = document.getElementById('gpu-search'), out = document.getElementById('gpu-count');
-          const flat = s => s.toLowerCase().replace(/\\s+/g, '');
-          const tiles = [...document.querySelectorAll('.gpu-grid li')].map(li => [li, flat(li.querySelector('.gpu-maker').textContent + li.querySelector('.gpu-name').textContent)]);
-          document.getElementById('gpu-find').hidden = false;
-          box.addEventListener('input', () => {
-            const q = flat(box.value);
-            let n = 0;
-            for (const [li, text] of tiles) n += !(li.hidden = !text.includes(q));
-            out.textContent = !q ? '' : n ? n + (n === 1 ? ' card' : ' cards') : 'No card matches "' + box.value.trim() + '".';
-          });
-        </script>
       </div>
     </section>`,
   });
