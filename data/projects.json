@@ -24,16 +24,16 @@
     {
       "repo": "trustno1-coder/VIctory-NVIDIA", "name": "VIctory on NVIDIA", "approach": "VIctory fork tuned for NVIDIA cards",
       "claimed": "ingame",
-      "gpu": "RTX 5070", "fps": "26–30 fps rendered at 1440p on an RTX 5070, 30 on the first boat ride",
+      "gpu": "RTX 5070", "fps": "26–30 fps in the opening rooms at 1440p with DLSS Quality on an RTX 5070, 16–18 on its test route at native 1440p",
       "note": "No crashes in its measured runs, one-file download, frame generation up to 6x on top. The most-starred fork: ScarlettPort and others build on its engine.",
-      "checked": "2026-12-01T01:04:24Z"
+      "checked": "2026-12-01T12:45:00Z"
     },
     {
       "repo": "readmet3xt-lab/foxhound", "name": "foxhound", "approach": "VIctory fork with DLSS for NVIDIA RTX cards",
       "claimed": "ingame",
       "gpu": "RTX 4070 Super", "fps": "30 fps median over 20 minutes of driving at 1440p on an RTX 4070 SUPER, DLSS Quality, no frame generation",
       "note": "Says it isn't a stable 30 fps yet: heavier scenes later on ran at 16–21 fps. Ray tracing is off.",
-      "checked": "2026-12-01T01:04:24Z"
+      "checked": "2026-12-01T12:45:00Z"
     },
     {
       "repo": "eikkapine/victory-amd", "name": "VIctory AMD", "approach": "VIctory fork tuned for AMD Radeon cards",
@@ -44,9 +44,9 @@
     {
       "repo": "fxceless/victory-fork", "name": "victory-fork", "approach": "Work-in-progress VIctory fork",
       "claimed": "ingame",
-      "fps": "About 17 fps in the open world at 1440p",
-      "note": "About 15 fps on the pier by the sea.",
-      "checked": "2026-11-30"
+      "gpu": "RTX 4070", "fps": "3–6 fps in the open world on an RTX 4070, 1080p upscaled to 1440p, with ray tracing on by default",
+      "note": "Since 1 December ray tracing runs on the card's own ray-tracing hardware. Its README also gives 9–11 fps standing in the open world at night, 4–7 driving, and about 15 on a pier on 28 November.",
+      "checked": "2026-12-01T12:45:00Z"
     },
     {
       "repo": "ProjectLeonida/mandy", "name": "Mandy (Project Leonida)", "approach": "Native code + D3D12 runtime",
@@ -86,7 +86,7 @@
       "claimed": "ingame",
       "gpu": "RTX 3090 Ti", "fps": "33 fps at 1440p in the opening on an RTX 3090 Ti",
       "note": "Runs the opening and the prison cell. Some interiors drop to 6–12 fps.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-01T12:45:00Z"
     },
     {
       "repo": "LooperSalty/AnyXboxX", "name": "AnyXboxX", "approach": "GDK runner built on VIctory",
@@ -98,9 +98,9 @@
     {
       "repo": "Slaktarn700/SlaktarnVI", "name": "Valhalla (SlaktarnVI)", "approach": "VIctory-based layer with presets",
       "claimed": "ingame",
-      "fps": "About 18 fps in the open world, 36 with frame generation",
-      "note": "Ray tracing is off.",
-      "checked": "2026-11-30"
+      "gpu": "RX 9070 XT", "fps": "About 18 fps in the open world on an RX 9070 XT, 36 with frame generation",
+      "note": "Made for Linux under Proton and AMD Radeon cards. Ray tracing is off.",
+      "checked": "2026-12-01T12:45:00Z"
     },
     {
       "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged",
@@ -114,21 +114,21 @@
       "claimed": "ingame",
       "gpu": "RTX 3080", "fps": "About 12 fps in play on an RTX 3080 12 GB",
       "note": "Says it isn't playable yet: low frame rates and black shadows.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-01T12:45:00Z"
     },
     {
       "repo": "PastiiJay/klbf-lab", "name": "KLBF Lab", "approach": "Compatibility layer with presets",
       "claimed": "mission",
       "gpu": "RX 9070 XT", "fps": "14.5 fps median over 37 minutes on foot and driving, on an RX 9070 XT (test build)",
       "note": "Says it finished the prologue and the second character's first mission in a 77-minute session, on a test build. The older stable code ran about 7 fps in the prison cell.",
-      "checked": "2026-12-01T01:04:24Z"
+      "checked": "2026-12-01T12:45:00Z"
     },
     {
       "repo": "ThatRecompDev/five-star-recomp", "name": "Five Star Recomp", "approach": "Shader translator + loader",
       "claimed": "ingame",
-      "gpu": "RTX 4090", "fps": "About 5 fps on an RTX 4090",
+      "gpu": "RTX 4090", "fps": "About 8 fps on an RTX 4090",
       "note": "Reaches first control in the prison. Parts of the picture are still wrong. Strong asset tools.",
-      "checked": "2026-12-01T01:04:24Z"
+      "checked": "2026-12-01T12:45:00Z"
     },
     {
       "repo": "halfwave50/VIctory-macOS-halfwave50", "name": "VIctory for Mac", "approach": "VIctory on Apple Silicon",
@@ -154,15 +154,15 @@
       "repo": "DexNom/VIctory", "name": "DexNom RayTime", "approach": "VIctory fork for AMD Radeon cards, with ray tracing",
       "claimed": "ingame", "gpu": "RX 7900 XTX",
       "fps": "About 1 fps in the world on an RX 7900 XTX with ray tracing on, 1440p upscaled to 4K (1.1–1.3 once warm)",
-      "note": "Source only: you build it yourself with Rust and Visual Studio. Some materials still render black. NVIDIA is untested.",
-      "checked": "2026-11-30"
+      "note": "Its README now marks this build outdated. Source only: you build it yourself with Rust and Visual Studio. Some materials still render black. NVIDIA is untested.",
+      "checked": "2026-12-01T12:45:00Z"
     },
     {
-      "repo": "crossducking/RAZDA4A-XEN", "name": "RAZDA4A XEN", "approach": "VIctory fork for AMD RDNA2+ cards, with a launcher",
+      "repo": "crossducking/RAZDA4A-XEN", "name": "RAZDA4A XEN", "approach": "VIctory fork with a launcher, tested on AMD",
       "claimed": "ingame", "gpu": "RX 9060 XT",
-      "fps": "13–20 fps walking in the open-world city on an RX 9060 XT 16 GB with a Ryzen 5 5600, about 31 with a Ryzen 7 7800X3D",
-      "note": "Radeon RX 6000 or newer only; NVIDIA and Intel aren't supported. Prebuilt download, source on another branch. Frame generation doubles the displayed frame rate.",
-      "checked": "2026-11-30"
+      "fps": "13.7 fps over a 2-minute route on an RX 9060 XT 16 GB with a Ryzen 5 5600 and 16 GB of RAM, frame generation off",
+      "note": "Prebuilt download; its source is a branch frozen before a clean-room rewrite. Says frames still redraw at times and some surfaces go missing. Wants a 32–48 GB page file.",
+      "checked": "2026-12-01T12:45:00Z"
     }
   ],
   "ignore": [
