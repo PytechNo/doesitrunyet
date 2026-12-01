@@ -21,18 +21,26 @@ export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:[–-]\d+)?\s*fps/i.exec(p.f
 // The fps half of the wanted level: 15 playable, 25 smooth, 30 for the top star.
 export const fpsLevel = fps => (fps >= 30 ? 5 : fps >= 25 ? 4 : fps >= 15 ? 3 : 2);
 
-// The card the board measures ports on: PortWatch Lab's most-tested card. Our "Submit a run" form and the Lab
+// The cards the board measures ports on: PortWatch Lab's most-tested NVIDIA and AMD cards. Our "Submit a run" form and the Lab
 // use the same fixed test (1440p upscaled to 4K, no frame generation, no ray tracing), so one card's medians compare across ports.
-// shortcut: one NVIDIA card, so AMD-only ports stay on their README; add an AMD card if testers ever run one port on both.
-export const REF_CARD = 'RTX 5070';
+// shortcut: an RX 9070 XT is faster than an RTX 5070, so ports measured on it reach a star a little sooner;
+// scale by POWER if that ever decides a star.
+export const REF_CARDS = ['RTX 5070', 'RX 9070 XT'];
 
-// A port's measured frame rate on REF_CARD, once enough testers ran it there: the median of our own fixed-test runs
-// (reports.json, standard: true), else PortWatch Lab's median (status.json → lab). source says whose it is.
+// A port's measured frame rate on a REF_CARDS card, once enough testers ran it there: the median of our own fixed-test runs
+// (reports.json, standard: true) on any of them, else PortWatch Lab's median (status.json → lab). The first card in REF_CARDS wins.
+// card and source say where and whose it is.
 export function measuredFps(reports, lab, repo) {
-  const ours = pcVerdict((reports ?? []).filter(r => r.standard && r.port === repo), REF_CARD);
-  if (ours.reports.length >= MIN_REPORTS) return { n: ours.reports.length, fps: ours.median, source: 'ours' };
-  const l = lab?.ports?.find(p => p.repo === repo), c = l?.cards[REF_CARD];
-  return c?.n >= MIN_REPORTS ? { ...c, total: l.total, source: 'lab' } : null;
+  const runs = (reports ?? []).filter(r => r.standard && r.port === repo), l = lab?.ports?.find(p => p.repo === repo);
+  for (const card of REF_CARDS) {
+    const ours = pcVerdict(runs, card);
+    if (ours.reports.length >= MIN_REPORTS) return { n: ours.reports.length, fps: ours.median, card, source: 'ours' };
+  }
+  for (const card of REF_CARDS) {
+    const c = l?.cards[card];
+    if (c?.n >= MIN_REPORTS) return { ...c, total: l.total, card, source: 'lab' };
+  }
+  return null;
 }
 
 // Measured beats claimed: the stars read the testers' frame rate when there is one, else the README's.
@@ -47,7 +55,7 @@ export function wanted(p) {
 }
 
 // Live projects first, then wanted level. Within a level, measured ports go first, fastest first:
-// their frame rates come from one card at the same settings. README frame rates come from different PCs,
+// their frame rates come from the test cards at the same settings. README frame rates come from different PCs,
 // so the rest go by GitHub stars.
 export const byProgress = (a, b) =>
   alive(b) - alive(a) ||

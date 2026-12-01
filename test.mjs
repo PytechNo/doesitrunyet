@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { REACH, POWER, REF_CARD, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows } from './assets/board.js';
+import { REACH, POWER, REF_CARDS, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows } from './assets/board.js';
 import { looksLikeSpam, parseReport, labCards, normalizeReadme, readmeFields } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 
@@ -50,20 +50,28 @@ const measuredOrder = [
   p('fast-measured', 'ingame', '20 fps', { stars: 1, ...m(17) }),
 ].sort(byProgress).map(x => x.repo);
 assert.deepEqual(measuredOrder, ['fast-measured', 'slow-measured', 'popular', 'big-claim']);
-// The Lab median on the reference card counts from 3 testers up.
-const labRef = { ports: [{ repo: 'a/x', total: 50, cards: { [REF_CARD]: { n: 3, fps: 15 } } }, { repo: 'b/y', cards: { [REF_CARD]: { n: 2, fps: 30 } } }] };
-assert.deepEqual(measuredFps([], labRef, 'a/x'), { n: 3, fps: 15, total: 50, source: 'lab' }); // total: all its Lab tests
+// The Lab median on a reference card counts from 3 testers up.
+const [NV, AMD] = REF_CARDS;
+const labRef = { ports: [{ repo: 'a/x', total: 50, cards: { [NV]: { n: 3, fps: 15 } } }, { repo: 'b/y', cards: { [NV]: { n: 2, fps: 30 } } }] };
+assert.deepEqual(measuredFps([], labRef, 'a/x'), { n: 3, fps: 15, total: 50, card: NV, source: 'lab' }); // total: all its Lab tests
 assert.equal(measuredFps([], labRef, 'b/y'), null);
 assert.equal(measuredFps([], labRef, 'c/z'), null);
 assert.equal(measuredFps(undefined, undefined, 'a/x'), null);
-// Our own fixed-test runs on the reference card beat the Lab from 3 runs up. Free-settings reports,
+// The AMD card counts too; with both, the first card in REF_CARDS wins.
+const labAmd = { ports: [{ repo: 'a/x', total: 9, cards: { [AMD]: { n: 4, fps: 30 } } }, { repo: 'b/y', total: 9, cards: { [AMD]: { n: 3, fps: 23 }, [NV]: { n: 3, fps: 18 } } }] };
+assert.deepEqual(measuredFps([], labAmd, 'a/x'), { n: 4, fps: 30, total: 9, card: AMD, source: 'lab' });
+assert.equal(measuredFps([], labAmd, 'b/y').card, NV);
+// Our own fixed-test runs on a reference card beat the Lab from 3 runs up. Free-settings reports,
 // other cards and other ports' runs don't count.
-const run = (port, fps, extra) => ({ port, gpu: REF_CARD, fps, standard: true, ...extra });
+const run = (port, fps, extra) => ({ port, gpu: NV, fps, standard: true, ...extra });
 const runs = [run('a/x', 20), run('a/x', 22), run('a/x', 30), run('a/x', 90, { standard: false }), run('a/x', 90, { gpu: 'RTX 5090' }), run('b/y', 90)];
-assert.deepEqual(measuredFps(runs, labRef, 'a/x'), { n: 3, fps: 22, source: 'ours' });
-assert.deepEqual(measuredFps(runs.slice(1), labRef, 'a/x'), { n: 3, fps: 15, total: 50, source: 'lab' }); // 2 runs: the Lab still counts
+assert.deepEqual(measuredFps(runs, labRef, 'a/x'), { n: 3, fps: 22, card: NV, source: 'ours' });
+assert.deepEqual(measuredFps(runs.slice(1), labRef, 'a/x'), { n: 3, fps: 15, total: 50, card: NV, source: 'lab' }); // 2 runs: the Lab still counts
 assert.equal(measuredFps(runs, labRef, 'b/y'), null); // one run, and the Lab has 2
-assert.equal(gpuKey(REF_CARD), REF_CARD);
+// Our runs on either card beat the Lab on either card.
+const amdRuns = [19, 21, 24].map(fps => run('b/y', fps, { gpu: AMD }));
+assert.deepEqual(measuredFps(amdRuns, labAmd, 'b/y'), { n: 3, fps: 21, card: AMD, source: 'ours' });
+for (const card of REF_CARDS) assert.equal(gpuKey(card), card);
 
 // The optimized score: fps scaled up to an RTX 5090, so a weaker test card counts for more.
 assert.equal(optimized(p('a', 'ingame', 'About 22 fps on an RTX 3060', { gpu: 'RTX 3060' })), 88);

@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, REF_CARD, alive, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows, runUrl } from './board.js';
+import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows, runUrl } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -46,7 +46,7 @@ function row(p, i) {
   const stale = p.readmeChangedAt && p.readmeChangedAt > p.checked;
   const n = wanted(p), score = optimized(p);
   const facts = [
-    p.measured && `On an ${REF_CARD}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}${p.measured.total ? ` (${p.measured.total} tests there in all)` : ''}.`,
+    p.measured && `On an ${p.measured.card}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}${p.measured.total ? ` (${p.measured.total} tests there in all)` : ''}.`,
     p.fps && `README: ${p.fps}.`,
     p.stars != null && `${p.stars.toLocaleString('en')} GitHub stars.`,
     p.pushedAt && `Last push ${ago(p.pushedAt)}.`,
@@ -78,7 +78,7 @@ function showVerdict(list, updated) {
   track('verdict', { word, level, top: top?.repo ?? 'none' });
   $('verdict-line').textContent = [
     top && level ? `Furthest along: ${top.name}.` : 'No project claims to boot yet.',
-    top?.measured ? `On an ${REF_CARD}, ${WHO[top.measured.source]} get ${num(top.measured.fps)} fps.` : top?.fps && `Its README says ${top.fps}.`,
+    top?.measured ? `On an ${top.measured.card}, ${WHO[top.measured.source]} get ${num(top.measured.fps)} fps.` : top?.fps && `Its README says ${top.fps}.`,
     next && `Next star: ${next.means.charAt(0).toLowerCase()}${next.means.slice(1)}`,
   ].filter(Boolean).join(' ');
   $('stamp').textContent = [

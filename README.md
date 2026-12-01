@@ -3,7 +3,7 @@
 **Does GTA VI run on PC yet?** A one-page board of every serious port project, ranked on five wanted-level stars by **how far its own README says it gets, and how fast testers measure it**.
 
 - 1 star: boots. 2: you control the player in the open world. 3: 15+ fps there. 4: 25+ fps, measured. 5: a story mission finished and 30+ fps, measured.
-- Measured beats claimed: testers [submit runs](https://github.com/PytechNo/doesitrunyet/issues/new?template=run.yml) with one fixed test (below). Once 3 runs of a port on an RTX 5070 (`REF_CARD` in `assets/board.js`) are approved, its stars use their median frame rate instead of the README's. Until then they use PortWatch Lab's median, once 3 of its testers have run it on that card: it's another site whose testers play at the same settings. A README's own frame rate earns up to 3 stars, because READMEs claim about twice what testers get on the same card.
+- Measured beats claimed: testers [submit runs](https://github.com/PytechNo/doesitrunyet/issues/new?template=run.yml) with one fixed test (below). Once 3 runs of a port on an RTX 5070 or RX 9070 XT (`REF_CARDS` in `assets/board.js`) are approved, its stars use their median frame rate instead of the README's. Until then they use PortWatch Lab's median, once 3 of its testers have run it on one of those cards: it's another site whose testers play at the same settings. With numbers on both cards, the RTX 5070's count. An RX 9070 XT is a bit faster, so the two don't compare exactly. A README's own frame rate earns up to 3 stars, because READMEs claim about twice what testers get on the same card.
 - Same stars? Measured ports go first, fastest first, then the rest by GitHub stars. README frame rates come from each project's own PC, so they don't compare across projects.
 - The answer at the top is the best project's level: Not yet, Barely, Sort of, Almost, Yes. Video links are shown where a project has one.
 - **No ads, no affiliate links, no cookies, no game files.** Visits and clicks are counted with cookie-free [Umami](https://umami.is). MIT-licensed: if this site ever sells out, fork it.
@@ -13,7 +13,7 @@
 | File | What it is | Who edits it |
 |---|---|---|
 | `data/projects.json` | Tracked projects, their claims and proof links, plus scout search terms and ignored repos | A human |
-| `data/reports.json` | Approved runs and reports: port, graphics card, frame rate, and whether it used the fixed test. They feed "Can my PC run it?", and fixed-test runs on the RTX 5070 feed the stars | A human |
+| `data/reports.json` | Approved runs and reports: port, graphics card, frame rate, and whether it used the fixed test. They feed "Can my PC run it?", and fixed-test runs on the RTX 5070 and RX 9070 XT feed the stars | A human |
 | `data/status.json` | Stars, last push, takedowns, README changes, new candidate repos and reports, PortWatch Lab frame rates per card | The scout |
 | `.github/ISSUE_TEMPLATE/run.yml` | The "Submit a run" form, with the fixed test | — |
 | `scripts/scout.mjs` | Refreshes `status.json` from the GitHub API | — |
