@@ -145,6 +145,13 @@
       "checked": "2026-11-30"
     },
     {
+      "repo": "xcl-dev/xcl", "name": "XCL", "approach": "Xbox Series compatibility layer, written from scratch",
+      "claimed": "menu",
+      "fps": "About 5 fps in its 3D world, 30 fps in its menus",
+      "note": "Its README doesn't name the game: it lists \"a newer retail game\" whose 3D world loads and is visible, with graphical artifacts, and doesn't say you can play there yet. Runs Minecraft Preview and Unicorn Overlord fully. AMD cards need its amd-dev branch.",
+      "checked": "2026-12-01T13:02:18Z"
+    },
+    {
       "repo": "zortos293/XSEmu", "name": "XSEmu", "approach": "Launcher + runner built on XCL",
       "claimed": null,
       "note": "Makes no claims for any game. A launcher that installs the other runners.",
