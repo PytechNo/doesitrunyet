@@ -113,6 +113,11 @@ for (const x of JSON.parse(readFileSync(new URL('data/projects.json', import.met
   assert.ok(!x.proof || /^https:\/\//.test(x.proof), `${x.repo}: proof link isn't https`);
   assert.ok(x.gpu == null || gpuKey(x.gpu) === x.gpu, `${x.repo}: write gpu the way gpuKey gives it`);
 }
+// Private builds have no repo, so nothing scouts, ranks or reports them; each links its author's public post.
+for (const x of JSON.parse(readFileSync(new URL('data/projects.json', import.meta.url))).private ?? []) {
+  assert.ok(x.name && !x.repo, `private build "${x.name}": needs a name and no repo`);
+  assert.ok(/^https:\/\//.test(x.link) && !isNaN(Date.parse(x.checked)), `${x.name}: needs an https link and a checked date`);
+}
 for (const k of Object.keys(POWER)) assert.equal(gpuKey(k), k, `POWER key ${k}`);
 
 // One name per card, from WebGL renderer strings and from how people type it.

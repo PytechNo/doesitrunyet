@@ -12,7 +12,7 @@
 
 | File | What it is | Who edits it |
 |---|---|---|
-| `data/projects.json` | Tracked projects, their claims and proof links, plus scout search terms and ignored repos | A human |
+| `data/projects.json` | Tracked projects, their claims and proof links, private builds, plus scout search terms and ignored repos | A human |
 | `data/reports.json` | Approved runs and reports: port, graphics card, frame rate, and whether it used the fixed test. They feed "Can my PC run it?", and fixed-test runs on the RTX 5070 feed the stars | A human |
 | `data/status.json` | Stars, last push, takedowns, README changes, new candidate repos and reports, PortWatch Lab frame rates per card | The scout |
 | `.github/ISSUE_TEMPLATE/run.yml` | The "Submit a run" form, with the fixed test | — |
@@ -28,6 +28,10 @@ The scout never edits claims. When a tracked README changes, the board shows "RE
 Set `claimed` to the furthest step the README states: `boots` → `menu` → `ingame` → `mission`. Put the frame rate the README gives for open-world play first in `fps` (the stars read the first number). `proof` is an optional video URL. `assets/board.js` turns these into stars.
 
 `gpu` is the card that frame rate was measured on, written the way `gpuKey` gives it (`RTX 4070 Super`). It feeds the optimized score: the fps scaled up to an RTX 5090 with `POWER` in `assets/board.js`, from Tom's Hardware's rasterization table at 1440p Ultra. A card missing from `POWER` gets no score until you add its number from that table. Leave `gpu` out when the README doesn't say which card its frame rate is from.
+
+### Private builds
+
+A build with no public repo or download goes in `projects.json` → `private`: `name`, `link` (the author's public post), `approach`, `note` and `checked`. It shows under the board in its own unranked list, tagged "Not released", with no stars, no run link and no place in "Can my PC run it?", since nobody else can test it. The scout and the card pages read only `projects`, so they never see it. When it goes public, move it into `projects` with its repo.
 
 ### Submit a run: the fixed test
 

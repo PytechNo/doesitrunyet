@@ -186,6 +186,14 @@
       "checked": "2026-12-01T19:15:00Z"
     }
   ],
+  "private": [
+    {
+      "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",
+      "approach": "Its own translation layer, written from scratch, not based on VIctory",
+      "note": "Boots, plays the intro and videos with sound, gets through the menus and loading screens, and reaches the prologue's opening title card. The 3D world doesn't draw yet. Says about 76% of the game's pipelines translate so far, on a Ryzen 7 9800X3D and an RTX 5080. Its author says it won't be released for now because it needs files that can't be shared.",
+      "checked": "2026-12-01"
+    }
+  ],
   "ignore": [
     "4lwayz/portwatch-vi", "vuyp/gta6-pc-race", "LuckyHead11/ViceLauncher", "Guernica4u/GTA6-PC-Port-Archive",
     "omonkeyz/xbox-emulator", "Freminet/ScarlettX"

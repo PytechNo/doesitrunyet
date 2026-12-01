@@ -25,7 +25,7 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; } /* else a class's display (.pc-form, .card-list a) shows what the card search hid */
 body { margin: 0; background: var(--night); color: var(--text); font: 18px/1.45 var(--body); -webkit-text-size-adjust: 100%; }
-h1, h2, h3, p { margin: 0; }
+h1, h2, h3, h4, p { margin: 0; }
 a { color: inherit; text-underline-offset: 3px; }
 a:hover { color: var(--teal); }
 :focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 2px; }
@@ -102,6 +102,9 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .port.down { opacity: .7; }
 .port.down .port-name { text-decoration: line-through; }
 .empty { color: var(--muted); }
+.private-builds { display: grid; gap: 14px; margin-top: 40px; }
+.private-builds > p { max-width: 62ch; color: var(--muted); }
+.port.private { grid-template-columns: minmax(0, 1fr); box-shadow: none; } /* no rank or stars, and never the leader */
 
 .earned { fill: var(--gold); }
 .unreached { fill: var(--dim); }

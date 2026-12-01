@@ -69,6 +69,14 @@ function row(p, i) {
       alive(p) && h('a', { class: 'run-link', href: runUrl(p.repo, p.name), 'data-umami-event': 'submit-run', 'data-umami-event-from': 'row', 'data-umami-event-repo': p.repo }, 'Submit a run')));
 }
 
+// A build with no public repo or release (projects.json → private): no stars, no runs, never in the answer.
+const privateRow = p => h('li', { class: 'port private' },
+  h('div', { class: 'port-main' },
+    h('h4', { class: 'port-name' }, h('a', { href: p.link, 'data-umami-event': 'private-build', 'data-umami-event-name': p.name }, p.name)),
+    h('p', { class: 'port-approach' }, p.approach, h('span', { class: 'tag' }, 'Not released')),
+    p.note && h('p', { class: 'port-note' }, p.note),
+    h('p', { class: 'port-facts' }, `From its author's public post, checked ${day.format(new Date(p.checked))}.`)));
+
 function showVerdict(list, updated) {
   const { word, level, top } = verdict(list);
   $('verdict-word').textContent = word;
@@ -208,6 +216,8 @@ try {
   };
   document.querySelectorAll('[data-sort]').forEach(b => b.addEventListener('click', () => sortBy(b.dataset.sort)));
   sortBy('stars');
+  $('private').replaceChildren(...(data.private ?? []).map(privateRow));
+  $('private-builds').hidden = !data.private?.length;
 } catch (e) {
   console.error(e);
   track('board-error', { message: e.message });
