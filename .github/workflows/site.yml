@@ -48,6 +48,13 @@ jobs:
       # Card pages and sitemap.xml, from the data just committed (not committed themselves).
       - run: npm run build
 
+      # Pages lets browsers keep assets 10 minutes, so new HTML could run a cached old app.js. The commit stamp on each
+      # link makes new pages fetch new code. After the scout's commit, so the stamp never lands in the repo.
+      - name: Stamp asset links
+        run: |
+          sed -i "s#\(assets/style\.css\|assets/app\.js\|\./board\.js\)\([\"']\)#\1?v=${GITHUB_SHA::7}\2#g" index.html assets/app.js gpu/index.html gpu/*/index.html
+          grep -q "app.js?v=" index.html && grep -q "board.js?v=" assets/app.js
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
