@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows, runUrl } from './board.js';
+import { WANTED, WORDS, MIN_RAM, alive, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows, runUrl } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -111,17 +111,30 @@ function detectGpu() {
 const num = x => x.toLocaleString('en', { maximumFractionDigits: 1 });
 const day = new Intl.DateTimeFormat('en', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 
+const plural = (n, one, many) => `${n === 1 ? 'one' : n === 2 ? 'two' : n} ${n === 1 ? one : many}`;
+
+// The answer panel's text: what it rests on (board.js pcVerdict says which side answers, and whether it's early) and one plain line.
 function pcAnswer(v, port) {
-  const n = v.reports.length, fps = v.reports.map(r => num(r.fps)), lab = v.lab;
-  if (!v.key) return ['Pick your card', 'Choose your graphics card to see what people with the same card got.'];
-  if (n >= MIN_REPORTS) return [WORDS[v.level], `${n} people with ${v.key} reported ${port}: ${num(v.median)} fps is typical, from ${fps[0]} to ${fps.at(-1)}. Their reports are listed below.`];
-  if (!port) return ['Not tested yet', `Nobody has reported a frame rate with ${v.key} on any port yet, here or at PortWatch Lab, another site.`];
-  // Too few reports here, so PortWatch Lab's median answers when it has enough tests (board.js pcVerdict).
-  const ours = n && `${n === 1 ? 'One report' : `${n} reports`} for ${port} with ${v.key} here so far: ${fps.join(' and ')} fps.`;
-  const there = lab && `PortWatch Lab, another site, has ${lab.n === 1 ? 'one test' : `${lab.n} tests`} of ${port} with ${v.key} at the fixed test, 1440p upscaled to 4K: ${num(lab.fps)} fps${lab.n > 1 ? ' is the median' : ''}.`;
-  return v.level == null ? ['Too few reports', [ours, there, `The answer needs at least ${MIN_REPORTS}.`].filter(Boolean).join(' ')]
-    : [WORDS[v.level], [there, ours].filter(Boolean).join(' ')];
+  if (!v.key) return { word: 'Pick your card', line: 'Choose your graphics card to see what players with the same card got.' };
+  if (!port) return { word: 'Not tested yet', line: `Nobody has reported a frame rate with ${v.key} yet, here or at PortWatch Lab. Yours would be the first.` };
+  const lab = v.from === 'lab', count = lab ? plural(v.runs, 'PortWatch Lab test', 'PortWatch Lab tests') : plural(v.runs, 'run', 'runs');
+  const ours = lab && v.reports.length ? ` There ${v.reports.length === 1 ? 'is one report' : `are ${plural(v.reports.length, 'report', 'reports')}`} here too, below.` : '';
+  const fps = v.reports.map(r => num(r.fps));
+  return {
+    word: WORDS[v.level],
+    fps: num(v.fps),
+    basis: v.early ? `Early answer: ${count}` : `Median of ${count}`,
+    line: (v.early ? `Only ${count} so far, so the real answer could be a step higher or lower. Add yours to firm it up.`
+      : lab ? 'From PortWatch Lab, another site whose testers use the same fixed test, 1440p upscaled to 4K.'
+      : `The typical frame rate in the open world. The runs went from ${fps[0]} to ${fps.at(-1)} fps.`) + ours,
+  };
 }
+
+const runItem = r => h('li', {},
+  h('strong', {}, `${num(r.fps)} fps`),
+  h('span', {}, [r.cpu ?? 'CPU not given', r.ram && `${r.ram} GB RAM`].filter(Boolean).join(' · ')),
+  h('span', { class: 'pc-run-meta' }, [r.standard ? 'Fixed test' : 'Own settings', day.format(new Date(r.date)), r.build].filter(Boolean).join(' · '), ' · ',
+    h('a', { href: r.url, 'data-umami-event': 'mypc-report' }, `Report #${r.url.split('/').pop()}`)));
 
 // The port whose README asks for an NVIDIA RTX card and MIN_RAM, so only its answer warns about them.
 // Now Darner on Codeberg, whose README asks for both too (re-read 2 December).
@@ -149,12 +162,18 @@ function setupPc(reports, status, projects) {
     const ram = Number($('pc-ram').value), port = $('pc-port').value;
     const v = pcVerdict(reports.filter(r => r.port === port), key, ram, labOf(port)?.cards);
     const name = ports.find(p => p.repo === port)?.name;
-    const [word, line] = pcAnswer(v, name);
+    const a = pcAnswer(v, name);
     Object.assign($('pc-submit').dataset, { runPort: port, runGpu: v.key ?? '' });
     $('pc-submit').textContent = !v.key ? 'Submit your run' : v.reports.length || v.lab ? `Add your ${v.key} run` : `Be the first with ${v.key}`;
-    $('pc-word').textContent = word;
-    $('pc-word').dataset.tone = v.level == null ? 'none' : v.level === 5 ? 'yes' : v.level >= 3 ? 'sortof' : 'no';
-    $('pc-line').textContent = line;
+    $('pc-answer').dataset.tone = v.level == null ? 'none' : v.level === 5 ? 'yes' : v.level >= 3 ? 'sortof' : 'no';
+    $('pc-answer').toggleAttribute('data-early', v.early);
+    $('pc-for').textContent = v.key && name ? `${name} on ${v.key}` : '';
+    $('pc-word').textContent = a.word;
+    $('pc-fps').replaceChildren(...(a.fps ? [h('strong', {}, a.fps), ' fps typical'] : []));
+    $('pc-basis').textContent = a.basis ?? '';
+    $('pc-line').textContent = a.line;
+    $('pc-scale').hidden = v.level == null;
+    for (const li of $('pc-scale').children) li.toggleAttribute('aria-current', Number(li.dataset.level) === v.level);
     // The card's own page, which the build makes for every card with a row (scripts/build.mjs).
     $('pc-page').replaceChildren(...(v.key && cardRows(v.key, reports, status, projects, 1).length
       ? [h('a', { href: `gpu/${cardSlug(v.key)}/`, 'data-umami-event': 'mypc-card-page' }, `Every port tested on ${v.key}`)] : []));
@@ -162,20 +181,29 @@ function setupPc(reports, status, projects) {
       v.key && !v.rtx && `${name}'s README asks for an NVIDIA RTX card, and ${v.key} isn't one.`,
       v.lowRam && `${name}'s README asks for ${MIN_RAM} GB of RAM, and you picked ${ram} GB.`,
     ].filter(Boolean).join(' ');
-    const fast = fastestPorts(lab, v.key);
-    $('pc-fastest').replaceChildren(...(fast.length ? [
-      `Separately, testers with ${v.key} at PortWatch Lab, another site, got: `,
-      ...fast.flatMap((p, i) => [i ? ', then ' : '',
-        h('a', { href: repoUrl(projects.find(x => x.repo === p.repo) ?? p), 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': p.repo }, p.name),
-        ` ${num(p.fps)} fps (median of ${p.n} tests${p.total ? `, ${p.total} there in all` : ''})`]),
-      ". They all run the fixed test, 1440p upscaled to 4K, so compare them only with reports marked fixed test. PortWatch Lab publishes these medians but only its last 15 runs per port, so its tests aren't listed here. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.",
-    ] : []));
-    $('pc-reports').replaceChildren(...[...v.reports].sort((a, b) => b.date.localeCompare(a.date)).map(r => h('li', {},
+    // Our reports, newest first. A PortWatch Lab answer has none of its own tests to list: the Lab publishes medians only.
+    $('pc-runs-box').hidden = !v.reports.length;
+    $('pc-runs-title').textContent = v.from === 'lab' ? 'Reports here' : 'The runs behind this answer';
+    $('pc-runs-note').textContent = v.from === 'lab' ? "They aren't part of the answer above, which comes from PortWatch Lab." : '';
+    $('pc-reports').replaceChildren(...[...v.reports].sort((x, y) => y.date.localeCompare(x.date)).map(runItem));
+    // The card page's rows (MIN_REPORTS up), one per port: fixed-test medians first, since only they compare across ports.
+    const best = v.key ? cardRows(v.key, reports, status, projects).filter((r, i, all) => all.findIndex(x => x.repo === r.repo) === i) : [];
+    $('pc-side').hidden = !best.length;
+    $('pc-best-title').textContent = `Fastest ports on ${v.key}`;
+    $('pc-best').replaceChildren(...best.map(r => h('li', {},
+      h('button', { type: 'button', 'data-port': r.repo, 'aria-pressed': String(r.repo === port), 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': r.repo }, r.name),
       h('strong', {}, `${num(r.fps)} fps`),
-      ` · ${r.standard ? 'fixed test' : 'own settings'} · ${r.ram ? `${r.ram} GB RAM` : 'RAM not given'} · ${r.build ?? 'build not given'} · ${day.format(new Date(r.date))} · `,
-      h('a', { href: r.url, 'data-umami-event': 'mypc-report' }, `Report #${r.url.split('/').pop()}`))));
-    return { port: port || 'none', gpu: v.key ?? 'none', ram: ram || 'unset', word };
+      h('small', {}, r.source === 'lab' ? `Median of ${r.n} PortWatch Lab tests` : `Median of ${r.n} runs here${r.fixed ? '' : ', own settings'}`))));
+    return { port: port || 'none', gpu: v.key ?? 'none', ram: ram || 'unset', word: a.word, early: v.early };
   };
+  // A port in the fastest list picks that port, then the answer is redrawn like any other pick.
+  $('pc-best').addEventListener('click', e => {
+    const b = e.target.closest('button[data-port]');
+    if (!b) return;
+    $('pc-port').value = b.dataset.port;
+    $('pc-port').dispatchEvent(new Event('change', { bubbles: true }));
+    $('pc-answer').scrollIntoView({ block: 'nearest' });
+  });
   // Track only picks: the first show() runs on every page load.
   $('pc-form').addEventListener('change', () => {
     const v = show();
@@ -237,6 +265,7 @@ Promise.all([reportsLoad, statusLoad, projectsLoad]).then(([d, s, pr]) => {
   console.error(e);
   $('pc-word').textContent = 'Offline';
   $('pc-line').textContent = "Couldn't load the reports. Try again in a minute.";
+  $('pc-scale').hidden = true;
 });
 try {
   // Without reports the board still ranks, on PortWatch Lab's numbers alone.

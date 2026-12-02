@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { REACH, POWER, REF_CARDS, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows } from './assets/board.js';
+import { REACH, POWER, REF_CARDS, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
 import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshCodeberg, byName } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 import worker, { runIssue } from './worker/index.js';
@@ -222,6 +222,10 @@ Intel Core i5-13600K
 
 32 GB
 
+### RAM type
+
+DDR5
+
 ### Operating system
 
 Windows 11
@@ -239,8 +243,10 @@ assert.equal(siteRun(form(), 'https://github.com/readmet3xt-lab/foxhound/issues/
 // The site's run form: the worker files a run as an issue that the scout reads like one from run.yml.
 const fd = o => { const f = new FormData(); for (const [k, v] of Object.entries(o)) f.set(k, v); return f; };
 const ports = [{ repo: 'readmet3xt-lab/foxhound', name: 'foxhound' }, { link: 'https://example.com/post', name: 'Private' }];
-const good = { port: 'readmet3xt-lab/foxhound', gpu: 'NVIDIA GeForce RTX 5070', fps: '17.4', test: 'on', screenshot: 'https://i.imgur.com/a.png', name: 'Sam @octocat', cpu: 'Ryzen 5 5600', ram: '16 GB', os: 'Windows 11' };
+const good = { port: 'readmet3xt-lab/foxhound', gpu: 'NVIDIA GeForce RTX 5070', fps: '17.4', test: 'on', screenshot: 'https://i.imgur.com/a.png', name: 'Sam @octocat', cpu: 'Ryzen 5 5600', ram: '16 GB', ramtype: 'DDR4', os: 'Windows 11' };
 const filed = runIssue(fd(good), ports);
+assert.match(filed.body, /### RAM\n\n16 GB\n\n### RAM type\n\nDDR4\n/); // run.yml's headings, RAM first so the scout reads the size
+assert.match(runIssue(fd({ ...good, ramtype: 'DDR9 <b>' }), ports).body, /### RAM type\n\n_No response_/);
 assert.equal(filed.title, 'Run: foxhound on RTX 5070');
 assert.deepEqual(filed.labels, ['run']);
 assert.deepEqual(siteRun(filed.body), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'Sam @\u200boctocat', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', cpu: 'Ryzen 5 5600', ram: 16, fps: 17.4, build: null, date: '2026-12-01', standard: true });
@@ -278,7 +284,10 @@ const r = (gpu, fps, ram = 32) => ({ gpu, fps, ram, date: '2026-11-30', url: 'u'
 const rs = [r('RTX 3060', 12), r('RTX 3060', 14), r('RTX 3060', 30), r('RTX 3060', 16), r('RTX 3060 Laptop', 40), r('RX 7800 XT', 16)];
 assert.equal(pcVerdict(rs, 'NVIDIA GeForce RTX 3060', 32).median, 15);
 assert.equal(pcVerdict(rs, 'RTX 3060', 32).level, 3);
-assert.equal(pcVerdict(rs, 'RTX 3060 Laptop GPU', 32).level, null); // one report isn't enough
+assert.equal(pcVerdict(rs, 'RTX 3060', 32).early, false);
+assert.equal(pcVerdict(rs, 'RTX 3060 Laptop GPU', 32).level, 5); // one report answers, flagged early
+assert.equal(pcVerdict(rs, 'RTX 3060 Laptop GPU', 32).early, true);
+assert.equal(pcVerdict(rs, 'RTX 4090', 32).level, null); // no report, no answer
 assert.equal(pcVerdict(rs, 'RTX 3060', 16).lowRam, true);
 assert.equal(pcVerdict(rs, 'RTX 3060', 0).lowRam, false); // RAM not picked
 assert.equal(pcVerdict(rs, 'RX 7800 XT', 32).rtx, false);
@@ -287,7 +296,9 @@ assert.equal(pcVerdict(rs, 'Intel UHD 630', 32).key, null);
 const labRs = { 'RTX 3060': { n: 36, fps: 8.9 }, 'RTX 3060 Laptop': { n: 30, fps: 26 }, 'RX 7800 XT': { n: 2, fps: 20 } };
 assert.equal(pcVerdict(rs, 'RTX 3060 Laptop', 32, labRs).level, 4);
 assert.equal(pcVerdict(rs, 'RTX 3060', 32, labRs).level, 3); // our 4 reports beat the Lab's 8.9 fps
-assert.equal(pcVerdict(rs, 'RX 7800 XT', 32, labRs).level, null); // 2 Lab tests aren't enough either
+assert.equal(pcVerdict(rs, 'RTX 3060 Laptop', 32, labRs).from, 'lab'); // 30 Lab tests beat our 1 report
+assert.deepEqual((({ from, fps, runs, early }) => ({ from, fps, runs, early }))(pcVerdict(rs, 'RX 7800 XT', 32, labRs)),
+  { from: 'lab', fps: 20, runs: 2, early: true }); // under 3 on both sides: the side with more runs answers early
 assert.equal(pcVerdict([], 'Intel UHD 630', 32, labRs).lab, null);
 
 // Every approved report names a tracked port, a card the page can match, a frame rate and a GitHub issue.
@@ -324,9 +335,6 @@ const lab = { ports: [
   { repo: 'a/slow', name: 'Slow', total: 80, cards: { 'RTX 5070': { n: 31, fps: 15 } } },
   { repo: 'b/fast', name: 'Fast', cards: { 'RTX 5070': { n: 18, fps: 18 }, 'RTX 4060': { n: 2, fps: 12 } } },
 ] };
-assert.deepEqual(fastestPorts(lab, 'RTX 5070').map(p => [p.repo, p.total]), [['b/fast', undefined], ['a/slow', 80]]);
-assert.deepEqual(fastestPorts(lab, 'RTX 4060'), []); // under 3 reports
-assert.deepEqual(fastestPorts(undefined, 'RTX 5070'), []); // scout hasn't fetched it yet
 // The port list for a card: ports tested on it at least once, here or at the Lab, most tested first.
 const projs = [{ repo: 'a/slow' }, { repo: 'b/fast' }, { repo: 'c/none' }], one = [{ port: 'a/slow', gpu: 'RTX 4060', fps: 9 }];
 assert.deepEqual(portsOn('RTX 4060', one, lab, projs).map(p => p.repo), ['b/fast', 'a/slow']); // 2 Lab tests beat 1 report

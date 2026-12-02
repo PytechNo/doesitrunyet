@@ -118,17 +118,22 @@ export const MIN_RAM = 32;
 export const MIN_REPORTS = 3;
 
 // labCards is the port's PortWatch Lab cards (status.json → lab): with too few of our reports, its median answers instead.
+// Under MIN_REPORTS on both sides, the side with more runs still answers, flagged early: one run gives a different word
+// than its setup's median about 1 time in 3 (lab-runs.json and reports.json, 2 Dec 2026), so the page says so.
 export function pcVerdict(reports, gpu, ram, labCards) {
   const key = gpuKey(gpu);
   const mine = key ? reports.filter(r => gpuKey(r.gpu) === key).sort((a, b) => a.fps - b.fps) : [];
   const n = mine.length;
   const median = n ? (mine[(n - 1) >> 1].fps + mine[n >> 1].fps) / 2 : null;
-  const lab = (key && labCards?.[key]) || null;
+  const lab = (key && labCards?.[key]) || null, labN = lab?.n ?? 0;
+  const from = n >= MIN_REPORTS ? 'ours' : labN >= MIN_REPORTS ? 'lab' : n || labN ? (n >= labN ? 'ours' : 'lab') : null;
+  const fps = from === 'ours' ? median : from === 'lab' ? lab.fps : null, runs = from === 'ours' ? n : labN;
   return {
-    key, reports: mine, median, lab,
+    key, reports: mine, median, lab, from, fps, runs,
+    early: !!from && runs < MIN_REPORTS,
     rtx: !!key?.startsWith('RTX'),
     lowRam: ram > 0 && ram < MIN_RAM,
-    level: n >= MIN_REPORTS ? fpsLevel(median) : lab?.n >= MIN_REPORTS ? fpsLevel(lab.fps) : null,
+    level: from ? fpsLevel(fps) : null,
   };
 }
 
@@ -159,9 +164,3 @@ export function cardRows(key, reports, status, projects, min = MIN_REPORTS) {
 // The run form on GitHub, with the port and card filled in (issue forms read field ids from the query string).
 export const runUrl = (repo, name, gpu) => 'https://github.com/PytechNo/doesitrunyet/issues/new?' +
   new URLSearchParams({ template: 'run.yml', title: `Run: ${[name, gpu].filter(Boolean).join(' on ')}`, ...(repo && { port: repo }), ...(gpu && { gpu }) });
-
-// Ports with enough PortWatch Lab reports on this card (status.json → lab), fastest first.
-export const fastestPorts = (lab, key) => (lab?.ports ?? [])
-  .map(p => ({ repo: p.repo, name: p.name, total: p.total, ...p.cards[key] }))
-  .filter(p => p.n >= MIN_REPORTS)
-  .sort((a, b) => b.fps - a.fps);

@@ -53,6 +53,11 @@ body:
       label: RAM
       options: [8 GB, 16 GB, 24 GB, 32 GB, 48 GB, 64 GB, 96 GB, 128 GB or more]
   - type: dropdown
+    id: ramtype
+    attributes:
+      label: RAM type
+      options: [DDR5, DDR4, DDR3, Not sure]
+  - type: dropdown
     id: os
     attributes:
       label: Operating system

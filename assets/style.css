@@ -140,23 +140,57 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 .pc-form select, .pc-form select::picker(select) { appearance: base-select; }
 .pc-form select::picker(select) { position-try-order: normal; min-block-size: min(10rem, 50vh); border: 2px solid var(--line); border-radius: 6px; background: var(--night-up); color: var(--text); }
 .pc-detected { margin-top: 10px; font-size: 1rem; color: var(--muted); }
-.pc-word { margin-top: 28px; font-family: var(--display); font-size: clamp(2.6rem, 9vw, 5rem); line-height: 1; text-transform: uppercase; color: var(--pink); }
-.pc-word[data-tone="sortof"] { color: var(--gold); }
-.pc-word[data-tone="yes"] { color: var(--teal); }
-.pc-word[data-tone="none"] { color: var(--muted); }
-.pc-line { max-width: 56ch; margin-top: 12px; font-weight: 600; }
-.pc-warn { max-width: 56ch; margin-top: 8px; color: var(--gold); }
-.pc-warn:empty { display: none; }
-.pc-page { margin-top: 8px; font-weight: 600; }
-.pc-page:empty { display: none; }
-.pc-page a { color: var(--teal); }
-.pc-submit { margin-top: 16px; }
-.pc-fastest { max-width: 56ch; margin-top: 12px; }
-.pc-fastest:empty { display: none; }
-.pc-fastest a { font-weight: 600; color: var(--teal); }
-.pc-reports { display: grid; gap: 8px; margin: 20px 0 0; padding: 0; list-style: none; }
-.pc-reports li { padding: 12px 16px; border-radius: 10px; background: var(--night-up); font-size: 1rem; }
-.pc-reports a { font-weight: 600; color: var(--teal); }
+/* The answer: a panel topped in its verdict color like the card tiles, the runs under it, the fastest ports beside it. */
+.pc-result { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); align-items: start; gap: 24px 32px; margin-top: 28px; }
+.pc-main { display: grid; gap: 28px; }
+.pc-answer { --tone: var(--dim); display: grid; gap: 12px; padding: 24px; border-top: 4px solid var(--tone); border-radius: 14px; background: var(--night-up); }
+.pc-answer[data-tone="no"] { --tone: var(--pink); }
+.pc-answer[data-tone="sortof"] { --tone: var(--gold); }
+.pc-answer[data-tone="yes"] { --tone: var(--teal); }
+.pc-answer[data-early] { border-top-style: dashed; }
+.pc-for { font-weight: 600; color: var(--muted); }
+.pc-for:empty, .pc-fps:empty, .pc-basis:empty, .pc-warn:empty, .pc-page:empty { display: none; }
+.pc-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; }
+.pc-word { font-family: var(--display); font-size: clamp(2.6rem, 8vw, 4.5rem); line-height: 1; text-transform: uppercase; color: var(--tone); }
+.pc-answer[data-tone="none"] .pc-word { color: var(--muted); } /* --dim is too faint for text */
+.pc-fps { color: var(--muted); }
+.pc-fps strong { margin-right: 6px; font-family: var(--display); font-size: clamp(2rem, 5vw, 2.75rem); font-weight: 400; line-height: 1; color: var(--text); }
+.pc-basis { justify-self: start; padding: 2px 12px; border: 1px solid var(--teal); border-radius: 999px; font-size: .9rem; font-weight: 600; color: var(--teal); }
+.pc-answer[data-early] .pc-basis { border-color: var(--gold); color: var(--gold); }
+.pc-line { max-width: 56ch; }
+.pc-scale { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 4px 0 0; padding: 0; list-style: none; font-size: .85rem; color: var(--muted); }
+.pc-scale li { padding-top: 6px; border-top: 3px solid var(--line); }
+.pc-scale b { display: block; font-size: .95rem; color: var(--text); }
+.pc-scale li[aria-current] { border-top-color: var(--tone); color: var(--text); }
+.pc-scale li[aria-current] b { color: var(--tone); }
+.pc-warn { max-width: 56ch; color: var(--gold); }
+.pc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 8px; }
+.pc-page a { font-weight: 600; color: var(--teal); }
+.pc-note { max-width: 56ch; margin-top: 4px; font-size: .95rem; color: var(--muted); }
+.pc-runs { display: grid; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+.pc-runs li { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 2px 16px; align-items: baseline; padding: 12px 16px; border-radius: 10px; background: var(--night-up); font-size: 1rem; }
+.pc-runs strong { grid-row: span 2; font-family: var(--display); font-size: 1.6rem; font-weight: 400; line-height: 1.1; }
+.pc-run-meta { font-size: .9rem; color: var(--muted); }
+.pc-runs a { font-weight: 600; color: var(--teal); }
+.pc-side { padding: 20px 24px; border: 1px solid var(--line); border-radius: 14px; }
+.pc-best { display: grid; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+.pc-best li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 0 12px; }
+.pc-best button { justify-self: start; min-height: 32px; padding: 0; border: 0; background: none; color: var(--teal); font: 600 1.05rem var(--body); text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.pc-best button:hover { color: var(--text); }
+.pc-best button[aria-pressed="true"] { color: var(--text); text-decoration: none; }
+.pc-best button[aria-pressed="true"]::after { content: "Shown"; margin-left: 8px; padding: 1px 8px; border-radius: 4px; background: var(--line); font-size: .8rem; vertical-align: 2px; }
+.pc-best strong { font-variant-numeric: tabular-nums; }
+.pc-best small { grid-column: 1 / -1; font-size: .85rem; color: var(--muted); }
+.pc-how { max-width: 62ch; margin-top: 32px; color: var(--muted); }
+.pc-how summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--text); cursor: pointer; }
+.pc-how p + p { margin-top: 10px; }
+.pc-how a { color: var(--text); }
+@media (max-width: 900px) { .pc-result { grid-template-columns: 1fr; } }
+@media (max-width: 480px) {
+  .pc-answer { padding: 20px 16px; }
+  .pc-scale { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 10px; }
+  .pc-runs li { grid-template-columns: 4.5rem minmax(0, 1fr); padding: 12px; }
+}
 
 /* Card pages (scripts/build.mjs): the main hero without the skyline. */
 .card-hero { padding-bottom: 72px; }

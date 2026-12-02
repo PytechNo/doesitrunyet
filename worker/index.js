@@ -32,6 +32,7 @@ export function runIssue(f, projects) {
       section('Screenshot with an fps overlay', shot),
       section('CPU', line(f.get('cpu'), 80)),
       section('RAM', line(f.get('ram'), 20)),
+      section('RAM type', /^DDR[345]$/.exec(f.get('ramtype') ?? '')?.[0]),
       section('Operating system', line(f.get('os'), 20)),
       section('Port build or commit', line(f.get('build'), 60)),
       section('Your name', line(f.get('name'), 40)),

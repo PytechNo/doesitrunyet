@@ -137,6 +137,9 @@
             <option value="">Pick one</option><option>8 GB</option><option>16 GB</option><option>24 GB</option>
             <option>32 GB</option><option>48 GB</option><option>64 GB</option><option>96 GB</option><option>128 GB or more</option>
           </select></label>
+          <label>RAM type, optional <select name="ramtype">
+            <option value="">Pick one</option><option>DDR5</option><option>DDR4</option><option>DDR3</option><option value="">Not sure</option>
+          </select></label>
           <label>Operating system, optional <select name="os">
             <option value="">Pick one</option><option>Windows 11</option><option>Windows 10</option><option>Linux</option><option>Other</option>
           </select></label>
@@ -155,7 +158,7 @@
     <section class="section mypc" id="mypc" aria-labelledby="mypc-title">
       <div class="wrap">
         <h2 id="mypc-title">Can my PC run it?</h2>
-        <p class="mypc-intro">Frame rates people reported for a port on the same graphics card as yours. Each is the frame rate in the game world without frame generation, one report per person, and links to the report. Ports taken down on GitHub leave this list, with their reports. Runs submitted here use a fixed test, 1440p upscaled to 4K, like PortWatch Lab, another site, which publishes medians but only its last 15 runs per port. When a port has too few reports here, PortWatch Lab's median for your card answers instead, and its fastest ports on your card show under the answer. <a href="#submit" data-umami-event="submit-run" data-umami-event-from="mypc">Submit a run</a>. <a href="gpu/" data-umami-event="mypc-cards">Every card tested</a> has its own page.</p>
+        <p class="mypc-intro">Pick your graphics card and a port. You'll see the frame rate players with the same card got.</p>
         <form class="pc-form" id="pc-form">
           <label>Graphics card <select id="pc-gpu"><option value="">Loading</option></select></label>
           <label>Port <select id="pc-port"><option value="">Loading</option></select></label>
@@ -165,15 +168,49 @@
           </select></label>
         </form>
         <p class="pc-detected" id="pc-detected"></p>
-        <div class="pc-result" aria-live="polite">
-          <p class="pc-word" id="pc-word"></p>
-          <p class="pc-line" id="pc-line"></p>
-          <p class="pc-page" id="pc-page"></p>
-          <p class="pc-warn" id="pc-warn"></p>
-          <a class="button pc-submit" id="pc-submit" href="#submit" data-umami-event="submit-run" data-umami-event-from="mypc-answer">Submit your run</a>
-          <p class="pc-fastest" id="pc-fastest"></p>
-          <ul class="pc-reports" id="pc-reports"></ul>
+        <div class="pc-result">
+          <div class="pc-main">
+            <div class="pc-answer" id="pc-answer" data-tone="none" aria-live="polite">
+              <p class="pc-for" id="pc-for"></p>
+              <div class="pc-head">
+                <p class="pc-word" id="pc-word">Loading</p>
+                <p class="pc-fps" id="pc-fps"></p>
+              </div>
+              <p class="pc-basis" id="pc-basis"></p>
+              <p class="pc-line" id="pc-line"></p>
+              <!-- The steps of fpsLevel in assets/board.js, which also gives the board its stars. -->
+              <ol class="pc-scale" id="pc-scale" aria-label="What the answer means" hidden>
+                <li data-level="2"><b>Barely</b>under 15 fps</li>
+                <li data-level="3"><b>Sort of</b>15 fps or more</li>
+                <li data-level="4"><b>Almost</b>25 fps or more</li>
+                <li data-level="5"><b>Yes</b>30 fps or more</li>
+              </ol>
+              <p class="pc-warn" id="pc-warn"></p>
+              <p class="pc-actions">
+                <a class="button pc-submit" id="pc-submit" href="#submit" data-umami-event="submit-run" data-umami-event-from="mypc-answer">Submit your run</a>
+                <span class="pc-page" id="pc-page"></span>
+              </p>
+            </div>
+            <div class="pc-runs-box" id="pc-runs-box" hidden>
+              <h3 id="pc-runs-title">The runs behind this answer</h3>
+              <p class="pc-note" id="pc-runs-note"></p>
+              <ul class="pc-runs" id="pc-reports" aria-labelledby="pc-runs-title"></ul>
+            </div>
+          </div>
+          <aside class="pc-side" id="pc-side" aria-labelledby="pc-best-title" hidden>
+            <h3 id="pc-best-title">Fastest ports on your card</h3>
+            <p class="pc-note">Ports with 3 runs or more on your card. Pick one to see its answer.</p>
+            <ol class="pc-best" id="pc-best"></ol>
+          </aside>
         </div>
+        <details class="pc-how">
+          <summary data-umami-event="mypc-how">How this works</summary>
+          <p>The answer is the typical frame rate, the median, that players with your graphics card got on the port you picked: in the open world, without frame generation.</p>
+          <p>From 3 runs up, the answer is solid. With 1 or 2 it's marked early, because one run lands a step higher or lower than the median about 1 time in 3.</p>
+          <p>Runs come from reports sent here, each checked by hand, or from PortWatch Lab, another site whose testers use the same fixed test: 1440p upscaled to 4K. PortWatch Lab publishes medians, not each test, so the two are never mixed.</p>
+          <p>Your CPU isn't matched yet: almost no two runs share a card, a port and a CPU. Each run shows its CPU so you can compare it with yours. Ports taken down on GitHub leave this list, with their reports.</p>
+          <p><a href="#submit" data-umami-event="submit-run" data-umami-event-from="mypc">Submit a run</a> to firm up your card's answer. <a href="gpu/" data-umami-event="mypc-cards">Every card tested</a> has its own page.</p>
+        </details>
       </div>
     </section>
 
