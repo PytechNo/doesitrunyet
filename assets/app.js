@@ -273,8 +273,15 @@ try {
   const [data, status, { reports }] = await Promise.all([projectsLoad, statusLoad, reportsLoad.catch(() => ({ reports: [] }))]);
   const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo], measured: measuredFps(reports, status.lab, p.repo) }));
   showVerdict(list, status.updated);
+  // Taken-down ports sort last: show the first 3, the rest behind a button, once opened for either sort.
+  let allDown = false;
   const sortBy = by => {
-    $('ports').replaceChildren(...[...list].sort(by === 'optimized' ? byOptimized : byProgress).map(row));
+    const rows = [...list].sort(by === 'optimized' ? byOptimized : byProgress).map(row);
+    const cut = allDown ? rows.length : rows.filter(r => !r.classList.contains('down')).length + 3;
+    const more = rows.length > cut && h('li', { class: 'more' },
+      h('button', { type: 'button', class: 'button ghost', 'data-umami-event': 'board-more' }, `Load ${rows.length - cut} more taken-down ports`));
+    if (more) more.firstChild.addEventListener('click', () => { allDown = true; more.replaceWith(...rows.slice(cut)); });
+    $('ports').replaceChildren(...rows.slice(0, cut), ...(more ? [more] : []));
     document.querySelectorAll('[data-sort]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sort === by)));
   };
   document.querySelectorAll('[data-sort]').forEach(b => b.addEventListener('click', () => sortBy(b.dataset.sort)));

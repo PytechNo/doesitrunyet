@@ -5,6 +5,9 @@
   "PytechNo/doesitrunyet"
  ],
  "reports": [
+  { "url": "https://github.com/PytechNo/doesitrunyet/issues/7", "port": "trustno1-coder/VIctory-NVIDIA", "gpu": "RTX 4090", "cpu": "Core i7-13700K", "ram": 32, "fps": 27.8, "build": null, "date": "2026-12-02", "standard": true },
+  { "url": "https://github.com/PytechNo/doesitrunyet/issues/6", "port": "Dipuuu111/VIctory-NVIDIA-Lite", "gpu": "GTX 1660 Super", "cpu": "Core i5-10400", "ram": 16, "fps": 15, "build": null, "date": "2026-12-02" },
+  { "url": "https://github.com/PytechNo/doesitrunyet/issues/5", "port": "readmet3xt-lab/foxhound", "gpu": "RTX 4060", "cpu": "Core i5-14400", "ram": 24, "fps": 9, "build": null, "date": "2026-12-02" },
   { "url": "https://github.com/PytechNo/doesitrunyet/issues/4", "port": "readmet3xt-lab/foxhound", "gpu": "RTX 4070", "cpu": null, "ram": null, "fps": 15, "build": null, "date": "2026-12-02" },
   { "url": "https://github.com/PytechNo/doesitrunyet/issues/3", "port": "readmet3xt-lab/foxhound", "gpu": "RTX 3050 Laptop", "cpu": null, "ram": null, "fps": 3, "build": null, "date": "2026-12-02" },
   { "url": "https://github.com/PytechNo/doesitrunyet/issues/2", "port": "ProjectLeonida/mandy", "gpu": "RTX 5060 Ti", "cpu": "Ryzen 5 3600", "ram": 16, "fps": 15, "build": null, "date": "2026-12-02" },
