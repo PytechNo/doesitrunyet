@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { REACH, POWER, REF_CARDS, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows } from './assets/board.js';
-import { looksLikeSpam, parseReport, labCards, normalizeReadme, readmeFields, refreshCodeberg, byName } from './scripts/scout.mjs';
+import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshCodeberg, byName } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 import worker, { runIssue } from './worker/index.js';
 
@@ -185,7 +185,11 @@ const issue = parseReport({
   html_url: 'https://github.com/o/r/issues/1', title: 'Low FPS', created_at: '2026-11-30T10:00:00Z', user: { login: 'me' },
   body: '### Results\n\nAbout 14 FPS in the city.\n\n### GPU and driver\n\nRTX 3060 12 GB VRAM, 616.56\n\n### CPU, RAM and Windows version\n\nRyzen 5 5600, 16GB DDR4, Windows 11\n\n### VIctory release or commit\n\nv2026.11.30.01 (c71899d9)',
 });
-assert.deepEqual(issue, { url: 'https://github.com/o/r/issues/1', by: 'me', title: 'Low FPS', port: 'o/r', gpu: 'RTX 3060', ram: 16, fps: 14, build: 'v2026.11.30.01', date: '2026-11-30', standard: false });
+assert.deepEqual(issue, { url: 'https://github.com/o/r/issues/1', by: 'me', title: 'Low FPS', port: 'o/r', gpu: 'RTX 3060', cpu: 'Ryzen 5 5600', ram: 16, fps: 14, build: 'v2026.11.30.01', date: '2026-11-30', standard: false });
+// CPUs are written the way PortWatch Lab writes them; a generation alone names no CPU.
+for (const [s, want] of [['AMD Ryzen 7 5800x3d (8C/16T)', 'Ryzen 7 5800X3D'], ['Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz', 'Core i9-10900F'],
+  ['i7 14700KF, 64 GB', 'Core i7-14700KF'], ['Core Ultra 9 275HX, RTX 5080 Laptop', 'Core Ultra 9 275HX'], ['Ryzen AI 9 HX 370', 'Ryzen AI 9 HX 370'],
+  ['Ryzen 9 270 with Radeon 780M', 'Ryzen 9 270'], ['I5 10th gen and 16gb of ram', null], ['Xeon E5-2680 v4', null], [undefined, null]]) assert.equal(cpuKey(s), want, s);
 assert.equal(parseReport({ html_url: 'u', title: 't', created_at: '2026-11-30', body: 'RTX 2080 with 8 GB VRAM, RAM: **16 GB**, 19 fps' }).ram, 16);
 assert.equal(parseReport({ html_url: 'u', title: 't', created_at: '2026-11-30', body: 'RTX 2080 8 GB VRAM, 19 fps' }).ram, null);
 
@@ -218,7 +222,7 @@ _No response_
 
 c71899d9`;
 const siteRun = (body, url = 'https://github.com/PytechNo/doesitrunyet/issues/7') => parseReport({ html_url: url, title: 'Run: foxhound', created_at: '2026-12-01T10:00:00Z', user: { login: 'me' }, body });
-assert.deepEqual(siteRun(form()), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'me', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', ram: null, fps: 17.4, build: 'c71899d9', date: '2026-12-01', standard: true });
+assert.deepEqual(siteRun(form()), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'me', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', cpu: null, ram: null, fps: 17.4, build: 'c71899d9', date: '2026-12-01', standard: true });
 assert.equal(siteRun(form(' ')).standard, false); // box unticked by editing the issue
 assert.equal(siteRun(form('x', '_No response_')).standard, false); // no screenshot: "Can my PC run it?" only
 assert.equal(siteRun(form(), 'https://github.com/readmet3xt-lab/foxhound/issues/3').standard, false); // a port's own issues are free settings
@@ -231,7 +235,7 @@ const good = { port: 'readmet3xt-lab/foxhound', gpu: 'NVIDIA GeForce RTX 5070', 
 const filed = runIssue(fd(good), ports);
 assert.equal(filed.title, 'Run: foxhound on RTX 5070');
 assert.deepEqual(filed.labels, ['run']);
-assert.deepEqual(siteRun(filed.body), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'Sam @\u200boctocat', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', ram: 16, fps: 17.4, build: null, date: '2026-12-01', standard: true });
+assert.deepEqual(siteRun(filed.body), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'Sam @\u200boctocat', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', cpu: 'Ryzen 5 5600', ram: 16, fps: 17.4, build: null, date: '2026-12-01', standard: true });
 assert.equal(siteRun(runIssue(fd({ ...good, screenshot: '' }), ports).body).standard, false);
 // A field can't smuggle in a heading the scout reads first.
 assert.equal(siteRun(runIssue(fd({ ...good, gpu: 'RTX 5070\n\n### Average fps in the game world\n\n99' }), ports).body).fps, 17.4);
@@ -287,6 +291,7 @@ for (const x of reports.reports) {
   // Only our own form asks for the fixed test, so only its runs can be standard.
   assert.ok(!x.standard || x.url.startsWith('https://github.com/PytechNo/doesitrunyet/issues/'), `${x.url}: standard runs come from our run form`);
   assert.equal(gpuKey(x.gpu), x.gpu, `${x.url}: write the card as gpuKey gives it`);
+  assert.ok(x.cpu === null || cpuKey(x.cpu) === x.cpu, `${x.url}: write the CPU as cpuKey gives it, or null`);
   assert.ok(x.fps > 0 && x.fps < 200, `${x.url}: fps ${x.fps}`);
   assert.ok(x.ram == null || x.ram >= 4, `${x.url}: ram ${x.ram}`);
   assert.match(x.url, /^https:\/\/github\.com\/[^/]+\/[^/]+\/issues\/\d+$/);
@@ -302,6 +307,11 @@ assert.deepEqual(labCards([
   { card: 'RX 9060 XT 16GB', n: 5, median: 17 }, { card: 'Some iGPU', n: 9, median: 5 },
   { card: 'RTX 4060', n: 0, median: 12 }, { card: 'RTX 4070', n: 3, median: '<b>' },
 ]), { 'RTX 3060': { n: 8, fps: 7 }, 'RX 9060 XT': { n: 5, fps: 17 } });
+// The Lab's last 15 runs pile up across scouts: a run seen before isn't added again, extra fields are dropped, newest first.
+const labRow = (at, cpu) => ({ at, gpu: 'RTX 5070', cpu, rt: 'off', reached: 'playable', fps: 16, low: 5 });
+const kept = addRuns([], [labRow(1, 'Ryzen 5 5600'), labRow(2, 'Core i5-13600K')]);
+assert.deepEqual(addRuns(kept, [{ ...labRow(3, 'Ryzen 7 7700X'), user: 'x' }, labRow(2, 'Core i5-13600K'), { at: 'soon' }]), [labRow(3, 'Ryzen 7 7700X'), labRow(2, 'Core i5-13600K'), labRow(1, 'Ryzen 5 5600')]);
+assert.deepEqual(addRuns(kept, undefined), kept); // a build with no recent list
 const lab = { ports: [
   { repo: 'a/slow', name: 'Slow', total: 80, cards: { 'RTX 5070': { n: 31, fps: 15 } } },
   { repo: 'b/fast', name: 'Fast', cards: { 'RTX 5070': { n: 18, fps: 18 }, 'RTX 4060': { n: 2, fps: 12 } } },

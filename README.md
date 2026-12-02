@@ -13,8 +13,9 @@
 | File | What it is | Who edits it |
 |---|---|---|
 | `data/projects.json` | Tracked projects, their claims and proof links, plus scout search terms and ignored repos | A human |
-| `data/reports.json` | Approved runs and reports: port, graphics card, frame rate, and whether it used the fixed test. They feed "Can my PC run it?", and fixed-test runs on the RTX 5070 and RX 9070 XT feed the stars | A human |
+| `data/reports.json` | Approved runs and reports: port, graphics card, CPU, frame rate, and whether it used the fixed test. They feed "Can my PC run it?", and fixed-test runs on the RTX 5070 and RX 9070 XT feed the stars | A human |
 | `data/status.json` | Stars, last push, takedowns, README changes, new candidate repos and reports, PortWatch Lab frame rates per card | The scout |
+| `data/lab-runs.json` | Every PortWatch Lab run the scout has seen on a tracked port, with its card and CPU. Not used by the page yet | The scout |
 | `.github/ISSUE_TEMPLATE/run.yml` | The "Submit a run" form on GitHub, with the fixed test | — |
 | `worker/` | The endpoint behind the page's own run form: files each run as an issue (Cloudflare Worker) | — |
 | `scripts/scout.mjs` | Refreshes `status.json` from the GitHub API, and Codeberg's for a project there | — |
@@ -69,10 +70,11 @@ The scout reads the `report`, `performance` and `run` issues of each GitHub repo
 - For a run from either form, check the screenshot: the overlay should show about the frame rate given, in the open world. If it doesn't look like the fixed test, approve it with `standard` set to `false`, or reject it. A run without a screenshot comes in as `standard: false`.
 - One report per person per card and port: keep their latest.
 - `gpu` is written the way `gpuKey` gives it, and `port` is a repo in `projects.json` (`npm test` checks both, and that only this repo's issues are `standard`).
+- `cpu` is the tester's processor the way `cpuKey` in `scripts/scout.mjs` writes it (PortWatch Lab's spelling, like `Ryzen 7 5800X3D` or `Core i5-13600K`), or `null` when the issue names no model. `npm test` checks it. The VIctory on NVIDIA reports filed before its takedown got theirs from the Wayback Machine's copies of the issues; the 9 with no readable copy, and the ones naming only a generation ("i5 10th gen"), are `null`.
 
 Put the URLs you reject in `ignore`.
 
-Under the answer, the page names the fastest port on the visitor's card, from PortWatch Lab (credited in plain text, not linked: see "Sponsored by nobody"). Everyone there plays at 1440p upscaled to 4K without frame generation, so one card's numbers compare across ports. The scout reads each build's public stats (`/api/lab/stats/<build>`: the last 30 days, ray tracing off, the 12 most-reported cards per build) into `status.json` → `lab`, plus `total`, every report on the build there, which the page shows beside each median so the gap with PortWatch's own count is visible. It keeps only builds whose repo is a live project in `projects.json`, so an untracked or torrent-only build never shows. A port needs 3 reports on a card to be listed.
+Under the answer, the page names the fastest port on the visitor's card, from PortWatch Lab (credited in plain text, not linked: see "Sponsored by nobody"). Everyone there plays at 1440p upscaled to 4K without frame generation, so one card's numbers compare across ports. The scout reads each build's public stats (`/api/lab/stats/<build>`: the last 30 days, ray tracing off, the 12 most-reported cards per build) into `status.json` → `lab`, plus `total`, every report on the build there, which the page shows beside each median so the gap with PortWatch's own count is visible. It keeps only builds whose repo is a live project in `projects.json`, so an untracked or torrent-only build never shows. A port needs 3 reports on a card to be listed. The Lab names testers' CPUs only in each build's `recent` list, its last 15 runs, so each scout adds the new ones to `data/lab-runs.json` (`addRuns`), one run per line, newest first. Its medians are per card only.
 
 ### Card links and card pages
 

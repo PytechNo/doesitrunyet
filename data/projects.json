@@ -194,6 +194,33 @@
       "checked": "2026-12-02T10:12:00Z"
     },
     {
+      "repo": "tshadofr/Leila", "name": "Leila", "approach": "One-click launcher on an open-source engine, with fixes merged from other ports",
+      "claimed": "ingame",
+      "gpu": "RTX 2060 Super", "fps": "8–15 fps in game on an RTX 2060 SUPER 8 GB with a Core i5-14400F and 16 GB of RAM",
+      "note": "One portable exe that sets up the game, preloads shaders and fetches DLSS, with a mod menu (F4) and story saves as JSON built in. Says the game runs at 30 fps at most and the CPU, more than the card, sets the frame rate. Its README doesn't say how far into the story it plays. AMD and Intel cards are untested.",
+      "checked": "2026-12-02T15:40:00Z"
+    },
+    {
+      "repo": "Androtim/MiniVI", "name": "MiniVI", "approach": "VIctory on NVIDIA fork for 8 GB cards",
+      "claimed": null,
+      "note": "Makes no claims for any game: its README names none and gives no frame rate. Built on VIctory on NVIDIA and foxhound, tuned for 8 GB cards and 16–32 GB of RAM, with DLSS and up to 6x frame generation on NVIDIA, FSR 3 frame generation on AMD. A separate launcher installs and updates it.",
+      "checked": "2026-12-02T15:40:00Z"
+    },
+    {
+      "repo": "monte-alt/vesper", "name": "vesper", "approach": "Compatibility layer for AMD Radeon cards, with ray tracing",
+      "claimed": "ingame", "gpu": "RX 9070 XT",
+      "fps": "About 20 fps median driving in the open world at native 1440p with ray tracing on an RX 9070 XT, no upscaling or frame generation; 19 averaged over 7 test scenes",
+      "note": "Its README names no game. Targets AMD RX 6000 to 9000 cards with 16 GB or more, 32 GB of RAM and resizable BAR on; NVIDIA, Intel and 8–12 GB cards aren't supported. Aims for a locked 30 fps at native 1440p before any upscaling work. Prebuilt download with a launcher that builds the shader cache.",
+      "checked": "2026-12-02T15:40:00Z"
+    },
+    {
+      "repo": "n-romanovich/NVIctory", "name": "NVIctory", "approach": "VIctory fork for NVIDIA RTX cards that draws every effect",
+      "claimed": "ingame", "gpu": "RTX 5060 Ti",
+      "fps": "5.5 fps in the prison prologue at native Series X 4K on an RTX 5060 Ti 16 GB, no DLSS or frame generation; 6.1 at 1080p",
+      "note": "Says it draws everything the console does, ray-traced lighting included, with no draws dropped, and runs stable in the prologue. CPU-bound on its 6-core test PC. Source only: you build it yourself with Rust and Visual Studio. Wants 32 GB of RAM.",
+      "checked": "2026-12-02T15:40:00Z"
+    },
+    {
       "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",
       "approach": "Its own translation layer, written from scratch, not based on VIctory",
       "claimed": "menu",
