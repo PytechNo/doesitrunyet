@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:40:24.372Z",
+ "updated": "2026-12-02T18:50:50.496Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "codefloe.com/TrustNo1/Darner",
    "state": "ok",
-   "stars": 33,
+   "stars": 34,
    "pushedAt": "2026-12-02T18:35:21.000Z",
    "license": null,
    "readmeHash": "72da62010b2ae92a",
@@ -44,7 +44,7 @@
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 271,
+   "stars": 274,
    "pushedAt": "2026-12-02T17:07:18Z",
    "license": "GPL-3.0",
    "readmeHash": "d14253a4300182c0",
@@ -54,7 +54,7 @@
   },
   "readmet3xt-lab/foxhound": {
    "state": "ok",
-   "stars": 3199,
+   "stars": 3202,
    "pushedAt": "2026-12-02T10:25:43Z",
    "license": "GPL-3.0",
    "readmeHash": "3fa52df924c73044",
@@ -84,8 +84,8 @@
   },
   "ProjectLeonida/mandy": {
    "state": "ok",
-   "stars": 5059,
-   "pushedAt": "2026-12-02T18:36:47Z",
+   "stars": 5067,
+   "pushedAt": "2026-12-02T18:43:19Z",
    "license": "GPL-3.0",
    "readmeHash": "9ad32fcf4749b88c",
    "readmeRawHash": "9ad32fcf4749b88c",
@@ -225,7 +225,7 @@
   "xcl-dev/xcl": {
    "state": "ok",
    "stars": 9037,
-   "pushedAt": "2026-12-02T18:39:51Z",
+   "pushedAt": "2026-12-02T18:43:24Z",
    "license": "GPL-3.0",
    "readmeHash": "0035706f91b2d9f2",
    "readmeRawHash": "0035706f91b2d9f2",
@@ -234,8 +234,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1570,
-   "pushedAt": "2026-12-02T18:39:09Z",
+   "stars": 1572,
+   "pushedAt": "2026-12-02T18:49:14Z",
    "license": "GPL-3.0",
    "readmeHash": "1e469cffc8507732",
    "readmeRawHash": "1e469cffc8507732",
@@ -274,7 +274,7 @@
   },
   "lobomfz/VIctory-xmem": {
    "state": "ok",
-   "stars": 1438,
+   "stars": 1439,
    "pushedAt": "2026-12-02T18:29:25Z",
    "license": "GPL-3.0",
    "readmeHash": "9ec92417d2ea17df",
@@ -284,7 +284,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 464,
+   "stars": 465,
    "pushedAt": "2026-12-02T00:51:16Z",
    "license": "GPL-3.0",
    "readmeHash": "4ba2ee79f041b7a7",
@@ -294,7 +294,7 @@
   },
   "Androtim/MiniVI": {
    "state": "ok",
-   "stars": 50,
+   "stars": 51,
    "pushedAt": "2026-12-02T18:39:18Z",
    "license": "GPL-3.0",
    "readmeHash": "fccfc1ce0dab773e",
@@ -379,7 +379,7 @@
   {
    "repo": "tyr0nsur/Darner",
    "stars": 110,
-   "pushedAt": "2026-12-02T18:20:07Z",
+   "pushedAt": "2026-12-02T18:40:08Z",
    "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository."
   },
   {
@@ -597,7 +597,7 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-02T18:40:24.372Z",
+  "updated": "2026-12-02T18:50:50.496Z",
   "ports": [
    {
     "repo": "ToLIManl/VIctory-Hydra",
@@ -617,7 +617,7 @@
    {
     "repo": "Androtim/MiniVI",
     "name": "MiniVI",
-    "total": 65,
+    "total": 68,
     "cards": {
      "RTX 5070 Ti": {
       "n": 8,
@@ -631,6 +631,10 @@
       "n": 3,
       "fps": 15
      },
+     "RTX 3070": {
+      "n": 3,
+      "fps": 10
+     },
      "RTX 3060": {
       "n": 3,
       "fps": 8
@@ -638,6 +642,10 @@
      "RTX 3080 Ti": {
       "n": 2,
       "fps": 24.4
+     },
+     "RX 9070 XT": {
+      "n": 2,
+      "fps": 23.4
      },
      "RTX 4080": {
       "n": 2,
@@ -654,14 +662,6 @@
      "RTX 3060 Ti": {
       "n": 2,
       "fps": 9.3
-     },
-     "RTX 3070": {
-      "n": 2,
-      "fps": 8.3
-     },
-     "RX 9070 XT": {
-      "n": 1,
-      "fps": 27.5
      },
      "RTX 5090": {
       "n": 1,
@@ -727,7 +727,7 @@
    {
     "repo": "ProjectLeonida/mandy",
     "name": "Mandy (Project Leonida)",
-    "total": 228,
+    "total": 229,
     "cards": {
      "RTX 5070 Ti": {
       "n": 15,
@@ -824,13 +824,13 @@
       "n": 3,
       "fps": 9
      },
+     "RTX 3060 Ti": {
+      "n": 3,
+      "fps": 2
+     },
      "RTX 3060": {
       "n": 2,
       "fps": 19
-     },
-     "RTX 4060 Ti": {
-      "n": 2,
-      "fps": 14.5
      }
     }
    },
