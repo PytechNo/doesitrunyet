@@ -22,11 +22,11 @@
       "checked": "2026-12-02T10:12:00Z"
     },
     {
-      "repo": "trustno1-coder/VIctory-NVIDIA", "name": "VIctory on NVIDIA", "approach": "VIctory fork tuned for NVIDIA cards",
+      "repo": "trustno1-coder/VIctory-NVIDIA", "codeberg": "TrustNo1-Coder/Darner", "name": "VIctory on NVIDIA", "approach": "VIctory fork tuned for NVIDIA cards",
       "claimed": "ingame",
-      "gpu": "RTX 5070", "fps": "26–30 fps in the opening rooms at 1440p with DLSS Quality on an RTX 5070, 16–18 on its test route at native 1440p",
-      "note": "No crashes in its measured runs, one-file download, frame generation up to 6x on top. The most-starred fork: ScarlettPort and others build on its engine.",
-      "checked": "2026-12-01T12:45:00Z"
+      "gpu": "RTX 5070", "fps": "26–30 fps in the opening rooms at 1440p with DLSS Quality on an RTX 5070, 17.5–18.4 on its test route at native 1440p",
+      "note": "Back as Darner on Codeberg since its GitHub repo was taken down on 1 December. No crashes in its measured runs, one-file download, frame generation up to 6x on top. It was the most-starred fork on GitHub: ScarlettPort and others build on its engine.",
+      "checked": "2026-12-02T10:22:00Z"
     },
     {
       "repo": "SandBar-developer/VIctory-SandBar", "name": "VIctory-SandBar", "approach": "VIctory on NVIDIA fork with its own memory model",

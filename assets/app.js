@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows, runUrl } from './board.js';
+import { WANTED, WORDS, MIN_RAM, MIN_REPORTS, alive, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, fastestPorts, portsOn, cardSlug, cardRows, runUrl } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -48,13 +48,13 @@ function row(p, i) {
   const facts = [
     p.measured && `On an ${p.measured.card}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}${p.measured.total ? ` (${p.measured.total} tests there in all)` : ''}.`,
     p.fps && `README: ${p.fps}.`,
-    p.stars != null && `${p.stars.toLocaleString('en')} GitHub stars.`,
+    p.stars != null && `${p.stars.toLocaleString('en')} ${p.codeberg ? 'Codeberg' : 'GitHub'} stars.`,
     p.pushedAt && `Last push ${ago(p.pushedAt)}.`,
   ].filter(Boolean).join(' ');
   return h('li', { class: alive(p) ? 'port' : 'port down' },
     h('span', { class: 'rank', 'aria-hidden': 'true' }, String(i + 1)),
     h('div', { class: 'port-main' },
-      h('h3', { class: 'port-name' }, h('a', { href: p.link ?? `https://github.com/${p.repo}`, 'data-umami-event': 'port-repo', 'data-umami-event-repo': p.repo ?? p.name, 'data-umami-event-rank': i + 1 }, p.name)),
+      h('h3', { class: 'port-name' }, h('a', { href: repoUrl(p), 'data-umami-event': 'port-repo', 'data-umami-event-repo': p.repo ?? p.name, 'data-umami-event-rank': i + 1 }, p.name)),
       h('p', { class: 'port-approach' }, p.approach,
         !p.repo && h('span', { class: 'tag' }, 'Not released'),
         DOWN[p.state] && h('span', { class: 'tag tag-down' }, DOWN[p.state]),
@@ -124,6 +124,7 @@ function pcAnswer(v, port) {
 }
 
 // The port whose README asks for an NVIDIA RTX card and MIN_RAM, so only its answer warns about them.
+// Now Darner on Codeberg, whose README asks for both too (re-read 2 December).
 const VICTORY = 'trustno1-coder/VIctory-NVIDIA';
 
 function setupPc(reports, status, projects) {
@@ -165,7 +166,7 @@ function setupPc(reports, status, projects) {
     $('pc-fastest').replaceChildren(...(fast.length ? [
       `Separately, testers with ${v.key} at PortWatch Lab, another site, got: `,
       ...fast.flatMap((p, i) => [i ? ', then ' : '',
-        h('a', { href: `https://github.com/${p.repo}`, 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': p.repo }, p.name),
+        h('a', { href: repoUrl(projects.find(x => x.repo === p.repo) ?? p), 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': p.repo }, p.name),
         ` ${num(p.fps)} fps (median of ${p.n} tests${p.total ? `, ${p.total} there in all` : ''})`]),
       ". They all run the fixed test, 1440p upscaled to 4K, so compare them only with reports marked fixed test. PortWatch Lab publishes these medians but only its last 15 runs per port, so its tests aren't listed here. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.",
     ] : []));

@@ -62,6 +62,50 @@ async function refresh(repo, prev = {}) {
   };
 }
 
+// A project that moved to Codeberg (projects.json "codeberg": "owner/name"): the same fields from its API, which is Forgejo's.
+// Its status stays under the project's repo, so its reports and runs keep their port. from says where it was read.
+const CODEBERG = 'https://codeberg.org/api/v1/repos/';
+const cb = path => fetch(CODEBERG + path, { headers: { 'User-Agent': HEADERS['User-Agent'], Accept: 'application/json' } });
+// Codeberg answering 500 for a moment mustn't read as "README removed" and flag a re-check; 404 is a real answer.
+const cbOk = async path => {
+  const res = await cb(path);
+  if (!res.ok && res.status !== 404) throw new Error(`codeberg.org/${path}: HTTP ${res.status}`);
+  return res;
+};
+
+// README.md, else any README file at the top of the default branch, the way Codeberg picks the one it shows. null when there's none.
+async function codebergReadme(path) {
+  let res = await cbOk(`${path}/raw/README.md`);
+  if (res.status === 404) {
+    const files = await cbOk(`${path}/contents`);
+    const name = files.ok ? (await files.json()).find(f => f.type === 'file' && /^readme(\.\w+)?$/i.test(f.name))?.name : null;
+    res = name ? await cbOk(`${path}/raw/${encodeURIComponent(name)}`) : null;
+  }
+  return res?.ok ? res.text() : null;
+}
+
+export async function refreshCodeberg(path, prev = {}, now) {
+  const res = await cb(path);
+  if (res.status === 404) return { ...prev, state: 'gone' };
+  if (res.status === 451) return { ...prev, state: 'dmca' };
+  if (!res.ok) throw new Error(`codeberg.org/${path}: HTTP ${res.status}`);
+  const r = await res.json(), from = `codeberg.org/${path}`;
+  return {
+    from,
+    state: r.archived ? 'archived' : 'ok',
+    stars: r.stars_count,
+    // shortcut: Codeberg has no push time. updated_at moves on every push, and on some settings changes too.
+    pushedAt: new Date(r.updated_at).toISOString(),
+    license: r.licenses?.[0] ?? null, // Codeberg leaves licenses out today
+    // The README read somewhere else until now isn't compared with this one: the move alone flags no re-check.
+    // shortcut: so a change between the hand re-read and the first read here goes unflagged, as for a newly added project.
+    ...readmeFields(await codebergReadme(path), prev.from === from ? prev : {}, now),
+  };
+}
+
+// Tracked projects by every name an issue or PortWatch Lab may give them, lowercased: the repo, and the Codeberg path of one that moved.
+export const byName = projects => new Map(projects.flatMap(p => [p.repo, p.codeberg].filter(Boolean).map(k => [k.toLowerCase(), p])));
+
 async function discover(queries, known) {
   const found = new Map();
   for (const q of queries) {
@@ -83,8 +127,8 @@ const REPORT_LABELS = ['report', 'performance', 'run'];
 const SITE_REPO = 'PytechNo/doesitrunyet';
 // The first line under an issue-form heading such as "### GPU and driver"; GitHub writes "_No response_" for a skipped field.
 const field = (text, name) => new RegExp(`^###\\s*${name}[^\\n]*\\n+([^\\n]+)`, 'im').exec(text)?.[1].trim().replace(/^_No response_$/, '') || undefined;
-// "owner/name" from "owner/name", "https://github.com/owner/name.git" or an issue URL.
-const repoOf = s => /(?:github\.com\/)?([\w.-]+\/[\w.-]+)/.exec(s ?? '')?.[1].replace(/\.git$/, '');
+// "owner/name" from "owner/name", "https://github.com/owner/name.git", a Codeberg URL or an issue URL.
+const repoOf = s => /(?:(?:github\.com|codeberg\.org)\/)?([\w.-]+\/[\w.-]+)/.exec(s ?? '')?.[1].replace(/\.git$/, '');
 // "RAM: **16 GB**", "32 GB DDR5", "64GB of RAM"; never VRAM.
 const RAM = /\bRAM\W{0,6}(\d{1,3})\s*GB|(\d{1,3})\s*GB\W{0,6}(?:of\s+)?(?:RAM|DDR\d)\b/i;
 // The fixed test's box in run.yml (and the site's form, worker/index.js): 1440p upscaled to 4K, no frame generation,
@@ -168,16 +212,16 @@ async function main() {
   const reports = JSON.parse(await readFile(new URL('reports.json', DATA), 'utf8'));
   const old = JSON.parse(await readFile(new URL('status.json', DATA), 'utf8').catch(() => '{}'));
   const repos = {};
-  for (const { repo } of projects) {
+  for (const { repo, codeberg } of projects) {
     // A failed refresh keeps the last good data instead of blanking the row.
-    try { repos[repo] = await refresh(repo, old.repos?.[repo]); }
+    try { repos[repo] = await (codeberg ? refreshCodeberg(codeberg, old.repos?.[repo]) : refresh(repo, old.repos?.[repo])); }
     catch (e) { console.warn(e.message); repos[repo] = old.repos?.[repo] ?? {}; }
   }
   const known = new Set([...projects.map(p => p.repo), ...ignore].map(s => s.toLowerCase()));
   const candidates = await discover(queries, known);
   const reviewed = new Set([...reports.reports.map(r => r.url), ...reports.ignore]);
   let reportCandidates;
-  const live = new Map(projects.filter(p => alive(repos[p.repo] ?? {})).map(p => [p.repo.toLowerCase(), p]));
+  const live = byName(projects.filter(p => alive(repos[p.repo] ?? {})));
   try { reportCandidates = await findReports(reports.sources, reviewed, live); }
   catch (e) { console.warn(e.message); reportCandidates = old.reportCandidates ?? []; }
   let lab;

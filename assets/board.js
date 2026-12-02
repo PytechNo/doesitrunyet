@@ -14,6 +14,10 @@ export const WANTED = [
 
 export const alive = p => p.state !== 'gone' && p.state !== 'dmca';
 
+// Where a project lives: its author's post for a private build, Codeberg for one that moved there
+// (projects.json "codeberg"), else GitHub. repo stays its name in reports, runs and status.json either way.
+export const repoUrl = p => p.link ?? (p.codeberg ? `https://codeberg.org/${p.codeberg}` : `https://github.com/${p.repo}`);
+
 // The first frame rate in the fps text: "16–17 fps standing" gives 16.
 // shortcut: reads the first number only, so put the frame rate that matters first in the fps text.
 export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:[–-]\d+)?\s*fps/i.exec(p.fps ?? '')?.[1] ?? 0);
@@ -146,8 +150,8 @@ export function cardRows(key, reports, status, projects, min = MIN_REPORTS) {
     const ours = pcVerdict(reports.filter(r => r.port === p.repo), key);
     const l = status?.lab?.ports?.find(l => l.repo === p.repo), lab = l?.cards[key];
     return [
-      ours.reports.length >= min && { repo: p.repo, name: p.name, n: ours.reports.length, fps: ours.median, source: 'ours', fixed: ours.reports.every(r => r.standard), reports: ours.reports },
-      lab?.n >= min && { repo: p.repo, name: p.name, n: lab.n, fps: lab.fps, total: l.total, source: 'lab', fixed: true },
+      ours.reports.length >= min && { repo: p.repo, name: p.name, url: repoUrl(p), n: ours.reports.length, fps: ours.median, source: 'ours', fixed: ours.reports.every(r => r.standard), reports: ours.reports },
+      lab?.n >= min && { repo: p.repo, name: p.name, url: repoUrl(p), n: lab.n, fps: lab.fps, total: l.total, source: 'lab', fixed: true },
     ].filter(Boolean);
   }).sort((a, b) => b.fixed - a.fixed || b.fps - a.fps);
 }

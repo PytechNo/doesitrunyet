@@ -19,7 +19,7 @@ const FIXED = '1440p upscaled to 4K, without frame generation or ray tracing';
 const tone = level => (level === 5 ? 'yes' : level >= 3 ? 'sortof' : 'no');
 const MAKER = { RTX: 'NVIDIA GeForce', GTX: 'NVIDIA GeForce', RX: 'AMD Radeon', Arc: 'Intel Arc' };
 
-const row = r => `<li><strong>${num(r.fps)} fps</strong> · <a href="https://github.com/${esc(r.repo)}" data-umami-event="card-port" data-umami-event-repo="${esc(r.repo)}">${esc(r.name)}</a>` +
+const row = r => `<li><strong>${num(r.fps)} fps</strong> · <a href="${esc(r.url)}" data-umami-event="card-port" data-umami-event-repo="${esc(r.repo)}">${esc(r.name)}</a>` +
   ` · ${who(r)}${r.total ? ` (${r.total} there in all)` : ''} · ${r.fixed ? 'fixed test' : "testers' own settings"}` +
   (r.reports ? ` · ${r.reports.map(x => `<a href="${esc(x.url)}" data-umami-event="card-report">#${esc(x.url.split('/').pop())}</a>`).join(' ')}` : '') + '</li>';
 
