@@ -12,14 +12,14 @@
       "claimed": "mission",
       "gpu": "RTX 4070", "fps": "About 10 fps in the first mission on an RTX 4070",
       "note": "Says the prologue is cleared and play goes on into the first mission.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "kylepelham/El1xr", "name": "El1xr", "approach": "Native code + D3D12 runtime",
       "claimed": "mission",
       "gpu": "RTX 5090", "fps": "About 24 fps at 1440p on an RTX 5090",
       "note": "Says a contributor finished the first two missions, at about 2 fps on an RTX 4070 SUPER.",
-      "checked": "2026-12-01T01:04:24Z"
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "trustno1-coder/VIctory-NVIDIA", "name": "VIctory on NVIDIA", "approach": "VIctory fork tuned for NVIDIA cards",
@@ -31,22 +31,22 @@
     {
       "repo": "SandBar-developer/VIctory-SandBar", "name": "VIctory-SandBar", "approach": "VIctory on NVIDIA fork with its own memory model",
       "claimed": "ingame",
-      "gpu": "RTX 3080", "fps": "26 fps on an RTX 3080 10 GB at the game's Series S settings, 1280x720, no DLSS or frame generation; about 21 at its Series X settings with DLSS Performance to 1440p",
-      "note": "Picks up VIctory on NVIDIA's work from 30 November and places part of the game's memory in the card's own memory, which needs resizable BAR on. Tested on one card so far; its README doesn't say where in the game it measured.",
-      "checked": "2026-12-01T21:41:00Z"
+      "gpu": "RTX 3080", "fps": "28.9 fps standing still on an RTX 3080 10 GB at the game's Series S settings, 1280x720, no DLSS or frame generation; about 21 at its Series X settings with DLSS Performance to 1440p",
+      "note": "Continues VIctory on NVIDIA's work and places the game's memory in the card's own memory, which needs Windows 11 24H2, an RTX 30 card or newer and resizable BAR on; without them it runs a little slower. Tested on one card so far; its README doesn't say where in the game it measured.",
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "readmet3xt-lab/foxhound", "name": "foxhound", "approach": "VIctory fork with DLSS for NVIDIA RTX cards",
       "claimed": "ingame",
-      "gpu": "RTX 4070 Super", "fps": "30 fps median over 20 minutes of driving at 1440p on an RTX 4070 SUPER, DLSS Quality, no frame generation",
-      "note": "Says it isn't a stable 30 fps yet: heavier scenes later on ran at 16–21 fps. Ray tracing is off.",
-      "checked": "2026-12-01T12:45:00Z"
+      "fps": "About 25 fps median on short drives at 1440p with DLSS Balanced, no frame generation, on a 12 GB NVIDIA RTX card; about 31 indoors",
+      "note": "Says a steady 30 isn't reached in busy outdoor scenes, where the slowest tenth of seconds ran about 19. Measured on one PC; its README no longer names the card. Ray tracing is off by default.",
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
-      "repo": "eikkapine/victory-amd", "name": "VIctory AMD", "approach": "VIctory fork tuned for AMD Radeon cards",
-      "claimed": "ingame",
-      "note": "Radeon RX 6000 or newer only; NVIDIA and Intel aren't supported. A launcher picks settings for your hardware. Its README gives no frame rate.",
-      "checked": "2026-12-01T01:04:24Z"
+      "repo": "eikkapine/victory-amd", "name": "jaxe (VIctory AMD)", "approach": "Xbox Series compatibility layer, formerly VIctory AMD",
+      "claimed": null,
+      "note": "Renamed jaxe on 1 December, its history replaced by one commit. Its README now says only that it's an Xbox Series compatibility layer tuned for stable frame pacing, and makes no claims for any game. As VIctory AMD it claimed play in the world on Radeon RX 6000 or newer.",
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "fxceless/victory-fork", "name": "victory-fork", "approach": "Work-in-progress VIctory fork",
@@ -60,7 +60,7 @@
       "claimed": "ingame",
       "gpu": "RTX 4060 Ti", "fps": "16–18 fps standing in the open world on an RTX 4060 Ti 16 GB at its default Series X settings, 14–16 walking downtown on an RX 6800",
       "note": "Walking, driving, the phone, the map and saves work. Story progress isn't measured.",
-      "checked": "2026-12-01T19:16:00Z"
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "ZigZagBoi1/ScarlettPort", "name": "ScarlettPort", "approach": "Native port layer on the VIctory on NVIDIA engine",
@@ -78,8 +78,9 @@
     {
       "repo": "OBERON-gg/miranda", "name": "miranda", "approach": "VIctory tuned for NVIDIA RTX cards",
       "claimed": "ingame",
-      "fps": "25–27 fps in play without frame generation",
-      "checked": "2026-11-30"
+      "gpu": "RTX 5090", "fps": "25–27 fps in play at 1440p with DLSS Quality on an RTX 5090, without frame generation",
+      "note": "Painted walls in an indoor scene show green or black in some runs; the cause isn't known.",
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "voidopcode/vilocity", "name": "Vilocity", "approach": "Native code + DirectX 12 translation",
@@ -91,9 +92,9 @@
     {
       "repo": "KyleS98/VIctory-Neo", "name": "VIctory-Neo", "approach": "VIctory build for smaller PCs",
       "claimed": "ingame",
-      "gpu": "RTX 3090 Ti", "fps": "33 fps at 1440p in the opening on an RTX 3090 Ti",
-      "note": "Runs the opening and the prison cell. Some interiors drop to 6–12 fps.",
-      "checked": "2026-12-01T12:45:00Z"
+      "gpu": "RTX 3090 Ti", "fps": "33–34 fps rendered at 1440p with DLSS Performance in the prologue's cell on an RTX 3090 Ti",
+      "note": "Runs the opening, the prison cell and the first house; players report hours of chapter 1 and the open city. Some interiors drop to 6–12 fps. 16 GB of RAM isn't enough yet.",
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "LooperSalty/AnyXboxX", "name": "AnyXboxX", "approach": "GDK runner built on VIctory",
@@ -106,22 +107,22 @@
       "repo": "Slaktarn700/SlaktarnVI", "name": "Valhalla (SlaktarnVI)", "approach": "VIctory-based layer with presets",
       "claimed": "ingame",
       "gpu": "RX 9070 XT", "fps": "About 18 fps in the open world on an RX 9070 XT, 36 with frame generation",
-      "note": "Made for Linux under Proton and AMD Radeon cards. Ray tracing is off.",
-      "checked": "2026-12-01T12:45:00Z"
+      "note": "Linux only, under Proton, and AMD Radeon only: Windows, NVIDIA and Intel aren't supported. Ray tracing is off.",
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged",
       "claimed": "ingame",
-      "gpu": "RTX 3060", "fps": "About 22 fps at 1080p with DLSS Performance on an RTX 3060",
-      "note": "Says it isn't ready for full playthroughs.",
-      "checked": "2026-11-30"
+      "gpu": "RTX 3060", "fps": "15.9 fps median at 1080p with DLSS Performance on an RTX 3060 12 GB, about 32 with FSR 3 frame generation",
+      "note": "Version 2.0 (2 December) cut its stutters; its earlier README gave about 22 fps on the same PC.",
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "ProjectLeonidaL/leonida", "name": "Leonida (ProjectLeonidaL)", "approach": "Continuation of Project Leonida",
       "claimed": "ingame",
       "gpu": "RTX 3080", "fps": "About 12 fps in play on an RTX 3080 12 GB",
       "note": "Says it isn't playable yet: low frame rates and black shadows.",
-      "checked": "2026-12-01T12:45:00Z"
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "PastiiJay/klbf-lab", "name": "KLBF Lab", "approach": "Compatibility layer with presets",
@@ -154,15 +155,15 @@
     {
       "repo": "xcl-dev/xcl", "name": "XCL", "approach": "Xbox Series compatibility layer, written from scratch",
       "claimed": "menu",
-      "fps": "About 5 fps in its 3D world, 30 fps in its menus",
+      "fps": "About 5 fps in its 3D world",
       "note": "Its README doesn't name the game: it lists \"a newer retail game\" whose 3D world loads and is visible, with graphical artifacts, and doesn't say you can play there yet. Runs Minecraft Preview and Unicorn Overlord fully. AMD cards need its amd-dev branch.",
-      "checked": "2026-12-01T13:02:18Z"
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "zortos293/XSEmu", "name": "XSEmu", "approach": "Launcher + runner built on XCL",
       "claimed": null,
       "note": "Makes no claims for any game. A launcher that installs the other runners.",
-      "checked": "2026-11-30"
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "DexNom/VIctory", "name": "DexNom RayTime", "approach": "VIctory fork for AMD Radeon cards, with ray tracing",
@@ -183,14 +184,14 @@
       "claimed": "ingame", "gpu": "RX 9070 XT",
       "fps": "25–30 fps while driving on an RX 9070 XT, 1440p upscaled to 4K, capped at 30",
       "note": "Developed on an RX 9070 XT; other cards are untested. Source only: you build it yourself with Rust and Visual Studio. Wants 32 GB of RAM, 64 recommended. Ray tracing works, at about 15 fps.",
-      "checked": "2026-12-01T19:15:00Z"
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "repo": "lobomfz/VIctory-xmem", "name": "VIctory-xmem", "approach": "VIctory on Linux for AMD cards",
       "claimed": "ingame", "gpu": "RX 9070 XT",
       "fps": "About 44 fps at 1080p on an RX 9070 XT, ray tracing off",
       "note": "Linux only: a patched Mesa driver lets the card use the game's memory directly, the way the console shares it. Its setup script builds Mesa, vkd3d-proton and Wine for you. Measured on one PC on 27 November; its README doesn't say where in the game.",
-      "checked": "2026-12-01T19:15:00Z"
+      "checked": "2026-12-02T10:12:00Z"
     },
     {
       "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",
