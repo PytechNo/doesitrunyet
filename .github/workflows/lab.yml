@@ -1,0 +1,37 @@
+name: PortWatch runs
+
+# PortWatch Lab lists only each build's last 15 runs, and its busiest ports fill those in 3 or 4 hours,
+# so this saves them to data/lab-runs.json every 30 minutes, apart from the 3-hourly scout and deploy (site.yml).
+# Only this job writes that file, so the two never push conflicting changes. The site shows it after the next deploy.
+on:
+  schedule:
+    - cron: '7,37 * * * *' # every 30 minutes, off the busy top of the hour
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lab-runs
+  cancel-in-progress: false
+
+jobs:
+  runs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/scout.mjs lab
+      - name: Commit new runs
+        run: |
+          git config user.name "doesitrunyet-scout"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/lab-runs.json
+          if ! git diff --cached --quiet; then
+            git commit -m "lab runs: $(date -u '+%F %H:%M') UTC"
+            git pull --rebase origin main
+            git push
+          fi

@@ -30,7 +30,9 @@ export function runIssue(f, projects) {
       section('Average fps in the game world', String(fps)),
       section('Test settings', '- [x] I followed the test.'),
       section('Screenshot with an fps overlay', shot),
-      section('CPU, RAM and Windows version', line(f.get('system'), 120)),
+      section('CPU', line(f.get('cpu'), 80)),
+      section('RAM', line(f.get('ram'), 20)),
+      section('Operating system', line(f.get('os'), 20)),
       section('Port build or commit', line(f.get('build'), 60)),
       section('Your name', line(f.get('name'), 40)),
       // Last, so whatever it holds can't stand in for a heading above. The reviewer reads it.

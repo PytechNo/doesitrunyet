@@ -149,7 +149,8 @@ const TEST = /^- \[x\] I followed the test/im;
 
 export function parseReport({ html_url, title, body, created_at, user }) {
   const text = `${body ?? ''}\n${title}`;
-  const sys = field(text, 'CPU, RAM');
+  // Our forms ask for the CPU, RAM and OS apart; older issues put all three under "CPU, RAM and Windows version".
+  const sys = field(text, 'RAM') ?? field(text, 'CPU, RAM');
   const m = RAM.exec(sys ?? text) ?? (sys && /(\d{1,3})\s*GB/i.exec(sys));
   const ram = m ? Number(m.slice(1).find(Boolean)) : null;
   const home = repoOf(html_url), ours = home?.toLowerCase() === SITE_REPO.toLowerCase();
@@ -163,7 +164,7 @@ export function parseReport({ html_url, title, body, created_at, user }) {
     // Runs from our form name their port; a port's own issues are about that port.
     port: ours ? repoOf(field(text, 'Port repo')) ?? null : home ?? null,
     gpu: gpuKey(field(text, 'GPU') ?? text),
-    cpu: cpuKey(sys ?? text),
+    cpu: cpuKey(field(text, 'CPU') ?? text),
     ram: ram >= 4 && ram <= 512 ? ram : null,
     fps: avg || fpsOf({ fps: text }) || null,
     build: /v20\d\d\.\d\d\.\d\d\.\d\d/.exec(build ?? text)?.[0] ?? build?.slice(0, 40) ?? null,
@@ -205,7 +206,7 @@ export function labCards(byCard) {
   return cards;
 }
 
-// The Lab names testers' CPUs only in each build's last 15 runs ("recent"), so every scout adds them to the ones it kept, newest first.
+// The Lab names testers' CPUs only in each build's last 15 runs ("recent"), so labOnly adds them to the ones kept, newest first.
 // shortcut: runs carry no id, so two identical runs in the same hour count once; fine while nothing counts them.
 const labRun = ({ at, gpu, cpu, rt, reached, fps, low }) => ({ at, gpu, cpu, rt, reached, fps, low });
 export function addRuns(kept = [], recent = []) {
@@ -214,7 +215,7 @@ export function addRuns(kept = [], recent = []) {
   return [...fresh, ...kept].sort((a, b) => b.at - a.at);
 }
 
-async function findLab(tracked, runs) {
+async function findLab(tracked, runs = {}) {
   const lab = path => fetch(LAB + path, { headers: { 'User-Agent': HEADERS['User-Agent'] } })
     .then(r => (r.ok ? r.json() : Promise.reject(new Error(`PortWatch ${path}: HTTP ${r.status}`))));
   const ports = [];
@@ -247,17 +248,29 @@ async function main() {
   const live = byName(projects.filter(p => alive(repos[p.repo] ?? {})));
   try { reportCandidates = await findReports(reports.sources, reviewed, live); }
   catch (e) { console.warn(e.message); reportCandidates = old.reportCandidates ?? []; }
-  // Kept apart from status.json, which every visit loads, since it only grows.
-  const runs = JSON.parse(await readFile(new URL('lab-runs.json', DATA), 'utf8').catch(() => '{}'));
   let lab;
-  try { lab = await findLab(live, runs); }
+  try { lab = await findLab(live); }
   catch (e) { console.warn(e.message); lab = old.lab ?? null; }
   const status = { updated: new Date().toISOString(), repos, candidates, reportCandidates, lab };
   await writeFile(new URL('status.json', DATA), JSON.stringify(status, null, 1) + '\n');
-  // One run per line, so each scout's commit shows only the runs it added.
-  await writeFile(new URL('lab-runs.json', DATA), `{\n${Object.entries(runs).map(([repo, rs]) => ` ${JSON.stringify(repo)}: [\n${rs.map(r => `  ${JSON.stringify(r)}`).join(',\n')}\n ]`).join(',\n')}\n}\n`);
   const down = Object.entries(repos).filter(([, r]) => r.state === 'gone' || r.state === 'dmca').map(([k]) => k);
   console.log(`Refreshed ${projects.length} repos, ${candidates.length} candidates, ${reportCandidates.length} reports to review, ${lab?.ports.length ?? 0} ports from PortWatch Lab.${down.length ? ` Down: ${down.join(', ')}` : ''}`);
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) await main();
+// `node scripts/scout.mjs lab`, every 30 minutes (.github/workflows/lab.yml): only the Lab's latest runs into lab-runs.json,
+// since its busiest ports fill their 15 in 3 or 4 hours. Kept apart from status.json, which every visit loads, since it only grows.
+// Live ports come from the last full scout's status.json, so it makes no GitHub calls.
+async function labOnly() {
+  const { projects } = JSON.parse(await readFile(new URL('projects.json', DATA), 'utf8'));
+  const old = JSON.parse(await readFile(new URL('status.json', DATA), 'utf8').catch(() => '{}'));
+  const runs = JSON.parse(await readFile(new URL('lab-runs.json', DATA), 'utf8').catch(() => '{}'));
+  const before = Object.values(runs).flat().length;
+  // A failed fetch keeps what was saved, and any port read before it, without failing the job every 30 minutes.
+  try { await findLab(byName(projects.filter(p => p.repo && alive(old.repos?.[p.repo] ?? {}))), runs); }
+  catch (e) { console.warn(e.message); }
+  // One run per line, so each commit shows only the runs it added.
+  await writeFile(new URL('lab-runs.json', DATA), `{\n${Object.entries(runs).map(([repo, rs]) => ` ${JSON.stringify(repo)}: [\n${rs.map(r => `  ${JSON.stringify(r)}`).join(',\n')}\n ]`).join(',\n')}\n}\n`);
+  console.log(`Saved ${Object.values(runs).flat().length - before} new PortWatch Lab runs.`);
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1]).href) await (process.argv[2] === 'lab' ? labOnly() : main());

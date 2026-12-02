@@ -43,10 +43,20 @@ body:
       label: Screenshot with an fps overlay
       description: Optional, but only runs with one count toward the stars. Without one, your run still goes into "Can my PC run it?".
   - type: input
-    id: system
+    id: cpu
     attributes:
-      label: CPU, RAM and Windows version
-      placeholder: Ryzen 7 7700X, 32 GB DDR5, Windows 11 24H2
+      label: CPU
+      placeholder: Ryzen 7 7700X
+  - type: dropdown
+    id: ram
+    attributes:
+      label: RAM
+      options: [8 GB, 16 GB, 24 GB, 32 GB, 48 GB, 64 GB, 96 GB, 128 GB or more]
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, Linux, Other]
   - type: input
     id: build
     attributes:

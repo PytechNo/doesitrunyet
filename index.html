@@ -132,15 +132,17 @@
           <label>Average fps <input name="fps" type="number" inputmode="decimal" min="0.1" max="500" step="0.1" required placeholder="17.4"></label>
           <label class="run-wide">Screenshot link, optional <input name="screenshot" type="url" maxlength="300" placeholder="https://i.imgur.com/…" aria-describedby="run-shot-hint"></label>
           <p class="run-hint" id="run-shot-hint">A public link to a screenshot from your 60 seconds, with the fps overlay showing. Only runs with one count toward the stars; the rest still go into "Can my PC run it?".</p>
-          <details class="run-wide">
-            <summary>More about your run, optional</summary>
-            <div class="run-more">
-              <label>CPU, RAM and Windows <input name="system" maxlength="120" placeholder="Ryzen 7 7700X, 32 GB, Windows 11"></label>
-              <label>Port build or commit <input name="build" maxlength="60" placeholder="v2026.11.30.03"></label>
-              <label>Your name <input name="name" maxlength="40" placeholder="Shown on the report" autocomplete="nickname"></label>
-              <label class="run-wide">Notes <textarea name="notes" maxlength="1000" rows="3" placeholder="Stutters, broken textures, a crash…"></textarea></label>
-            </div>
-          </details>
+          <label>CPU, optional <input name="cpu" maxlength="80" placeholder="Ryzen 7 7700X" autocomplete="off"></label>
+          <label>RAM, optional <select name="ram">
+            <option value="">Pick one</option><option>8 GB</option><option>16 GB</option><option>24 GB</option>
+            <option>32 GB</option><option>48 GB</option><option>64 GB</option><option>96 GB</option><option>128 GB or more</option>
+          </select></label>
+          <label>Operating system, optional <select name="os">
+            <option value="">Pick one</option><option>Windows 11</option><option>Windows 10</option><option>Linux</option><option>Other</option>
+          </select></label>
+          <label>Port build or commit, optional <input name="build" maxlength="60" placeholder="v2026.11.30.03"></label>
+          <label>Your name, optional <input name="name" maxlength="40" placeholder="Shown on the report" autocomplete="nickname"></label>
+          <label class="run-wide">Notes, optional <textarea name="notes" maxlength="1000" rows="3" placeholder="Stutters, broken textures, a crash…"></textarea></label>
           <label class="run-check"><input type="checkbox" name="test" required> I followed the test: 1440p upscaled to 4K, no frame generation, no ray tracing, 60 seconds outdoors.</label>
           <input class="run-trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button class="button" type="submit">Send your run</button>

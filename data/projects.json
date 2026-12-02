@@ -221,6 +221,13 @@
       "checked": "2026-12-02T15:40:00Z"
     },
     {
+      "repo": "Dipuuu111/VIctory-NVIDIA-Lite", "name": "VIctory-NVIDIA-Lite", "approach": "VIctory on NVIDIA fork for 8 GB cards and 16 GB of RAM at native 1080p",
+      "claimed": "ingame", "gpu": "RTX 5060 Laptop",
+      "fps": "11–14 fps in the early open world at native 1080p (Series S profile) on an RTX 5060 Laptop 8 GB with 16 GB of RAM, no upscaling or frame generation, once shaders are warmed; about 2 fps in dense chases",
+      "note": "Its README names no game. Measured on one laptop with a 16-thread Zen 4 CPU, Windows 11. Its longest run lasted 27 minutes, into a chase mid-mission; dense action drops to about 2 fps once Windows' shared GPU memory fills, and new areas stutter on a first visit while shaders compile. Source only: you build it yourself with Rust and Visual Studio. Windows 10 needs an extra D3D12 DLL.",
+      "checked": "2026-12-02T16:12:00Z"
+    },
+    {
       "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",
       "approach": "Its own translation layer, written from scratch, not based on VIctory",
       "claimed": "menu",

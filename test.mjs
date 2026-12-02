@@ -214,15 +214,23 @@ RTX 5070, 616.56
 
 ${shot}
 
-### CPU, RAM and Windows version
+### CPU
 
-_No response_
+Intel Core i5-13600K
+
+### RAM
+
+32 GB
+
+### Operating system
+
+Windows 11
 
 ### Port build or commit
 
 c71899d9`;
 const siteRun = (body, url = 'https://github.com/PytechNo/doesitrunyet/issues/7') => parseReport({ html_url: url, title: 'Run: foxhound', created_at: '2026-12-01T10:00:00Z', user: { login: 'me' }, body });
-assert.deepEqual(siteRun(form()), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'me', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', cpu: null, ram: null, fps: 17.4, build: 'c71899d9', date: '2026-12-01', standard: true });
+assert.deepEqual(siteRun(form()), { url: 'https://github.com/PytechNo/doesitrunyet/issues/7', by: 'me', title: 'Run: foxhound', port: 'readmet3xt-lab/foxhound', gpu: 'RTX 5070', cpu: 'Core i5-13600K', ram: 32, fps: 17.4, build: 'c71899d9', date: '2026-12-01', standard: true });
 assert.equal(siteRun(form(' ')).standard, false); // box unticked by editing the issue
 assert.equal(siteRun(form('x', '_No response_')).standard, false); // no screenshot: "Can my PC run it?" only
 assert.equal(siteRun(form(), 'https://github.com/readmet3xt-lab/foxhound/issues/3').standard, false); // a port's own issues are free settings
@@ -231,7 +239,7 @@ assert.equal(siteRun(form(), 'https://github.com/readmet3xt-lab/foxhound/issues/
 // The site's run form: the worker files a run as an issue that the scout reads like one from run.yml.
 const fd = o => { const f = new FormData(); for (const [k, v] of Object.entries(o)) f.set(k, v); return f; };
 const ports = [{ repo: 'readmet3xt-lab/foxhound', name: 'foxhound' }, { link: 'https://example.com/post', name: 'Private' }];
-const good = { port: 'readmet3xt-lab/foxhound', gpu: 'NVIDIA GeForce RTX 5070', fps: '17.4', test: 'on', screenshot: 'https://i.imgur.com/a.png', name: 'Sam @octocat', system: 'Ryzen 5 5600, 16 GB DDR4' };
+const good = { port: 'readmet3xt-lab/foxhound', gpu: 'NVIDIA GeForce RTX 5070', fps: '17.4', test: 'on', screenshot: 'https://i.imgur.com/a.png', name: 'Sam @octocat', cpu: 'Ryzen 5 5600', ram: '16 GB', os: 'Windows 11' };
 const filed = runIssue(fd(good), ports);
 assert.equal(filed.title, 'Run: foxhound on RTX 5070');
 assert.deepEqual(filed.labels, ['run']);
