@@ -43,7 +43,8 @@ const levelText = n => (n ? `${n} of 5: ${WANTED[n - 1].label}` : 'No claims yet
 
 function row(p, i) {
   // ISO strings compare in time order; a change on the day we checked still flags, which errs safe.
-  const stale = p.readmeChangedAt && p.readmeChangedAt > p.checked;
+  // A taken-down or deleted repo's README can't be re-read, so its row never asks for it.
+  const stale = alive(p) && p.readmeChangedAt && p.readmeChangedAt > p.checked;
   const n = wanted(p), score = optimized(p);
   const facts = [
     p.measured && `On an ${p.measured.card}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}${p.measured.total ? ` (${p.measured.total} tests there in all)` : ''}.`,

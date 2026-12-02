@@ -31,9 +31,9 @@
     {
       "repo": "SandBar-developer/VIctory-SandBar", "name": "VIctory-SandBar", "approach": "VIctory on NVIDIA fork with its own memory model",
       "claimed": "ingame",
-      "gpu": "RTX 3080", "fps": "28.9 fps standing still on an RTX 3080 10 GB at the game's Series S settings, 1280x720, no DLSS or frame generation; about 21 at its Series X settings with DLSS Performance to 1440p",
-      "note": "Continues VIctory on NVIDIA's work and places the game's memory in the card's own memory, which needs Windows 11 24H2, an RTX 30 card or newer and resizable BAR on; without them it runs a little slower. Tested on one card so far; its README doesn't say where in the game it measured.",
-      "checked": "2026-12-02T10:12:00Z"
+      "gpu": "RTX 3080", "fps": "28.9 fps standing still on an RTX 3080 10 GB at the game's Series S settings, 1280x720, no DLSS or frame generation; about 21 at its Series X settings with DLSS Performance to 1440p; 23–24 in the prison yard with DLSS Quality to 1440p",
+      "note": "Continues VIctory on NVIDIA's work and places the game's memory in the card's own memory, which needs Windows 11 24H2, an RTX 30 card or newer and resizable BAR on; without them it runs a little slower. Tested on one card so far; only the prison-yard run, on a diagnostics build, says where in the game it was measured. Version 0.3.1 fixed Series X with DLSS hanging at the start.",
+      "checked": "2026-12-02T18:50:00Z"
     },
     {
       "repo": "readmet3xt-lab/foxhound", "name": "foxhound", "approach": "VIctory fork with DLSS for NVIDIA RTX cards",
@@ -60,7 +60,7 @@
       "claimed": "ingame",
       "gpu": "RTX 4060 Ti", "fps": "16–18 fps standing in the open world on an RTX 4060 Ti 16 GB at its default Series X settings, 14–16 walking downtown on an RX 6800",
       "note": "Walking, driving, the phone, the map and saves work. Story progress isn't measured.",
-      "checked": "2026-12-02T10:12:00Z"
+      "checked": "2026-12-02T18:50:00Z"
     },
     {
       "repo": "ZigZagBoi1/ScarlettPort", "name": "ScarlettPort", "approach": "Native port layer on the VIctory on NVIDIA engine",
@@ -94,7 +94,7 @@
       "claimed": "ingame",
       "gpu": "RTX 3090 Ti", "fps": "33–34 fps rendered at 1440p with DLSS Performance in the prologue's cell on an RTX 3090 Ti",
       "note": "Runs the opening, the prison cell and the first house; players report hours of chapter 1 and the open city. Some interiors drop to 6–12 fps. 16 GB of RAM isn't enough yet.",
-      "checked": "2026-12-02T10:12:00Z"
+      "checked": "2026-12-02T18:50:00Z"
     },
     {
       "repo": "LooperSalty/AnyXboxX", "name": "AnyXboxX", "approach": "GDK runner built on VIctory",
@@ -108,7 +108,7 @@
       "claimed": "ingame",
       "gpu": "RX 9070 XT", "fps": "Median 43.1 fps over a 3-hour session in the open world at 1440p on an RX 9070 XT, no frame generation, ray tracing off; the slowest tenth ran 35.3",
       "note": "Rebuilt on VIctory-xmem on 2 December; the release before ran about 18 fps in the open world on the same PC. Measured on one PC only. Linux only, under Proton, and AMD Radeon only: Windows, NVIDIA and Intel aren't supported. Ray tracing works but costs about a third of the frame rate, so its presets leave it off.",
-      "checked": "2026-12-02T18:20:00Z"
+      "checked": "2026-12-02T18:50:00Z"
     },
     {
       "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged",
@@ -157,7 +157,7 @@
       "claimed": "menu",
       "fps": "About 5 fps in its 3D world",
       "note": "Its README doesn't name the game: it lists \"a newer retail game\" whose 3D world loads and is visible, with graphical artifacts, and doesn't say you can play there yet. Runs Minecraft Preview and Unicorn Overlord fully. AMD cards need its amd-dev branch.",
-      "checked": "2026-12-02T18:20:00Z"
+      "checked": "2026-12-02T18:50:00Z"
     },
     {
       "repo": "zortos293/XSEmu", "name": "XSEmu", "approach": "Launcher for other projects' runners",
@@ -188,10 +188,9 @@
     },
     {
       "repo": "lobomfz/VIctory-xmem", "name": "VIctory-xmem", "approach": "VIctory on Linux for AMD cards",
-      "claimed": "ingame", "gpu": "RX 9070 XT",
-      "fps": "About 44 fps at 1080p on an RX 9070 XT, ray tracing off",
-      "note": "Linux only: a patched Mesa driver lets the card use the game's memory directly, the way the console shares it. Its setup script builds Mesa, vkd3d-proton and Wine for you. Measured on one PC on 27 November; its README doesn't say where in the game.",
-      "checked": "2026-12-02T10:12:00Z"
+      "claimed": "ingame",
+      "note": "Linux only: a patched Mesa driver lets the card use the game's memory directly, the way the console shares it. Its setup script builds Mesa, vkd3d-proton and Wine for you. On 2 December its README dropped its status and frame rate (it had claimed about 44 fps at 1080p on an RX 9070 XT) and says the project is being rewritten; it still documents settings for the open world.",
+      "checked": "2026-12-02T18:50:00Z"
     },
     {
       "repo": "tshadofr/Leila", "name": "Leila", "approach": "One-click launcher on an open-source engine, with fixes merged from other ports",
