@@ -48,7 +48,7 @@ function row(p, i) {
   const facts = [
     p.measured && `On an ${p.measured.card}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}${p.measured.total ? ` (${p.measured.total} tests there in all)` : ''}.`,
     p.fps && `README: ${p.fps}.`,
-    p.stars != null && `${p.stars.toLocaleString('en')} ${p.codeberg ? 'Codeberg' : 'GitHub'} stars.`,
+    p.stars != null && `${p.stars.toLocaleString('en')} ${p.forge ? `stars on ${p.forge.split('/')[0]}` : 'GitHub stars'}.`,
     p.pushedAt && `Last push ${ago(p.pushedAt)}.`,
   ].filter(Boolean).join(' ');
   return h('li', { class: alive(p) ? 'port' : 'port down' },
@@ -137,7 +137,7 @@ const runItem = r => h('li', {},
     h('a', { href: r.url, 'data-umami-event': 'mypc-report' }, `Report #${r.url.split('/').pop()}`)));
 
 // The port whose README asks for an NVIDIA RTX card and MIN_RAM, so only its answer warns about them.
-// Now Darner on Codeberg, whose README asks for both too (re-read 2 December).
+// Now Darner on CodeFloe, whose README asks for both too (re-read 2 December).
 const VICTORY = 'trustno1-coder/VIctory-NVIDIA';
 
 function setupPc(reports, status, projects) {
@@ -193,7 +193,7 @@ function setupPc(reports, status, projects) {
     $('pc-best').replaceChildren(...best.map(r => h('li', {},
       h('button', { type: 'button', 'data-port': r.repo, 'aria-pressed': String(r.repo === port), 'data-umami-event': 'mypc-fastest', 'data-umami-event-repo': r.repo }, r.name),
       h('strong', {}, `${num(r.fps)} fps`),
-      h('small', {}, r.source === 'lab' ? `Median of ${r.n} PortWatch Lab tests` : `Median of ${r.n} runs here${r.fixed ? '' : ', own settings'}`))));
+      h('small', {}, r.source === 'lab' ? `Median of ${r.n} PortWatch Lab tests${r.total ? `, ${r.total} there in all` : ''}` : `Median of ${r.n} runs here${r.fixed ? '' : ', own settings'}`))));
     return { port: port || 'none', gpu: v.key ?? 'none', ram: ram || 'unset', word: a.word, early: v.early };
   };
   // A port in the fastest list picks that port, then the answer is redrawn like any other pick.

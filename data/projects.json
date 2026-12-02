@@ -22,11 +22,11 @@
       "checked": "2026-12-02T10:12:00Z"
     },
     {
-      "repo": "trustno1-coder/VIctory-NVIDIA", "codeberg": "TrustNo1-Coder/Darner", "name": "Darner (VIctory on NVIDIA)", "approach": "VIctory fork tuned for NVIDIA cards",
+      "repo": "trustno1-coder/VIctory-NVIDIA", "forge": "codefloe.com/TrustNo1/Darner", "aka": ["TrustNo1-Coder/Darner"], "name": "Darner (VIctory on NVIDIA)", "approach": "VIctory fork tuned for NVIDIA cards",
       "claimed": "ingame",
       "gpu": "RTX 5070", "fps": "26–30 fps in the opening rooms at 1440p with DLSS Quality on an RTX 5070, 17.5–18.4 on its test route at native 1440p",
-      "note": "Back as Darner on Codeberg since its GitHub repo was taken down on 1 December. No crashes in its measured runs, one-file download, frame generation up to 6x on top. It was the most-starred fork on GitHub: ScarlettPort and others build on its engine.",
-      "checked": "2026-12-02T10:22:00Z"
+      "note": "Back as Darner since its GitHub repo was taken down on 1 December: on Codeberg first, on CodeFloe since 2 December. No crashes in its measured runs, one-file download, frame generation up to 6x on top. It was the most-starred fork on GitHub: ScarlettPort and others build on its engine.",
+      "checked": "2026-12-02T18:20:00Z"
     },
     {
       "repo": "SandBar-developer/VIctory-SandBar", "name": "VIctory-SandBar", "approach": "VIctory on NVIDIA fork with its own memory model",
@@ -40,7 +40,7 @@
       "claimed": "ingame",
       "fps": "About 25 fps median on short drives at 1440p with DLSS Balanced, no frame generation, on a 12 GB NVIDIA RTX card; about 31 indoors",
       "note": "Says a steady 30 isn't reached in busy outdoor scenes, where the slowest tenth of seconds ran about 19. Measured on one PC; its README no longer names the card. Ray tracing is off by default.",
-      "checked": "2026-12-02T10:12:00Z"
+      "checked": "2026-12-02T18:20:00Z"
     },
     {
       "repo": "eikkapine/victory-amd", "name": "jaxe (VIctory AMD)", "approach": "Xbox Series compatibility layer, formerly VIctory AMD",
@@ -104,11 +104,11 @@
       "checked": "2026-11-30"
     },
     {
-      "repo": "Slaktarn700/SlaktarnVI", "name": "Valhalla (SlaktarnVI)", "approach": "VIctory-based layer with presets",
+      "repo": "Slaktarn700/SlaktarnVI", "name": "Valhalla (SlaktarnVI)", "approach": "VIctory-xmem fork with presets and a launcher",
       "claimed": "ingame",
-      "gpu": "RX 9070 XT", "fps": "About 18 fps in the open world on an RX 9070 XT, 36 with frame generation",
-      "note": "Linux only, under Proton, and AMD Radeon only: Windows, NVIDIA and Intel aren't supported. Ray tracing is off.",
-      "checked": "2026-12-02T10:12:00Z"
+      "gpu": "RX 9070 XT", "fps": "Median 43.1 fps over a 3-hour session in the open world at 1440p on an RX 9070 XT, no frame generation, ray tracing off; the slowest tenth ran 35.3",
+      "note": "Rebuilt on VIctory-xmem on 2 December; the release before ran about 18 fps in the open world on the same PC. Measured on one PC only. Linux only, under Proton, and AMD Radeon only: Windows, NVIDIA and Intel aren't supported. Ray tracing works but costs about a third of the frame rate, so its presets leave it off.",
+      "checked": "2026-12-02T18:20:00Z"
     },
     {
       "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged",
@@ -157,13 +157,13 @@
       "claimed": "menu",
       "fps": "About 5 fps in its 3D world",
       "note": "Its README doesn't name the game: it lists \"a newer retail game\" whose 3D world loads and is visible, with graphical artifacts, and doesn't say you can play there yet. Runs Minecraft Preview and Unicorn Overlord fully. AMD cards need its amd-dev branch.",
-      "checked": "2026-12-02T10:12:00Z"
+      "checked": "2026-12-02T18:20:00Z"
     },
     {
-      "repo": "zortos293/XSEmu", "name": "XSEmu", "approach": "Launcher + runner built on XCL",
+      "repo": "zortos293/XSEmu", "name": "XSEmu", "approach": "Launcher for other projects' runners",
       "claimed": null,
-      "note": "Makes no claims for any game. A launcher that installs the other runners.",
-      "checked": "2026-12-02T10:12:00Z"
+      "note": "Makes no claims for any game. A launcher that installs the other runners. Its own XCL-based and VIctory on NVIDIA cores were removed on 2 December, and a new one is being written from scratch.",
+      "checked": "2026-12-02T18:20:00Z"
     },
     {
       "repo": "DexNom/VIctory", "name": "DexNom RayTime", "approach": "VIctory fork for AMD Radeon cards, with ray tracing",

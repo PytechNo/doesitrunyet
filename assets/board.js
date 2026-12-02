@@ -14,9 +14,9 @@ export const WANTED = [
 
 export const alive = p => p.state !== 'gone' && p.state !== 'dmca';
 
-// Where a project lives: its author's post for a private build, Codeberg for one that moved there
-// (projects.json "codeberg"), else GitHub. repo stays its name in reports, runs and status.json either way.
-export const repoUrl = p => p.link ?? (p.codeberg ? `https://codeberg.org/${p.codeberg}` : `https://github.com/${p.repo}`);
+// Where a project lives: its author's post for a private build, the Forgejo host it moved to (projects.json "forge",
+// like codefloe.com/TrustNo1/Darner), else GitHub. repo stays its name in reports, runs and status.json either way.
+export const repoUrl = p => p.link ?? (p.forge ? `https://${p.forge}` : `https://github.com/${p.repo}`);
 
 // The first frame rate in the fps text: "16–17 fps standing" gives 16.
 // shortcut: reads the first number only, so put the frame rate that matters first in the fps text.

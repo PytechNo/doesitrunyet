@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { REACH, POWER, REF_CARDS, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
-import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshCodeberg, byName } from './scripts/scout.mjs';
+import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 import worker, { runIssue } from './worker/index.js';
 
@@ -116,10 +116,10 @@ const v1 = { readmeHash: createHash('sha256').update(base).digest('hex').slice(0
 assert.equal(readmeFields(base, v1, now).readmeChangedAt, '2026-11-30T21:00:00.000Z');
 assert.equal(readmeFields(readme(25, 26.6, 219, 14.5), v1, now).readmeChangedAt, now);
 
-// A project on Codeberg: the scout reads the same fields from Codeberg's API (Forgejo), and the board links it there.
-const CB = 'https://codeberg.org/api/v1/repos/TrustNo1-Coder/Darner', darner = { stars_count: 190, updated_at: '2026-12-02T08:42:39+01:00', archived: false };
+// A project on a Forgejo host (CodeFloe here): the scout reads the same fields from the host's API, and the board links it there.
+const CB = 'https://codefloe.com/api/v1/repos/TrustNo1/Darner', darner = { stars_count: 190, updated_at: '2026-12-02T08:42:39+01:00', archived: false };
 // repo: the repo's answer, or a status code. files: README files at the top of the branch, each its text or a status code.
-const codeberg = async (repo, files, prev) => {
+const forge = async (repo, files, prev) => {
   const real = globalThis.fetch, seen = [];
   globalThis.fetch = async url => {
     seen.push(url = String(url));
@@ -128,31 +128,35 @@ const codeberg = async (repo, files, prev) => {
     if (url === `${CB}/contents`) return Response.json(Object.keys(files).map(name => ({ name, type: 'file' })));
     return file == null ? new Response('', { status: 404 }) : typeof file === 'number' ? new Response('', { status: file }) : new Response(file);
   };
-  try { return { out: await refreshCodeberg('TrustNo1-Coder/Darner', prev, now), seen }; } finally { globalThis.fetch = real; }
+  try { return { out: await refreshForge('codefloe.com/TrustNo1/Darner', prev, now), seen }; } finally { globalThis.fetch = real; }
 };
 const fromGitHub = { state: 'dmca', stars: 11423, pushedAt: '2026-12-01T18:34:55Z', license: 'GPL-3.0', readmeHash: 'x', readmeRawHash: 'x', readmeRules: 2, readmeChangedAt: '2026-11-30T21:00:00.000Z' };
-const moved = await codeberg(darner, { 'README.md': base }, fromGitHub);
-// The move alone flags no re-check: a README read on GitHub isn't compared with the one on Codeberg.
-assert.deepEqual(moved.out, { from: 'codeberg.org/TrustNo1-Coder/Darner', state: 'ok', stars: 190, pushedAt: '2026-12-02T07:42:39.000Z', license: null, ...readmeFields(base, {}, now) });
+const moved = await forge(darner, { 'README.md': base }, fromGitHub);
+// The move alone flags no re-check: a README read on GitHub isn't compared with the one on the new host.
+assert.deepEqual(moved.out, { from: 'codefloe.com/TrustNo1/Darner', state: 'ok', stars: 190, pushedAt: '2026-12-02T07:42:39.000Z', license: null, ...readmeFields(base, {}, now) });
 assert.deepEqual(moved.seen, [CB, `${CB}/raw/README.md`]);
+// Nor one from another Forgejo host: Darner moved from Codeberg to CodeFloe.
+const fromCodeberg = { ...moved.out, from: 'codeberg.org/TrustNo1-Coder/Darner', readmeHash: 'x', readmeRawHash: 'x', readmeChangedAt: null };
+assert.equal((await forge(darner, { 'README.md': base }, fromCodeberg)).out.readmeChangedAt, null);
 // From then on the same README rules as on GitHub: parts a script rewrites don't count, claims do.
-assert.equal((await codeberg(darner, { 'README.md': readme(25, 26.6, 222, 15.1) }, moved.out)).out.readmeChangedAt, null);
-assert.equal((await codeberg(darner, { 'README.md': readme(30, 17.8, 219, 14.5) }, moved.out)).out.readmeChangedAt, now);
-const lower = await codeberg(darner, { 'readme.md': base }, moved.out); // another README name, found the way Codeberg finds it
+assert.equal((await forge(darner, { 'README.md': readme(25, 26.6, 222, 15.1) }, moved.out)).out.readmeChangedAt, null);
+assert.equal((await forge(darner, { 'README.md': readme(30, 17.8, 219, 14.5) }, moved.out)).out.readmeChangedAt, now);
+const lower = await forge(darner, { 'readme.md': base }, moved.out); // another README name, found the way Forgejo finds it
 assert.equal(lower.out.readmeHash, moved.out.readmeHash);
 assert.deepEqual(lower.seen, [CB, `${CB}/raw/README.md`, `${CB}/contents`, `${CB}/raw/readme.md`]);
-assert.equal((await codeberg(darner, {}, moved.out)).out.readmeChangedAt, now); // the README went away
-await assert.rejects(codeberg(darner, { 'README.md': 502 }, moved.out)); // Codeberg down isn't "README gone": the last good data stays
-assert.equal((await codeberg({ ...darner, archived: true }, { 'README.md': base }, moved.out)).out.state, 'archived');
-assert.deepEqual((await codeberg(404, {}, moved.out)).out, { ...moved.out, state: 'gone' });
-assert.deepEqual((await codeberg(451, {}, moved.out)).out, { ...moved.out, state: 'dmca' });
-await assert.rejects(codeberg(500, {}, moved.out), /codeberg\.org\/TrustNo1-Coder\/Darner: HTTP 500/);
-// Its reports and runs keep the GitHub repo's name; an issue or PortWatch Lab may give either path.
-const named = byName([{ repo: 'trustno1-coder/VIctory-NVIDIA', codeberg: 'TrustNo1-Coder/Darner' }, { repo: 'a/b' }]);
-assert.deepEqual([...named.keys()], ['trustno1-coder/victory-nvidia', 'trustno1-coder/darner', 'a/b']);
+assert.equal((await forge(darner, {}, moved.out)).out.readmeChangedAt, now); // the README went away
+await assert.rejects(forge(darner, { 'README.md': 502 }, moved.out)); // the host down isn't "README gone": the last good data stays
+assert.equal((await forge({ ...darner, archived: true }, { 'README.md': base }, moved.out)).out.state, 'archived');
+assert.deepEqual((await forge(404, {}, moved.out)).out, { ...moved.out, state: 'gone' });
+assert.deepEqual((await forge(451, {}, moved.out)).out, { ...moved.out, state: 'dmca' });
+await assert.rejects(forge(500, {}, moved.out), /codefloe\.com\/TrustNo1\/Darner: HTTP 500/);
+// Its reports and runs keep the GitHub repo's name; an issue or PortWatch Lab may give the forge path or an older one (aka).
+const named = byName([{ repo: 'trustno1-coder/VIctory-NVIDIA', forge: 'codefloe.com/TrustNo1/Darner', aka: ['TrustNo1-Coder/Darner'] }, { repo: 'a/b' }]);
+assert.deepEqual([...named.keys()], ['trustno1-coder/victory-nvidia', 'trustno1/darner', 'trustno1-coder/darner', 'a/b']);
+assert.equal(named.get('trustno1/darner').repo, 'trustno1-coder/VIctory-NVIDIA');
 assert.equal(named.get('trustno1-coder/darner').repo, 'trustno1-coder/VIctory-NVIDIA');
 assert.equal(repoUrl({ repo: 'a/b' }), 'https://github.com/a/b');
-assert.equal(repoUrl({ repo: 'trustno1-coder/VIctory-NVIDIA', codeberg: 'TrustNo1-Coder/Darner' }), 'https://codeberg.org/TrustNo1-Coder/Darner');
+assert.equal(repoUrl({ repo: 'trustno1-coder/VIctory-NVIDIA', forge: 'codefloe.com/TrustNo1/Darner' }), 'https://codefloe.com/TrustNo1/Darner');
 assert.equal(repoUrl({ link: 'https://example.com/post' }), 'https://example.com/post');
 
 // Every hand-written claim uses a real step, and any video link is https.
@@ -162,8 +166,9 @@ for (const x of JSON.parse(readFileSync(new URL('data/projects.json', import.met
   assert.ok(x.gpu == null || gpuKey(x.gpu) === x.gpu, `${x.repo}: write gpu the way gpuKey gives it`);
   // A private build has no repo, so its row links the author's public post instead.
   assert.ok(x.repo ? !x.link : /^https:\/\//.test(x.link), `${x.repo ?? x.name}: give a repo, or an https link and no repo`);
-  // A project on Codeberg keeps its repo, the name its reports and runs go by.
-  assert.ok(x.codeberg == null || (x.repo && /^[\w.-]+\/[\w.-]+$/.test(x.codeberg)), `${x.repo ?? x.name}: codeberg is "owner/name", beside a repo`);
+  // A project on a Forgejo host keeps its repo, the name its reports and runs go by.
+  assert.ok(x.forge == null || (x.repo && /^[\w-]+(\.[\w-]+)+\/[\w.-]+\/[\w.-]+$/.test(x.forge)), `${x.repo ?? x.name}: forge is "host/owner/name", beside a repo`);
+  assert.ok(x.aka == null || (x.aka.length && x.aka.every(a => /^[\w.-]+\/[\w.-]+$/.test(a))), `${x.repo ?? x.name}: aka lists "owner/name" paths`);
 }
 for (const k of Object.keys(POWER)) assert.equal(gpuKey(k), k, `POWER key ${k}`);
 
@@ -278,6 +283,7 @@ globalThis.fetch = realFetch;
 assert.equal(siteRun(form('XXXX', '\n\n### Notes\n\n60 fps in menus')).fps, 17.4); // the fps field wins over numbers in notes
 assert.equal(siteRun(form().replace('https://github.com/readmet3xt-lab/foxhound', 'foxhound')).port, null); // not owner/name
 assert.equal(siteRun(form().replace('https://github.com/readmet3xt-lab/foxhound', 'https://codeberg.org/TrustNo1-Coder/Darner')).port, 'TrustNo1-Coder/Darner'); // byName finds its project
+assert.equal(siteRun(form().replace('https://github.com/readmet3xt-lab/foxhound', 'https://codefloe.com/TrustNo1/Darner/releases')).port, 'TrustNo1/Darner');
 
 // Your PC's answer: the median of reports for the same card, from three reports up, on the board's fps steps.
 const r = (gpu, fps, ram = 32) => ({ gpu, fps, ram, date: '2026-11-30', url: 'u' });
@@ -370,7 +376,7 @@ assert.match(page, /<input type="search" id="gpu-search"[^]*<p class="card-list"
 assert.match(page, /median of 31 tests at PortWatch Lab, another site \(80 there in all\)/);
 assert.ok(!page.includes('Own <b>') && page.includes('Own &#60;b&#62;'), 'port names are escaped');
 assert.match(page, /<a href="https:\/\/github\.com\/b\/fast" data-umami-event="card-port"/);
-const onCodeberg = cardRows('RTX 5070', cardReports, cardStatus, [{ ...cardProjects[2], codeberg: 'o/own' }]); // its row links Codeberg, its reports stay
+const onCodeberg = cardRows('RTX 5070', cardReports, cardStatus, [{ ...cardProjects[2], forge: 'codeberg.org/o/own' }]); // its row links Codeberg, its reports stay
 assert.deepEqual(onCodeberg.map(x => [x.repo, x.n, x.url]), [['c/own', 3, 'https://codeberg.org/o/own']]);
 assert.match(cardPage({ key: 'RTX 5070', rows: onCodeberg }, [], '2026-11-30T19:54:18Z'), /<a href="https:\/\/codeberg\.org\/o\/own" data-umami-event="card-port"/);
 assert.ok(!page.includes('noindex'));
