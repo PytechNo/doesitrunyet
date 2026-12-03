@@ -233,6 +233,7 @@
   {"at":1796209200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":20,"low":10}
  ],
  "eikkapine/victory-amd": [
+  {"at":1796313600000,"gpu":"RX 6750 XT","cpu":"Ryzen 5 5600X","rt":"off","reached":"playable","fps":11.8,"low":6.4},
   {"at":1796313600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"boots","fps":null,"low":null},
   {"at":1796310000000,"gpu":"RX 6600","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":15,"low":5},
   {"at":1796310000000,"gpu":"RX 580","cpu":"Ryzen 5 2600","rt":"off","reached":"playable","fps":12.9,"low":1.8},
@@ -295,6 +296,7 @@
   {"at":1796162400000,"gpu":"RTX 3070 Laptop","cpu":"Ryzen 7 6800H","rt":"off","reached":"playable","fps":9,"low":1}
  ],
  "readmet3xt-lab/foxhound": [
+  {"at":1796313600000,"gpu":"RX 6750 XT","cpu":"Ryzen 5 5600X","rt":"off","reached":"playable","fps":2,"low":0},
   {"at":1796310000000,"gpu":"RX 6650 XT","cpu":"Ryzen 5 5500","rt":"off","reached":"menu","fps":null,"low":null},
   {"at":1796310000000,"gpu":"RTX 5080","cpu":"Core i9-14900KF","rt":"off","reached":"playable","fps":20,"low":14},
   {"at":1796310000000,"gpu":"RTX 4060","cpu":"Core i7-13620H","rt":"off","reached":"world","fps":0.2,"low":0.2},
