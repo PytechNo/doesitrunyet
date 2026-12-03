@@ -209,6 +209,9 @@
   {"at":1796162400000,"gpu":"RTX 3070 Laptop","cpu":"Ryzen 7 6800H","rt":"off","reached":"playable","fps":9,"low":1}
  ],
  "readmet3xt-lab/foxhound": [
+  {"at":1796259600000,"gpu":"RTX 4070 Ti","cpu":"Core i7-12700K","rt":"off","reached":"playable","fps":15.3,"low":4},
+  {"at":1796259600000,"gpu":"RX 6750 XT","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":10,"low":3},
+  {"at":1796259600000,"gpu":"RTX 5070","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":14,"low":10},
   {"at":1796259600000,"gpu":"RX 6750 XT","cpu":"Core Ultra 5 245KF","rt":"off","reached":"playable","fps":14,"low":1},
   {"at":1796259600000,"gpu":"RX 7800 XT","cpu":"Ryzen 7 9700X","rt":"on","reached":"playable","fps":9,"low":6},
   {"at":1796256000000,"gpu":"RTX 3070 Laptop","cpu":"Ryzen 9 5900HS","rt":"off","reached":"loads","fps":null,"low":null},
