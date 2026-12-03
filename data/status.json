@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:32:13.947Z",
+ "updated": "2026-12-03T21:35:12.970Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -235,7 +235,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1606,
-   "pushedAt": "2026-12-03T21:31:36Z",
+   "pushedAt": "2026-12-03T21:32:56Z",
    "license": "GPL-3.0",
    "readmeHash": "46868978eaca5131",
    "readmeRawHash": "46868978eaca5131",
@@ -264,7 +264,7 @@
   },
   "ReTerryDavis/ReVIctory": {
    "state": "ok",
-   "stars": 693,
+   "stars": 694,
    "pushedAt": "2026-12-03T17:09:53Z",
    "license": "GPL-3.0",
    "readmeHash": "a405a2fea8841b7c",
@@ -274,7 +274,7 @@
   },
   "lobomfz/VIctory-xmem": {
    "state": "ok",
-   "stars": 1827,
+   "stars": 1826,
    "pushedAt": "2026-12-03T20:56:54Z",
    "license": "GPL-3.0",
    "readmeHash": "915a51e0cdf6a9aa",
@@ -304,7 +304,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 161,
+   "stars": 162,
    "pushedAt": "2026-12-02T21:07:21Z",
    "license": "GPL-3.0",
    "readmeHash": "a71bf60a6d48c32d",
@@ -434,7 +434,7 @@
   },
   "Zetsukae/Northstar": {
    "state": "ok",
-   "stars": 6,
+   "stars": 7,
    "pushedAt": "2026-12-03T03:19:41Z",
    "license": "GPL-3.0",
    "readmeHash": "a23c067e26ed8b5b",
@@ -454,7 +454,7 @@
   },
   "Xayia/VIctory-xmem-cadyx": {
    "state": "ok",
-   "stars": 18,
+   "stars": 19,
    "pushedAt": "2026-12-01T12:18:35Z",
    "license": "GPL-3.0",
    "readmeHash": "b6c5391389974a96",
@@ -741,7 +741,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-03T21:32:13.947Z",
+  "updated": "2026-12-03T21:35:12.970Z",
   "ports": [
    {
     "repo": "anizz123/Launcher-AnizZ",
