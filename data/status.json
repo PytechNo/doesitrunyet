@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:27:52.027Z",
+ "updated": "2026-12-03T21:32:13.947Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -54,7 +54,7 @@
   },
   "readmet3xt-lab/foxhound": {
    "state": "ok",
-   "stars": 3396,
+   "stars": 3397,
    "pushedAt": "2026-12-03T14:23:00Z",
    "license": "GPL-3.0",
    "readmeHash": "e106e2f5440cc983",
@@ -235,7 +235,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1606,
-   "pushedAt": "2026-12-03T21:24:07Z",
+   "pushedAt": "2026-12-03T21:31:36Z",
    "license": "GPL-3.0",
    "readmeHash": "46868978eaca5131",
    "readmeRawHash": "46868978eaca5131",
@@ -274,7 +274,7 @@
   },
   "lobomfz/VIctory-xmem": {
    "state": "ok",
-   "stars": 1825,
+   "stars": 1827,
    "pushedAt": "2026-12-03T20:56:54Z",
    "license": "GPL-3.0",
    "readmeHash": "915a51e0cdf6a9aa",
@@ -295,7 +295,7 @@
   "Androtim/MiniVI": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-03T21:22:03Z",
+   "pushedAt": "2026-12-03T21:29:30Z",
    "license": "GPL-3.0",
    "readmeHash": "fccfc1ce0dab773e",
    "readmeRawHash": "fccfc1ce0dab773e",
@@ -414,7 +414,7 @@
   },
   "kc01-8/LINUX-NVIDIA-VI": {
    "state": "ok",
-   "stars": 8,
+   "stars": 9,
    "pushedAt": "2026-12-03T04:53:42Z",
    "license": "GPL-3.0",
    "readmeHash": "67022b9a270128c8",
@@ -495,19 +495,19 @@
   "anizz123/Launcher-AnizZ": {
    "state": "ok",
    "stars": 4,
-   "pushedAt": "2026-12-03T11:40:40Z",
+   "pushedAt": "2026-12-03T21:30:14Z",
    "license": null,
-   "readmeHash": "7fc567e52f7ed443",
-   "readmeRawHash": "7fc567e52f7ed443",
+   "readmeHash": "33c12ca4ded973eb",
+   "readmeRawHash": "33c12ca4ded973eb",
    "readmeRules": 2,
-   "readmeChangedAt": null
+   "readmeChangedAt": "2026-12-03T21:31:54.549Z"
   }
  },
  "candidates": [
   {
    "repo": "tyr0nsur/Darner",
-   "stars": 549,
-   "pushedAt": "2026-12-03T21:20:09Z",
+   "stars": 551,
+   "pushedAt": "2026-12-03T21:30:11Z",
    "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository."
   },
   {
@@ -741,13 +741,18 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-03T21:27:52.027Z",
+  "updated": "2026-12-03T21:32:13.947Z",
   "ports": [
    {
     "repo": "anizz123/Launcher-AnizZ",
     "name": "Launcher AnizZ",
-    "total": 4,
-    "cards": {}
+    "total": 5,
+    "cards": {
+     "GTX 1660 Super": {
+      "n": 1,
+      "fps": 5
+     }
+    }
    },
    {
     "repo": "HmzMoha/VIctory-Nvidia-Fire",
