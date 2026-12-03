@@ -22,10 +22,10 @@
       "checked": "2026-12-02T10:12:00Z"
     },
     {
-      "repo": "trustno1-coder/VIctory-NVIDIA", "forge": "codefloe.com/TrustNo1/Darner", "aka": ["TrustNo1-Coder/Darner"], "name": "Darner (VIctory on NVIDIA)", "approach": "VIctory fork tuned for NVIDIA cards",
+      "repo": "trustno1-coder/VIctory-NVIDIA", "forge": "codefloe.com/TrustNo1/Darner", "aka": ["TrustNo1-Coder/Darner"], "lab": "darner", "name": "Darner (VIctory on NVIDIA)", "approach": "VIctory fork tuned for NVIDIA cards",
       "claimed": "ingame",
       "gpu": "RTX 5070", "fps": "26–30 fps in the opening rooms at 1440p with DLSS Quality on an RTX 5070, 17.5–18.4 on its test route at native 1440p",
-      "note": "Back as Darner since its GitHub repo was taken down on 1 December: on Codeberg first, on CodeFloe since 2 December. No crashes in its measured runs, one-file download, frame generation up to 6x on top. It was the most-starred fork on GitHub: ScarlettPort and others build on its engine.",
+      "note": "Came back as Darner after its GitHub repo was taken down on 1 December: on Codeberg first, then on CodeFloe from 2 December, until its repo there was gone on the morning of 3 December. PortWatch Lab still tests it, from an unofficial GitHub mirror. No crashes in its measured runs, one-file download, frame generation up to 6x on top. It was the most-starred fork on GitHub: ScarlettPort and others build on its engine.",
       "checked": "2026-12-02T18:20:00Z"
     },
     {
@@ -225,6 +225,124 @@
       "fps": "11–14 fps in the early open world at native 1080p (Series S profile) on an RTX 5060 Laptop 8 GB with 16 GB of RAM, no upscaling or frame generation, once shaders are warmed; about 2 fps in dense chases",
       "note": "Its README names no game. Measured on one laptop with a 16-thread Zen 4 CPU, Windows 11. Its longest run lasted 27 minutes, into a chase mid-mission; dense action drops to about 2 fps once Windows' shared GPU memory fills, and new areas stutter on a first visit while shaders compile. Source only: you build it yourself with Rust and Visual Studio. Windows 10 needs an extra D3D12 DLL.",
       "checked": "2026-12-02T16:12:00Z"
+    },
+    {
+      "repo": "vix0e0e/VIctory-LITE", "name": "VIctory LITE", "approach": "VIctory fork for 4 GB cards and 16 GB of RAM",
+      "claimed": "ingame", "gpu": "GTX 1650",
+      "fps": "6.9 fps average, 8 at peaks, on a GTX 1650 4 GB with 16 GB of RAM, the 3D scene drawn at 960x540 and menus at 1080p",
+      "note": "Tested on one PC with a Ryzen 5 5500; doesn't say where in the game it was measured. Shrinks textures and memory use to fit 4 GB cards, and fixes crashes on 16 GB of RAM after scene changes. The RX 7900 XTX numbers further down its README are an upstream fork's, not this one's.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "0Arbor0/Arbor-mix", "name": "Arbor-mix", "approach": "VIctory fork for NVIDIA RTX cards, tuned for a steady frame rate",
+      "claimed": "ingame", "gpu": "RTX 5070 Ti",
+      "fps": "31 fps average over three runs of a cutscene then the open world, at 1440p with DLSS Quality on an RTX 5070 Ti 16 GB, frame cap lifted, no frame generation",
+      "note": "Holds the game's own 30 fps at PortWatch Lab's settings. Measured on one PC, using about 14.4 GB of video memory and almost 30 GB of RAM in the open world. NVIDIA only: AMD and Intel cards were never tested. Ray tracing is off. The first start prepares its pipelines for about 13 minutes.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "Skrills68/Valhalla-xmem", "name": "Valhalla-xmem", "approach": "VIctory-xmem fork with Valhalla's launcher, on Linux for AMD cards",
+      "claimed": "ingame", "gpu": "RX 9070 XT",
+      "fps": "About 36 fps standing in the open world at 1440p with FSR 4 Quality on an RX 9070 XT 16 GB, Series X profile, no frame generation; about 29 with ray tracing on",
+      "note": "Linux only, under Wine, and AMD only: it runs on VIctory-xmem's patched driver. Measured on one PC, 3 runs of 5–7 minutes each; 1% lows are about 15 fps, from stutter it says comes from the game's side. Ray tracing works since December but is experimental and can show texture faults.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "klong4/kuma", "name": "kuma", "approach": "Mandy (Project Leonida) fork with the game's ray tracing on",
+      "claimed": "ingame", "gpu": "RTX 4090",
+      "fps": "15.2 fps median standing in the open world on an RTX 4090 at Series X settings with ray tracing on, 4K output; about 30 shown with DLSS frame generation 2x",
+      "note": "Carries on Mandy, whose repo was taken down. Its numbers are self-reported from one PC, where the CPU limits them, not the card; a run at PortWatch Lab's settings with ray tracing on averaged 15.6 fps. Doesn't say how far the story plays. Mandy's README, kept below its own part, says walking, driving, the phone, the map and saves work.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "srmooon/sixmoon", "name": "sixmoon", "approach": "foxhound-based layer for NVIDIA RTX cards, with its own menu, achievements and cheats",
+      "claimed": "ingame", "gpu": "RTX 5090",
+      "fps": "20–30 fps rendered on an RTX 5090, by mode and place; 2x to 4x that shown with frame generation",
+      "note": "Says it starts, plays and saves. NVIDIA only: AMD and Intel cards are refused at the start. Adds the game's 55 achievements, 28 cheats, keyboard and mouse controls and a PortWatch test mode. Ray tracing on the RTX cores is being tested, off by default.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "ByBogdy/victory-bogdy", "name": "VIctory Bogdy", "approach": "VIctory for AMD Ryzen and Radeon, with a launcher",
+      "claimed": "ingame", "gpu": "RX 9060 XT",
+      "fps": "19.7–21.6 fps rendered in the world on an RX 9060 XT 16 GB at the Series S profile with FSR Quality, 2x frame generation on top (beta 16); about 27.5 in cutscenes",
+      "note": "Measured on one PC with a Ryzen 5 3600X. Its newest betas give 13–23 fps rendered by how busy the scene is, from short sessions on routes that differ. A steady 30, long sessions and reliable saves are still goals. Its build for Intel processors hasn't been played yet.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "VGLALALA/ReVictory-RDNA3", "name": "ReVIctory for RX 7000", "approach": "ReVIctory tuned for AMD RDNA 3 cards",
+      "claimed": "ingame", "gpu": "RX 7900 XTX",
+      "fps": "27–30 fps rendered in busy streets, 31–33 standing still, on an RX 7900 XTX with its default FSR 3.1 Balanced on a 4K screen; 55–65 shown with frame generation",
+      "note": "Tuned and tested for RX 7000 cards only, on one PC. AMD's FSR 4 runs too, at about 11% fewer frames, since RX 7000 cards have no FP8 units. Says ReVIctory's drops to 4–10 fps with the most worker threads are gone.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "composerdemon-design/HITMAN-V7", "name": "HITMAN-V7", "approach": "VIctory fork for NVIDIA RTX cards",
+      "claimed": "ingame", "gpu": "RTX 5080",
+      "fps": "18.7 fps average over a 12.6-minute session, menus and loading included, at 4K with DLSS Quality on an RTX 5080, Series X profile, no frame generation",
+      "note": "Measured with PresentMon on one PC; doesn't say where in the game. Built on playablegames-peppa with fixes from other VIctory forks. Frames over 250 ms and freezes of several seconds remain. Ray tracing is off; other cards are untested.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "kc01-8/LINUX-NVIDIA-VI", "name": "LINUX-NVIDIA-VI", "approach": "VIctory on NVIDIA on Linux, under Proton",
+      "claimed": "ingame", "gpu": "RTX 3080 Ti",
+      "fps": "19.5 fps rendered in play on an RTX 3080 Ti 12 GB with DLSS Performance, under Proton on Linux; 35.8–37.4 shown with FSR 3 frame generation",
+      "note": "Loads into the 3D world and stays there: its runs last 6–9 minutes, one 20. Every shader translates; ray tracing is off on purpose. NVIDIA's Linux driver can crash the desktop or the kernel during a run. Uses 14–16.5 GB of RAM.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "Lesloo/longroad", "name": "longroad", "approach": "Compatibility layer with ray tracing on NVIDIA, AMD and Intel cards",
+      "claimed": "ingame", "gpu": "RX 9070 XT",
+      "fps": "18.9 fps on an RX 9070 XT with ray tracing off, from a tester",
+      "note": "Made and measured on an RTX 5080, but gives no frame rate for it; frames are capped at 30, the game's own rate. Hardware ray tracing on NVIDIA RTX, AMD RX 6000 or newer and Intel Arc, new on AMD and Intel. Wants 32 GB of RAM, and 12 GB of video memory for the Series X profile. Source only: you build it yourself with Rust and Visual Studio.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "Zetsukae/Northstar", "name": "Northstar", "approach": "Continuation of VIctory-Belobug-AMD",
+      "claimed": "ingame", "gpu": "RX 7900 XTX",
+      "fps": "About 22 fps on a city street at the Series S profile on an RX 7900 XTX, ray tracing off",
+      "note": "Carries on Belobug's AMD fork, which is no longer public, from its a-publier branch. Its frame rates are that branch's, from before Northstar's changes: fixes for ghost-like characters and AMD compiler crashes, checked on an RX 9060 XT. Aims for a stable 30 fps without ray tracing.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "fxceless/blackbebec", "name": "blackbebe (BBC)", "approach": "Recompilation-style translation layer from victory-fork's author",
+      "claimed": "ingame", "gpu": "RTX 4070",
+      "fps": "5–15 fps in the open world at 1440p with ray tracing on, on an RTX 4070 12 GB",
+      "note": "Says it loads a save and plays, with low frame rates, texture pop-in, ghosting and picture errors while driving. NVIDIA RTX cards only, and 32 GB of RAM. Source only: you build it yourself with Rust and Visual Studio.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "Xayia/VIctory-xmem-cadyx", "name": "VIctory-xmem-cadyx", "approach": "VIctory-xmem fork with FSR 4 frame generation and ray tracing on RDNA 4",
+      "claimed": "ingame", "gpu": "RX 9070 XT",
+      "fps": "22.65 fps median rendered in a 45-second look-around in the 3D world, 4K output with FSR 4 Quality and hardware ray tracing, on an RX 9070 XT 16 GB; about 44 shown with frame generation",
+      "note": "Linux only and AMD only, on VIctory-xmem's patched Mesa driver. Measured on one PC with a Ryzen 7 9800X3D and 32 GB of RAM, Series X profile. Says lower resolutions or ray tracing off run much faster, without numbers.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "HmzMoha/VIctory-Nvidia-Fire", "name": "VIctory Fire", "approach": "VIctory on NVIDIA fork for gaming laptops",
+      "claimed": "ingame", "gpu": "RTX 4050 Laptop",
+      "fps": "15–20 fps rendered in the open world on an RTX 4050 Laptop 6 GB with 16 GB of RAM, Series S profile with DLSS Performance to 1080p; 30–40 shown with frame generation",
+      "note": "Tuned for 6-core CPUs, 6 GB cards and 16 GB of RAM; upstream ran 3–5 fps on the same laptop. On 16 GB, missions start at 10–13 fps and sink to 1–4 as RAM fills, then crash after about 10 minutes, so it recommends 32 GB. A launcher picks the settings for your PC.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "djesseazy/VIctory-INTEL", "name": "VIctory-INTEL", "approach": "VIctory on NVIDIA fork for Intel Arc cards, with XeSS",
+      "claimed": "ingame", "gpu": "Arc A770",
+      "fps": "About 11 fps in gameplay on an Arc A770 16 GB with XeSS Quality from 1280x720 to 1080p; about 20 shown with XeSS frame generation",
+      "note": "Tested on one PC with a Core i5-11400F and 16 GB of RAM, Series S profile. Fixes the shader translation for Intel's driver, where upstream ran under 1 fps. Intel XeSS does the upscaling and frame generation in place of DLSS and FSR.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "spwebfamily-crypto/IVlime-1.0", "name": "IVlime", "approach": "foxhound-based layer for the RTX 4060, on DirectX 12 or Vulkan",
+      "claimed": "ingame", "gpu": "RTX 4060",
+      "fps": "10.56 fps rendered over a 63-second pass in a parking lot on an RTX 4060 8 GB, 1080p with DLSS Balanced",
+      "note": "One pass of an experimental build, not of its main branch; its 30 fps goal isn't reached. Its launcher's RTX 4060 profiles, with DLSS and 2x frame generation, are still being checked. README in Portuguese and English.",
+      "checked": "2026-12-03T21:18:00Z"
+    },
+    {
+      "repo": "anizz123/Launcher-AnizZ", "name": "Launcher AnizZ", "approach": "Launcher and mod menu on Darner's engine",
+      "claimed": "ingame",
+      "note": "Gives no measured frame rate: its settings table expects 22–28 fps on 6 GB cards up to 28–40+ on 12 GB or more, naming no PC it was measured on. Bundles Darner's engine, a launcher and a mod menu that switches characters in game. README in Spanish and English.",
+      "checked": "2026-12-03T21:18:00Z"
     },
     {
       "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",

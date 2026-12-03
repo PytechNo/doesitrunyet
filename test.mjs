@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { REACH, POWER, REF_CARDS, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
-import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName } from './scripts/scout.mjs';
+import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName, labProject } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 import worker, { runIssue } from './worker/index.js';
 
@@ -15,6 +15,7 @@ assert.equal(wanted(p('a', 'menu', '30 fps in menus')), 1);
 assert.equal(wanted(p('a', 'ingame', 'About 1 fps in the world')), 2);
 assert.equal(wanted(p('a', 'ingame', '16–17 fps standing')), 3);
 assert.equal(wanted(p('a', 'ingame', '26-30 fps rendered')), 3); // claimed, not measured
+assert.equal(optimized({ ...p('a', 'ingame', '14.6–21.6 fps in the world'), gpu: 'RTX 5090' }), 15); // a range's first number, decimals too
 assert.equal(wanted(p('a', 'mission', '30 fps')), 3);
 assert.equal(wanted(p('a', 'ingame', '', m(26))), 4);
 assert.equal(wanted(p('a', 'ingame', '', m(33))), 4); // fast, but no mission finished
@@ -169,6 +170,8 @@ for (const x of JSON.parse(readFileSync(new URL('data/projects.json', import.met
   // A project on a Forgejo host keeps its repo, the name its reports and runs go by.
   assert.ok(x.forge == null || (x.repo && /^[\w-]+(\.[\w-]+)+\/[\w.-]+\/[\w.-]+$/.test(x.forge)), `${x.repo ?? x.name}: forge is "host/owner/name", beside a repo`);
   assert.ok(x.aka == null || (x.aka.length && x.aka.every(a => /^[\w.-]+\/[\w.-]+$/.test(a))), `${x.repo ?? x.name}: aka lists "owner/name" paths`);
+  // A PortWatch Lab build id, as /api/lab/builds gives it, for a build the Lab lists without a repo.
+  assert.ok(x.lab == null || (x.repo && /^[a-z0-9-]+$/.test(x.lab)), `${x.repo ?? x.name}: lab is a Lab build id, beside a repo`);
 }
 for (const k of Object.keys(POWER)) assert.equal(gpuKey(k), k, `POWER key ${k}`);
 
@@ -337,6 +340,13 @@ const labRow = (at, cpu) => ({ at, gpu: 'RTX 5070', cpu, rt: 'off', reached: 'pl
 const kept = addRuns([], [labRow(1, 'Ryzen 5 5600'), labRow(2, 'Core i5-13600K')]);
 assert.deepEqual(addRuns(kept, [{ ...labRow(3, 'Ryzen 7 7700X'), user: 'x' }, labRow(2, 'Core i5-13600K'), { at: 'soon' }]), [labRow(3, 'Ryzen 7 7700X'), labRow(2, 'Core i5-13600K'), labRow(1, 'Ryzen 5 5600')]);
 assert.deepEqual(addRuns(kept, undefined), kept); // a build with no recent list
+// A Lab build is a tracked project by its repo, any of its names, or its Lab id when the Lab gives no repo; only builds in testing.
+const labTracked = byName([{ repo: 'a/x' }, { repo: 'trustno1-coder/VIctory-NVIDIA', forge: 'codefloe.com/TrustNo1/Darner', lab: 'darner' }]);
+assert.equal(labProject({ id: 'x', repo: 'A/X', status: 'testing' }, labTracked)?.repo, 'a/x');
+assert.equal(labProject({ id: 'darner', repo: null, status: 'testing' }, labTracked)?.repo, 'trustno1-coder/VIctory-NVIDIA');
+assert.equal(labProject({ id: 'darner-2', repo: 'TrustNo1/Darner', status: 'testing' }, labTracked)?.repo, 'trustno1-coder/VIctory-NVIDIA');
+assert.equal(labProject({ id: 'x', repo: 'a/x', status: 'nominated' }, labTracked), undefined);
+assert.equal(labProject({ id: 'whiplash-amd', repo: null, status: 'testing' }, labTracked), undefined); // torrent-only: never shown
 const lab = { ports: [
   { repo: 'a/slow', name: 'Slow', total: 80, cards: { 'RTX 5070': { n: 31, fps: 15 } } },
   { repo: 'b/fast', name: 'Fast', cards: { 'RTX 5070': { n: 18, fps: 18 }, 'RTX 4060': { n: 2, fps: 12 } } },

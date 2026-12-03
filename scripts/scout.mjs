@@ -219,12 +219,17 @@ export function addRuns(kept = [], recent = []) {
   return [...fresh, ...kept].sort((a, b) => b.at - a.at);
 }
 
+// The tracked project a Lab build is, by its repo, or by its Lab id (projects.json "lab") for a build the Lab lists
+// without one: Darner's is "darner", since its own repo is gone and the Lab won't name a mirror.
+export const labProject = (b, tracked) => b.status !== 'testing' ? undefined :
+  tracked.get(String(b.repo).toLowerCase()) ?? [...tracked.values()].find(p => p.lab === b.id);
+
 async function findLab(tracked, runs = {}) {
   const lab = path => fetch(LAB + path, { headers: { 'User-Agent': HEADERS['User-Agent'] } })
     .then(r => (r.ok ? r.json() : Promise.reject(new Error(`PortWatch ${path}: HTTP ${r.status}`))));
   const ports = [];
   for (const b of (await lab('builds')).builds) {
-    const p = b.status === 'testing' && tracked.get(String(b.repo).toLowerCase());
+    const p = labProject(b, tracked);
     if (!p) continue;
     const stats = await lab(`stats/${encodeURIComponent(b.id)}`);
     // total: every report on this build there (30 days, any card, ray tracing on or off), shown beside its medians.

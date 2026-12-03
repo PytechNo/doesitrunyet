@@ -18,9 +18,9 @@ export const alive = p => p.state !== 'gone' && p.state !== 'dmca';
 // like codefloe.com/TrustNo1/Darner), else GitHub. repo stays its name in reports, runs and status.json either way.
 export const repoUrl = p => p.link ?? (p.forge ? `https://${p.forge}` : `https://github.com/${p.repo}`);
 
-// The first frame rate in the fps text: "16–17 fps standing" gives 16.
+// The first frame rate in the fps text: "16–17 fps standing" gives 16, "19.7–21.6 fps" 19.7.
 // shortcut: reads the first number only, so put the frame rate that matters first in the fps text.
-export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:[–-]\d+)?\s*fps/i.exec(p.fps ?? '')?.[1] ?? 0);
+export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:[–-]\d+(?:\.\d+)?)?\s*fps/i.exec(p.fps ?? '')?.[1] ?? 0);
 
 // The fps half of the wanted level: 15 playable, 25 smooth, 30 for the top star.
 export const fpsLevel = fps => (fps >= 30 ? 5 : fps >= 25 ? 4 : fps >= 15 ? 3 : 2);
