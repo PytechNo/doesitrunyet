@@ -77,6 +77,7 @@
   {"at":1796216400000,"gpu":"RTX 4070 Super","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":25,"low":15}
  ],
  "ReTerryDavis/ReVIctory": [
+  {"at":1796270400000,"gpu":"RX 6800 XT","cpu":"Ryzen 5 7500F","rt":"off","reached":"world","fps":25,"low":12},
   {"at":1796266800000,"gpu":"RTX 5060 Laptop","cpu":"Core Ultra 7 255HX","rt":"off","reached":"loads","fps":null,"low":null},
   {"at":1796263200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":15,"low":10},
   {"at":1796263200000,"gpu":"RX 9070 XT","cpu":"Core i7-13700KF","rt":"off","reached":"playable","fps":20,"low":9},
@@ -129,6 +130,9 @@
   {"at":1796198400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.6,"low":14.4}
  ],
  "lobomfz/VIctory-xmem": [
+  {"at":1796270400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":26.5,"low":19.5},
+  {"at":1796270400000,"gpu":"RX 7900 XTX","cpu":"Ryzen 9 7900X","rt":"on","reached":"playable","fps":23,"low":11},
+  {"at":1796266800000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 5 3600","rt":"on","reached":"playable","fps":18,"low":4},
   {"at":1796266800000,"gpu":"RX 7800 XT","cpu":"Core i5-12600K","rt":"off","reached":"playable","fps":20,"low":11},
   {"at":1796259600000,"gpu":"RX 9070 XT","cpu":"Core i7-12700K","rt":"off","reached":"playable","fps":20,"low":1},
   {"at":1796256000000,"gpu":"RX 9060 XT 16GB","cpu":"Core i7-14700KF","rt":"on","reached":"playable","fps":15,"low":3},
@@ -169,6 +173,7 @@
   {"at":1796209200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":20,"low":10}
  ],
  "eikkapine/victory-amd": [
+  {"at":1796270400000,"gpu":"RX 9070 XT","cpu":"Core i5-13600K","rt":"off","reached":"playable","fps":22,"low":11},
   {"at":1796252400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":16,"low":10},
   {"at":1796248800000,"gpu":"RX 7800 XT","cpu":"Core i5-13600K","rt":"on","reached":"playable","fps":8,"low":6},
   {"at":1796245200000,"gpu":"RX 7800 XT","cpu":"Ryzen 5 5600X","rt":"on","reached":"playable","fps":8,"low":3},
