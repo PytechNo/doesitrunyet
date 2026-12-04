@@ -222,6 +222,7 @@
   {"at":1796198400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.6,"low":14.4}
  ],
  "lobomfz/VIctory-xmem": [
+  {"at":1796410800000,"gpu":"RX 9070 XT","cpu":"Ryzen 9 9900X","rt":"on","reached":"playable","fps":22.5,"low":11.1},
   {"at":1796403600000,"gpu":"RX 7900 XTX","cpu":"Ryzen 9 7900X","rt":"off","reached":"playable","fps":29.4,"low":16},
   {"at":1796403600000,"gpu":"RX 7900 XTX","cpu":"Ryzen 9 7900X","rt":"on","reached":"playable","fps":23.4,"low":10},
   {"at":1796400000000,"gpu":"RX 6800 XT","cpu":"Core i9-14900K","rt":"off","reached":"playable","fps":20.7,"low":8.9},
@@ -816,6 +817,7 @@
   {"at":1796266800000,"gpu":"RTX 5080","cpu":"Ryzen 9 5950X","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Lesloo/longroad": [
+  {"at":1796410800000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":21.4,"low":12.7},
   {"at":1796400000000,"gpu":"RX 580","cpu":"Ryzen 5 3600","rt":"on","reached":"none","fps":null,"low":null},
   {"at":1796396400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":17,"low":5},
   {"at":1796389200000,"gpu":"RTX 3070","cpu":"Core i7-13700K","rt":"on","reached":"loads","fps":null,"low":null},
