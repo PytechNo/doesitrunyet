@@ -346,6 +346,33 @@
       "checked": "2026-12-03T21:35:00Z"
     },
     {
+      "repo": "linkoovosh/LinkoArts-build", "name": "LinkoArts build", "approach": "Darner build for 8 GB NVIDIA cards, with a launcher that picks settings for your PC",
+      "claimed": "ingame", "gpu": "RTX 4060",
+      "fps": "15–21 fps rendered on a busy street from one save on an RTX 4060 8 GB with DLSS Balanced, about twice that shown with 2x frame generation (build 0.20); 24–25 at the dock without frame generation on builds 0.10–0.17",
+      "note": "Measured on one PC with a Ryzen 5 7500F and 32 GB of RAM. Says no build reaches 30 real frames in the open world on a card like this, and that new shaders can freeze it for up to 20 seconds in the first minutes. AMD support comes with build 0.21, not released yet: its first AMD player's RX 6600 XT 8 GB ran out of video memory after a few minutes and fell to 6–12 fps. Wants 32 GB of RAM, or 16 GB with a 40 GB page file. Prebuilt download. README in English and Russian.",
+      "checked": "2026-12-04T20:16:00Z"
+    },
+    {
+      "repo": "Kiloutre/kilo-nvidia", "name": "kilo-nvidia", "approach": "VIctory on NVIDIA's code under a new name, tuned on one RTX 5070 Ti",
+      "claimed": "ingame", "gpu": "RTX 5070 Ti",
+      "fps": "22.5 fps median over 2 minutes indoors in a kitchen in story mode, camera fixed, on an RTX 5070 Ti 16 GB at the Series X profile, 1440p with DLSS Quality, no frame generation or ray tracing; 20.7–21.1 on two test builds",
+      "note": "Most of its README is VIctory on NVIDIA's own, from before that repo was taken down, with a benchmark of its own on top: one PC with a Ryzen 9 5900X and 32 GB of RAM, indoors, not in the open world. Says a freeze of over a second can happen. Wants 32 GB of RAM; 12 GB of video memory is probably enough but untested. Its README's download links still point to VIctory on NVIDIA's removed repo; its own release has a prebuilt zip.",
+      "checked": "2026-12-04T20:16:00Z"
+    },
+    {
+      "repo": "bymsec/victory-rx580", "name": "Old Wolf (victory-rx580)", "approach": "VIctory fork for cards without mesh shaders, tested on an RX 580, with a launcher",
+      "claimed": "ingame", "gpu": "RX 580",
+      "fps": "About 10–18 fps on an RX 580 8 GB, from its warning, naming no place or settings; about 3 for the first 10–20 minutes while pipelines build",
+      "note": "Tested on an RX 580 8 GB only; other cards may work, untested. Warns of missing textures and GPU freezes, and New Game can freeze in the prison scene on an RX 580, which loading a save skips. Wants 32 GB of RAM and a page file; a memory watchdog closes the game before RAM runs out. Windows only: prebuilt download with a launcher and an in-game mod menu.",
+      "checked": "2026-12-04T20:16:00Z"
+    },
+    {
+      "repo": "GeoKuz/victory-amd-xen", "name": "victory-amd-xen", "approach": "VIctory fork for AMD Radeon cards, with a launcher",
+      "claimed": null,
+      "note": "Makes no claims: its README gives no frame rate and doesn't say how far into the game it plays. Its Russian README names jaxe (VIctory AMD), since deleted, as its base, with fixes from ReVIctory, VIctory-xmem and Darner. Wants an RX 6000 card or newer; its English README says NVIDIA and Intel aren't supported, its Russian one that NVIDIA runs. Prebuilt download with a launcher that picks settings for your PC.",
+      "checked": "2026-12-04T20:16:00Z"
+    },
+    {
       "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",
       "approach": "Its own translation layer, written from scratch, not based on VIctory",
       "claimed": "menu",
