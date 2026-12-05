@@ -102,6 +102,7 @@
   {"at":1796216400000,"gpu":"RTX 4070 Super","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":25,"low":15}
  ],
  "ReTerryDavis/ReVIctory": [
+  {"at":1796454000000,"gpu":"RX 6700 XT","cpu":"Core i5-12400F","rt":"off","reached":"playable","fps":13,"low":10},
   {"at":1796446800000,"gpu":"RX 7600","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":35,"low":12},
   {"at":1796446800000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 7 5800X3D","rt":"off","reached":"playable","fps":18,"low":15},
   {"at":1796443200000,"gpu":"RX 7600","cpu":"Ryzen 5 5600X","rt":"off","reached":"playable","fps":30,"low":15},
@@ -243,6 +244,7 @@
   {"at":1796198400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.6,"low":14.4}
  ],
  "lobomfz/VIctory-xmem": [
+  {"at":1796454000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":25,"low":15},
   {"at":1796439600000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":18,"low":9},
   {"at":1796436000000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":15.5,"low":6.8},
   {"at":1796436000000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":5,"low":1},
@@ -557,6 +559,7 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniVI": [
+  {"at":1796454000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":25,"low":10},
   {"at":1796454000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":20,"low":5.9},
   {"at":1796450400000,"gpu":"RTX 3080 Ti","cpu":"Ryzen 9 7950X","rt":"on","reached":"playable","fps":9.3,"low":4.4},
   {"at":1796450400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":23.4,"low":4.8},
@@ -1097,6 +1100,7 @@
   {"at":1796238000000,"gpu":"RTX 4070 Ti","cpu":"Core i5-13600K","rt":"off","reached":"menu","fps":null,"low":null}
  ],
  "srmooon/sixmoon": [
+  {"at":1796454000000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2.3,"low":0.4},
   {"at":1796425200000,"gpu":"RTX 3060 12GB","cpu":"Core i7-9700K","rt":"off","reached":"world","fps":13,"low":10},
   {"at":1796418000000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":20.9,"low":4.4},
   {"at":1796418000000,"gpu":"RTX 4070 Super","cpu":"Ryzen 7 5800X3D","rt":"off","reached":"playable","fps":12.1,"low":0.3},
