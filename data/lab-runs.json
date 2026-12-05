@@ -102,6 +102,7 @@
   {"at":1796216400000,"gpu":"RTX 4070 Super","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":25,"low":15}
  ],
  "ReTerryDavis/ReVIctory": [
+  {"at":1796464800000,"gpu":"RX 6600","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":13,"low":7},
   {"at":1796461200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":30,"low":10},
   {"at":1796461200000,"gpu":"RX 7800 XT","cpu":"Ryzen 7 7700","rt":"off","reached":"world","fps":2,"low":1},
   {"at":1796461200000,"gpu":"RTX 3070","cpu":"Ryzen 5 9600X","rt":"off","reached":"playable","fps":4,"low":0},
@@ -247,6 +248,7 @@
   {"at":1796198400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.6,"low":14.4}
  ],
  "lobomfz/VIctory-xmem": [
+  {"at":1796461200000,"gpu":"RX 9070 XT","cpu":"Ryzen 5 9600X","rt":"on","reached":"playable","fps":26,"low":13},
   {"at":1796461200000,"gpu":"RX 6800 XT","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":18,"low":9},
   {"at":1796457600000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":27,"low":16},
   {"at":1796454000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":25,"low":15},
@@ -878,6 +880,9 @@
   {"at":1796266800000,"gpu":"RX 6950 XT","cpu":"Ryzen 7 7700X","rt":"off","reached":"playable","fps":21,"low":10}
  ],
  "VGLALALA/ReVictory-RDNA3": [
+  {"at":1796461200000,"gpu":"RX 9070","cpu":"Ryzen 7 8700F","rt":"on","reached":"menu","fps":null,"low":null},
+  {"at":1796461200000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":5,"low":3},
+  {"at":1796461200000,"gpu":"RX 7800 XT","cpu":"Ryzen 5 7600","rt":"off","reached":"playable","fps":21,"low":0.3},
   {"at":1796461200000,"gpu":"RX 7800 XT","cpu":"Ryzen 5 7600","rt":"on","reached":"playable","fps":13,"low":1},
   {"at":1796461200000,"gpu":"RTX 4070 Ti","cpu":"Core i7-13700KF","rt":"off","reached":"playable","fps":24.3,"low":14.2},
   {"at":1796457600000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 5 7600X","rt":"off","reached":"loads","fps":null,"low":null},
