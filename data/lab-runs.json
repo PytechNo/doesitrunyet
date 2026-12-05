@@ -755,6 +755,7 @@
   {"at":1796212800000,"gpu":"RTX 4070 Super","cpu":"Ryzen 7 3700X","rt":"off","reached":"world","fps":15,"low":3}
  ],
  "monte-alt/vesper": [
+  {"at":1796493600000,"gpu":"RX 6900 XT","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":22,"low":15},
   {"at":1796475600000,"gpu":"RTX 4070 Ti Super","cpu":"Ryzen 5 8400F","rt":"off","reached":"world","fps":15,"low":10},
   {"at":1796454000000,"gpu":"RX 6700 XT","cpu":"Core i5-12400F","rt":"on","reached":"playable","fps":9.1,"low":5},
   {"at":1796450400000,"gpu":"RX 6800","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":17,"low":8},
