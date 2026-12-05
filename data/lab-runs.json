@@ -102,6 +102,7 @@
   {"at":1796216400000,"gpu":"RTX 4070 Super","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":25,"low":15}
  ],
  "ReTerryDavis/ReVIctory": [
+  {"at":1796428800000,"gpu":"RX 6600","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":18,"low":13},
   {"at":1796428800000,"gpu":"RX 6900 XT","cpu":"Core i9-12900K","rt":"off","reached":"playable","fps":22.1,"low":4.7},
   {"at":1796428800000,"gpu":"RX 9070 XT","cpu":"Core i7-14700K","rt":"off","reached":"playable","fps":25,"low":16.3},
   {"at":1796425200000,"gpu":"RX 6600","cpu":"Core i5-12400F","rt":"on","reached":"playable","fps":7,"low":1},
@@ -236,6 +237,7 @@
   {"at":1796198400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.6,"low":14.4}
  ],
  "lobomfz/VIctory-xmem": [
+  {"at":1796428800000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"none","fps":null,"low":null},
   {"at":1796425200000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 3700X","rt":"off","reached":"playable","fps":14.1,"low":7.8},
   {"at":1796425200000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 5 8400F","rt":"off","reached":"playable","fps":25.3,"low":null},
   {"at":1796425200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":30,"low":13},
@@ -775,6 +777,7 @@
   {"at":1796317200000,"gpu":"RTX 5080","cpu":"Ryzen 9 5950X","rt":"off","reached":"playable","fps":11.1,"low":5}
  ],
  "0Arbor0/Arbor-mix": [
+  {"at":1796428800000,"gpu":"RX 7800 XT","cpu":"Ryzen 7 9850X3D","rt":"off","reached":"menu","fps":null,"low":null},
   {"at":1796425200000,"gpu":"RTX 4090","cpu":"Core i9-11900K","rt":"off","reached":"playable","fps":20.3,"low":7.6},
   {"at":1796425200000,"gpu":"RTX 3090 Ti","cpu":"Core i9-14900K","rt":"off","reached":"playable","fps":18,"low":13},
   {"at":1796425200000,"gpu":"RTX 5080","cpu":"Core i9-14900K","rt":"on","reached":"world","fps":6,"low":2},
@@ -1003,6 +1006,7 @@
   {"at":1796220000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7700X","rt":"off","reached":"playable","fps":21.9,"low":11.1}
  ],
  "Skrills68/Valhalla-xmem": [
+  {"at":1796428800000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"none","fps":null,"low":null},
   {"at":1796400000000,"gpu":"RX 580","cpu":"Ryzen 5 3600","rt":"on","reached":"none","fps":null,"low":null},
   {"at":1796400000000,"gpu":"RX 580","cpu":"Ryzen 5 3600","rt":"off","reached":"loads","fps":null,"low":null},
   {"at":1796400000000,"gpu":"RX 5700 XT","cpu":"Core i7-9700K","rt":"off","reached":"world","fps":15,"low":5},
