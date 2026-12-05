@@ -107,8 +107,8 @@
       "repo": "Slaktarn700/SlaktarnVI", "name": "Valhalla (SlaktarnVI)", "approach": "VIctory-xmem fork with presets and a launcher",
       "claimed": "ingame",
       "gpu": "RX 9070 XT", "fps": "Median 43.1 fps over a 3-hour session in the open world at 1440p on an RX 9070 XT, no frame generation, ray tracing off; the slowest tenth ran 35.3",
-      "note": "Rebuilt on VIctory-xmem on 2 December; the release before ran about 18 fps in the open world on the same PC. Measured on one PC only. Linux only, under Proton, and AMD Radeon only (8 GB or more, resizable BAR on): Windows, NVIDIA and Intel can't be supported on its base, even where another launcher offers it. Wants 16 GB of RAM, 32 recommended. Ray tracing works but costs about 40% of the frame rate, so its presets leave it off. A fix for a crash after 10 to 90 minutes came on 5 December, tested there only in short runs.",
-      "checked": "2026-12-05T15:13:00Z"
+      "note": "Rebuilt on VIctory-xmem on 2 December; the release before ran about 18 fps in the open world on the same PC. Measured on one PC only. Linux only, under Proton, and AMD Radeon only (8 GB or more, resizable BAR on): Windows, NVIDIA and Intel can't be supported on its base, even where another launcher offers it. Wants 16 GB of RAM, 32 recommended. Ray tracing works but costs about 40% of the frame rate, so its presets leave it off. Frame generation costs about 5% of the real rate since 5 December (40.7 against 44.0 fps at the same place), down from 10–15%, but is still off in its presets. A fix for a crash after 10 to 90 minutes came on 5 December, tested there only in short runs.",
+      "checked": "2026-12-05T15:31:00Z"
     },
     {
       "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged",
@@ -266,7 +266,7 @@
       "claimed": "ingame", "gpu": "RX 9060 XT",
       "fps": "17.0 fps median rendered in the world on an RX 9060 XT 16 GB at the Series S profile with FSR Quality, 2x frame generation on top (beta 22): 13.6 in the busiest streets, 23.0 in light scenes; about 27.5 in cutscenes on beta 16",
       "note": "Measured on one PC with a Ryzen 5 3600X, in runs of about 3 minutes. Beta 22 (5 December) is clearly faster than beta 21 in the busiest streets (13.6 against 9.3 fps) and about the same in light ones. A steady 30, long sessions and reliable saves are still goals. Its build for Intel processors hasn't been played yet.",
-      "checked": "2026-12-05T15:13:00Z"
+      "checked": "2026-12-05T15:31:00Z"
     },
     {
       "repo": "VGLALALA/ReVictory-RDNA3", "name": "ReVIctory for RX 7000", "approach": "ReVIctory tuned for AMD RDNA 3 cards",
