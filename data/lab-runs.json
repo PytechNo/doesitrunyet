@@ -237,6 +237,7 @@
   {"at":1796198400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.6,"low":14.4}
  ],
  "lobomfz/VIctory-xmem": [
+  {"at":1796432400000,"gpu":"Radeon AI PRO R9700","cpu":"Core i9-13900KF","rt":"on","reached":"playable","fps":18.2,"low":4.5},
   {"at":1796428800000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"none","fps":null,"low":null},
   {"at":1796425200000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 3700X","rt":"off","reached":"playable","fps":14.1,"low":7.8},
   {"at":1796425200000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 5 8400F","rt":"off","reached":"playable","fps":25.3,"low":null},
@@ -621,6 +622,7 @@
   {"at":1796212800000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":35.9,"low":15.8}
  ],
  "tshadofr/Leila": [
+  {"at":1796432400000,"gpu":"RTX 4080","cpu":"Ryzen 5 5600X","rt":"off","reached":"playable","fps":19,"low":15},
   {"at":1796428800000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2.4,"low":0.6},
   {"at":1796425200000,"gpu":"RTX 4060 Ti 8GB","cpu":"Core i5-13400F","rt":"off","reached":"world","fps":18,"low":2.1},
   {"at":1796421600000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":15,"low":8},
