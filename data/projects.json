@@ -339,6 +339,12 @@
       "checked": "2026-12-05T15:13:00Z"
     },
     {
+      "repo": "spwebfamily-crypto/IVlime-2", "name": "IVlime 2", "approach": "Leila-based launcher from IVlime's author, with a profile for 6 GB NVIDIA cards",
+      "claimed": null,
+      "note": "Makes no claims yet: a development preview whose README gives no frame rate and says its targets, 30 fps rendered at 1080p on an RTX 4060 8 GB and 60 shown with 2x frame generation, haven't been validated. Its 6 GB profile is experimental; AMD, Intel and Vulkan are outside this first preview. Its README has you build it yourself, though an IVlime-2.exe sits in the repository. No push since 3 December. Guide in Portuguese.",
+      "checked": "2026-12-05T15:18:00Z"
+    },
+    {
       "repo": "anizz123/Launcher-AnizZ", "name": "Launcher AnizZ", "approach": "Launcher and mod menu on Darner's engine",
       "claimed": "ingame",
       "note": "Gives no measured frame rate: its settings table expects 22–28 fps on 6 GB cards up to 28–40+ on 12 GB or more, naming no PC it was measured on. Bundles Darner's engine, a launcher and a mod menu that switches characters in game. README in Spanish and English.",
