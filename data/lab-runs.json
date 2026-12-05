@@ -557,6 +557,8 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniVI": [
+  {"at":1796454000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":20,"low":5.9},
+  {"at":1796450400000,"gpu":"RTX 3080 Ti","cpu":"Ryzen 9 7950X","rt":"on","reached":"playable","fps":9.3,"low":4.4},
   {"at":1796450400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":23.4,"low":4.8},
   {"at":1796450400000,"gpu":"RTX 3080 Ti","cpu":"Ryzen 9 7950X","rt":"off","reached":"playable","fps":19.1,"low":8.1},
   {"at":1796450400000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":5.8,"low":1.5},
@@ -710,6 +712,7 @@
   {"at":1796212800000,"gpu":"RTX 4070 Super","cpu":"Ryzen 7 3700X","rt":"off","reached":"world","fps":15,"low":3}
  ],
  "monte-alt/vesper": [
+  {"at":1796450400000,"gpu":"RX 6800","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":17,"low":8},
   {"at":1796446800000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7700","rt":"off","reached":"playable","fps":22,"low":11},
   {"at":1796446800000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7700","rt":"on","reached":"playable","fps":14,"low":8},
   {"at":1796436000000,"gpu":"RX 7600","cpu":"Ryzen 7 5700X","rt":"off","reached":"playable","fps":1.9,"low":1.8},
