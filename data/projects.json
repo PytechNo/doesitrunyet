@@ -32,8 +32,8 @@
       "repo": "SandBar-developer/VIctory-SandBar", "name": "VIctory-SandBar", "approach": "VIctory on NVIDIA fork with its own memory model",
       "claimed": "ingame",
       "gpu": "RTX 3080", "fps": "28.9 fps standing still on an RTX 3080 10 GB at the game's Series S settings, 1280x720, no DLSS or frame generation; about 21 at its Series X settings with DLSS Performance to 1440p; 23–24 in the prison yard with DLSS Quality to 1440p",
-      "note": "Continues VIctory on NVIDIA's work and places the game's memory in the card's own memory, which needs Windows 11 24H2, an RTX 30 card or newer and resizable BAR on; without them it runs a little slower. Tested on one card so far; only the prison-yard run, on a diagnostics build, says where in the game it was measured. Version 0.3.1 fixed Series X with DLSS hanging at the start.",
-      "checked": "2026-12-03T21:32:00Z"
+      "note": "Continues VIctory on NVIDIA's work and places the game's memory in the card's own memory, which needs Windows 11 24H2, an RTX 30 card or newer and resizable BAR on; without them it runs a little slower. Tested on one card so far; only the prison-yard run, on a diagnostics build, says where in the game it was measured. Version 0.3.1 fixed Series X with DLSS hanging at the start. Its one launcher, Play-VIctory.cmd, starts it as Series X on cards with 12 GB or more and as Series S below.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "readmet3xt-lab/foxhound", "name": "foxhound", "approach": "VIctory fork with DLSS for NVIDIA RTX cards",
@@ -107,8 +107,8 @@
       "repo": "Slaktarn700/SlaktarnVI", "name": "Valhalla (SlaktarnVI)", "approach": "VIctory-xmem fork with presets and a launcher",
       "claimed": "ingame",
       "gpu": "RX 9070 XT", "fps": "Median 43.1 fps over a 3-hour session in the open world at 1440p on an RX 9070 XT, no frame generation, ray tracing off; the slowest tenth ran 35.3",
-      "note": "Rebuilt on VIctory-xmem on 2 December; the release before ran about 18 fps in the open world on the same PC. Measured on one PC only. Linux only, under Proton, and AMD Radeon only: Windows, NVIDIA and Intel aren't supported. Ray tracing works but costs about a third of the frame rate, so its presets leave it off.",
-      "checked": "2026-12-02T18:50:00Z"
+      "note": "Rebuilt on VIctory-xmem on 2 December; the release before ran about 18 fps in the open world on the same PC. Measured on one PC only. Linux only, under Proton, and AMD Radeon only (8 GB or more, resizable BAR on): Windows, NVIDIA and Intel can't be supported on its base, even where another launcher offers it. Wants 16 GB of RAM, 32 recommended. Ray tracing works but costs about 40% of the frame rate, so its presets leave it off. A fix for a crash after 10 to 90 minutes came on 5 December, tested there only in short runs.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged",
@@ -183,35 +183,34 @@
       "repo": "ReTerryDavis/ReVIctory", "name": "ReVIctory", "approach": "VIctory fork for AMD RDNA 4 cards",
       "claimed": "ingame", "gpu": "RX 9070 XT",
       "fps": "About 47 fps average with the frame cap lifted on an RX 9070 XT, 1440p upscaled to 4K (33–66 across idle and driving spots); a steady 30 at its default cap",
-      "note": "Developed on an RX 9070 XT. NVIDIA RTX support is a work in progress, at about 20 fps on an RTX 4070 SUPER. Source only: you build it yourself with Rust and Visual Studio. Wants 32 GB of RAM, 64 recommended, and a 32 GB page file. Ray tracing works, at about 15 fps.",
-      "checked": "2026-12-03T21:32:00Z"
+      "note": "Developed on an RX 9070 XT, for RDNA 3 and 4 cards; cards with 8 GB or less start as Series S. NVIDIA RTX support is a work in progress, at about 20 fps on an RTX 4070 SUPER. Its README has you build it yourself with Rust and Visual Studio; a prebuilt victory.exe is in its releases since 4 December. Wants 32 GB of RAM, 64 recommended, and a 32 GB page file. Ray tracing works, at about 15 fps.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "lobomfz/VIctory-xmem", "name": "VIctory-xmem", "approach": "VIctory on Linux for AMD cards",
       "claimed": "ingame",
       "fps": "35.8 fps average at 1080p on its medium preset on a 16 GB AMD card, runs of 3–5 minutes; 45 on its lowest preset, 28.5 on its highest",
       "note": "Linux only: a patched Mesa driver lets the card use the game's memory directly, the way the console shares it. Its setup script builds Mesa, vkd3d-proton and Wine for you. Maintained, while a rewrite is developed in a separate private repository. Its frame rates come from one PC whose card it doesn't name, on routes that varied.",
-      "checked": "2026-12-03T21:32:00Z"
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "tshadofr/Leila", "name": "Leila", "approach": "One-click launcher on an open-source engine, with fixes merged from other ports",
       "claimed": "ingame",
-      "gpu": "RTX 2060 Super", "fps": "8–15 fps in game on an RTX 2060 SUPER 8 GB with a Core i5-14400F and 16 GB of RAM",
-      "note": "One portable exe that sets up the game, preloads shaders and fetches DLSS, with a mod menu (F4) and story saves as JSON built in. Says the game runs at 30 fps at most and the CPU, more than the card, sets the frame rate. Its README doesn't say how far into the story it plays. AMD and Intel cards are untested.",
-      "checked": "2026-12-02T15:40:00Z"
+      "note": "Leila V2 (5 December) replaced its history with one commit and now runs on AMD as well as NVIDIA cards. Its README no longer gives a frame rate (it had claimed 8–15 fps on an RTX 2060 SUPER) or says how far into the story it plays, though its mod menu and story saves describe play in the world. One portable exe that sets up the game and builds shaders first, with DLSS on RTX cards and FSR on the rest. Wants 16 GB of RAM, 32 recommended.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "Androtim/MiniVI", "name": "MiniVI", "approach": "VIctory on NVIDIA fork for 8 GB cards",
       "claimed": null,
       "note": "Makes no claims for any game: its README names none and gives no frame rate. Built on VIctory on NVIDIA and foxhound, tuned for 8 GB cards and 16–32 GB of RAM, with DLSS and up to 6x frame generation on NVIDIA, FSR 3 frame generation on AMD. A separate launcher installs and updates it.",
-      "checked": "2026-12-02T15:40:00Z"
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "monte-alt/vesper", "name": "vesper", "approach": "Compatibility layer for AMD Radeon cards, with ray tracing",
       "claimed": "ingame", "gpu": "RX 9070 XT",
-      "fps": "21.4 fps average over its city test scenes at native 1440p with ray tracing on an RX 9070 XT, no upscaling or frame generation; 23.6 on a dense downtown drive",
-      "note": "Its README names no game. Targets AMD RX 6000 to 9000 cards with 16 GB or more, 32 GB of RAM and resizable BAR on; NVIDIA, Intel and 8–12 GB cards aren't supported. Version 0.9.2 (2 December) raised its average from 16.7 fps and cut its peak RAM use to about 36 GB. Aims for a locked 30 fps at native 1440p before any upscaling work. Prebuilt download with a launcher that builds the shader cache.",
-      "checked": "2026-12-03T21:32:00Z"
+      "fps": "20.5 fps average over its four city test scenes at native 1440p with ray tracing on an RX 9070 XT, no upscaling or frame generation (v0.9.3); 18.2 in dense city driving, 27.9 in an open streaming pass",
+      "note": "Its README names no game. Targets AMD RX 6000 to 9000 cards with 16 GB or more, 32 GB of RAM and resizable BAR on; its launcher trims memory budgets on cards under 14 GB, which aren't officially supported, and NVIDIA and Intel aren't targeted. Version 0.9.3 (5 December) raised its average from 19.1 fps on the same test, fixed a memory leak in long sessions and peaks at about 32.5 GB of RAM. Aims for a locked 30 fps at native 1440p; FSR 4.1 upscaling is new, frame generation waits. Prebuilt freeware download with a launcher that builds the shader cache; its history was replaced by one commit on 5 December.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "n-romanovich/NVIctory", "name": "NVIctory", "approach": "VIctory fork for NVIDIA RTX cards that draws every effect",
@@ -223,9 +222,9 @@
     {
       "repo": "Dipuuu111/VIctory-NVIDIA-Lite", "name": "VIctory-NVIDIA-Lite", "approach": "VIctory on NVIDIA fork for 8 GB cards and 16 GB of RAM at native 1080p",
       "claimed": "ingame", "gpu": "RTX 5060 Laptop",
-      "fps": "11–14 fps in the early open world at native 1080p (Series S profile) on an RTX 5060 Laptop 8 GB with 16 GB of RAM, no upscaling or frame generation, once shaders are warmed; about 2 fps in dense chases",
-      "note": "Its README names no game. Measured on one laptop with a 16-thread Zen 4 CPU, Windows 11. Its longest run lasted 27 minutes, into a chase mid-mission; dense action drops to about 2 fps once Windows' shared GPU memory fills, and new areas stutter on a first visit while shaders compile. Source only: you build it yourself with Rust and Visual Studio. Windows 10 needs an extra D3D12 DLL.",
-      "checked": "2026-12-02T16:12:00Z"
+      "fps": "9.3–9.9 fps median driving in the open world at native 1080p (Series S profile) on an RTX 5060 Laptop 8 GB with 16 GB of RAM, no upscaling or frame generation, once shaders are warmed; 7.0 at native 1440p (Series X profile)",
+      "note": "Its README names no game. Measured on one laptop with a 16-thread Zen 4 CPU, Windows 11. Its numbers now come from open-world driving rather than the early world (11–14 fps before), over runs of up to 30 minutes with no crashes; the CPU, which spends about 100 ms preparing each frame, sets the frame rate. Series X mode no longer crashes after entering the world. New areas stutter on a first visit while shaders compile. Source only: you build it yourself with Rust and Visual Studio. Windows 10 needs an extra D3D12 DLL.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "vix0e0e/VIctory-LITE", "name": "VIctory LITE", "approach": "VIctory fork for 4 GB cards and 16 GB of RAM",
@@ -238,8 +237,8 @@
       "repo": "0Arbor0/Arbor-mix", "name": "Arbor-mix", "approach": "VIctory fork for NVIDIA RTX cards, tuned for a steady frame rate",
       "claimed": "ingame", "gpu": "RTX 5070 Ti",
       "fps": "31 fps average over three runs of a cutscene then the open world, at 1440p with DLSS Quality on an RTX 5070 Ti 16 GB, frame cap lifted, no frame generation",
-      "note": "Holds the game's own 30 fps at PortWatch Lab's settings. Measured on one PC, using about 14.4 GB of video memory and almost 30 GB of RAM in the open world. NVIDIA only: AMD and Intel cards were never tested. Ray tracing is off. The first start prepares its pipelines for about 13 minutes.",
-      "checked": "2026-12-03T21:18:00Z"
+      "note": "Holds the game's own 30 fps at PortWatch Lab's settings. Measured on one PC, using about 14.4 GB of video memory and almost 30 GB of RAM in the open world. NVIDIA only: AMD and Intel cards were never tested. Ray tracing is off. The first start prepares its pipelines for about 13 minutes. Version 1.0.1's known issues: black or missing shading on some setups with a clean cache, and DLSS can fail without saying so, leaving the picture unscaled.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "Skrills68/Valhalla-xmem", "name": "Valhalla-xmem", "approach": "VIctory-xmem fork with Valhalla's launcher, on Linux for AMD cards",
@@ -259,22 +258,22 @@
       "repo": "srmooon/sixmoon", "name": "sixmoon", "approach": "foxhound-based layer for NVIDIA RTX cards, with its own menu, achievements and cheats",
       "claimed": "ingame", "gpu": "RTX 5090",
       "fps": "20–30 fps rendered on an RTX 5090, by mode and place; 2x to 4x that shown with frame generation",
-      "note": "Says it starts, plays and saves. NVIDIA only: AMD and Intel cards are refused at the start. Adds the game's 55 achievements, 28 cheats, keyboard and mouse controls and a PortWatch test mode. Ray tracing on the RTX cores is being tested, off by default.",
-      "checked": "2026-12-03T21:18:00Z"
+      "note": "Says it starts, plays and saves. NVIDIA only: AMD and Intel cards are refused at the start. Adds the game's 55 achievements, a full trainer of cheats, keyboard and mouse controls and a PortWatch test mode. Version 1.3.0 (5 December) made its shaders faster: 25 fps against 23.4 on its author's fixed test. Ray tracing on the RTX cores is being tested, off by default. Installer or zip download.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "ByBogdy/victory-bogdy", "name": "VIctory Bogdy", "approach": "VIctory for AMD Ryzen and Radeon, with a launcher",
       "claimed": "ingame", "gpu": "RX 9060 XT",
-      "fps": "19.7–21.6 fps rendered in the world on an RX 9060 XT 16 GB at the Series S profile with FSR Quality, 2x frame generation on top (beta 16); about 27.5 in cutscenes",
-      "note": "Measured on one PC with a Ryzen 5 3600X. Its newest betas give 13–23 fps rendered by how busy the scene is, from short sessions on routes that differ. A steady 30, long sessions and reliable saves are still goals. Its build for Intel processors hasn't been played yet.",
-      "checked": "2026-12-03T21:18:00Z"
+      "fps": "17.0 fps median rendered in the world on an RX 9060 XT 16 GB at the Series S profile with FSR Quality, 2x frame generation on top (beta 22): 13.6 in the busiest streets, 23.0 in light scenes; about 27.5 in cutscenes on beta 16",
+      "note": "Measured on one PC with a Ryzen 5 3600X, in runs of about 3 minutes. Beta 22 (5 December) is clearly faster than beta 21 in the busiest streets (13.6 against 9.3 fps) and about the same in light ones. A steady 30, long sessions and reliable saves are still goals. Its build for Intel processors hasn't been played yet.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "VGLALALA/ReVictory-RDNA3", "name": "ReVIctory for RX 7000", "approach": "ReVIctory tuned for AMD RDNA 3 cards",
       "claimed": "ingame", "gpu": "RX 7900 XTX",
-      "fps": "27–30 fps rendered in busy streets, 31–33 standing still, on an RX 7900 XTX with its default FSR 3.1 Balanced on a 4K screen; 55–65 shown with frame generation",
-      "note": "Tuned and tested for RX 7000 cards only, on one PC. AMD's FSR 4 runs too, at about 11% fewer frames, since RX 7000 cards have no FP8 units. Says ReVIctory's drops to 4–10 fps with the most worker threads are gone.",
-      "checked": "2026-12-03T21:18:00Z"
+      "fps": "About 24 fps rendered on a 67 mph drive through town and 30.1 standing in a busy town spot, on an RX 7900 XTX with its default FSR 3.1 Balanced on a 4K screen, no frame generation; about 48–60 shown with it",
+      "note": "Tuned and tested for RX 7000 cards only, on one PC with a Ryzen 7 9800X3D and 32 GB of RAM. AMD's FSR 4 runs too, at about 11% fewer frames, since RX 7000 cards have no FP8 units. NVIDIA's DLSS 5 neural rendering can go on top through a third-party runtime, optional. Wants 32 GB of RAM and a 32 GB page file. Prebuilt download.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "composerdemon-design/HITMAN-V7", "name": "HITMAN-V7", "approach": "VIctory fork for NVIDIA RTX cards",
@@ -295,7 +294,7 @@
       "claimed": "ingame", "gpu": "RX 9070 XT",
       "fps": "18.9 fps on an RX 9070 XT with ray tracing off, from a tester",
       "note": "Made and measured on an RTX 5080, but gives no frame rate for it; frames are capped at 30, the game's own rate. Hardware ray tracing on NVIDIA RTX, AMD RX 6000 or newer and Intel Arc, new on AMD and Intel. Wants 32 GB of RAM, and 12 GB of video memory for the Series X profile. Source only: you build it yourself with Rust and Visual Studio.",
-      "checked": "2026-12-03T21:18:00Z"
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "Zetsukae/Northstar", "name": "Northstar", "approach": "Continuation of VIctory-Belobug-AMD",
@@ -307,9 +306,9 @@
     {
       "repo": "fxceless/blackbebec", "name": "blackbebe (BBC)", "approach": "Recompilation-style translation layer from victory-fork's author",
       "claimed": "ingame", "gpu": "RTX 4070",
-      "fps": "5–15 fps in the open world at 1440p with ray tracing on, on an RTX 4070 12 GB",
-      "note": "Says it loads a save and plays, with low frame rates, texture pop-in, ghosting and picture errors while driving. NVIDIA RTX cards only, and 32 GB of RAM. Source only: you build it yourself with Rust and Visual Studio.",
-      "checked": "2026-12-03T21:18:00Z"
+      "fps": "6–14 fps in the open world with ray tracing on, on an RTX 4070 12 GB, rendered at 1080p and upscaled to 1440p",
+      "note": "Says it loads a save and plays, with low frame rates, texture pop-in, ghosting and picture errors while driving. On 4 December it began building its ray-tracing structures on the PC, which cut the card's part of a frame many times, and fixed a device loss about two minutes into play. NVIDIA RTX cards only, and 32 GB of RAM. Source only: you build it yourself with Rust and Visual Studio.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "Xayia/VIctory-xmem-cadyx", "name": "VIctory-xmem-cadyx", "approach": "VIctory-xmem fork with FSR 4 frame generation and ray tracing on RDNA 4",
@@ -336,8 +335,8 @@
       "repo": "spwebfamily-crypto/IVlime-1.0", "name": "IVlime", "approach": "foxhound-based layer for the RTX 4060, on DirectX 12 or Vulkan",
       "claimed": "ingame", "gpu": "RTX 4060",
       "fps": "10.56 fps rendered over a 63-second pass in a parking lot on an RTX 4060 8 GB, 1080p with DLSS Balanced",
-      "note": "One pass of an experimental build, not of its main branch; its 30 fps goal isn't reached. Its launcher's RTX 4060 profiles, with DLSS and 2x frame generation, are still being checked. README in Portuguese and English.",
-      "checked": "2026-12-03T21:18:00Z"
+      "note": "One pass of an experimental build, not of its main branch; its 30 fps goal isn't reached. Its launcher's RTX 4060 profiles, with DLSS and 2x frame generation, are still being checked. Development continues in a new repository, IVlime 2. README in Portuguese and English.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "anizz123/Launcher-AnizZ", "name": "Launcher AnizZ", "approach": "Launcher and mod menu on Darner's engine",
@@ -348,9 +347,9 @@
     {
       "repo": "linkoovosh/LinkoArts-build", "name": "LinkoArts build", "approach": "Darner build for 8 GB NVIDIA cards, with a launcher that picks settings for your PC",
       "claimed": "ingame", "gpu": "RTX 4060",
-      "fps": "15–21 fps rendered on a busy street from one save on an RTX 4060 8 GB with DLSS Balanced, about twice that shown with 2x frame generation (build 0.20); 24–25 at the dock without frame generation on builds 0.10–0.17",
-      "note": "Measured on one PC with a Ryzen 5 7500F and 32 GB of RAM. Says no build reaches 30 real frames in the open world on a card like this, and that new shaders can freeze it for up to 20 seconds in the first minutes. AMD support comes with build 0.21, not released yet: its first AMD player's RX 6600 XT 8 GB ran out of video memory after a few minutes and fell to 6–12 fps. Wants 32 GB of RAM, or 16 GB with a 40 GB page file. Prebuilt download. README in English and Russian.",
-      "checked": "2026-12-04T20:16:00Z"
+      "fps": "24.4 fps rendered on a busy street from one save on an RTX 4060 8 GB with DLSS Balanced and the game's Medium graphics, 48.7 shown with 2x frame generation (build 0.21); 35.7 rendered at Low, 19.2 at the game's own settings",
+      "note": "Measured on one PC with a Ryzen 5 7500F and 32 GB of RAM, 5 minutes a run. Build 0.21 (5 December) sets the game's own quality levels; at Low it passes 30 real frames in the open world for the first time, with nearer model pop-in and plainer shadows. New shaders can freeze it for up to 20 seconds in the first minutes. AMD and Intel cards get memory settings of their own from 0.21, not yet tried: its first AMD player's RX 6600 XT 8 GB ran out of video memory on 0.20 and fell to 6–12 fps. Wants 32 GB of RAM, or 16 GB with a 40 GB page file. Prebuilt download. README in English and Russian.",
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "Kiloutre/kilo-nvidia", "name": "kilo-nvidia", "approach": "VIctory on NVIDIA's code under a new name, tuned on one RTX 5070 Ti",
@@ -364,7 +363,7 @@
       "claimed": "ingame", "gpu": "RX 580",
       "fps": "About 10–18 fps on an RX 580 8 GB, from its warning, naming no place or settings; about 3 for the first 10–20 minutes while pipelines build",
       "note": "Tested on an RX 580 8 GB only; other cards may work, untested. Warns of missing textures and GPU freezes, and New Game can freeze in the prison scene on an RX 580, which loading a save skips. Wants 32 GB of RAM and a page file; a memory watchdog closes the game before RAM runs out. Windows only: prebuilt download with a launcher and an in-game mod menu.",
-      "checked": "2026-12-04T20:16:00Z"
+      "checked": "2026-12-05T15:13:00Z"
     },
     {
       "repo": "GeoKuz/victory-amd-xen", "name": "victory-amd-xen", "approach": "VIctory fork for AMD Radeon cards, with a launcher",
