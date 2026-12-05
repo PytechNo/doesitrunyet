@@ -515,6 +515,7 @@
   {"at":1796209200000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2.4,"low":0.6}
  ],
  "ToLIManl/VIctory-Hydra": [
+  {"at":1796439600000,"gpu":"RTX 5080 Laptop","cpu":"Core Ultra 9 275HX","rt":"on","reached":"playable","fps":15,"low":1},
   {"at":1796428800000,"gpu":"RX 6900 XT","cpu":"Core i9-12900K","rt":"off","reached":"boots","fps":null,"low":null},
   {"at":1796418000000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":24.5,"low":3.9},
   {"at":1796418000000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":30.5,"low":3.1},
