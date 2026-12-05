@@ -850,6 +850,7 @@
   {"at":1796317200000,"gpu":"RTX 5080","cpu":"Ryzen 9 5950X","rt":"off","reached":"playable","fps":11.1,"low":5}
  ],
  "0Arbor0/Arbor-mix": [
+  {"at":1796479200000,"gpu":"RTX 5080","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":18,"low":7},
   {"at":1796479200000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":12,"low":1},
   {"at":1796479200000,"gpu":"RTX 3080 Ti","cpu":"Ryzen 7 7700X","rt":"on","reached":"playable","fps":15,"low":6},
   {"at":1796475600000,"gpu":"RTX 4050 Laptop","cpu":"Core i5-13400F","rt":"off","reached":"none","fps":null,"low":null},
@@ -908,6 +909,9 @@
   {"at":1796266800000,"gpu":"RX 6950 XT","cpu":"Ryzen 7 7700X","rt":"off","reached":"playable","fps":21,"low":10}
  ],
  "VGLALALA/ReVictory-RDNA3": [
+  {"at":1796482800000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 5600X","rt":"on","reached":"loads","fps":null,"low":null},
+  {"at":1796479200000,"gpu":"RX 9070 XT","cpu":"Ryzen 5 9600X","rt":"off","reached":"playable","fps":29.1,"low":18.5},
+  {"at":1796479200000,"gpu":"RX 7700 XT","cpu":"Ryzen 5 7600X","rt":"off","reached":"playable","fps":20,"low":14},
   {"at":1796479200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5800X3D","rt":"off","reached":"playable","fps":30.8,"low":7.7},
   {"at":1796479200000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":15,"low":11},
   {"at":1796479200000,"gpu":"RX 7800 XT","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":7,"low":2},
