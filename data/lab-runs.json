@@ -102,6 +102,7 @@
   {"at":1796216400000,"gpu":"RTX 4070 Super","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":25,"low":15}
  ],
  "ReTerryDavis/ReVIctory": [
+  {"at":1796590800000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":19.1,"low":1.4},
   {"at":1796580000000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":11,"low":7.6},
   {"at":1796576400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":11,"low":7.6},
   {"at":1796576400000,"gpu":"RTX 3070 Ti Laptop","cpu":"Core i7-12650H","rt":"off","reached":"boots","fps":null,"low":null},
