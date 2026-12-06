@@ -102,6 +102,7 @@
   {"at":1796216400000,"gpu":"RTX 4070 Super","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":25,"low":15}
  ],
  "ReTerryDavis/ReVIctory": [
+  {"at":1796590800000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":17.3,"low":4.2},
   {"at":1796590800000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":19.1,"low":1.4},
   {"at":1796580000000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":11,"low":7.6},
   {"at":1796576400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":11,"low":7.6},
@@ -273,6 +274,7 @@
   {"at":1796198400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.6,"low":14.4}
  ],
  "lobomfz/VIctory-xmem": [
+  {"at":1796594400000,"gpu":"RX 6600","cpu":"Xeon E5-2697 v3","rt":"on","reached":"playable","fps":10,"low":0},
   {"at":1796569200000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 9700X","rt":"on","reached":"playable","fps":21.4,"low":11.8},
   {"at":1796518800000,"gpu":"RTX 5070","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"none","fps":null,"low":null},
   {"at":1796515200000,"gpu":"RX 9060 XT 16GB","cpu":"Core i5-14600K","rt":"off","reached":"playable","fps":20,"low":8.9},
@@ -619,6 +621,8 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniVI": [
+  {"at":1796590800000,"gpu":"RTX 4070 Ti","cpu":"Core i7-13700KF","rt":"off","reached":"playable","fps":20.1,"low":7},
+  {"at":1796590800000,"gpu":"RTX 3070","cpu":"Ryzen 5 3600","rt":"on","reached":"playable","fps":25,"low":2.9},
   {"at":1796587200000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":27,"low":18.4},
   {"at":1796583600000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":29,"low":22.3},
   {"at":1796583600000,"gpu":"RX 6800","cpu":"Ryzen 9 5900X","rt":"off","reached":"playable","fps":6.4,"low":0.4},
