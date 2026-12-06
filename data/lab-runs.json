@@ -102,6 +102,7 @@
   {"at":1796216400000,"gpu":"RTX 4070 Super","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":25,"low":15}
  ],
  "ReTerryDavis/ReVIctory": [
+  {"at":1796565600000,"gpu":"RX 7900 XTX","cpu":"Ryzen 9 7950X","rt":"off","reached":"playable","fps":27,"low":17},
   {"at":1796547600000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"on","reached":"world","fps":12.7,"low":0.5},
   {"at":1796533200000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 5 7500F","rt":"off","reached":"world","fps":15,"low":8},
   {"at":1796526000000,"gpu":"RX 7900 GRE","cpu":"Ryzen 5 5600","rt":"on","reached":"world","fps":5,"low":1},
