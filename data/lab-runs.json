@@ -1489,6 +1489,7 @@
   {"at":1796360400000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 5600","rt":"off","reached":"world","fps":15,"low":8}
  ],
  "linkoovosh/LinkoArts-build": [
+  {"at":1796590800000,"gpu":"RTX 4060","cpu":"Ryzen 5 7500F","rt":"off","reached":"playable","fps":29,"low":26},
   {"at":1796565600000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":25.7,"low":3.5},
   {"at":1796565600000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":31.5,"low":11.6},
   {"at":1796443200000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":3.4,"low":0.6},
