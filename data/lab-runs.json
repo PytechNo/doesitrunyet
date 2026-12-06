@@ -838,6 +838,7 @@
   {"at":1796144400000,"gpu":"RX 9070 XT","cpu":"Core i5-13400F","rt":"on","reached":"playable","fps":9.3,"low":6.4}
  ],
  "n-romanovich/NVIctory": [
+  {"at":1796594400000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":15.2,"low":1},
   {"at":1796565600000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":30.2,"low":8.1},
   {"at":1796403600000,"gpu":"RTX 5050 Laptop","cpu":"Core i7-14700HX","rt":"off","reached":"world","fps":7,"low":2},
   {"at":1796367600000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":5.1,"low":1.2},
@@ -880,6 +881,7 @@
   {"at":1796320800000,"gpu":"RTX 5060 Ti 8GB","cpu":"Core i9-12900K","rt":"on","reached":"none","fps":null,"low":null}
  ],
  "HmzMoha/VIctory-Nvidia-Fire": [
+  {"at":1796594400000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":25.7,"low":6.6},
   {"at":1796558400000,"gpu":"RTX 4070 Ti","cpu":"Core i7-13700KF","rt":"off","reached":"playable","fps":18.1,"low":7.6},
   {"at":1796554800000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"on","reached":"world","fps":5,"low":1.6},
   {"at":1796500800000,"gpu":"RTX 4060","cpu":"Core i5-14600KF","rt":"off","reached":"none","fps":null,"low":null},
@@ -1271,6 +1273,8 @@
   {"at":1796234400000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 9700X","rt":"off","reached":"loads","fps":null,"low":null}
  ],
  "vix0e0e/VIctory-LITE": [
+  {"at":1796594400000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":10.8,"low":4.4},
+  {"at":1796594400000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":10.6,"low":2},
   {"at":1796576400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5700X3D","rt":"off","reached":"loads","fps":null,"low":null},
   {"at":1796572800000,"gpu":"RX 9070","cpu":"Core i5-14600KF","rt":"off","reached":"playable","fps":12.2,"low":3.2},
   {"at":1796547600000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"on","reached":"world","fps":11.2,"low":1},
@@ -1427,6 +1431,7 @@
   {"at":1796144400000,"gpu":"RTX 3080 Ti","cpu":"Ryzen 7 5800X3D","rt":"off","reached":"playable","fps":8.7,"low":1}
  ],
  "Zetsukae/Northstar": [
+  {"at":1796594400000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600","rt":"on","reached":"none","fps":null,"low":null},
   {"at":1796551200000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"on","reached":"world","fps":2.4,"low":0.5},
   {"at":1796428800000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":1.9,"low":0.4},
   {"at":1796374800000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"off","reached":"world","fps":4.3,"low":0.8},
