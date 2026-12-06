@@ -890,6 +890,7 @@
   {"at":1796317200000,"gpu":"RTX 5080","cpu":"Ryzen 9 5950X","rt":"off","reached":"playable","fps":11.1,"low":5}
  ],
  "0Arbor0/Arbor-mix": [
+  {"at":1796558400000,"gpu":"RTX 3060 Ti","cpu":"Core i7-9700K","rt":"off","reached":"none","fps":null,"low":null},
   {"at":1796547600000,"gpu":"GTX 1660 Super","cpu":"Core i5-9400F","rt":"off","reached":"world","fps":2,"low":1},
   {"at":1796508000000,"gpu":"RTX 4060 Ti 8GB","cpu":"Ryzen 5 7600","rt":"on","reached":"playable","fps":15,"low":0},
   {"at":1796504400000,"gpu":"RTX 4060 Ti 8GB","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":12,"low":6},
@@ -1327,6 +1328,7 @@
   {"at":1796238000000,"gpu":"RTX 4070 Ti","cpu":"Core i5-13600K","rt":"off","reached":"menu","fps":null,"low":null}
  ],
  "srmooon/sixmoon": [
+  {"at":1796558400000,"gpu":"RTX 5060 Ti 16GB","cpu":"Ryzen 5 9600X","rt":"off","reached":"playable","fps":12.2,"low":1.9},
   {"at":1796518800000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"on","reached":"world","fps":2.4,"low":0.2},
   {"at":1796518800000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"off","reached":"world","fps":6.1,"low":0.4},
   {"at":1796511600000,"gpu":"RTX 5090","cpu":"Ryzen 9 9950X3D","rt":"on","reached":"playable","fps":25,"low":15},
