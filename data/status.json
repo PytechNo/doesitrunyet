@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:35:17.449Z",
+ "updated": "2026-12-06T09:27:15.834Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -44,7 +44,7 @@
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 340,
+   "stars": 338,
    "pushedAt": "2026-12-06T00:56:27Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -164,7 +164,7 @@
   },
   "ToLIManl/VIctory-Hydra": {
    "state": "ok",
-   "stars": 184,
+   "stars": 185,
    "pushedAt": "2026-12-03T01:49:20Z",
    "license": "GPL-3.0",
    "readmeHash": "56b77e7392583429",
@@ -234,8 +234,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1647,
-   "pushedAt": "2026-12-06T06:26:02Z",
+   "stars": 1649,
+   "pushedAt": "2026-12-06T08:45:55Z",
    "license": "GPL-3.0",
    "readmeHash": "46868978eaca5131",
    "readmeRawHash": "46868978eaca5131",
@@ -264,8 +264,8 @@
   },
   "ReTerryDavis/ReVIctory": {
    "state": "ok",
-   "stars": 1096,
-   "pushedAt": "2026-12-06T05:24:03Z",
+   "stars": 1098,
+   "pushedAt": "2026-12-06T08:27:03Z",
    "license": "GPL-3.0",
    "readmeHash": "9cd9f5cf6cb7652f",
    "readmeRawHash": "9cd9f5cf6cb7652f",
@@ -274,8 +274,8 @@
   },
   "lobomfz/VIctory-xmem": {
    "state": "ok",
-   "stars": 2231,
-   "pushedAt": "2026-12-06T01:22:59Z",
+   "stars": 2233,
+   "pushedAt": "2026-12-06T08:38:38Z",
    "license": "GPL-3.0",
    "readmeHash": "2d825967c5203bd8",
    "readmeRawHash": "2d825967c5203bd8",
@@ -284,7 +284,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 808,
+   "stars": 812,
    "pushedAt": "2026-12-05T05:18:37Z",
    "license": "GPL-3.0",
    "readmeHash": "c04be8324f72a8cf",
@@ -295,7 +295,7 @@
   "Androtim/MiniVI": {
    "state": "ok",
    "stars": 78,
-   "pushedAt": "2026-12-06T05:59:07Z",
+   "pushedAt": "2026-12-06T09:10:09Z",
    "license": "GPL-3.0",
    "readmeHash": "3ab8fddd023ee15d",
    "readmeRawHash": "3ab8fddd023ee15d",
@@ -334,7 +334,7 @@
   },
   "vix0e0e/VIctory-LITE": {
    "state": "ok",
-   "stars": 476,
+   "stars": 475,
    "pushedAt": "2026-12-01T06:14:43Z",
    "license": "GPL-3.0",
    "readmeHash": "28df589c8797b7f1",
@@ -394,8 +394,8 @@
   },
   "VGLALALA/ReVictory-RDNA3": {
    "state": "ok",
-   "stars": 279,
-   "pushedAt": "2026-12-06T06:09:18Z",
+   "stars": 288,
+   "pushedAt": "2026-12-06T08:02:41Z",
    "license": "GPL-3.0",
    "readmeHash": "24705cd06ec24b73",
    "readmeRawHash": "24705cd06ec24b73",
@@ -515,12 +515,12 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 16,
-   "pushedAt": "2026-12-06T00:16:24Z",
+   "pushedAt": "2026-12-06T07:21:07Z",
    "license": "GPL-3.0",
-   "readmeHash": "b715344a09f6f9de",
-   "readmeRawHash": "b715344a09f6f9de",
+   "readmeHash": "9f6063b438416522",
+   "readmeRawHash": "9f6063b438416522",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-05T00:44:02.694Z"
+   "readmeChangedAt": "2026-12-06T09:26:57.813Z"
   },
   "Kiloutre/kilo-nvidia": {
    "state": "ok",
@@ -556,7 +556,7 @@
  "candidates": [
   {
    "repo": "tyr0nsur/Darner",
-   "stars": 1866,
+   "stars": 1908,
    "pushedAt": "2026-12-06T05:20:21Z",
    "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository."
   },
@@ -610,7 +610,7 @@
   },
   {
    "repo": "ProjectLeonida/Mandy-MacOS",
-   "stars": 70,
+   "stars": 71,
    "pushedAt": "2026-12-06T06:04:11Z",
    "description": "VIctory-based MacOS port of GTA VI. Contains no game files."
   },
@@ -622,7 +622,7 @@
   },
   {
    "repo": "modpapi/scripthook-vi",
-   "stars": 53,
+   "stars": 55,
    "pushedAt": "2026-12-02T16:03:21Z",
    "description": "Script hook, C/C++ SDK, typed NativeDB and mod-menu toolkit for GTA VI story mode (offline only). Runs today on the Xbox build under a VIctory-based layer."
   },
@@ -635,7 +635,7 @@
   {
    "repo": "felicienradio/cold-project-vi",
    "stars": 41,
-   "pushedAt": "2026-12-05T20:34:21Z",
+   "pushedAt": "2026-12-06T08:18:13Z",
    "description": "Cold Project VI : faire tourner un jeu Xbox Series sous Windows, avec un lanceur en Rust (fork de VIctory, GPL-3.0). Aucun fichier du jeu."
   },
   {
@@ -675,16 +675,22 @@
    "description": "Unified GTA VI Xbox Series compatibility fork (fxceless/victory-fork + Belobug ambient/quads + DexNom shader/PSO fixes) tuned for NVIDIA RTX 3070 8 GB"
   },
   {
-   "repo": "Linox-IDK/LNX-xsp",
-   "stars": 26,
-   "pushedAt": "2026-12-05T12:29:06Z",
-   "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files."
-  },
-  {
    "repo": "mazenelnahal11/betterVIctory-Nvidia",
    "stars": 25,
    "pushedAt": "2026-11-27T15:06:23Z",
    "description": "Enhanced fork of VIctory-NVIDIA: 3x/4x/6x GPU Optical-Flow Multi-Frame Gen on RTX 40, NVIDIA Reflex Low Latency + Boost, lit interiors, native GTA PC controls, "
+  },
+  {
+   "repo": "Linox-IDK/LNX-xsp",
+   "stars": 25,
+   "pushedAt": "2026-12-05T12:29:06Z",
+   "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files."
+  },
+  {
+   "repo": "xSavunBeyHD/Nextena",
+   "stars": 25,
+   "pushedAt": "2026-12-05T19:00:41Z",
+   "description": "AMD Radeon & 8 GB VRAM / 16 GB RAM focused fork of the VIctory Xbox Series (Scarlett) D3D12 compatibility layer"
   },
   {
    "repo": "Corgansm/victory-corgi",
@@ -699,14 +705,8 @@
    "description": "Eden (Nintendo Switch emulator) ported to UWP/WinRT for Xbox Series X|S Developer Mode. GPLv3. Fork of git.eden-emu.dev/eden-emu/eden."
   },
   {
-   "repo": "xSavunBeyHD/Nextena",
-   "stars": 24,
-   "pushedAt": "2026-12-05T19:00:41Z",
-   "description": "AMD Radeon & 8 GB VRAM / 16 GB RAM focused fork of the VIctory Xbox Series (Scarlett) D3D12 compatibility layer"
-  },
-  {
    "repo": "real69xaros/victory-lowend-guide",
-   "stars": 23,
+   "stars": 24,
    "pushedAt": "2026-12-02T11:46:27Z",
    "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
   },
@@ -723,6 +723,12 @@
    "description": "PC-like Mouse & Keyboard support for GTA VI (PPSA38500) on jailbroken PS5 — true 1:1 raw mouse aim + automatic on-foot/vehicle/menu switching."
   },
   {
+   "repo": "Dathinel/victory-4gb",
+   "stars": 18,
+   "pushedAt": "2026-12-04T22:47:52Z",
+   "description": "VIctory on a 4 GB laptop card: an Xbox Series (Scarlett) GDK compatibility layer for Windows with an RDNA2 shader recompiler, tuned and measured on an RTX 3050 "
+  },
+  {
    "repo": "Lanza17/VIctory-GTX1060-ES",
    "stars": 18,
    "pushedAt": "2026-11-28T12:12:37Z",
@@ -733,12 +739,6 @@
    "stars": 17,
    "pushedAt": "2026-12-03T17:37:17Z",
    "description": "PlayStation Vita runtime for Xbox Series X|S (Vita3K core, UWP)"
-  },
-  {
-   "repo": "Dathinel/victory-4gb",
-   "stars": 17,
-   "pushedAt": "2026-12-04T22:47:52Z",
-   "description": "VIctory on a 4 GB laptop card: an Xbox Series (Scarlett) GDK compatibility layer for Windows with an RDNA2 shader recompiler, tuned and measured on an RTX 3050 "
   },
   {
    "repo": "JozefDeTremmerie/CCS03",
@@ -783,16 +783,16 @@
    "description": "An independent Rust toolkit for recompiling Xbox Series XIS files, inspecting open streams, and running static compatibility pre-checks. It is being developed a"
   },
   {
+   "repo": "shitisix/native-victory-macos",
+   "stars": 12,
+   "pushedAt": "2026-12-03T09:10:53Z",
+   "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
+  },
+  {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 11,
    "pushedAt": "2026-11-29T04:04:15Z",
    "description": "GTA VI (VIctory) icin .exe degistirmeden calisan acik kaynak offline Turkce yama (winmm.dll proxy + 36.032 satir)"
-  },
-  {
-   "repo": "shitisix/native-victory-macos",
-   "stars": 11,
-   "pushedAt": "2026-12-03T09:10:53Z",
-   "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
   },
   {
    "repo": "shadshuvo/GanduTheftAutoVi",
@@ -855,7 +855,7 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-06T06:35:17.449Z",
+  "updated": "2026-12-06T09:27:15.834Z",
   "ports": [
    {
     "repo": "bymsec/victory-rx580",
@@ -964,7 +964,7 @@
    {
     "repo": "GeoKuz/victory-amd-xen",
     "name": "victory-amd-xen",
-    "total": 5,
+    "total": 6,
     "cards": {
      "RX 6700 XT": {
       "n": 1,
@@ -1116,7 +1116,7 @@
    {
     "repo": "VGLALALA/ReVictory-RDNA3",
     "name": "ReVIctory for RX 7000",
-    "total": 131,
+    "total": 135,
     "cards": {
      "RX 9070 XT": {
       "n": 14,
@@ -1150,6 +1150,10 @@
       "n": 3,
       "fps": 25
      },
+     "RX 6700 XT": {
+      "n": 3,
+      "fps": 24
+     },
      "RTX 4060": {
       "n": 2,
       "fps": 22.8
@@ -1158,13 +1162,9 @@
       "n": 2,
       "fps": 16
      },
-     "RX 6700 XT": {
+     "RX 6600 XT": {
       "n": 2,
-      "fps": 14.5
-     },
-     "RTX 5070": {
-      "n": 2,
-      "fps": 13
+      "fps": 13.7
      }
     }
    },
@@ -1197,7 +1197,7 @@
    {
     "repo": "Lesloo/longroad",
     "name": "longroad",
-    "total": 66,
+    "total": 67,
     "cards": {
      "RTX 5070 Ti": {
       "n": 6,
@@ -1358,7 +1358,7 @@
    {
     "repo": "vix0e0e/VIctory-LITE",
     "name": "VIctory LITE",
-    "total": 40,
+    "total": 41,
     "cards": {
      "RTX 4060": {
       "n": 5,
@@ -1440,7 +1440,7 @@
    {
     "repo": "Androtim/MiniVI",
     "name": "MiniVI",
-    "total": 115,
+    "total": 116,
     "cards": {
      "RTX 5070 Ti": {
       "n": 11,
@@ -1530,7 +1530,7 @@
    {
     "repo": "tshadofr/Leila",
     "name": "Leila",
-    "total": 181,
+    "total": 182,
     "cards": {
      "RTX 5070 Ti": {
       "n": 11,
