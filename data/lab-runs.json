@@ -617,6 +617,7 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniVI": [
+  {"at":1796580000000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":10.3,"low":3.6},
   {"at":1796572800000,"gpu":"RTX 3080 Ti","cpu":"Ryzen 7 7700X","rt":"off","reached":"playable","fps":17,"low":12},
   {"at":1796544000000,"gpu":"RTX 3080 Ti","cpu":"Ryzen 7 5700G","rt":"on","reached":"playable","fps":14.9,"low":2.7},
   {"at":1796518800000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"on","reached":"world","fps":8.4,"low":1.2},
@@ -1450,6 +1451,7 @@
   {"at":1796414400000,"gpu":"RX 580","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":7,"low":3}
  ],
  "Kiloutre/kilo-nvidia": [
+  {"at":1796580000000,"gpu":"RTX 4070 Ti","cpu":"Core i7-13700KF","rt":"off","reached":"playable","fps":10.4,"low":2.8},
   {"at":1796565600000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":18.3,"low":1.1},
   {"at":1796565600000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.3,"low":11.3},
   {"at":1796554800000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"on","reached":"world","fps":7,"low":1.2},
