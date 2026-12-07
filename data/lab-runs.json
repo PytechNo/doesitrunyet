@@ -727,6 +727,7 @@
   {"at":1796212800000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":35.9,"low":15.8}
  ],
  "tshadofr/Leila": [
+  {"at":1796608800000,"gpu":"Radeon 8060S","cpu":"Ryzen AI Max+ 395","rt":"on","reached":"world","fps":8.7,"low":0.8},
   {"at":1796605200000,"gpu":"RTX 4060","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":14,"low":1},
   {"at":1796565600000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":24,"low":3.6},
   {"at":1796565600000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":27.8,"low":5.5},
@@ -907,6 +908,7 @@
   {"at":1796320800000,"gpu":"RTX 5080","cpu":"Ryzen 9 5950X","rt":"off","reached":"world","fps":14.2,"low":4.4}
  ],
  "djesseazy/VIctory-INTEL": [
+  {"at":1796608800000,"gpu":"Arc A770","cpu":"Ryzen 5 5600X","rt":"off","reached":"menu","fps":null,"low":null},
   {"at":1796572800000,"gpu":"Arc A750","cpu":"Ryzen 5 5600","rt":"off","reached":"world","fps":3,"low":2},
   {"at":1796547600000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"on","reached":"world","fps":5.1,"low":0.6},
   {"at":1796403600000,"gpu":"Arc A770","cpu":"Ryzen 5 5600X","rt":"off","reached":"boots","fps":null,"low":null},
@@ -1281,6 +1283,7 @@
   {"at":1796234400000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 9700X","rt":"off","reached":"loads","fps":null,"low":null}
  ],
  "vix0e0e/VIctory-LITE": [
+  {"at":1796608800000,"gpu":"RTX 3070 Ti","cpu":"Ryzen 5 7600X","rt":"off","reached":"playable","fps":3.2,"low":1.2},
   {"at":1796608800000,"gpu":"RX 5600 XT","cpu":"Core i5-11400F","rt":"off","reached":"loads","fps":null,"low":null},
   {"at":1796594400000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":10.8,"low":4.4},
   {"at":1796594400000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":10.6,"low":2},
@@ -1518,5 +1521,8 @@
   {"at":1796443200000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":3.4,"low":0.6},
   {"at":1796378400000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2.2,"low":0.3},
   {"at":1796360400000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"off","reached":"world","fps":5.1,"low":2.4}
+ ],
+ "SandBar-developer/VIctory-SandBar": [
+
  ]
 }
