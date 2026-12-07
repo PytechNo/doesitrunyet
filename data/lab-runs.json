@@ -102,6 +102,7 @@
   {"at":1796216400000,"gpu":"RTX 4070 Super","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":25,"low":15}
  ],
  "ReTerryDavis/ReVIctory": [
+  {"at":1796612400000,"gpu":"RX 9070","cpu":"Ryzen 7 7700","rt":"on","reached":"playable","fps":34,"low":15},
   {"at":1796594400000,"gpu":"RX 6650 XT","cpu":"Ryzen 5 5500","rt":"off","reached":"loads","fps":null,"low":null},
   {"at":1796590800000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":17.3,"low":4.2},
   {"at":1796590800000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":19.1,"low":1.4},
@@ -1468,6 +1469,7 @@
   {"at":1796158800000,"gpu":"RX 9070 XT","cpu":"Core i5-13400F","rt":"off","reached":"playable","fps":14,"low":7}
  ],
  "bymsec/victory-rx580": [
+  {"at":1796612400000,"gpu":"RX 5700","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":13,"low":4},
   {"at":1796605200000,"gpu":"RX 5700","cpu":"Ryzen 5 5600","rt":"off","reached":"boots","fps":null,"low":null},
   {"at":1796587200000,"gpu":"RTX 5060 Ti 16GB","cpu":"Core i5-12400F","rt":"on","reached":"boots","fps":null,"low":null},
   {"at":1796587200000,"gpu":"RX 580","cpu":"Ryzen 7 3700X","rt":"off","reached":"playable","fps":14,"low":2},
