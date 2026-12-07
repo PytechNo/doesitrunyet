@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:25:29.606Z",
+ "updated": "2026-12-07T15:28:16.891Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -394,7 +394,7 @@
   },
   "VGLALALA/ReVictory-RDNA3": {
    "state": "ok",
-   "stars": 324,
+   "stars": 325,
    "pushedAt": "2026-12-07T09:51:14Z",
    "license": "GPL-3.0",
    "readmeHash": "06c752143a7eb2ac",
@@ -515,7 +515,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 20,
-   "pushedAt": "2026-12-07T14:58:21Z",
+   "pushedAt": "2026-12-07T15:25:17Z",
    "license": "GPL-3.0",
    "readmeHash": "d13bf845e94edc8a",
    "readmeRawHash": "d13bf845e94edc8a",
@@ -554,8 +554,8 @@
   },
   "larpcity/larp": {
    "state": "ok",
-   "stars": 8196,
-   "pushedAt": "2026-12-07T15:22:26Z",
+   "stars": 8202,
+   "pushedAt": "2026-12-07T15:27:25Z",
    "license": "GPL-3.0",
    "readmeHash": "e9e6b5ab6781accf",
    "readmeRawHash": "e9e6b5ab6781accf",
