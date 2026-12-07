@@ -47,7 +47,8 @@ function row(p, i) {
   const stale = alive(p) && p.readmeChangedAt && p.readmeChangedAt > p.checked;
   const n = wanted(p), score = optimized(p);
   const facts = [
-    p.measured && `On an ${p.measured.card}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}${p.measured.total ? ` (${p.measured.total} tests there in all)` : ''}.`,
+    p.measured && (p.measured.source === 'estimate' ? `On an ${p.measured.card}: ${num(p.measured.fps)} fps, PortWatch Lab's estimate from ${p.measured.n} tests.`
+      : `On an ${p.measured.card}: ${num(p.measured.fps)} fps, median of ${p.measured.n} ${WHO[p.measured.source]}${p.measured.total ? ` (${p.measured.total} tests there in all)` : ''}.`),
     p.fps && `README: ${p.fps}.`,
     p.stars != null && `${p.stars.toLocaleString('en')} ${p.forge ? `stars on ${p.forge.split('/')[0]}` : 'GitHub stars'}.`,
     p.pushedAt && `Last push ${ago(p.pushedAt)}.`,
@@ -79,7 +80,8 @@ function showVerdict(list, updated) {
   track('verdict', { word, level, top: top?.repo ?? 'none' });
   $('verdict-line').textContent = [
     top && level ? `Furthest along: ${top.name}.` : 'No project claims to boot yet.',
-    top?.measured ? `On an ${top.measured.card}, ${WHO[top.measured.source]} get ${num(top.measured.fps)} fps.` : top?.fps && `Its README says ${top.fps}.`,
+    top?.measured ? (top.measured.source === 'estimate' ? `PortWatch Lab estimates ${num(top.measured.fps)} fps on an ${top.measured.card}.` : `On an ${top.measured.card}, ${WHO[top.measured.source]} get ${num(top.measured.fps)} fps.`)
+      : top?.fps && `Its README says ${top.fps}.`,
     next && `Next star: ${next.means.charAt(0).toLowerCase()}${next.means.slice(1)}`,
   ].filter(Boolean).join(' ');
   $('stamp').textContent = [
@@ -271,7 +273,7 @@ Promise.all([reportsLoad, statusLoad, projectsLoad]).then(([d, s, pr]) => {
 try {
   // Without reports the board still ranks, on PortWatch Lab's numbers alone.
   const [data, status, { reports }] = await Promise.all([projectsLoad, statusLoad, reportsLoad.catch(() => ({ reports: [] }))]);
-  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo], measured: measuredFps(reports, status.lab, p.repo) }));
+  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo], measured: measuredFps(reports, status.lab, p.repo, status.labEstimates) }));
   showVerdict(list, status.updated);
   // Taken-down ports sort last: show the first 3, the rest behind a button, once opened for either sort.
   let allDown = false;

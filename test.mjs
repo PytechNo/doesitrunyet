@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { REACH, POWER, REF_CARDS, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
-import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName, labProject, labCandidates } from './scripts/scout.mjs';
+import { REACH, POWER, REF_CARDS, EST_PC, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
+import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName, labProject, labCandidates, labEstimates } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 import worker, { runIssue } from './worker/index.js';
 
@@ -74,6 +74,12 @@ assert.equal(measuredFps(runs, labRef, 'b/y'), null); // one run, and the Lab ha
 const amdRuns = [19, 21, 24].map(fps => run('b/y', fps, { gpu: AMD }));
 assert.deepEqual(measuredFps(amdRuns, labAmd, 'b/y'), { n: 3, fps: 21, card: AMD, source: 'ours' });
 for (const card of REF_CARDS) assert.equal(gpuKey(card), card);
+// With no median on a test card, PortWatch's reference-PC estimate counts, from 3 tests up; any test-card median beats it.
+const est = { ports: [{ repo: 'a/x', n: 352, fps: 26.7 }, { repo: 'c/z', n: 352, fps: 26.7 }, { repo: 'd/w', n: 2, fps: 40 }] };
+assert.deepEqual(measuredFps([], undefined, 'c/z', est), { n: 352, fps: 26.7, card: EST_PC, source: 'estimate' });
+assert.equal(measuredFps([], labRef, 'a/x', est).source, 'lab');
+assert.equal(measuredFps([], undefined, 'd/w', est), null);
+assert.equal(wanted({ claimed: 'ingame', fps: '20 fps', measured: measuredFps([], undefined, 'c/z', est) }), 4);
 
 // The optimized score: fps scaled up to an RTX 5090, so a weaker test card counts for more.
 assert.equal(optimized(p('a', 'ingame', 'About 22 fps on an RTX 3060', { gpu: 'RTX 3060' })), 88);
@@ -353,6 +359,14 @@ assert.deepEqual(labCandidates([
   { id: 'darner-2', repo: 'TrustNo1/Darner', status: 'testing' }, { id: 'whiplash-amd', repo: null, status: 'testing' },
   { id: 'n', repo: 'n/n', status: 'nominated' }, { id: 'i', repo: 'I/Ignored', status: 'testing' },
 ], labTracked, new Set(['i/ignored'])), [{ repo: 'New/Larp', name: 'CNF', lab: 'larp' }]);
+// The scores file, keyed by Lab id: ray tracing off only, tracked builds in testing only, junk numbers dropped.
+assert.deepEqual(labEstimates({
+  x: { repo: 'A/X', status: 'testing', modes: { off: { fps: 26.7, reports: 352 }, on: { fps: 23, reports: 400 } } },
+  darner: { repo: null, status: 'testing', modes: { off: { fps: 20, reports: 9 } } },
+  other: { repo: 'o/o', status: 'testing', modes: { off: { fps: 30, reports: 9 } } },
+  bad: { repo: 'a/x', status: 'testing', modes: { off: { fps: '<b>', reports: 9 } } },
+  gone: null,
+}, labTracked), [{ repo: 'a/x', n: 352, fps: 26.7 }, { repo: 'trustno1-coder/VIctory-NVIDIA', n: 9, fps: 20 }]);
 const lab = { ports: [
   { repo: 'a/slow', name: 'Slow', total: 80, cards: { 'RTX 5070': { n: 31, fps: 15 } } },
   { repo: 'b/fast', name: 'Fast', cards: { 'RTX 5070': { n: 18, fps: 18 }, 'RTX 4060': { n: 2, fps: 12 } } },

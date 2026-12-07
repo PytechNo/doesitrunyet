@@ -33,8 +33,10 @@ export const REF_CARDS = ['RTX 5070', 'RX 9070 XT'];
 
 // A port's measured frame rate on a REF_CARDS card, once enough testers ran it there: the median of our own fixed-test runs
 // (reports.json, standard: true) on any of them, else PortWatch Lab's median (status.json → lab). The first card in REF_CARDS wins.
-// card and source say where and whose it is.
-export function measuredFps(reports, lab, repo) {
+// Else PortWatch's own estimate for its reference PC (estimates: status.json → labEstimates), slower than either test card, so
+// it errs low. card and source say where and whose it is.
+export const EST_PC = 'RTX 4070-class PC';
+export function measuredFps(reports, lab, repo, estimates) {
   const runs = (reports ?? []).filter(r => r.standard && r.port === repo), l = lab?.ports?.find(p => p.repo === repo);
   for (const card of REF_CARDS) {
     const ours = pcVerdict(runs, card);
@@ -44,7 +46,8 @@ export function measuredFps(reports, lab, repo) {
     const c = l?.cards[card];
     if (c?.n >= MIN_REPORTS) return { ...c, total: l.total, card, source: 'lab' };
   }
-  return null;
+  const e = estimates?.ports?.find(p => p.repo === repo);
+  return e?.n >= MIN_REPORTS ? { n: e.n, fps: e.fps, card: EST_PC, source: 'estimate' } : null;
 }
 
 // Measured beats claimed: the stars read the testers' frame rate when there is one, else the README's.
@@ -72,7 +75,7 @@ export const byProgress = (a, b) =>
 // https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html. When a project names a new card, add it from that table.
 export const POWER = {
   'RTX 5090': 100, 'RTX 4090': 85.7, 'RTX 5080': 76.7, 'RX 7900 XTX': 73.1, 'RTX 3090 Ti': 59.7, 'RTX 5070': 57.6,
-  'RTX 4070 Super': 54.5, 'RTX 3080': 49, 'RTX 4070': 46.5, 'RX 9060 XT': 37.3, 'RTX 4060 Ti': 35.2, 'RTX 3060': 25,
+  'RTX 4070 Super': 54.5, 'RTX 3080': 49, 'RTX 4070': 46.5, 'RTX 3070 Ti': 40, 'RX 9060 XT': 37.3, 'RTX 4060 Ti': 35.2, 'RTX 3060': 25,
 };
 
 // The optimized score: the README's frame rate scaled up to an RTX 5090, so the same fps on a weaker card scores more.

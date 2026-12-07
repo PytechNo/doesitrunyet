@@ -230,6 +230,15 @@ export const labCandidates = (builds, all, skip) => builds
   .filter(b => b.status === 'testing' && b.repo && !labProject(b, all) && !skip.has(String(b.repo).toLowerCase()))
   .map(b => ({ repo: b.repo, name: b.name, lab: b.id }));
 
+// PortWatch's static scores file: per build, one frame rate with ray tracing off, its estimate for an RTX 4070-class PC.
+// It's served even while the Lab's API is down.
+const LAB_SCORES = 'https://portwatch-vi.xyz/data/community.json';
+// { id: build } from that file → [{ repo, n, fps }] for the tracked ports it names, the way labProject matches them.
+export const labEstimates = (builds, tracked) => Object.entries(builds ?? {}).flatMap(([id, b]) => {
+  const p = labProject({ ...b, id }, tracked), n = Number(b?.modes?.off?.reports), fps = Number(b?.modes?.off?.fps);
+  return p && n > 0 && fps > 0 && fps < 1000 ? [{ repo: p.repo, n, fps }] : [];
+});
+
 // builds collects the Lab's whole list, for labCandidates.
 async function findLab(tracked, runs = {}, builds = []) {
   const lab = path => fetch(LAB + path, { headers: { 'User-Agent': HEADERS['User-Agent'] } })
@@ -269,9 +278,14 @@ async function main() {
   const builds = [];
   try { lab = await findLab(live, {}, builds); }
   catch (e) { console.warn(e.message); lab = old.lab ?? null; }
-  // Lab builds first: testers already run them, so they're the ones most worth a look.
-  candidates.unshift(...labCandidates(builds, byName(projects), new Set([...known, ...candidates.map(c => c.repo.toLowerCase())])));
-  const status = { updated: new Date().toISOString(), repos, candidates, reportCandidates, lab };
+  let scores;
+  try { scores = await fetch(LAB_SCORES, { headers: { 'User-Agent': HEADERS['User-Agent'] } }).then(r => (r.ok ? r.json() : Promise.reject(new Error(`PortWatch scores: HTTP ${r.status}`)))); }
+  catch (e) { console.warn(e.message); }
+  const labEst = scores ? { updated: scores.updated, ports: labEstimates(scores.builds, live) } : old.labEstimates ?? null;
+  // Lab builds first: testers already run them, so they're the ones most worth a look. The scores file lists them when the API is down.
+  const listed = builds.length ? builds : Object.entries(scores?.builds ?? {}).map(([id, b]) => ({ ...b, id }));
+  candidates.unshift(...labCandidates(listed, byName(projects), new Set([...known, ...candidates.map(c => c.repo.toLowerCase())])));
+  const status = { updated: new Date().toISOString(), repos, candidates, reportCandidates, lab, labEstimates: labEst };
   await writeFile(new URL('status.json', DATA), JSON.stringify(status, null, 1) + '\n');
   const down = Object.entries(repos).filter(([, r]) => r.state === 'gone' || r.state === 'dmca').map(([k]) => k);
   console.log(`Refreshed ${projects.length} repos, ${candidates.length} candidates, ${reportCandidates.length} reports to review, ${lab?.ports.length ?? 0} ports from PortWatch Lab.${down.length ? ` Down: ${down.join(', ')}` : ''}`);
