@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:28:16.891Z",
+ "updated": "2026-12-07T15:49:09.463Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -54,7 +54,7 @@
   },
   "readmet3xt-lab/foxhound": {
    "state": "ok",
-   "stars": 3450,
+   "stars": 3449,
    "pushedAt": "2026-12-04T23:29:00Z",
    "license": "GPL-3.0",
    "readmeHash": "e106e2f5440cc983",
@@ -235,7 +235,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1655,
-   "pushedAt": "2026-12-07T15:11:07Z",
+   "pushedAt": "2026-12-07T15:33:08Z",
    "license": "GPL-3.0",
    "readmeHash": "3a80d9f0af0e51e1",
    "readmeRawHash": "3a80d9f0af0e51e1",
@@ -385,12 +385,12 @@
   "ByBogdy/victory-bogdy": {
    "state": "ok",
    "stars": 45,
-   "pushedAt": "2026-12-07T15:20:14Z",
+   "pushedAt": "2026-12-07T15:44:44Z",
    "license": "GPL-3.0",
-   "readmeHash": "db0966865c0bd16d",
-   "readmeRawHash": "db0966865c0bd16d",
+   "readmeHash": "b9dcf87af8b8b914",
+   "readmeRawHash": "b9dcf87af8b8b914",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-07T15:25:05.999Z"
+   "readmeChangedAt": "2026-12-07T15:48:46.144Z"
   },
   "VGLALALA/ReVictory-RDNA3": {
    "state": "ok",
@@ -514,8 +514,8 @@
   },
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
-   "stars": 20,
-   "pushedAt": "2026-12-07T15:25:17Z",
+   "stars": 21,
+   "pushedAt": "2026-12-07T15:35:23Z",
    "license": "GPL-3.0",
    "readmeHash": "d13bf845e94edc8a",
    "readmeRawHash": "d13bf845e94edc8a",
@@ -554,8 +554,8 @@
   },
   "larpcity/larp": {
    "state": "ok",
-   "stars": 8202,
-   "pushedAt": "2026-12-07T15:27:25Z",
+   "stars": 8264,
+   "pushedAt": "2026-12-07T15:44:48Z",
    "license": "GPL-3.0",
    "readmeHash": "e9e6b5ab6781accf",
    "readmeRawHash": "e9e6b5ab6781accf",
@@ -564,7 +564,7 @@
   },
   "iceboerg00/larp-amd": {
    "state": "ok",
-   "stars": 1965,
+   "stars": 1977,
    "pushedAt": "2026-12-06T22:11:55Z",
    "license": "GPL-3.0",
    "readmeHash": "a5db4f067f75bfee",
@@ -574,6 +574,46 @@
   }
  },
  "candidates": [
+  {
+   "repo": "vktory6/VKtory",
+   "name": "VKtory",
+   "lab": "vktory"
+  },
+  {
+   "repo": "xavisauque1/victory-sauque1",
+   "name": "victory-sauque1",
+   "lab": "victory-sauque1"
+  },
+  {
+   "repo": "Praisser/DarlingLucia",
+   "name": "DarlingLucia",
+   "lab": "darlinglucia"
+  },
+  {
+   "repo": "MiguelSilva34/fatality",
+   "name": "fatality",
+   "lab": "fatality"
+  },
+  {
+   "repo": "Nesyth/ReVictory-RT",
+   "name": "ReVictory-RT",
+   "lab": "revictory-rt"
+  },
+  {
+   "repo": "patife99/Orla",
+   "name": "Orla",
+   "lab": "orla"
+  },
+  {
+   "repo": "JustNowaa/JustCity",
+   "name": "JustCity",
+   "lab": "justcity"
+  },
+  {
+   "repo": "Androtim/MiniXS",
+   "name": "MiniXS",
+   "lab": "minixs"
+  },
   {
    "repo": "tyr0nsur/Darner",
    "stars": 2010,
@@ -612,7 +652,7 @@
   },
   {
    "repo": "ACDevkit/Kerosene",
-   "stars": 102,
+   "stars": 104,
    "pushedAt": "2026-12-06T22:32:19Z",
    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound & darner"
   },
@@ -654,7 +694,7 @@
   },
   {
    "repo": "rockstche/rockstche",
-   "stars": 53,
+   "stars": 56,
    "pushedAt": "2026-12-07T13:49:21Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
@@ -2043,6 +2083,81 @@
       "fps": 14
      }
     }
+   }
+  ]
+ },
+ "labEstimates": {
+  "updated": "2026-12-07T09:35:44.783Z",
+  "ports": [
+   {
+    "repo": "readmet3xt-lab/foxhound",
+    "n": 594,
+    "fps": 15.8
+   },
+   {
+    "repo": "lobomfz/VIctory-xmem",
+    "n": 115,
+    "fps": 20.7
+   },
+   {
+    "repo": "monte-alt/vesper",
+    "n": 52,
+    "fps": 12.6
+   },
+   {
+    "repo": "ReTerryDavis/ReVIctory",
+    "n": 214,
+    "fps": 18.4
+   },
+   {
+    "repo": "srmooon/sixmoon",
+    "n": 60,
+    "fps": 14.3
+   },
+   {
+    "repo": "tshadofr/Leila",
+    "n": 141,
+    "fps": 15.1
+   },
+   {
+    "repo": "Androtim/MiniVI",
+    "n": 90,
+    "fps": 16.2
+   },
+   {
+    "repo": "composerdemon-design/HITMAN-V7",
+    "n": 43,
+    "fps": 11.1
+   },
+   {
+    "repo": "ByBogdy/victory-bogdy",
+    "n": 35,
+    "fps": 16.6
+   },
+   {
+    "repo": "Lesloo/longroad",
+    "n": 38,
+    "fps": 16.6
+   },
+   {
+    "repo": "VGLALALA/ReVictory-RDNA3",
+    "n": 107,
+    "fps": 20.8
+   },
+   {
+    "repo": "ToLIManl/VIctory-Hydra",
+    "n": 35,
+    "fps": 14.9
+   },
+   {
+    "repo": "larpcity/larp",
+    "n": 352,
+    "fps": 26.7
+   },
+   {
+    "repo": "iceboerg00/larp-amd",
+    "n": 167,
+    "fps": 28.9
    }
   ]
  }
