@@ -1523,6 +1523,6 @@
   {"at":1796360400000,"gpu":"RTX 4060","cpu":"Core i9-12900K","rt":"off","reached":"world","fps":5.1,"low":2.4}
  ],
  "SandBar-developer/VIctory-SandBar": [
-
+  {"at":1796612400000,"gpu":"Arc A770","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2,"low":0.2}
  ]
 }
