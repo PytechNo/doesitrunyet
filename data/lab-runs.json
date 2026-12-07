@@ -276,6 +276,7 @@
   {"at":1796198400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.6,"low":14.4}
  ],
  "lobomfz/VIctory-xmem": [
+  {"at":1796616000000,"gpu":"RX 6950 XT","cpu":"Ryzen 7 5700X","rt":"on","reached":"world","fps":22,"low":5},
   {"at":1796608800000,"gpu":"Radeon 8060S","cpu":"Ryzen AI Max+ 395","rt":"on","reached":"playable","fps":15.1,"low":8.6},
   {"at":1796594400000,"gpu":"RX 6600","cpu":"Xeon E5-2697 v3","rt":"on","reached":"playable","fps":10,"low":0},
   {"at":1796569200000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 9700X","rt":"on","reached":"playable","fps":21.4,"low":11.8},
