@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:49:09.463Z",
+ "updated": "2026-12-07T18:32:11.192Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -44,7 +44,7 @@
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 333,
+   "stars": 332,
    "pushedAt": "2026-12-06T21:34:18Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -54,7 +54,7 @@
   },
   "readmet3xt-lab/foxhound": {
    "state": "ok",
-   "stars": 3449,
+   "stars": 3446,
    "pushedAt": "2026-12-04T23:29:00Z",
    "license": "GPL-3.0",
    "readmeHash": "e106e2f5440cc983",
@@ -114,7 +114,7 @@
   },
   "OBERON-gg/miranda": {
    "state": "ok",
-   "stars": 78,
+   "stars": 77,
    "pushedAt": "2026-12-07T04:17:56Z",
    "license": "GPL-3.0",
    "readmeHash": "4f5b6a03abdf0d1c",
@@ -134,7 +134,7 @@
   },
   "KyleS98/VIctory-Neo": {
    "state": "ok",
-   "stars": 1,
+   "stars": 2,
    "pushedAt": "2026-12-07T09:51:45Z",
    "license": "GPL-3.0",
    "readmeHash": "2749d7f97199a5c4",
@@ -154,7 +154,7 @@
   },
   "Slaktarn700/SlaktarnVI": {
    "state": "ok",
-   "stars": 322,
+   "stars": 321,
    "pushedAt": "2026-12-07T07:55:24Z",
    "license": "GPL-3.0",
    "readmeHash": "efbf637e6bb24269",
@@ -234,8 +234,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1655,
-   "pushedAt": "2026-12-07T15:33:08Z",
+   "stars": 1657,
+   "pushedAt": "2026-12-07T18:15:50Z",
    "license": "GPL-3.0",
    "readmeHash": "3a80d9f0af0e51e1",
    "readmeRawHash": "3a80d9f0af0e51e1",
@@ -264,7 +264,7 @@
   },
   "ReTerryDavis/ReVIctory": {
    "state": "ok",
-   "stars": 1138,
+   "stars": 1141,
    "pushedAt": "2026-12-07T15:00:15Z",
    "license": "GPL-3.0",
    "readmeHash": "101292faafc2b7b5",
@@ -274,7 +274,7 @@
   },
   "lobomfz/VIctory-xmem": {
    "state": "ok",
-   "stars": 2245,
+   "stars": 2244,
    "pushedAt": "2026-12-06T08:38:38Z",
    "license": "GPL-3.0",
    "readmeHash": "2d825967c5203bd8",
@@ -295,7 +295,7 @@
   "Androtim/MiniVI": {
    "state": "ok",
    "stars": 82,
-   "pushedAt": "2026-12-07T15:10:55Z",
+   "pushedAt": "2026-12-07T18:11:54Z",
    "license": "GPL-3.0",
    "readmeHash": "03b08372720de3de",
    "readmeRawHash": "03b08372720de3de",
@@ -324,7 +324,7 @@
   },
   "Dipuuu111/VIctory-NVIDIA-Lite": {
    "state": "ok",
-   "stars": 63,
+   "stars": 62,
    "pushedAt": "2026-12-07T05:25:39Z",
    "license": "GPL-3.0",
    "readmeHash": "c89eff10971b4a5e",
@@ -334,7 +334,7 @@
   },
   "vix0e0e/VIctory-LITE": {
    "state": "ok",
-   "stars": 478,
+   "stars": 479,
    "pushedAt": "2026-12-01T06:14:43Z",
    "license": "GPL-3.0",
    "readmeHash": "28df589c8797b7f1",
@@ -384,7 +384,7 @@
   },
   "ByBogdy/victory-bogdy": {
    "state": "ok",
-   "stars": 45,
+   "stars": 48,
    "pushedAt": "2026-12-07T15:44:44Z",
    "license": "GPL-3.0",
    "readmeHash": "b9dcf87af8b8b914",
@@ -394,7 +394,7 @@
   },
   "VGLALALA/ReVictory-RDNA3": {
    "state": "ok",
-   "stars": 325,
+   "stars": 327,
    "pushedAt": "2026-12-07T09:51:14Z",
    "license": "GPL-3.0",
    "readmeHash": "06c752143a7eb2ac",
@@ -415,16 +415,16 @@
   "kc01-8/LINUX-NVIDIA-VI": {
    "state": "ok",
    "stars": 12,
-   "pushedAt": "2026-12-03T04:53:42Z",
+   "pushedAt": "2026-12-07T17:23:11Z",
    "license": "GPL-3.0",
-   "readmeHash": "67022b9a270128c8",
-   "readmeRawHash": "67022b9a270128c8",
+   "readmeHash": "d07d78578fdbada5",
+   "readmeRawHash": "d07d78578fdbada5",
    "readmeRules": 2,
-   "readmeChangedAt": null
+   "readmeChangedAt": "2026-12-07T18:31:38.830Z"
   },
   "Lesloo/longroad": {
    "state": "ok",
-   "stars": 43,
+   "stars": 42,
    "pushedAt": "2026-12-06T05:19:13Z",
    "license": "GPL-3.0",
    "readmeHash": "5ae5e617d18cec06",
@@ -515,7 +515,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 21,
-   "pushedAt": "2026-12-07T15:35:23Z",
+   "pushedAt": "2026-12-07T17:08:21Z",
    "license": "GPL-3.0",
    "readmeHash": "d13bf845e94edc8a",
    "readmeRawHash": "d13bf845e94edc8a",
@@ -534,7 +534,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 230,
+   "stars": 229,
    "pushedAt": "2026-12-05T05:45:08Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -554,8 +554,8 @@
   },
   "larpcity/larp": {
    "state": "ok",
-   "stars": 8264,
-   "pushedAt": "2026-12-07T15:44:48Z",
+   "stars": 8679,
+   "pushedAt": "2026-12-07T18:31:39Z",
    "license": "GPL-3.0",
    "readmeHash": "e9e6b5ab6781accf",
    "readmeRawHash": "e9e6b5ab6781accf",
@@ -564,7 +564,7 @@
   },
   "iceboerg00/larp-amd": {
    "state": "ok",
-   "stars": 1977,
+   "stars": 2067,
    "pushedAt": "2026-12-06T22:11:55Z",
    "license": "GPL-3.0",
    "readmeHash": "a5db4f067f75bfee",
@@ -575,34 +575,9 @@
  },
  "candidates": [
   {
-   "repo": "vktory6/VKtory",
-   "name": "VKtory",
-   "lab": "vktory"
-  },
-  {
-   "repo": "xavisauque1/victory-sauque1",
-   "name": "victory-sauque1",
-   "lab": "victory-sauque1"
-  },
-  {
-   "repo": "Praisser/DarlingLucia",
-   "name": "DarlingLucia",
-   "lab": "darlinglucia"
-  },
-  {
-   "repo": "MiguelSilva34/fatality",
-   "name": "fatality",
-   "lab": "fatality"
-  },
-  {
-   "repo": "Nesyth/ReVictory-RT",
-   "name": "ReVictory-RT",
-   "lab": "revictory-rt"
-  },
-  {
-   "repo": "patife99/Orla",
-   "name": "Orla",
-   "lab": "orla"
+   "repo": "Androtim/MiniXS",
+   "name": "MiniXS",
+   "lab": "minixs"
   },
   {
    "repo": "JustNowaa/JustCity",
@@ -610,13 +585,38 @@
    "lab": "justcity"
   },
   {
-   "repo": "Androtim/MiniXS",
-   "name": "MiniXS",
-   "lab": "minixs"
+   "repo": "patife99/Orla",
+   "name": "Orla",
+   "lab": "orla"
+  },
+  {
+   "repo": "Nesyth/ReVictory-RT",
+   "name": "ReVictory-RT",
+   "lab": "revictory-rt"
+  },
+  {
+   "repo": "MiguelSilva34/fatality",
+   "name": "fatality",
+   "lab": "fatality"
+  },
+  {
+   "repo": "Praisser/DarlingLucia",
+   "name": "DarlingLucia",
+   "lab": "darlinglucia"
+  },
+  {
+   "repo": "xavisauque1/victory-sauque1",
+   "name": "victory-sauque1",
+   "lab": "victory-sauque1"
+  },
+  {
+   "repo": "vktory6/VKtory",
+   "name": "VKtory",
+   "lab": "vktory"
   },
   {
    "repo": "tyr0nsur/Darner",
-   "stars": 2010,
+   "stars": 2016,
    "pushedAt": "2026-12-06T21:40:21Z",
    "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository."
   },
@@ -652,7 +652,7 @@
   },
   {
    "repo": "ACDevkit/Kerosene",
-   "stars": 104,
+   "stars": 109,
    "pushedAt": "2026-12-06T22:32:19Z",
    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound & darner"
   },
@@ -671,7 +671,7 @@
   {
    "repo": "ProjectLeonida/Mandy-MacOS",
    "stars": 82,
-   "pushedAt": "2026-12-07T13:33:26Z",
+   "pushedAt": "2026-12-07T18:22:51Z",
    "description": "VIctory-based MacOS port of GTA VI. Contains no game files."
   },
   {
@@ -681,21 +681,21 @@
    "description": "VIPort: independent, community-built project on the VIctory codebase. Runs GTA VI (Xbox) on Windows. Not playable yet, reaches the first cutscene. No game data."
   },
   {
+   "repo": "modpapi/scripthook-vi",
+   "stars": 65,
+   "pushedAt": "2026-12-07T09:57:28Z",
+   "description": "Script hook, C/C++ SDK, typed NativeDB and mod-menu toolkit for GTA VI story mode (offline only). Runs today on the Xbox build under a VIctory-based layer."
+  },
+  {
    "repo": "caiocpl/victory-low-end",
    "stars": 63,
    "pushedAt": "2026-12-03T15:28:58Z",
    "description": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)"
   },
   {
-   "repo": "modpapi/scripthook-vi",
-   "stars": 62,
-   "pushedAt": "2026-12-07T09:57:28Z",
-   "description": "Script hook, C/C++ SDK, typed NativeDB and mod-menu toolkit for GTA VI story mode (offline only). Runs today on the Xbox build under a VIctory-based layer."
-  },
-  {
    "repo": "rockstche/rockstche",
-   "stars": 56,
-   "pushedAt": "2026-12-07T13:49:21Z",
+   "stars": 60,
+   "pushedAt": "2026-12-07T18:23:11Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
   {
@@ -729,6 +729,12 @@
    "description": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3."
   },
   {
+   "repo": "shadany7824/LowVI",
+   "stars": 29,
+   "pushedAt": "2026-11-24T08:51:05Z",
+   "description": "A project that targeting GTA VI running on low end PC. Based entirely on VIctory."
+  },
+  {
    "repo": "davidkgriggs/XBOXSERIESish",
    "stars": 29,
    "pushedAt": "2022-11-23T09:30:04Z",
@@ -739,12 +745,6 @@
    "stars": 29,
    "pushedAt": "2026-11-26T10:00:18Z",
    "description": "VIctory fork: an Xbox Series title (your own dump) on Windows. Based on codec-d/cool_fox at f4b48ad, with work taken in from avatarmanz/VIctory-7900XTX one comm"
-  },
-  {
-   "repo": "shadany7824/LowVI",
-   "stars": 28,
-   "pushedAt": "2026-11-24T08:51:05Z",
-   "description": "A project that targeting GTA VI running on low end PC. Based entirely on VIctory."
   },
   {
    "repo": "Itsbatt/victory-unified",
@@ -851,8 +851,8 @@
   {
    "repo": "luannzin/port-gellhorn",
    "stars": 13,
-   "pushedAt": "2026-12-07T11:30:51Z",
-   "description": "GTA VI's Xbox Series build on a small Windows PC: RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. Release 0.3.3 on larp (AMD channel, 1.1.12) with our patch: about 25"
+   "pushedAt": "2026-12-07T17:24:09Z",
+   "description": "GTA VI's Xbox Series build on a small Windows PC: RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. Release 0.4.0 on larp (AMD channel, 1.2.3) with our patch: about 25 "
   },
   {
    "repo": "kalinizer/victory-polaris",
@@ -933,16 +933,75 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-07T09:31:39.553Z",
+  "updated": "2026-12-07T18:32:11.142Z",
   "ports": [
+   {
+    "repo": "iceboerg00/larp-amd",
+    "name": "larp-amd",
+    "total": 396,
+    "cards": {
+     "RX 9060 XT": {
+      "n": 14,
+      "fps": 29
+     },
+     "RX 6600": {
+      "n": 13,
+      "fps": 18
+     },
+     "RX 9070 XT": {
+      "n": 11,
+      "fps": 40
+     },
+     "RX 6700 XT": {
+      "n": 11,
+      "fps": 24
+     },
+     "RTX 3060": {
+      "n": 11,
+      "fps": 20
+     },
+     "RX 7600": {
+      "n": 9,
+      "fps": 20
+     },
+     "RX 7800 XT": {
+      "n": 7,
+      "fps": 31.4
+     },
+     "RX 6750 XT": {
+      "n": 7,
+      "fps": 17
+     },
+     "RTX 4060 Ti": {
+      "n": 6,
+      "fps": 22.5
+     },
+     "RTX 3070": {
+      "n": 5,
+      "fps": 20
+     },
+     "RX 6650 XT": {
+      "n": 5,
+      "fps": 13
+     },
+     "RX 9070 GRE": {
+      "n": 4,
+      "fps": 26.5
+     }
+    }
+   },
    {
     "repo": "SandBar-developer/VIctory-SandBar",
     "name": "VIctory-SandBar",
-    "total": 3,
+    "total": 4,
     "cards": {
      "RX 9070 XT": {
       "n": 1,
       "fps": 22
+     },
+     "RTX 2080": {
+      "n": 1,
+      "fps": 15
      },
      "RTX 3060 Ti": {
       "n": 1,
@@ -951,6 +1010,61 @@
      "Arc A770": {
       "n": 1,
       "fps": 2
+     }
+    }
+   },
+   {
+    "repo": "larpcity/larp",
+    "name": "larp (CNF)",
+    "total": 861,
+    "cards": {
+     "RTX 3060": {
+      "n": 36,
+      "fps": 16.5
+     },
+     "RTX 4060": {
+      "n": 20,
+      "fps": 18.5
+     },
+     "RTX 5060": {
+      "n": 19,
+      "fps": 24
+     },
+     "RTX 3070": {
+      "n": 15,
+      "fps": 20
+     },
+     "RTX 4060 Laptop": {
+      "n": 13,
+      "fps": 20
+     },
+     "RTX 5080": {
+      "n": 12,
+      "fps": 32.8
+     },
+     "RTX 5070": {
+      "n": 12,
+      "fps": 27.5
+     },
+     "RTX 3060 Ti": {
+      "n": 12,
+      "fps": 20
+     },
+     "RX 9070 XT": {
+      "n": 11,
+      "fps": 35
+     },
+     "RTX 4060 Ti": {
+      "n": 11,
+      "fps": 20
+     },
+     "RTX 5070 Ti": {
+      "n": 10,
+      "fps": 30
+     },
+     "RTX 4070 Super": {
+      "n": 10,
+      "fps": 25
      }
     }
    },
@@ -1015,7 +1129,7 @@
    {
     "repo": "HmzMoha/VIctory-Nvidia-Fire",
     "name": "VIctory Fire",
-    "total": 20,
+    "total": 21,
     "cards": {
      "RTX 5080": {
       "n": 2,
@@ -1115,7 +1229,7 @@
    {
     "repo": "ToLIManl/VIctory-Hydra",
     "name": "VIctory-Hydra",
-    "total": 47,
+    "total": 48,
     "cards": {
      "RTX 5080": {
       "n": 4,
@@ -1170,7 +1284,7 @@
    {
     "repo": "VGLALALA/ReVictory-RDNA3",
     "name": "ReVIctory for RX 7000",
-    "total": 142,
+    "total": 145,
     "cards": {
      "RX 9070 XT": {
       "n": 14,
@@ -1237,7 +1351,7 @@
      },
      "RTX 5080": {
       "n": 1,
-      "fps": 31.5
+      "fps": 33
      },
      "RTX 3060 Ti": {
       "n": 1,
@@ -1256,7 +1370,7 @@
      },
      "RTX 5080": {
       "n": 3,
-      "fps": 23.9
+      "fps": 24.1
      },
      "RTX 3060": {
       "n": 3,
@@ -1303,7 +1417,7 @@
    {
     "repo": "ByBogdy/victory-bogdy",
     "name": "VIctory Bogdy",
-    "total": 59,
+    "total": 61,
     "cards": {
      "RX 9070 XT": {
       "n": 9,
@@ -1312,6 +1426,10 @@
      "RX 9060 XT": {
       "n": 7,
       "fps": 25
+     },
+     "RX 6800 XT": {
+      "n": 2,
+      "fps": 38.9
      },
      "RX 6900 XT": {
       "n": 2,
@@ -1344,10 +1462,6 @@
      "RTX 4060": {
       "n": 1,
       "fps": 7.6
-     },
-     "RTX 3060 Ti": {
-      "n": 1,
-      "fps": 5
      },
      "RTX 4060 Ti": {
       "n": 1,
@@ -1468,7 +1582,7 @@
    {
     "repo": "spwebfamily-crypto/IVlime-1.0",
     "name": "IVlime",
-    "total": 15,
+    "total": 16,
     "cards": {
      "RTX 5080": {
       "n": 2,
@@ -2032,7 +2146,7 @@
    {
     "repo": "readmet3xt-lab/foxhound",
     "name": "foxhound",
-    "total": 741,
+    "total": 742,
     "cards": {
      "RTX 5070 Ti": {
       "n": 37,
@@ -2087,12 +2201,12 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-07T09:35:44.783Z",
+  "updated": "2026-12-07T17:49:42.778Z",
   "ports": [
    {
     "repo": "readmet3xt-lab/foxhound",
     "n": 594,
-    "fps": 15.8
+    "fps": 15.9
    },
    {
     "repo": "lobomfz/VIctory-xmem",
@@ -2102,62 +2216,62 @@
    {
     "repo": "monte-alt/vesper",
     "n": 52,
-    "fps": 12.6
+    "fps": 12.7
    },
    {
     "repo": "ReTerryDavis/ReVIctory",
     "n": 214,
-    "fps": 18.4
+    "fps": 18.3
    },
    {
     "repo": "srmooon/sixmoon",
     "n": 60,
-    "fps": 14.3
+    "fps": 14.4
    },
    {
     "repo": "tshadofr/Leila",
     "n": 141,
-    "fps": 15.1
+    "fps": 15
    },
    {
     "repo": "Androtim/MiniVI",
     "n": 90,
-    "fps": 16.2
+    "fps": 16.3
    },
    {
     "repo": "composerdemon-design/HITMAN-V7",
     "n": 43,
-    "fps": 11.1
+    "fps": 11
    },
    {
     "repo": "ByBogdy/victory-bogdy",
-    "n": 35,
-    "fps": 16.6
+    "n": 37,
+    "fps": 20.7
    },
    {
     "repo": "Lesloo/longroad",
     "n": 38,
-    "fps": 16.6
+    "fps": 18.2
    },
    {
     "repo": "VGLALALA/ReVictory-RDNA3",
-    "n": 107,
-    "fps": 20.8
+    "n": 109,
+    "fps": 20.5
    },
    {
     "repo": "ToLIManl/VIctory-Hydra",
     "n": 35,
-    "fps": 14.9
+    "fps": 14.7
    },
    {
     "repo": "larpcity/larp",
-    "n": 352,
-    "fps": 26.7
+    "n": 355,
+    "fps": 26.8
    },
    {
     "repo": "iceboerg00/larp-amd",
-    "n": 167,
-    "fps": 28.9
+    "n": 185,
+    "fps": 28.8
    }
   ]
  }
