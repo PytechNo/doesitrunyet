@@ -224,11 +224,19 @@ export function addRuns(kept = [], recent = []) {
 export const labProject = (b, tracked) => b.status !== 'testing' ? undefined :
   tracked.get(String(b.repo).toLowerCase()) ?? [...tracked.values()].find(p => p.lab === b.id);
 
-async function findLab(tracked, runs = {}) {
+// Builds the Lab tests that no project in projects.json is (live or not) and that aren't skipped (ignored, or already a
+// candidate): search missed larp, the Lab's top build. A build with no repo, like a torrent-only one, has nothing to review.
+export const labCandidates = (builds, all, skip) => builds
+  .filter(b => b.status === 'testing' && b.repo && !labProject(b, all) && !skip.has(String(b.repo).toLowerCase()))
+  .map(b => ({ repo: b.repo, name: b.name, lab: b.id }));
+
+// builds collects the Lab's whole list, for labCandidates.
+async function findLab(tracked, runs = {}, builds = []) {
   const lab = path => fetch(LAB + path, { headers: { 'User-Agent': HEADERS['User-Agent'] } })
     .then(r => (r.ok ? r.json() : Promise.reject(new Error(`PortWatch ${path}: HTTP ${r.status}`))));
   const ports = [];
-  for (const b of (await lab('builds')).builds) {
+  builds.push(...(await lab('builds')).builds);
+  for (const b of builds) {
     const p = labProject(b, tracked);
     if (!p) continue;
     const stats = await lab(`stats/${encodeURIComponent(b.id)}`);
@@ -258,8 +266,11 @@ async function main() {
   try { reportCandidates = await findReports(reports.sources, reviewed, live); }
   catch (e) { console.warn(e.message); reportCandidates = old.reportCandidates ?? []; }
   let lab;
-  try { lab = await findLab(live); }
+  const builds = [];
+  try { lab = await findLab(live, {}, builds); }
   catch (e) { console.warn(e.message); lab = old.lab ?? null; }
+  // Lab builds first: testers already run them, so they're the ones most worth a look.
+  candidates.unshift(...labCandidates(builds, byName(projects), new Set([...known, ...candidates.map(c => c.repo.toLowerCase())])));
   const status = { updated: new Date().toISOString(), repos, candidates, reportCandidates, lab };
   await writeFile(new URL('status.json', DATA), JSON.stringify(status, null, 1) + '\n');
   const down = Object.entries(repos).filter(([, r]) => r.state === 'gone' || r.state === 'dmca').map(([k]) => k);

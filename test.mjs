@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { REACH, POWER, REF_CARDS, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
-import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName, labProject } from './scripts/scout.mjs';
+import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName, labProject, labCandidates } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 import worker, { runIssue } from './worker/index.js';
 
@@ -347,6 +347,12 @@ assert.equal(labProject({ id: 'darner', repo: null, status: 'testing' }, labTrac
 assert.equal(labProject({ id: 'darner-2', repo: 'TrustNo1/Darner', status: 'testing' }, labTracked)?.repo, 'trustno1-coder/VIctory-NVIDIA');
 assert.equal(labProject({ id: 'x', repo: 'a/x', status: 'nominated' }, labTracked), undefined);
 assert.equal(labProject({ id: 'whiplash-amd', repo: null, status: 'testing' }, labTracked), undefined); // torrent-only: never shown
+// A Lab build in testing that no project is, live or not, by any name, and that isn't ignored or already a candidate, becomes one.
+assert.deepEqual(labCandidates([
+  { id: 'larp', name: 'CNF', repo: 'New/Larp', status: 'testing' }, { id: 'x', repo: 'a/x', status: 'testing' },
+  { id: 'darner-2', repo: 'TrustNo1/Darner', status: 'testing' }, { id: 'whiplash-amd', repo: null, status: 'testing' },
+  { id: 'n', repo: 'n/n', status: 'nominated' }, { id: 'i', repo: 'I/Ignored', status: 'testing' },
+], labTracked, new Set(['i/ignored'])), [{ repo: 'New/Larp', name: 'CNF', lab: 'larp' }]);
 const lab = { ports: [
   { repo: 'a/slow', name: 'Slow', total: 80, cards: { 'RTX 5070': { n: 31, fps: 15 } } },
   { repo: 'b/fast', name: 'Fast', cards: { 'RTX 5070': { n: 18, fps: 18 }, 'RTX 4060': { n: 2, fps: 12 } } },

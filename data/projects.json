@@ -378,6 +378,19 @@
       "checked": "2026-12-04T20:16:00Z"
     },
     {
+      "repo": "larpcity/larp", "aka": ["gamingwithhomie/larp"], "name": "larp (CNF)", "approach": "Community fork of larp, the CNF build of VIctory, with fixes from Darner",
+      "claimed": "ingame", "gpu": "RTX 3070 Ti",
+      "fps": "23.4 fps median on an RTX 3070 Ti in its version 1.1.9 A/B test, up from 20.9, naming no place or settings",
+      "note": "Moved from gamingwithhomie/larp to larpcity/larp; CNF's original source is kept on a branch. Windows on NVIDIA is its stable channel, with Linux under Proton; AMD Radeon cards get test pre-releases. Its README doesn't say how far the story plays, but covers driving, saves and phone calls. Series S profile for 8–12 GB cards, Series X for 16 GB or more; input waits until its shaders finish compiling. Its README describes version 1.1.11; releases are at 1.2.3 (7 December). Prebuilt download.",
+      "checked": "2026-12-07T13:06:00Z"
+    },
+    {
+      "repo": "iceboerg00/larp-amd", "name": "larp-amd", "approach": "larp (CNF) build for AMD Radeon cards",
+      "claimed": "ingame",
+      "note": "Its README is an older copy of larp's and gives no frame rate or says how far the story plays; AMD's shader-compiler crash fixes are the only AMD part it names. Releases ship larp.exe alone, to drop into a larp folder (fix 4.5.1, 6 December).",
+      "checked": "2026-12-07T13:06:00Z"
+    },
+    {
       "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",
       "approach": "Its own translation layer, written from scratch, not based on VIctory",
       "claimed": "menu",
