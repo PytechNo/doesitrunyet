@@ -1648,6 +1648,7 @@
   {"at":1796612400000,"gpu":"Arc A770","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2,"low":0.2}
  ],
  "iceboerg00/larp-amd": [
+  {"at":1796756400000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":31,"low":20},
   {"at":1796756400000,"gpu":"RTX 3070 Ti","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":17,"low":9},
   {"at":1796752800000,"gpu":"RX 6800","cpu":"Core i7-8700K","rt":"on","reached":"playable","fps":18,"low":14},
   {"at":1796752800000,"gpu":"RX 6800 XT","cpu":"Ryzen 7 7700X","rt":"on","reached":"playable","fps":21,"low":1},
