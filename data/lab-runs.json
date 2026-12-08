@@ -287,6 +287,7 @@
   {"at":1796198400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":28.6,"low":14.4}
  ],
  "lobomfz/VIctory-xmem": [
+  {"at":1796731200000,"gpu":"RX 7900 XTX","cpu":"Ryzen 9 9900X","rt":"off","reached":"playable","fps":15,"low":12.5},
   {"at":1796727600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":44.7,"low":23.4},
   {"at":1796684400000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":16.5,"low":12},
   {"at":1796677200000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 5 3600X","rt":"off","reached":"playable","fps":12,"low":7},
@@ -1627,6 +1628,7 @@
   {"at":1796612400000,"gpu":"Arc A770","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2,"low":0.2}
  ],
  "iceboerg00/larp-amd": [
+  {"at":1796731200000,"gpu":"RX 6700","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":19,"low":10},
   {"at":1796731200000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 5500","rt":"on","reached":"playable","fps":25,"low":1},
   {"at":1796731200000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":25,"low":14},
   {"at":1796731200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":35,"low":29},
@@ -1842,6 +1844,11 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1796731200000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600X","rt":"off","reached":"playable","fps":10,"low":9},
+  {"at":1796731200000,"gpu":"GTX 1660 Super","cpu":"Ryzen 5 5600X","rt":"off","reached":"playable","fps":15,"low":5},
+  {"at":1796731200000,"gpu":"RTX 3070","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":28,"low":19},
+  {"at":1796731200000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":31.8,"low":19.6},
+  {"at":1796731200000,"gpu":"RTX 3080","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":26,"low":24},
   {"at":1796731200000,"gpu":"RTX 5080","cpu":"Ryzen 7 5800X3D","rt":"on","reached":"playable","fps":32,"low":2},
   {"at":1796731200000,"gpu":"RTX 3060 Laptop","cpu":"Core i7-12700H","rt":"off","reached":"playable","fps":30,"low":20},
   {"at":1796731200000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":25,"low":13},
