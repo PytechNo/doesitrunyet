@@ -459,6 +459,7 @@
   {"at":1796162400000,"gpu":"RX 7600","cpu":"Ryzen 5 5600G","rt":"off","reached":"playable","fps":25,"low":22}
  ],
  "Slaktarn700/SlaktarnVI": [
+  {"at":1796724000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":43.6,"low":42.6},
   {"at":1796608800000,"gpu":"Radeon 8060S","cpu":"Ryzen AI Max+ 395","rt":"on","reached":"none","fps":null,"low":null},
   {"at":1796580000000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 9700X","rt":"on","reached":"playable","fps":21.6,"low":null},
   {"at":1796562000000,"gpu":"RX 6600","cpu":"Ryzen 9 3900X","rt":"off","reached":"playable","fps":8.6,"low":3.8},
