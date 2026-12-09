@@ -1689,6 +1689,8 @@
   {"at":1796612400000,"gpu":"Arc A770","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2,"low":0.2}
  ],
  "iceboerg00/larp-amd": [
+  {"at":1796799600000,"gpu":"RTX 4070 Ti","cpu":"Core i7-13700KF","rt":"off","reached":"playable","fps":24.1,"low":9.9},
+  {"at":1796799600000,"gpu":"Radeon 8060S","cpu":"Ryzen AI Max+ 395","rt":"off","reached":"playable","fps":20,"low":15},
   {"at":1796799600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 8700F","rt":"off","reached":"playable","fps":34,"low":18},
   {"at":1796796000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":44,"low":26},
   {"at":1796796000000,"gpu":"RX 9060 XT 8GB","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":19,"low":13},
@@ -1985,6 +1987,7 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1796799600000,"gpu":"RTX 4070","cpu":"Core i5-11400F","rt":"off","reached":"playable","fps":30,"low":23},
   {"at":1796799600000,"gpu":"RTX 4070 Ti","cpu":"Core i7-13700K","rt":"off","reached":"playable","fps":60,"low":45},
   {"at":1796799600000,"gpu":"RTX 5060","cpu":"Core i3-12100F","rt":"off","reached":"playable","fps":15,"low":1},
   {"at":1796799600000,"gpu":"RTX 5060","cpu":"Core i5-12400F","rt":"off","reached":"playable","fps":26,"low":14},
