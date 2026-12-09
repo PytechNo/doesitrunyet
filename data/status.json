@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:39:00.798Z",
+ "updated": "2026-12-09T15:32:30.442Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -54,7 +54,7 @@
   },
   "readmet3xt-lab/foxhound": {
    "state": "ok",
-   "stars": 3408,
+   "stars": 3407,
    "pushedAt": "2026-12-04T23:29:00Z",
    "license": "GPL-3.0",
    "readmeHash": "e106e2f5440cc983",
@@ -234,7 +234,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1664,
+   "stars": 1665,
    "pushedAt": "2026-12-09T04:33:53Z",
    "license": "GPL-3.0",
    "readmeHash": "3a80d9f0af0e51e1",
@@ -264,7 +264,7 @@
   },
   "ReTerryDavis/ReVIctory": {
    "state": "ok",
-   "stars": 1172,
+   "stars": 1169,
    "pushedAt": "2026-12-09T06:29:53Z",
    "license": "GPL-3.0",
    "readmeHash": "c245c4c9463d8a0e",
@@ -274,13 +274,13 @@
   },
   "lobomfz/VIctory-xmem": {
    "state": "ok",
-   "stars": 2268,
-   "pushedAt": "2026-12-09T12:34:11Z",
+   "stars": 2269,
+   "pushedAt": "2026-12-09T13:56:39Z",
    "license": "GPL-3.0",
-   "readmeHash": "bbfe5817a89436a2",
-   "readmeRawHash": "bbfe5817a89436a2",
+   "readmeHash": "98738f18c3fedb4a",
+   "readmeRawHash": "98738f18c3fedb4a",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-09T12:38:25.060Z"
+   "readmeChangedAt": "2026-12-09T15:31:56.142Z"
   },
   "tshadofr/Leila": {
    "state": "ok",
@@ -294,8 +294,8 @@
   },
   "Androtim/MiniVI": {
    "state": "ok",
-   "stars": 154,
-   "pushedAt": "2026-12-09T12:34:17Z",
+   "stars": 158,
+   "pushedAt": "2026-12-09T12:54:13Z",
    "license": "GPL-3.0",
    "readmeHash": "fdc69fb579e8911f",
    "readmeRawHash": "fdc69fb579e8911f",
@@ -384,13 +384,13 @@
   },
   "ByBogdy/victory-bogdy": {
    "state": "ok",
-   "stars": 97,
-   "pushedAt": "2026-12-09T10:41:32Z",
+   "stars": 103,
+   "pushedAt": "2026-12-09T13:22:25Z",
    "license": "GPL-3.0",
-   "readmeHash": "4d43d44d5ee3f1a0",
-   "readmeRawHash": "4d43d44d5ee3f1a0",
+   "readmeHash": "12e81382333c0f17",
+   "readmeRawHash": "12e81382333c0f17",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-09T12:38:31.097Z"
+   "readmeChangedAt": "2026-12-09T15:32:02.524Z"
   },
   "VGLALALA/ReVictory-RDNA3": {
    "state": "ok",
@@ -515,7 +515,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 22,
-   "pushedAt": "2026-12-09T11:12:50Z",
+   "pushedAt": "2026-12-09T15:26:26Z",
    "license": "GPL-3.0",
    "readmeHash": "d13bf845e94edc8a",
    "readmeRawHash": "d13bf845e94edc8a",
@@ -534,7 +534,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 263,
+   "stars": 266,
    "pushedAt": "2026-12-08T04:19:32Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -554,8 +554,8 @@
   },
   "larpcity/larp": {
    "state": "ok",
-   "stars": 13222,
-   "pushedAt": "2026-12-09T12:28:08Z",
+   "stars": 13508,
+   "pushedAt": "2026-12-09T15:28:26Z",
    "license": "GPL-3.0",
    "readmeHash": "8036d92a8db0e85d",
    "readmeRawHash": "8036d92a8db0e85d",
@@ -564,7 +564,7 @@
   },
   "iceboerg00/larp-amd": {
    "state": "ok",
-   "stars": 2833,
+   "stars": 2874,
    "pushedAt": "2026-12-08T09:21:49Z",
    "license": "GPL-3.0",
    "readmeHash": "e8440afcf0cb661e",
@@ -661,8 +661,8 @@
   },
   {
    "repo": "tyr0nsur/Darner",
-   "stars": 2051,
-   "pushedAt": "2026-12-09T11:10:08Z",
+   "stars": 2056,
+   "pushedAt": "2026-12-09T15:30:24Z",
    "description": "Darner is an emulator for Xbox Series X|S games on Windows. Mirror checked every 10 minutes."
   },
   {
@@ -673,7 +673,7 @@
   },
   {
    "repo": "ACDevkit/Kerosene",
-   "stars": 229,
+   "stars": 247,
    "pushedAt": "2026-12-08T23:15:45Z",
    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound & darner"
   },
@@ -703,7 +703,7 @@
   },
   {
    "repo": "rockstche/rockstche",
-   "stars": 106,
+   "stars": 108,
    "pushedAt": "2026-12-09T06:14:20Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
@@ -716,7 +716,7 @@
   {
    "repo": "ProjectLeonida/Mandy-MacOS",
    "stars": 93,
-   "pushedAt": "2026-12-09T06:58:35Z",
+   "pushedAt": "2026-12-09T13:52:18Z",
    "description": "VIctory-based MacOS port of GTA VI. Contains no game files."
   },
   {
@@ -733,7 +733,7 @@
   },
   {
    "repo": "modpapi/scripthook-vi",
-   "stars": 69,
+   "stars": 70,
    "pushedAt": "2026-12-07T18:33:18Z",
    "description": "Script hook, C/C++ SDK, typed NativeDB and mod-menu toolkit for GTA VI story mode (offline only). Runs today on the Xbox build under a VIctory-based layer."
   },
@@ -852,6 +852,12 @@
    "description": "VIctory on a 4 GB laptop card: an Xbox Series (Scarlett) GDK compatibility layer for Windows with an RDNA2 shader recompiler, tuned and measured on an RTX 3050 "
   },
   {
+   "repo": "luannzin/port-gellhorn",
+   "stars": 18,
+   "pushedAt": "2026-12-09T14:51:26Z",
+   "description": "GTA VI's Xbox Series build on a small Windows PC: RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. Release 0.8.1 on larp (AMD, 1.2.3) with our patch: 29.8 fps rendered"
+  },
+  {
    "repo": "nirally/Vitox",
    "stars": 18,
    "pushedAt": "2026-12-03T17:37:17Z",
@@ -864,21 +870,15 @@
    "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
   },
   {
-   "repo": "luannzin/port-gellhorn",
-   "stars": 17,
-   "pushedAt": "2026-12-09T12:04:47Z",
-   "description": "GTA VI's Xbox Series build on a small Windows PC: RX 7600 8 GB, Xeon E5-2680 v4, 16 GB RAM. Release 0.8.1 on larp (AMD, 1.2.3) with our patch: 29.8 fps rendered"
-  },
-  {
    "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 16,
+   "stars": 17,
    "pushedAt": "2026-12-09T00:45:47Z",
    "description": "M0 Mod Menu - All-in-One GTA 6 PC Port (Larp) Mod Menu, Auto-Tuning DX12 Performance Booster, DLSS 4.5 / DLSS 5 Neural Engine, Live Vehicle Showroom & Protagoni"
   },
   {
    "repo": "VictoryX-dev/VictoryX",
    "stars": 16,
-   "pushedAt": "2026-12-09T03:05:27Z",
+   "pushedAt": "2026-12-09T14:03:36Z",
    "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance."
   },
   {
@@ -1009,12 +1009,12 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-09T12:39:00.750Z",
+  "updated": "2026-12-09T15:32:30.263Z",
   "ports": [
    {
     "repo": "iceboerg00/larp-amd",
     "name": "larp-amd",
-    "total": 608,
+    "total": 610,
     "cards": {
      "RX 9060 XT": {
       "n": 21,
@@ -1100,7 +1100,7 @@
    {
     "repo": "larpcity/larp",
     "name": "larp (CNF)",
-    "total": 1214,
+    "total": 1222,
     "cards": {
      "RTX 3060": {
       "n": 52,
