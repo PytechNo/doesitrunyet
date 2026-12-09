@@ -1978,6 +1978,7 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1796788800000,"gpu":"RTX 5060","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":9,"low":9},
   {"at":1796788800000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":30,"low":25.8},
   {"at":1796788800000,"gpu":"RTX 3060 12GB","cpu":"Core i9-11900KF","rt":"off","reached":"playable","fps":20,"low":18},
   {"at":1796785200000,"gpu":"RTX 3080","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":24,"low":15},
