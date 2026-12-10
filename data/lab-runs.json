@@ -1656,6 +1656,7 @@
   {"at":1796158800000,"gpu":"RX 9070 XT","cpu":"Core i5-13400F","rt":"off","reached":"playable","fps":14,"low":7}
  ],
  "bymsec/victory-rx580": [
+  {"at":1796878800000,"gpu":"RTX 5060 Ti 8GB","cpu":"Core i5-11400","rt":"off","reached":"playable","fps":8,"low":3},
   {"at":1796871600000,"gpu":"RX 6600","cpu":"Ryzen 7 5700X","rt":"off","reached":"playable","fps":15,"low":3},
   {"at":1796860800000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"loads","fps":null,"low":null},
   {"at":1796828400000,"gpu":"RX 7600","cpu":"Xeon E5-2680 v4","rt":"on","reached":"playable","fps":14,"low":null},
@@ -2093,6 +2094,7 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1796878800000,"gpu":"RTX 5080","cpu":"Ryzen 7 5800X3D","rt":"on","reached":"playable","fps":28,"low":0},
   {"at":1796878800000,"gpu":"RX 7900 XT","cpu":"Ryzen 7 5800X3D","rt":"on","reached":"playable","fps":35.9,"low":11.6},
   {"at":1796875200000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 7 5700X","rt":"off","reached":"playable","fps":24,"low":12},
   {"at":1796875200000,"gpu":"RTX 5060 Ti 8GB","cpu":"Core i5-11400","rt":"off","reached":"playable","fps":30,"low":24},
