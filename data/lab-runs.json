@@ -1275,6 +1275,7 @@
   {"at":1796306400000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":18.6,"low":5.9}
  ],
  "ByBogdy/victory-bogdy": [
+  {"at":1796875200000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":17,"low":5.8},
   {"at":1796860800000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":32,"low":28},
   {"at":1796860800000,"gpu":"RX 9070","cpu":"Ryzen 7 7800X3D","rt":"off","reached":"playable","fps":29,"low":22},
   {"at":1796860800000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"loads","fps":null,"low":null},
@@ -2089,6 +2090,9 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1796875200000,"gpu":"RTX 4060","cpu":"Core Ultra 5 245KF","rt":"on","reached":"playable","fps":26,"low":15},
+  {"at":1796871600000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":50,"low":30},
+  {"at":1796871600000,"gpu":"RX 6750 XT","cpu":"Core i5-12600KF","rt":"off","reached":"playable","fps":29,"low":10},
   {"at":1796871600000,"gpu":"RTX 4090","cpu":"Core i7-14700KF","rt":"on","reached":"playable","fps":30.6,"low":17.2},
   {"at":1796871600000,"gpu":"RX 6900 XT","cpu":"Ryzen 7 3700X","rt":"on","reached":"playable","fps":23,"low":19},
   {"at":1796871600000,"gpu":"RTX 5060 Ti 8GB","cpu":"Ryzen 7 5800X3D","rt":"off","reached":"playable","fps":29,"low":18},
