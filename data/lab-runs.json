@@ -1747,6 +1747,7 @@
   {"at":1796612400000,"gpu":"Arc A770","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2,"low":0.2}
  ],
  "iceboerg00/larp-amd": [
+  {"at":1796868000000,"gpu":"RX 6800","cpu":"Core i5-14600K","rt":"off","reached":"playable","fps":14,"low":10},
   {"at":1796868000000,"gpu":"RX 7900 XTX","cpu":"Core i7-8700K","rt":"on","reached":"playable","fps":30,"low":17},
   {"at":1796864400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":28,"low":22},
   {"at":1796864400000,"gpu":"RX 6900 XT","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":23,"low":0},
@@ -2087,6 +2088,10 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1796868000000,"gpu":"RTX 4050 Laptop","cpu":"Core i5-14400F","rt":"off","reached":"playable","fps":40,"low":29},
+  {"at":1796868000000,"gpu":"RTX 4080","cpu":"Core i5-13600K","rt":"on","reached":"playable","fps":25,"low":10},
+  {"at":1796868000000,"gpu":"GTX 1660 Ti","cpu":"Core i7-10700F","rt":"off","reached":"playable","fps":27,"low":4},
+  {"at":1796868000000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":35.4,"low":21.5},
   {"at":1796868000000,"gpu":"RTX 5070 Laptop","cpu":"Core Ultra 9 285K","rt":"off","reached":"playable","fps":25,"low":10},
   {"at":1796868000000,"gpu":"RTX 5080","cpu":"Ryzen 9 9950X3D","rt":"off","reached":"playable","fps":40,"low":4},
   {"at":1796868000000,"gpu":"RTX 5060 Ti 16GB","cpu":"Core i7-12700F","rt":"on","reached":"playable","fps":20,"low":14},
