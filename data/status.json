@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:53:24.467Z",
+ "updated": "2026-12-10T03:36:02.700Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -54,7 +54,7 @@
   },
   "readmet3xt-lab/foxhound": {
    "state": "ok",
-   "stars": 3397,
+   "stars": 3395,
    "pushedAt": "2026-12-04T23:29:00Z",
    "license": "GPL-3.0",
    "readmeHash": "e106e2f5440cc983",
@@ -234,7 +234,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1667,
+   "stars": 1668,
    "pushedAt": "2026-12-09T18:44:21Z",
    "license": "GPL-3.0",
    "readmeHash": "3a80d9f0af0e51e1",
@@ -264,7 +264,7 @@
   },
   "ReTerryDavis/ReVIctory": {
    "state": "ok",
-   "stars": 1171,
+   "stars": 1172,
    "pushedAt": "2026-12-09T06:29:53Z",
    "license": "GPL-3.0",
    "readmeHash": "c245c4c9463d8a0e",
@@ -274,17 +274,17 @@
   },
   "lobomfz/VIctory-xmem": {
    "state": "ok",
-   "stars": 2275,
-   "pushedAt": "2026-12-10T00:00:58Z",
+   "stars": 2276,
+   "pushedAt": "2026-12-10T03:23:32Z",
    "license": "GPL-3.0",
-   "readmeHash": "6c2fc246ca828e2b",
-   "readmeRawHash": "6c2fc246ca828e2b",
+   "readmeHash": "c002ab15aad58794",
+   "readmeRawHash": "c002ab15aad58794",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-10T00:53:00.208Z"
+   "readmeChangedAt": "2026-12-10T03:35:39.904Z"
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 809,
+   "stars": 810,
    "pushedAt": "2026-12-05T05:18:37Z",
    "license": "GPL-3.0",
    "readmeHash": "c04be8324f72a8cf",
@@ -294,8 +294,8 @@
   },
   "Androtim/MiniVI": {
    "state": "ok",
-   "stars": 178,
-   "pushedAt": "2026-12-09T22:14:40Z",
+   "stars": 185,
+   "pushedAt": "2026-12-10T02:36:58Z",
    "license": "GPL-3.0",
    "readmeHash": "fdc69fb579e8911f",
    "readmeRawHash": "fdc69fb579e8911f",
@@ -344,7 +344,7 @@
   },
   "0Arbor0/Arbor-mix": {
    "state": "archived",
-   "stars": 37,
+   "stars": 36,
    "pushedAt": "2026-12-05T23:42:53Z",
    "license": "GPL-3.0",
    "readmeHash": "53e0c78d4c3826d8",
@@ -385,12 +385,12 @@
   "ByBogdy/victory-bogdy": {
    "state": "ok",
    "stars": 115,
-   "pushedAt": "2026-12-10T00:51:18Z",
+   "pushedAt": "2026-12-10T01:14:02Z",
    "license": "GPL-3.0",
-   "readmeHash": "12e81382333c0f17",
-   "readmeRawHash": "12e81382333c0f17",
+   "readmeHash": "b7a1d9d9648c15f0",
+   "readmeRawHash": "b7a1d9d9648c15f0",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-09T15:32:02.524Z"
+   "readmeChangedAt": "2026-12-10T03:35:44.826Z"
   },
   "VGLALALA/ReVictory-RDNA3": {
    "state": "ok",
@@ -534,7 +534,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 274,
+   "stars": 278,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -554,8 +554,8 @@
   },
   "larpcity/larp": {
    "state": "ok",
-   "stars": 14164,
-   "pushedAt": "2026-12-10T00:51:04Z",
+   "stars": 14370,
+   "pushedAt": "2026-12-10T03:18:55Z",
    "license": "GPL-3.0",
    "readmeHash": "8036d92a8db0e85d",
    "readmeRawHash": "8036d92a8db0e85d",
@@ -564,7 +564,7 @@
   },
   "iceboerg00/larp-amd": {
    "state": "ok",
-   "stars": 2935,
+   "stars": 2951,
    "pushedAt": "2026-12-08T09:21:49Z",
    "license": "GPL-3.0",
    "readmeHash": "e8440afcf0cb661e",
@@ -645,6 +645,11 @@
    "lab": "darlinglucia"
   },
   {
+   "repo": "VictoryX-dev/VictoryX",
+   "name": "VictoryX",
+   "lab": "victoryx"
+  },
+  {
    "repo": "xavisauque1/victory-sauque1",
    "name": "victory-sauque1",
    "lab": "victory-sauque1"
@@ -657,7 +662,7 @@
   },
   {
    "repo": "ACDevkit/Kerosene",
-   "stars": 276,
+   "stars": 291,
    "pushedAt": "2026-12-09T21:35:03Z",
    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound & darner"
   },
@@ -675,7 +680,7 @@
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 189,
+   "stars": 188,
    "pushedAt": "2026-12-06T17:22:39Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -693,7 +698,7 @@
   },
   {
    "repo": "rockstche/rockstche",
-   "stars": 122,
+   "stars": 129,
    "pushedAt": "2026-12-09T17:07:57Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
@@ -706,7 +711,7 @@
   {
    "repo": "ProjectLeonida/Mandy-MacOS",
    "stars": 94,
-   "pushedAt": "2026-12-10T00:50:44Z",
+   "pushedAt": "2026-12-10T03:26:39Z",
    "description": "VIctory-based MacOS port of GTA VI. Contains no game files."
   },
   {
@@ -782,12 +787,6 @@
    "description": "Unified GTA VI Xbox Series compatibility fork (fxceless/victory-fork + Belobug ambient/quads + DexNom shader/PSO fixes) tuned for NVIDIA RTX 3070 8 GB"
   },
   {
-   "repo": "mazenelnahal11/betterVIctory-Nvidia",
-   "stars": 25,
-   "pushedAt": "2026-11-27T15:06:23Z",
-   "description": "Enhanced fork of VIctory-NVIDIA: 3x/4x/6x GPU Optical-Flow Multi-Frame Gen on RTX 40, NVIDIA Reflex Low Latency + Boost, lit interiors, native GTA PC controls, "
-  },
-  {
    "repo": "Linox-IDK/LNX-xsp",
    "stars": 25,
    "pushedAt": "2026-12-05T12:29:06Z",
@@ -804,6 +803,12 @@
    "stars": 25,
    "pushedAt": "2026-12-03T00:05:11Z",
    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
+  },
+  {
+   "repo": "mazenelnahal11/betterVIctory-Nvidia",
+   "stars": 24,
+   "pushedAt": "2026-11-27T15:06:23Z",
+   "description": "Enhanced fork of VIctory-NVIDIA: 3x/4x/6x GPU Optical-Flow Multi-Frame Gen on RTX 40, NVIDIA Reflex Low Latency + Boost, lit interiors, native GTA PC controls, "
   },
   {
    "repo": "juanresendiz813/eden-xbox",
@@ -838,7 +843,7 @@
   {
    "repo": "AntiDajjal/m0-mod-menu",
    "stars": 20,
-   "pushedAt": "2026-12-10T00:48:21Z",
+   "pushedAt": "2026-12-10T01:52:55Z",
    "description": "M0 Mod Menu - All-in-One GTA 6 PC Port (Larp) Mod Menu, Auto-Tuning DX12 Performance Booster, DLSS 4.5 / DLSS 5 Neural Engine, Live Vehicle Showroom & Protagoni"
   },
   {
@@ -864,12 +869,6 @@
    "stars": 18,
    "pushedAt": "2026-12-09T17:16:47Z",
    "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
-  },
-  {
-   "repo": "VictoryX-dev/VictoryX",
-   "stars": 16,
-   "pushedAt": "2026-12-09T23:35:27Z",
-   "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance."
   },
   {
    "repo": "JozefDeTremmerie/CCS03",
@@ -936,6 +935,12 @@
    "stars": 10,
    "pushedAt": "2026-12-09T03:23:50Z",
    "description": "VIctory, a compatibility layer for an Xbox Series title on Windows, tuned for the AMD RX 6700 XT: launcher, F1 settings menu, shaders made ahead. No game files."
+  },
+  {
+   "repo": "samrat200626755/avatarmanz",
+   "stars": 10,
+   "pushedAt": "2026-11-25T22:35:14Z",
+   "description": "VIctory (Xbox Series compatibility layer) tuned for AMD RX 7900 XTX: faster preparing, texture read-back, findings. No game files."
   }
  ],
  "reportCandidates": [
@@ -993,12 +998,12 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-10T00:53:24.332Z",
+  "updated": "2026-12-10T03:36:02.571Z",
   "ports": [
    {
     "repo": "iceboerg00/larp-amd",
     "name": "larp-amd",
-    "total": 631,
+    "total": 635,
     "cards": {
      "RX 9060 XT": {
       "n": 21,
@@ -1084,10 +1089,10 @@
    {
     "repo": "larpcity/larp",
     "name": "larp (CNF)",
-    "total": 1298,
+    "total": 1321,
     "cards": {
      "RTX 3060": {
-      "n": 55,
+      "n": 57,
       "fps": 18
      },
      "RTX 4060": {
@@ -1099,8 +1104,8 @@
       "fps": 24
      },
      "RTX 3070": {
-      "n": 23,
-      "fps": 24
+      "n": 24,
+      "fps": 22.5
      },
      "RTX 4070": {
       "n": 21,
@@ -1114,6 +1119,10 @@
       "n": 19,
       "fps": 22
      },
+     "RTX 3060 Ti": {
+      "n": 19,
+      "fps": 20
+     },
      "RTX 4060 Laptop": {
       "n": 19,
       "fps": 20
@@ -1122,13 +1131,9 @@
       "n": 19,
       "fps": 18
      },
-     "RTX 3060 Ti": {
-      "n": 18,
-      "fps": 20
-     },
      "RTX 5080": {
-      "n": 16,
-      "fps": 33.8
+      "n": 17,
+      "fps": 34
      },
      "RTX 5070 Ti": {
       "n": 16,
@@ -1139,7 +1144,7 @@
    {
     "repo": "bymsec/victory-rx580",
     "name": "Old Wolf (victory-rx580)",
-    "total": 30,
+    "total": 31,
     "cards": {
      "RX 580": {
       "n": 5,
@@ -1150,8 +1155,8 @@
       "fps": 14
      },
      "RX 6600": {
-      "n": 1,
-      "fps": 14
+      "n": 2,
+      "fps": 14.5
      },
      "RX 5700": {
       "n": 1,
@@ -1319,32 +1324,32 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-10T00:28:44.235Z",
+  "updated": "2026-12-10T02:57:21.187Z",
   "ports": [
    {
     "repo": "lobomfz/VIctory-xmem",
     "n": 119,
-    "fps": 21.6
+    "fps": 21.7
    },
    {
     "repo": "ByBogdy/victory-bogdy",
     "n": 43,
-    "fps": 23.9
+    "fps": 23.6
    },
    {
     "repo": "bymsec/victory-rx580",
     "n": 22,
-    "fps": 27.3
+    "fps": 27.7
    },
    {
     "repo": "larpcity/larp",
-    "n": 599,
-    "fps": 28.6
+    "n": 610,
+    "fps": 28.7
    },
    {
     "repo": "iceboerg00/larp-amd",
-    "n": 294,
-    "fps": 28.2
+    "n": 296,
+    "fps": 28.1
    }
   ]
  }
