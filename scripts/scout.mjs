@@ -221,8 +221,9 @@ export function addRuns(kept = [], recent = []) {
 
 // The tracked project a Lab build is, by its repo, or by its Lab id (projects.json "lab") for a build the Lab lists
 // without one: Darner's is "darner", since its own repo is gone and the Lab won't name a mirror.
+// A repo on another host counts by its owner/name: the Lab gives larp as git.larpcity.xyz/larpcity/larp.
 export const labProject = (b, tracked) => b.status !== 'testing' ? undefined :
-  tracked.get(String(b.repo).toLowerCase()) ?? [...tracked.values()].find(p => p.lab === b.id);
+  tracked.get(String(repoOf(b.repo)).toLowerCase()) ?? [...tracked.values()].find(p => p.lab === b.id);
 
 // Builds the Lab tests that no project in projects.json is (live or not) and that aren't skipped (ignored, or already a
 // candidate): search missed larp, the Lab's top build. A build with no repo, like a torrent-only one, has nothing to review.

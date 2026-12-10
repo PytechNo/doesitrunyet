@@ -686,7 +686,7 @@
   {"at":1796227200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7700X","rt":"off","reached":"playable","fps":11.5,"low":4.3},
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
- "Androtim/MiniVI": [
+ "Androtim/MiniXS": [
   {"at":1796695200000,"gpu":"RTX 3070","cpu":"Ryzen 5 3600","rt":"on","reached":"playable","fps":24.6,"low":6.8},
   {"at":1796684400000,"gpu":"RX 7900 XTX","cpu":"Ryzen 9 5900XT","rt":"on","reached":"boots","fps":null,"low":null},
   {"at":1796590800000,"gpu":"RTX 4070 Ti","cpu":"Core i7-13700KF","rt":"off","reached":"playable","fps":20.1,"low":7},

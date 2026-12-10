@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:30:04.520Z",
+ "updated": "2026-12-10T15:22:07.263Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -32,15 +32,15 @@
    "readmeChangedAt": "2026-11-30T21:12:06.672Z"
   },
   "trustno1-coder/VIctory-NVIDIA": {
-   "from": "codefloe.com/TrustNo1/Darner",
-   "state": "gone",
-   "stars": 107,
-   "pushedAt": "2026-12-03T06:25:55.000Z",
+   "from": "git.gtahub.st/TrustNo1/Darner",
+   "state": "ok",
+   "stars": 200,
+   "pushedAt": "2026-12-10T15:12:26.000Z",
    "license": null,
-   "readmeHash": "6738e22f265d7ce0",
-   "readmeRawHash": "48821f99dc9da76a",
+   "readmeHash": "b69ab23753419c12",
+   "readmeRawHash": "b69ab23753419c12",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-03T06:49:45.282Z"
+   "readmeChangedAt": null
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
@@ -63,14 +63,15 @@
    "readmeChangedAt": "2026-12-03T15:35:12.091Z"
   },
   "eikkapine/victory-amd": {
-   "state": "gone",
-   "stars": 1118,
-   "pushedAt": "2026-12-04T12:23:31Z",
-   "license": "GPL-3.0",
-   "readmeHash": "65c8057df2a627a6",
-   "readmeRawHash": "65c8057df2a627a6",
+   "from": "git.gtahub.st/MrEikka/jaxe",
+   "state": "ok",
+   "stars": 14,
+   "pushedAt": "2026-12-09T17:11:39.000Z",
+   "license": null,
+   "readmeHash": "58c54a229f82ec9f",
+   "readmeRawHash": "58c54a229f82ec9f",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-03T01:01:50.268Z"
+   "readmeChangedAt": null
   },
   "fxceless/victory-fork": {
    "state": "dmca",
@@ -280,7 +281,7 @@
    "readmeHash": "8c3ed94398b38f9a",
    "readmeRawHash": "8c3ed94398b38f9a",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-10T15:29:38.613Z"
+   "readmeChangedAt": "2026-12-10T15:21:34.205Z"
   },
   "tshadofr/Leila": {
    "state": "ok",
@@ -292,15 +293,15 @@
    "readmeRules": 2,
    "readmeChangedAt": "2026-12-05T06:34:14.014Z"
   },
-  "Androtim/MiniVI": {
+  "Androtim/MiniXS": {
    "state": "ok",
-   "stars": 281,
+   "stars": 280,
    "pushedAt": "2026-12-10T13:55:09Z",
    "license": "GPL-3.0",
    "readmeHash": "fdc69fb579e8911f",
    "readmeRawHash": "fdc69fb579e8911f",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-07T21:26:54.660Z"
+   "readmeChangedAt": null
   },
   "monte-alt/vesper": {
    "state": "ok",
@@ -534,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 285,
+   "stars": 284,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -554,8 +555,8 @@
   },
   "larpcity/larp": {
    "state": "ok",
-   "stars": 15298,
-   "pushedAt": "2026-12-10T15:25:57Z",
+   "stars": 15293,
+   "pushedAt": "2026-12-10T15:21:47Z",
    "license": "GPL-3.0",
    "readmeHash": "9dd8603f22bcdda5",
    "readmeRawHash": "9dd8603f22bcdda5",
@@ -564,13 +565,54 @@
   },
   "iceboerg00/larp-amd": {
    "state": "ok",
-   "stars": 3002,
+   "stars": 3001,
    "pushedAt": "2026-12-08T09:21:49Z",
    "license": "GPL-3.0",
    "readmeHash": "e8440afcf0cb661e",
    "readmeRawHash": "8807b66913dc9eb1",
    "readmeRules": 2,
    "readmeChangedAt": "2026-12-07T21:27:09.930Z"
+  },
+  "skuza-oss/vodka": {
+   "state": "ok",
+   "stars": 766,
+   "pushedAt": "2026-12-10T14:23:50Z",
+   "license": "GPL-3.0",
+   "readmeHash": "0476c8b492798cd5",
+   "readmeRawHash": "0476c8b492798cd5",
+   "readmeRules": 2,
+   "readmeChangedAt": null
+  },
+  "JustNowaa/JustCity": {
+   "state": "ok",
+   "stars": 142,
+   "pushedAt": "2026-12-07T17:23:29Z",
+   "license": "GPL-3.0",
+   "readmeHash": "0e2bf3faa57855de",
+   "readmeRawHash": "0e2bf3faa57855de",
+   "readmeRules": 2,
+   "readmeChangedAt": null
+  },
+  "RicerBoy/DropItLikeItsHot": {
+   "state": "ok",
+   "stars": 306,
+   "pushedAt": "2026-12-10T12:38:56Z",
+   "license": "GPL-3.0",
+   "readmeHash": "45cb327912bd4920",
+   "readmeRawHash": "45cb327912bd4920",
+   "readmeRules": 2,
+   "readmeChangedAt": null
+  },
+  "SpaYco/OceanDrive": {
+   "from": "oceanport.site/SpaYco/OceanDrive",
+   "state": "ok",
+   "stars": 0,
+   "pushedAt": "2026-12-10T13:48:50.000Z",
+   "license": null,
+   "readmeHash": "e7b563371b25bbbc",
+   "readmeRawHash": "e7b563371b25bbbc",
+   "readmeRules": 2,
+   "readmeChangedAt": null
   }
  },
  "candidates": [
@@ -578,11 +620,6 @@
    "repo": "iamsandakelum/ravana",
    "name": "ravana",
    "lab": "ravana"
-  },
-  {
-   "repo": "skuza-oss/vodka",
-   "name": "vodka",
-   "lab": "vodka"
   },
   {
    "repo": "vi-gilante/vigilante",
@@ -620,11 +657,6 @@
    "lab": "delusionfix"
   },
   {
-   "repo": "Androtim/MiniXS",
-   "name": "MiniXS",
-   "lab": "minixs"
-  },
-  {
    "repo": "liam281648-web/GTA-VI-PORT-LATOR",
    "name": "GTA-VI-PORT-LATOR",
    "lab": "gta-vi-port-lator"
@@ -638,16 +670,6 @@
    "repo": "a76374915-coder/smoothlarp",
    "name": "Smoothlarp",
    "lab": "larp"
-  },
-  {
-   "repo": "git.larpcity.xyz/larpcity/larp",
-   "name": "LarpCity",
-   "lab": "cnf"
-  },
-  {
-   "repo": "JustNowaa/JustCity",
-   "name": "JustCity",
-   "lab": "justcity"
   },
   {
    "repo": "Korruptt-cd/K0rruptt",
@@ -683,12 +705,6 @@
    "repo": "xavisauque1/victory-sauque1",
    "name": "victory-sauque1",
    "lab": "victory-sauque1"
-  },
-  {
-   "repo": "tyr0nsur/Darner",
-   "stars": 2063,
-   "pushedAt": "2026-12-10T15:20:12Z",
-   "description": "Darner is an emulator for Xbox Series X|S games on Windows. Mirror checked every 10 minutes."
   },
   {
    "repo": "ACDevkit/Kerosene",
@@ -1028,8 +1044,98 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-10T15:30:04.397Z",
+  "updated": "2026-12-10T15:22:07.112Z",
   "ports": [
+   {
+    "repo": "skuza-oss/vodka",
+    "name": "VODKA",
+    "total": 32,
+    "cards": {
+     "RX 9070 XT": {
+      "n": 1,
+      "fps": 43.6
+     },
+     "RTX 5070": {
+      "n": 1,
+      "fps": 30
+     },
+     "RTX 4070": {
+      "n": 1,
+      "fps": 28
+     },
+     "RTX 5070 Ti": {
+      "n": 1,
+      "fps": 26.7
+     },
+     "RTX 4080": {
+      "n": 1,
+      "fps": 20
+     },
+     "RTX 5060 Ti": {
+      "n": 1,
+      "fps": 16
+     },
+     "RTX 3050": {
+      "n": 1,
+      "fps": 9
+     }
+    }
+   },
+   {
+    "repo": "Androtim/MiniXS",
+    "name": "MiniXS (MiniVI)",
+    "total": 126,
+    "cards": {
+     "RTX 3060": {
+      "n": 4,
+      "fps": 11.8
+     },
+     "RTX 5070 Ti": {
+      "n": 2,
+      "fps": 27
+     },
+     "RTX 3070": {
+      "n": 2,
+      "fps": 20.7
+     },
+     "RTX 5070": {
+      "n": 2,
+      "fps": 18.5
+     },
+     "RX 9060 XT": {
+      "n": 2,
+      "fps": 16
+     },
+     "RTX 4060 Ti": {
+      "n": 2,
+      "fps": 13.2
+     },
+     "RTX 3060 Ti": {
+      "n": 2,
+      "fps": 8.4
+     },
+     "RTX 4060": {
+      "n": 2,
+      "fps": 3.6
+     },
+     "RTX 4070 Ti Super": {
+      "n": 1,
+      "fps": 50.8
+     },
+     "RTX 5090": {
+      "n": 1,
+      "fps": 46.3
+     },
+     "RX 9070 XT": {
+      "n": 1,
+      "fps": 41
+     },
+     "RTX 5080": {
+      "n": 1,
+      "fps": 40.1
+     }
+    }
+   },
    {
     "repo": "iceboerg00/larp-amd",
     "name": "larp-amd",
@@ -1113,6 +1219,112 @@
      "Arc A770": {
       "n": 1,
       "fps": 2
+     }
+    }
+   },
+   {
+    "repo": "larpcity/larp",
+    "name": "LarpCity (larp)",
+    "total": 1375,
+    "cards": {
+     "RTX 3060": {
+      "n": 57,
+      "fps": 18
+     },
+     "RTX 4060": {
+      "n": 40,
+      "fps": 20
+     },
+     "RTX 5060": {
+      "n": 31,
+      "fps": 24
+     },
+     "RTX 3070": {
+      "n": 24,
+      "fps": 22.5
+     },
+     "RTX 4060 Laptop": {
+      "n": 22,
+      "fps": 20
+     },
+     "RTX 4070": {
+      "n": 21,
+      "fps": 30
+     },
+     "RTX 5070": {
+      "n": 20,
+      "fps": 28
+     },
+     "RTX 4060 Ti": {
+      "n": 20,
+      "fps": 22
+     },
+     "RTX 3060 Ti": {
+      "n": 20,
+      "fps": 20
+     },
+     "RTX 3050": {
+      "n": 20,
+      "fps": 19
+     },
+     "RTX 5080": {
+      "n": 17,
+      "fps": 34
+     },
+     "RTX 5070 Ti": {
+      "n": 16,
+      "fps": 30
+     }
+    }
+   },
+   {
+    "repo": "JustNowaa/JustCity",
+    "name": "JustCity",
+    "total": 41,
+    "cards": {
+     "RTX 3060 Ti": {
+      "n": 3,
+      "fps": 15
+     },
+     "RTX 5070 Ti": {
+      "n": 2,
+      "fps": 28.6
+     },
+     "RTX 4050 Laptop": {
+      "n": 2,
+      "fps": 24
+     },
+     "RTX 5080": {
+      "n": 1,
+      "fps": 40.7
+     },
+     "RTX 5070": {
+      "n": 1,
+      "fps": 32
+     },
+     "RTX 4070 Ti": {
+      "n": 1,
+      "fps": 25.1
+     },
+     "RTX 4070 Super": {
+      "n": 1,
+      "fps": 25
+     },
+     "RTX 3090": {
+      "n": 1,
+      "fps": 19.2
+     },
+     "RTX 5060 Ti": {
+      "n": 2,
+      "fps": 16.2
+     },
+     "RX 9070 XT": {
+      "n": 1,
+      "fps": 16.1
+     },
+     "RTX 3060": {
+      "n": 1,
+      "fps": 14
      }
     }
    },
@@ -1321,9 +1533,24 @@
     "fps": 28.4
    },
    {
+    "repo": "JustNowaa/JustCity",
+    "n": 22,
+    "fps": 23
+   },
+   {
+    "repo": "larpcity/larp",
+    "n": 636,
+    "fps": 29.3
+   },
+   {
     "repo": "iceboerg00/larp-amd",
     "n": 299,
     "fps": 28
+   },
+   {
+    "repo": "Androtim/MiniXS",
+    "n": 43,
+    "fps": 23
    }
   ]
  }

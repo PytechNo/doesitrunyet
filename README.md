@@ -29,6 +29,8 @@ The scout never edits claims. When a tracked README changes, the board shows "RE
 
 Set `claimed` to the furthest step the README states: `boots` → `menu` → `ingame` → `mission`. Put the frame rate the README gives for open-world play first in `fps` (the stars read the first number). `proof` is an optional video URL. `assets/board.js` turns these into stars.
 
+`pin` (1, 2, …) places a live project at that spot on the board by hand, above the ranked rest, tagged "Editor's pick" (`byPinned`). Its stars, the "Most optimized" order and the answer at the top still follow the rules. LarpCity has 1, VODKA 2.
+
 `gpu` is the card that frame rate was measured on, written the way `gpuKey` gives it (`RTX 4070 Super`). It feeds the optimized score: the fps scaled up to an RTX 5090 with `POWER` in `assets/board.js`, from Tom's Hardware's rasterization table at 1440p Ultra. A card missing from `POWER` gets no score until you add its number from that table. Leave `gpu` out when the README doesn't say which card its frame rate is from.
 
 ### Private builds

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { REACH, POWER, REF_CARDS, EST_PC, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
+import { REACH, POWER, REF_CARDS, EST_PC, repoUrl, wanted, verdict, byProgress, byPinned, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
 import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName, labProject, labCandidates, labEstimates } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 import worker, { runIssue } from './worker/index.js';
@@ -52,6 +52,12 @@ const measuredOrder = [
   p('fast-measured', 'ingame', '20 fps', { stars: 1, ...m(17) }),
 ].sort(byProgress).map(x => x.repo);
 assert.deepEqual(measuredOrder, ['fast-measured', 'slow-measured', 'popular', 'big-claim']);
+// Pinned rows go first in pin order, unless taken down; the rest keep byProgress.
+const pinnedOrder = [
+  p('fast-measured', 'ingame', '20 fps', m(17)), p('second', 'ingame', '30 fps', { pin: 2 }),
+  p('first', 'ingame', '', { pin: 1, ...m(15) }), p('gone-pin', 'ingame', '', { pin: 3, state: 'gone' }),
+].sort(byPinned).map(x => x.repo);
+assert.deepEqual(pinnedOrder, ['first', 'second', 'fast-measured', 'gone-pin']);
 // The Lab median on a reference card counts from 3 testers up.
 const [NV, AMD] = REF_CARDS;
 const labRef = { ports: [{ repo: 'a/x', total: 50, cards: { [NV]: { n: 3, fps: 15 } } }, { repo: 'b/y', cards: { [NV]: { n: 2, fps: 30 } } }] };
@@ -351,6 +357,7 @@ const labTracked = byName([{ repo: 'a/x' }, { repo: 'trustno1-coder/VIctory-NVID
 assert.equal(labProject({ id: 'x', repo: 'A/X', status: 'testing' }, labTracked)?.repo, 'a/x');
 assert.equal(labProject({ id: 'darner', repo: null, status: 'testing' }, labTracked)?.repo, 'trustno1-coder/VIctory-NVIDIA');
 assert.equal(labProject({ id: 'darner-2', repo: 'TrustNo1/Darner', status: 'testing' }, labTracked)?.repo, 'trustno1-coder/VIctory-NVIDIA');
+assert.equal(labProject({ id: 'cnf', repo: 'git.larpcity.xyz/A/X', status: 'testing' }, labTracked)?.repo, 'a/x');
 assert.equal(labProject({ id: 'x', repo: 'a/x', status: 'nominated' }, labTracked), undefined);
 assert.equal(labProject({ id: 'whiplash-amd', repo: null, status: 'testing' }, labTracked), undefined); // torrent-only: never shown
 // A Lab build in testing that no project is, live or not, by any name, and that isn't ignored or already a candidate, becomes one.

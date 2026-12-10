@@ -70,6 +70,14 @@ export const byProgress = (a, b) =>
   (b.measured?.fps ?? -1) - (a.measured?.fps ?? -1) ||
   (b.stars ?? 0) - (a.stars ?? 0);
 
+// The board's order: projects.json "pin" (1, 2, ...) places a live project by hand above the ranked rest.
+// Only the board uses it; the stars and the answer at the top (verdict) still follow byProgress.
+export const byPinned = (a, b) =>
+  alive(b) - alive(a) ||
+  (b.pin != null) - (a.pin != null) ||
+  (a.pin ?? 0) - (b.pin ?? 0) ||
+  byProgress(a, b);
+
 // How fast each test card is, as a percentage of an RTX 5090: Tom's Hardware GPU Benchmarks Hierarchy,
 // "Rasterization GPU Benchmarks Rankings 2026", 1440p Ultra (updated 18 Nov 2026); 8 GB rows where it splits a card.
 // https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html. When a project names a new card, add it from that table.

@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, alive, repoUrl, wanted, verdict, byProgress, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows, runUrl } from './board.js';
+import { WANTED, WORDS, MIN_RAM, alive, repoUrl, wanted, verdict, byPinned, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows, runUrl } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -58,6 +58,7 @@ function row(p, i) {
     h('div', { class: 'port-main' },
       h('h3', { class: 'port-name' }, h('a', { href: repoUrl(p), 'data-umami-event': 'port-repo', 'data-umami-event-repo': p.repo ?? p.name, 'data-umami-event-rank': i + 1 }, p.name)),
       h('p', { class: 'port-approach' }, p.approach,
+        p.pin && h('span', { class: 'tag' }, "Editor's pick"),
         !p.repo && h('span', { class: 'tag' }, 'Not released'),
         DOWN[p.state] && h('span', { class: 'tag tag-down' }, DOWN[p.state]),
         stale && h('span', { class: 'tag' }, 'README changed, re-check due')),
@@ -278,7 +279,7 @@ try {
   // Taken-down ports sort last: show the first 3, the rest behind a button, once opened for either sort.
   let allDown = false;
   const sortBy = by => {
-    const rows = [...list].sort(by === 'optimized' ? byOptimized : byProgress).map(row);
+    const rows = [...list].sort(by === 'optimized' ? byOptimized : byPinned).map(row);
     const cut = allDown ? rows.length : rows.filter(r => !r.classList.contains('down')).length + 3;
     const more = rows.length > cut && h('li', { class: 'more' },
       h('button', { type: 'button', class: 'button ghost', 'data-umami-event': 'board-more' }, `Load ${rows.length - cut} more taken-down ports`));

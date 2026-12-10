@@ -22,11 +22,11 @@
       "checked": "2026-12-02T10:12:00Z"
     },
     {
-      "repo": "trustno1-coder/VIctory-NVIDIA", "forge": "codefloe.com/TrustNo1/Darner", "aka": ["TrustNo1-Coder/Darner"], "lab": "darner", "name": "Darner (VIctory on NVIDIA)", "approach": "VIctory fork tuned for NVIDIA cards",
+      "repo": "trustno1-coder/VIctory-NVIDIA", "forge": "git.gtahub.st/TrustNo1/Darner", "aka": ["TrustNo1-Coder/Darner"], "lab": "darner", "name": "Darner (VIctory on NVIDIA)", "approach": "VIctory fork tuned for NVIDIA cards",
       "claimed": "ingame",
       "gpu": "RTX 5070", "fps": "26–30 fps in the opening rooms at 1440p with DLSS Quality on an RTX 5070, 17.5–18.4 on its test route at native 1440p",
-      "note": "Came back as Darner after its GitHub repo was taken down on 1 December: on Codeberg first, then on CodeFloe from 2 December, until its repo there was gone on the morning of 3 December. PortWatch Lab still tests it, from an unofficial GitHub mirror. No crashes in its measured runs, one-file download, frame generation up to 6x on top. It was the most-starred fork on GitHub: ScarlettPort and others build on its engine.",
-      "checked": "2026-12-02T18:20:00Z"
+      "note": "Came back as Darner after its GitHub repo was taken down on 1 December: on Codeberg first, then on CodeFloe from 2 December, until its repo there was gone on the morning of 3 December. On git.gtahub.st since 3 December, with an unofficial GitHub mirror, tyr0nsur/Darner. No crashes in its measured runs, one-file download, frame generation up to 6x on top. It was the most-starred fork on GitHub: ScarlettPort, JustCity and others build on its engine.",
+      "checked": "2026-12-10T15:20:00Z"
     },
     {
       "repo": "SandBar-developer/VIctory-SandBar", "name": "VIctory-SandBar", "approach": "VIctory on NVIDIA fork with its own memory model",
@@ -43,10 +43,10 @@
       "checked": "2026-12-03T21:32:00Z"
     },
     {
-      "repo": "eikkapine/victory-amd", "name": "jaxe (VIctory AMD)", "approach": "Xbox Series compatibility layer, formerly VIctory AMD",
+      "repo": "eikkapine/victory-amd", "forge": "git.gtahub.st/MrEikka/jaxe", "name": "jaxe (VIctory AMD)", "approach": "Xbox Series compatibility layer for AMD Radeon cards, formerly VIctory AMD",
       "claimed": null,
-      "note": "Renamed jaxe on 1 December, its history replaced by one commit. Its README now says only that it's an Xbox Series compatibility layer for Windows, an NVIDIA build with an AMD one on its amd branch, and makes no claims for any game. As VIctory AMD it claimed play in the world on Radeon RX 6000 or newer.",
-      "checked": "2026-12-03T21:32:00Z"
+      "note": "Renamed jaxe on 1 December, its history replaced by one commit; its GitHub repo is gone, and it's on git.gtahub.st as MrEikka/jaxe. Its README says only that it's an Xbox Series compatibility layer for Windows tuned for Radeon RX 6000 or newer, with High end and Low end modes in its launcher, and makes no claims for any game. As VIctory AMD it claimed play in the world on Radeon RX 6000 or newer.",
+      "checked": "2026-12-10T15:20:00Z"
     },
     {
       "repo": "fxceless/victory-fork", "name": "victory-fork", "approach": "Work-in-progress VIctory fork",
@@ -200,10 +200,10 @@
       "checked": "2026-12-05T15:13:00Z"
     },
     {
-      "repo": "Androtim/MiniVI", "name": "MiniVI", "approach": "VIctory on NVIDIA fork for 8 GB cards",
+      "repo": "Androtim/MiniXS", "aka": ["Androtim/MiniVI"], "name": "MiniXS (MiniVI)", "approach": "larp fork for the least video memory and RAM, on NVIDIA and AMD",
       "claimed": null,
-      "note": "Makes no claims for any game: its README names none and gives no frame rate. Built on VIctory on NVIDIA and foxhound, tuned for 8 GB cards and 16–32 GB of RAM, with DLSS and up to 6x frame generation on NVIDIA, FSR 3 frame generation on AMD. A separate launcher installs and updates it.",
-      "checked": "2026-12-05T15:13:00Z"
+      "note": "Renamed from MiniVI and rebuilt on LarpCity's larp; MiniVI was built on VIctory on NVIDIA and foxhound. Makes no claims for any game: its README names none and gives no frame rate. Tuned for 8–16 GB cards, with DLSS and up to 6x frame generation on NVIDIA, FSR 3 frame generation on AMD, and Series S or X profiles. A separate launcher, MiniXS-Launcher, installs and updates it.",
+      "checked": "2026-12-10T15:20:00Z"
     },
     {
       "repo": "monte-alt/vesper", "name": "vesper", "approach": "Compatibility layer for AMD Radeon cards, with ray tracing",
@@ -378,17 +378,44 @@
       "checked": "2026-12-04T20:16:00Z"
     },
     {
-      "repo": "larpcity/larp", "aka": ["gamingwithhomie/larp"], "name": "larp (CNF)", "approach": "Community fork of larp, the CNF build of VIctory, with fixes from Darner",
+      "repo": "larpcity/larp", "aka": ["gamingwithhomie/larp"], "name": "LarpCity (larp)", "pin": 1, "approach": "Community fork of larp, the CNF build of VIctory, with fixes from Darner",
       "claimed": "ingame", "gpu": "RTX 3070 Ti",
       "fps": "23.4 fps median on an RTX 3070 Ti in its version 1.1.9 A/B test, up from 20.9, naming no place or settings",
-      "note": "Moved from gamingwithhomie/larp to larpcity/larp; CNF's original source is kept on a branch. Windows on NVIDIA is its stable channel, with Linux under Proton; AMD Radeon cards get test pre-releases. Its README doesn't say how far the story plays, but covers driving, saves and phone calls. Series S profile for 8–12 GB cards, Series X for 16 GB or more; input waits until its shaders finish compiling. Its README describes version 1.1.11; releases are at 1.2.3 (7 December). Prebuilt download.",
-      "checked": "2026-12-07T13:06:00Z"
+      "note": "Moved from gamingwithhomie/larp to larpcity/larp; CNF's original source is kept on a branch, and its README now says LarpCity is its own project, not CNF's larp. PortWatch Lab lists it from its Forgejo copy, git.larpcity.xyz. Windows on NVIDIA is its stable channel, with Linux under Proton; AMD Radeon cards get test pre-releases. Its README doesn't say how far the story plays, but covers driving, saves and phone calls. Series S profile for 8–12 GB cards, Series X for 16 GB or more; input waits until its shaders finish compiling. Its README describes version 1.1.11; test releases are at 1.3.1-rc.3 (9 December). Prebuilt download.",
+      "checked": "2026-12-10T15:20:00Z"
     },
     {
-      "repo": "iceboerg00/larp-amd", "name": "larp-amd", "approach": "larp (CNF) build for AMD Radeon cards",
+      "repo": "iceboerg00/larp-amd", "name": "larp-amd", "approach": "larp build for AMD Radeon cards",
       "claimed": "ingame",
       "note": "Its README is an older copy of larp's and gives no frame rate or says how far the story plays; AMD's shader-compiler crash fixes are the only AMD part it names. Releases ship larp.exe alone, to drop into a larp folder (fix 4.5.1, 6 December).",
       "checked": "2026-12-07T13:06:00Z"
+    },
+    {
+      "repo": "skuza-oss/vodka", "name": "VODKA", "pin": 2, "approach": "larp fork for NVIDIA RTX cards, tuned for frame rate",
+      "claimed": "ingame", "gpu": "RTX 3070",
+      "fps": "30.4 fps median over 120 seconds in the open-world city on an RTX 3070 8 GB at the Series S preset, 1080p with DLSS Quality and ray tracing on, no frame generation; 25.4 for LarpCity 1.2.6-rc.2 in the same back-to-back test",
+      "note": "NVIDIA RTX cards only: its README says AMD cards often crash in the driver's shader compiler, and sends them to LarpCity's AMD build. 47.0 fps median in the prologue at the same settings. Its launcher sets up DLSS frame generation on RTX 20, 30 and 40 cards, keyboard and mouse, ultrawide and mods, and checks the PC for common causes of crashes. Builds on larp, with parts from Darner, Ocean Drive and GIMZZY.",
+      "checked": "2026-12-10T15:20:00Z"
+    },
+    {
+      "repo": "JustNowaa/JustCity", "name": "JustCity", "approach": "Darner fork for NVIDIA RTX cards, with a launcher",
+      "claimed": "ingame", "gpu": "RTX 4050 Laptop",
+      "fps": "18–27 fps in the open world on an RTX 4050 Laptop 6 GB at 1280x720 with DLSS Quality and its Fast profile, no frame generation, from busy city streets to quiet places",
+      "note": "Only the RTX 4050 Laptop row of its table is measured (Core i5-13500H, 32 GB of RAM); the other cards' rows are its launcher's guesses. RTX 20 or newer; AMD and Intel cards may start but are untested. A one-time step translates the shaders and compiles pipelines before play. Launcher and in-game menu in English and Turkish.",
+      "checked": "2026-12-10T15:20:00Z"
+    },
+    {
+      "repo": "RicerBoy/DropItLikeItsHot", "name": "larp-dilih (DropItLikeItsHot)", "approach": "CNF's larp with DropItLikeItsHot's fixes and community ports",
+      "claimed": "ingame",
+      "note": "Its README gives no frame rate of its own or says how far the story plays; it covers on-foot, driving and flying controls, PlayStation controllers, ultrawide and first person, and lists known issues in ISSUES.md. Ports fixes from GIMZZY, DelusionFix and other forks.",
+      "checked": "2026-12-10T15:20:00Z"
+    },
+    {
+      "repo": "SpaYco/OceanDrive", "forge": "oceanport.site/SpaYco/OceanDrive", "name": "Ocean Drive", "approach": "VIctory runtime with its own launcher",
+      "claimed": "ingame", "gpu": "RTX 5080",
+      "fps": "48.6 fps median over 16 logged intervals of play at native 4K with ray tracing on, no DLSS or frame generation, on an RTX 5080 at the Series X profile, in version 0.9.12; 46.2 average",
+      "note": "Never on GitHub: its source and downloads are on its own site. Its frame rates are the runtime's own log of 5-second intervals in play on one PC (Ryzen 9 9950X3D), not a fixed route, and its README doesn't say where in the game. Releases default to 1080p with DLSS Balanced and frame generation on.",
+      "checked": "2026-12-10T15:20:00Z"
     },
     {
       "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",
@@ -400,7 +427,7 @@
   ],
   "ignore": [
     "4lwayz/portwatch-vi", "vuyp/gta6-pc-race", "LuckyHead11/ViceLauncher", "Guernica4u/GTA6-PC-Port-Archive",
-    "omonkeyz/xbox-emulator", "Freminet/ScarlettX"
+    "omonkeyz/xbox-emulator", "Freminet/ScarlettX", "tyr0nsur/Darner"
   ],
   "queries": [
     "gta vi pc", "gta 6 pc port", "gta6 recomp", "gta vi xbox pc", "victory gta vi",
