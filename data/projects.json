@@ -379,7 +379,7 @@
       "repo": "larpcity/larp", "aka": ["gamingwithhomie/larp"], "name": "LarpCity (larp)", "pin": 1, "approach": "Community fork of larp, the CNF build of VIctory, with fixes from Darner",
       "claimed": "ingame", "gpu": "RTX 3070 Ti",
       "fps": "23.4 fps median on an RTX 3070 Ti in its version 1.1.9 A/B test, up from 20.9, naming no place or settings",
-      "note": "Moved from gamingwithhomie/larp to larpcity/larp; CNF's original source is kept on a branch, and its README now says LarpCity is its own project, not CNF's larp. PortWatch Lab lists it from its Forgejo copy, git.larpcity.xyz. Windows on NVIDIA is its stable channel, with Linux under Proton; AMD Radeon cards get test pre-releases. Its README doesn't say how far the story plays, but covers driving, saves and phone calls. Series S profile for 8–12 GB cards, Series X for 16 GB or more; input waits until its shaders finish compiling. Its README describes version 1.1.11; test releases are at 1.3.1-rc.3 (9 December). Prebuilt download.",
+      "note": "Moved from gamingwithhomie/larp to larpcity/larp; CNF's original source is kept on a branch, and its README now says LarpCity is its own project, not CNF's larp. PortWatch Lab lists it from its Forgejo copy, git.larpcity.xyz. Windows on NVIDIA is its stable channel, with Linux under Proton; AMD Radeon cards get test pre-releases. Its README doesn't say how far the story plays, but covers driving, saves and phone calls. Series S profile for 8–12 GB cards, Series X for 16 GB or more; input waits until its shaders finish compiling. Its README describes version 1.1.11; the latest stable release is 1.3.0 (9 December), and test releases are at 1.3.1-rc.4 (10 December). Since 10 December its releases come from git.larpcity.xyz, with GitHub as a mirror. Prebuilt download.",
       "checked": "2026-12-10T15:20:00Z"
     },
     {
@@ -392,7 +392,7 @@
       "repo": "skuza-oss/vodka", "name": "VODKA", "pin": 2, "approach": "larp fork for NVIDIA RTX cards, tuned for frame rate",
       "claimed": "ingame", "gpu": "RTX 3070",
       "fps": "30.4 fps median over 120 seconds in the open-world city on an RTX 3070 8 GB at the Series S preset, 1080p with DLSS Quality and ray tracing on, no frame generation; 25.4 for LarpCity 1.2.6-rc.2 in the same back-to-back test",
-      "note": "NVIDIA RTX cards only: its README says AMD cards often crash in the driver's shader compiler, and sends them to LarpCity's AMD build. 47.0 fps median in the prologue at the same settings. Its launcher sets up DLSS frame generation on RTX 20, 30 and 40 cards, keyboard and mouse, ultrawide and mods, and checks the PC for common causes of crashes. Builds on larp, with parts from Darner, Ocean Drive and GIMZZY.",
+      "note": "NVIDIA RTX cards only: its README says AMD cards often crash in the driver's shader compiler, and sends them to LarpCity's AMD build. 47.0 fps median in the prologue at the same settings. Its launcher sets up DLSS frame generation on RTX 20, 30 and 40 cards, keyboard and mouse, ultrawide and mods, and checks the PC for common causes of crashes. Builds on larp, with parts from Darner, Ocean Drive and GIMZZY. Version 0.5.2 (10 December) always runs hardware ray tracing; its 0.5.0 release notes claim 27% more frames in the CPU-limited city on a 6-core CPU.",
       "checked": "2026-12-10T15:20:00Z"
     },
     {
