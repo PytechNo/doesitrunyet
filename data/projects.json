@@ -33,7 +33,7 @@
       "claimed": "ingame",
       "gpu": "RTX 3080", "fps": "28.9 fps standing still on an RTX 3080 10 GB at the game's Series S settings, 1280x720, no DLSS or frame generation; about 21 at its Series X settings with DLSS Performance to 1440p; 23–24 in the prison yard with DLSS Quality to 1440p",
       "note": "Continues VIctory on NVIDIA's work and places the game's memory in the card's own memory, which needs Windows 11 24H2, an RTX 30 card or newer and resizable BAR on; without them it runs a little slower. Tested on one card so far; only the prison-yard run, on a diagnostics build, says where in the game it was measured. Version 0.3.1 fixed Series X with DLSS hanging at the start. Its one launcher, Play-VIctory.cmd, starts it as Series X on cards with 12 GB or more and as Series S below.",
-      "checked": "2026-12-05T15:13:00Z"
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "readmet3xt-lab/foxhound", "name": "foxhound", "approach": "VIctory fork with DLSS for NVIDIA RTX cards",
@@ -78,9 +78,9 @@
     {
       "repo": "OBERON-gg/miranda", "name": "miranda", "approach": "VIctory tuned for NVIDIA RTX cards",
       "claimed": "ingame",
-      "gpu": "RTX 5090", "fps": "25–27 fps in play at 1440p with DLSS Quality on an RTX 5090, without frame generation",
-      "note": "Painted walls in an indoor scene show green or black in some runs; the cause isn't known.",
-      "checked": "2026-12-02T10:12:00Z"
+      "gpu": "RTX 5090", "fps": "About 25.6 fps (a 39 ms middle frame time) in its stutter benches on an RTX 5090, naming no place or settings",
+      "note": "Called Miranda everywhere since 7 December (miranda.exe); since then mouse and keyboard can drive cars, bikes and boats. Tested on one PC with a Core i9-13900K and 32 GB of RAM. Its 9 December build cut frames over 50 ms from about 5% to under 1%. No ray tracing. Painted walls in an indoor scene still show green, black or wrong blocks in some runs; the cause isn't known.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "voidopcode/vilocity", "name": "Vilocity", "approach": "Native code + DirectX 12 translation",
@@ -94,7 +94,7 @@
       "claimed": "ingame",
       "gpu": "RTX 3090 Ti", "fps": "33–34 fps rendered at 1440p with DLSS Performance in the prologue's cell on an RTX 3090 Ti",
       "note": "Runs the opening, the prison cell and the first house; players report hours of chapter 1 and the open city. Some interiors drop to 6–12 fps. 16 GB of RAM isn't enough yet, though Resizable BAR on the Series S profile gives it a better chance since 2 December. On Series X the game can commit up to 45 GB, so it needs a large page file.",
-      "checked": "2026-12-03T21:32:00Z"
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "LooperSalty/AnyXboxX", "name": "AnyXboxX", "approach": "GDK runner built on VIctory",
@@ -106,16 +106,16 @@
     {
       "repo": "Slaktarn700/SlaktarnVI", "name": "Valhalla (SlaktarnVI)", "approach": "VIctory-xmem fork with presets and a launcher",
       "claimed": "ingame",
-      "gpu": "RX 9070 XT", "fps": "Median 43.1 fps over a 3-hour session in the open world at 1440p on an RX 9070 XT, no frame generation, ray tracing off; the slowest tenth ran 35.3",
-      "note": "Rebuilt on VIctory-xmem on 2 December; the release before ran about 18 fps in the open world on the same PC. Measured on one PC only. Linux only, under Proton, and AMD Radeon only (8 GB or more, resizable BAR on): Windows, NVIDIA and Intel can't be supported on its base, even where another launcher offers it. Wants 16 GB of RAM, 32 recommended. Ray tracing works but costs about 40% of the frame rate, so its presets leave it off. Frame generation costs about 5% of the real rate since 5 December (40.7 against 44.0 fps at the same place), down from 10–15%, but is still off in its presets. A fix for a crash after 10 to 90 minutes came on 5 December, tested there only in short runs.",
-      "checked": "2026-12-05T15:31:00Z"
+      "gpu": "RX 9070 XT", "fps": "Median 66.8 fps in the open world at 1440p, uncapped with the game's own upscaler and ray tracing on, on an RX 9070 XT, no frame generation; the slowest tenth ran 53.4. 46.2 real at its default Smooth preset (FSR Quality, capped at 60) with frame generation on top",
+      "note": "Rebuilt on VIctory-xmem on 2 December, and takes in larp's Linux test builds since 8 December. Measured on one PC only, with ray tracing on in its numbers now. Linux only, under Proton, and AMD Radeon only, with resizable BAR on: Windows, NVIDIA and Intel aren't supported. Wants about 12 GB of RAM free, tested with 32. FSR 4 frame generation on RX 9000 cards with GE-Proton 11-16 or newer. One-file AppImage download since 8 December.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
-      "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged",
+      "repo": "ToLIManl/VIctory-Hydra", "name": "VIctory-Hydra", "approach": "Several VIctory forks merged, on larp's engine since 3.0",
       "claimed": "ingame",
-      "gpu": "RTX 3060", "fps": "15.8–22.2 fps in gameplay on an RTX 3060 12 GB at the Series X profile with DLSS Performance, 32–44 with FSR 3 frame generation",
-      "note": "Version 2.1 (3 December) reaches the world in about 30 seconds once its shaders are warm, says driving no longer freezes with the game on a hard disk, and uses about 5 GB less of the memory the card shares with the PC. Version 2.0 (2 December) cut its stutters. Prebuilt download.",
-      "checked": "2026-12-03T21:32:00Z"
+      "gpu": "RTX 3060", "fps": "25 fps or more in gameplay on an RTX 3060 12 GB at 1080p with DLSS Performance, no frame generation or ray tracing, 28–35 on highways and bridges (version 3.0); about 50 with frame generation",
+      "note": "Version 3.0 (Stage 21) moves to larp 1.2's engine and replaces every 2.x build. It says it reaches the world in about 10 seconds once its shaders are prepared, and recommends starting from a save past the prologue. Measured on one PC with a Ryzen 5 5600X and the game on a hard disk. Experimental hardware ray tracing in its menu, off by default. Prebuilt download.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "ProjectLeonidaL/leonida", "name": "Leonida (ProjectLeonidaL)", "approach": "Continuation of Project Leonida",
@@ -162,8 +162,8 @@
     {
       "repo": "zortos293/XSEmu", "name": "XSEmu", "approach": "Launcher for other projects' runners",
       "claimed": null,
-      "note": "Makes no claims for any game. A launcher that installs the other runners, from a community mirror when a runner's own home is down. Its own XCL-based and VIctory on NVIDIA cores were removed on 2 December, and a new one is being written from scratch.",
-      "checked": "2026-12-03T21:32:00Z"
+      "note": "Makes no claims for any game. A launcher that installs the other runners. Its own core was discontinued on 7 December for lack of funding, after its XCL-based and VIctory on NVIDIA cores were removed on 2 December; the launcher stays.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "DexNom/VIctory", "name": "DexNom RayTime", "approach": "VIctory fork for AMD Radeon cards, with ray tracing",
@@ -182,16 +182,16 @@
     {
       "repo": "ReTerryDavis/ReVIctory", "name": "ReVIctory", "approach": "VIctory fork for AMD RDNA 4 cards",
       "claimed": "ingame", "gpu": "RX 9070 XT",
-      "fps": "About 47 fps average with the frame cap lifted on an RX 9070 XT, 1440p upscaled to 4K (33–66 across idle and driving spots); a steady 30 at its default cap",
-      "note": "Developed on an RX 9070 XT, for RDNA 3 and 4 cards; cards with 8 GB or less start as Series S. NVIDIA RTX support is a work in progress, at about 20 fps on an RTX 4070 SUPER. Its README has you build it yourself with Rust and Visual Studio; a prebuilt victory.exe is in its releases since 4 December. Wants 32 GB of RAM, 64 recommended, and a 32 GB page file. Ray tracing works, at about 15 fps.",
-      "checked": "2026-12-05T15:13:00Z"
+      "fps": "45.4 fps median uncapped with hardware ray tracing on, at 5120x2160 with FSR Performance on an RX 9070 XT, no frame generation, naming no place; 61 or more at 1080p",
+      "note": "Developed on an RX 9070 XT, for RDNA 3 and 4 cards; cards with 8 GB or less start as Series S. Its frame rates are in pictures on its README, from one PC with a Ryzen 9 9950X3D (launcher 0.9.0, 7 December). Hardware ray tracing now runs; without it, its software fallback runs about 15 fps. NVIDIA RTX support is a work in progress, at about 20 fps on an RTX 4070 SUPER. A standalone launcher is its recommended install. Wants 32 GB of RAM, 64 recommended, and a 32 GB page file.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "lobomfz/VIctory-xmem", "name": "VIctory-xmem", "approach": "VIctory on Linux for AMD cards",
-      "claimed": "ingame",
-      "fps": "35.8 fps average at 1080p on its medium preset on a 16 GB AMD card, runs of 3–5 minutes; 45 on its lowest preset, 28.5 on its highest",
-      "note": "Linux only: a patched Mesa driver lets the card use the game's memory directly, the way the console shares it. Its setup script builds Mesa, vkd3d-proton and Wine for you. Maintained, while a rewrite is developed in a separate private repository. Its frame rates come from one PC whose card it doesn't name, on routes that varied.",
-      "checked": "2026-12-05T15:13:00Z"
+      "claimed": "ingame", "gpu": "RX 7900 XT",
+      "fps": "40.1 fps average on its downtown route in the open world at 1440p with FSR 4 Balanced, ray tracing off, on an RX 7900 XT 20 GB at the Series X profile (a 90-second check); 34.2 over its 6-minute route with ray tracing on",
+      "note": "Linux only: a patched Mesa driver lets the card use the game's memory directly, the way the console shares it. Supports AMD RDNA 2, 3 and 4 cards (RX 6000 to 9000); measured on one PC with a Ryzen 7 7800X3D, confirmed on an RX 6900 XT. Its launcher, Xmemlauncher, installs and updates it as a Flatpak. Wants 32 GB of RAM; 16 is tight.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "tshadofr/Leila", "name": "Leila", "approach": "One-click launcher on an open-source engine, with fixes merged from other ports",
@@ -220,11 +220,11 @@
       "checked": "2026-12-03T21:32:00Z"
     },
     {
-      "repo": "Dipuuu111/VIctory-NVIDIA-Lite", "name": "VIctory-NVIDIA-Lite", "approach": "VIctory on NVIDIA fork for 8 GB cards and 16 GB of RAM at native 1080p",
+      "repo": "Dipuuu111/VIctory-NVIDIA-Lite", "name": "VIctory-NVIDIA-Lite", "approach": "larp fork for 8 GB NVIDIA cards and 16 GB of RAM at native 1080p",
       "claimed": "ingame", "gpu": "RTX 5060 Laptop",
-      "fps": "9.3–9.9 fps median driving in the open world at native 1080p (Series S profile) on an RTX 5060 Laptop 8 GB with 16 GB of RAM, no upscaling or frame generation, once shaders are warmed; 7.0 at native 1440p (Series X profile)",
-      "note": "Its README names no game. Measured on one laptop with a 16-thread Zen 4 CPU, Windows 11. Its numbers now come from open-world driving rather than the early world (11–14 fps before), over runs of up to 30 minutes with no crashes; the CPU, which spends about 100 ms preparing each frame, sets the frame rate. Series X mode no longer crashes after entering the world. New areas stutter on a first visit while shaders compile. Source only: you build it yourself with Rust and Visual Studio. Windows 10 needs an extra D3D12 DLL.",
-      "checked": "2026-12-05T15:13:00Z"
+      "fps": "33.4 fps median over a 12-minute session at native 1080p (Series S profile) on an RTX 5060 Laptop 8 GB with 16 GB of RAM, no upscaling or frame generation, naming no place; 21.3–23.3 for larp 1.1.0 on the same laptop",
+      "note": "Rebuilt on CNF's larp 1.1.0. Its README names no game. Measured on one laptop with a 16-thread Zen 4 CPU; the CPU's work per frame fell from about 10.5 ms to 1.4 ms. It picks the discrete card on laptops with two, and lets Series X start on 16 GB of RAM. Source only: you build it yourself with Rust.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "vix0e0e/VIctory-LITE", "name": "VIctory LITE", "approach": "VIctory fork for 4 GB cards and 16 GB of RAM",
@@ -235,17 +235,16 @@
     },
     {
       "repo": "0Arbor0/Arbor-mix", "name": "Arbor-mix", "approach": "VIctory fork for NVIDIA RTX cards, tuned for a steady frame rate",
-      "claimed": "ingame", "gpu": "RTX 5070 Ti",
-      "fps": "31 fps average over three runs of a cutscene then the open world, at 1440p with DLSS Quality on an RTX 5070 Ti 16 GB, frame cap lifted, no frame generation",
-      "note": "Holds the game's own 30 fps at PortWatch Lab's settings. Measured on one PC, using about 14.4 GB of video memory and almost 30 GB of RAM in the open world. NVIDIA only: AMD and Intel cards were never tested. Ray tracing is off. The first start prepares its pipelines for about 13 minutes. Version 1.0.1's known issues: black or missing shading on some setups with a clean cache, and DLSS can fail without saying so, leaving the picture unscaled.",
-      "checked": "2026-12-05T15:13:00Z"
+      "claimed": null,
+      "note": "Closed on 5 December: no longer developed, its downloads and files removed, and its README now sends players to larp (CNF). Before, it claimed 31 fps average at 1440p with DLSS Quality on an RTX 5070 Ti, holding the game's own 30 fps at PortWatch Lab's settings.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "Skrills68/Valhalla-xmem", "name": "Valhalla-xmem", "approach": "VIctory-xmem fork with Valhalla's launcher, on Linux for AMD cards",
       "claimed": "ingame", "gpu": "RX 9070 XT",
-      "fps": "About 36 fps standing in the open world at 1440p with FSR 4 Quality on an RX 9070 XT 16 GB, Series X profile, no frame generation; about 29 with ray tracing on",
-      "note": "Linux only, under Wine, and AMD only: it runs on VIctory-xmem's patched driver. Measured on one PC, 3 runs of 5–7 minutes each; 1% lows are about 15 fps, from stutter it says comes from the game's side. Ray tracing works since December but is experimental and can show texture faults.",
-      "checked": "2026-12-03T21:18:00Z"
+      "fps": "About 36 fps standing in the open world at 1440p with FSR 4 Quality on an RX 9070 XT 16 GB, Series X profile, no frame generation; about 29–30 with ray tracing on; about 37 walking with ray tracing on in larp, its second runtime",
+      "note": "Linux only, under Wine, and AMD only: it runs on VIctory-xmem's patched driver. Measured on one PC with a Ryzen 5 7500F, 3 runs of 5–7 minutes each; 1% lows are about 15 fps, from stutter it says comes from the game's side. Ray tracing works now, with no crash or GPU reset in about 50 runs. Since December its launcher can also start larp, a second runtime with ray tracing always on, without larp's replacement shaders.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "klong4/kuma", "name": "kuma", "approach": "Mandy (Project Leonida) fork with the game's ray tracing on",
@@ -258,22 +257,22 @@
       "repo": "srmooon/sixmoon", "name": "sixmoon", "approach": "foxhound-based layer for NVIDIA RTX cards, with its own menu, achievements and cheats",
       "claimed": "ingame", "gpu": "RTX 5090",
       "fps": "20–30 fps rendered on an RTX 5090, by mode and place; 2x to 4x that shown with frame generation",
-      "note": "Says it starts, plays and saves. NVIDIA only: AMD and Intel cards are refused at the start. Adds the game's 55 achievements, a full trainer of cheats, keyboard and mouse controls and a PortWatch test mode. Version 1.3.0 (5 December) made its shaders faster: 25 fps against 23.4 on its author's fixed test. Ray tracing on the RTX cores is being tested, off by default. Installer or zip download.",
-      "checked": "2026-12-05T15:13:00Z"
+      "note": "Says it starts, plays and saves. NVIDIA only: AMD and Intel cards are refused at the start. Adds the game's 55 achievements, a full trainer of cheats, keyboard and mouse controls and a PortWatch test mode. Version 1.3.0 (5 December) made its shaders faster: 25 fps against 23.4 on its author's fixed test; 1.3.7 added a Max performance mode, about a quarter faster indoors. Its README is at version 1.3.11. Ray tracing on the RTX cores is being tested, off by default. Installer or zip download.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "ByBogdy/victory-bogdy", "name": "VIctory Bogdy", "approach": "VIctory for AMD Ryzen and Radeon, with a launcher",
       "claimed": "ingame", "gpu": "RX 9060 XT",
-      "fps": "17.0 fps median rendered in the world on an RX 9060 XT 16 GB at the Series S profile with FSR Quality, 2x frame generation on top (beta 22): 13.6 in the busiest streets, 23.0 in light scenes; about 27.5 in cutscenes on beta 16",
-      "note": "Measured on one PC with a Ryzen 5 3600X, in runs of about 3 minutes. Beta 22 (5 December) is clearly faster than beta 21 in the busiest streets (13.6 against 9.3 fps) and about the same in light ones. A steady 30, long sessions and reliable saves are still goals. Its build for Intel processors hasn't been played yet.",
-      "checked": "2026-12-05T15:31:00Z"
+      "fps": "19.0–26.4 fps in the city over a 10-minute session on an RX 9060 XT 16 GB at 1440p, max quality with ray tracing, FSR 4 Quality and frame generation on (version 1.6), from the densest traffic to lighter streets; the same in version 1.8",
+      "note": "Measured on one PC with a Ryzen 5 3600X. Its README doesn't say whether these numbers count generated frames; its betas counted base frames only. In very dense traffic the game's main CPU thread is the limit. Version 1.8 adds automatic HDR, a sharper native picture mode at about 6 fps less, and memory saving on 8 GB cards. A steady 30 base fps, long sessions and reliable saves are still goals. AMD Radeon RX 6000 or newer only.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
-      "repo": "VGLALALA/ReVictory-RDNA3", "name": "ReVIctory for RX 7000", "approach": "ReVIctory tuned for AMD RDNA 3 cards",
+      "repo": "VGLALALA/ReVictory-RDNA3", "name": "ReVIctory for RX 7000", "approach": "larp with ReVIctory's launcher and AMD work, tuned for RDNA 3 cards",
       "claimed": "ingame", "gpu": "RX 7900 XTX",
-      "fps": "About 24 fps rendered on a 67 mph drive through town and 30.1 standing in a busy town spot, on an RX 7900 XTX with its default FSR 3.1 Balanced on a 4K screen, no frame generation; about 48–60 shown with it",
-      "note": "Tuned and tested for RX 7000 cards only, on one PC with a Ryzen 7 9800X3D and 32 GB of RAM. AMD's FSR 4 runs too, at about 11% fewer frames, since RX 7000 cards have no FP8 units. NVIDIA's DLSS 5 neural rendering can go on top through a third-party runtime, optional. Wants 32 GB of RAM and a 32 GB page file. Prebuilt download.",
-      "checked": "2026-12-05T15:13:00Z"
+      "fps": "40.3 fps average standing in the world on an RX 7900 XTX at the Series X profile, FSR 3.1 rendering 1440p for a 4K screen, no frame generation (version 3.8.1, three rounds); 40.7–41.4 on a run into the story with FSR 4 Performance and ray tracing on",
+      "note": "Built on larp from version 3 (larp 1.3.0 now); its own engine was versions 1 and 2. Tuned and measured on one PC with an RX 7900 XTX, a Ryzen 7 9800X3D and 32 GB of RAM; other cards work as they do with larp. Says it beats stock larp 1.3.0 by 7% on the same PC, with far fewer hitches. Version 3.8.1 adds co-op: friends in cars show in your world, friends on foot only on the radar, and missions and traffic stay each player's own. Wants 32 GB of RAM and a larger page file. Prebuilt download.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "composerdemon-design/HITMAN-V7", "name": "HITMAN-V7", "approach": "VIctory fork for NVIDIA RTX cards",
@@ -286,8 +285,8 @@
       "repo": "kc01-8/LINUX-NVIDIA-VI", "name": "LINUX-NVIDIA-VI", "approach": "VIctory on NVIDIA on Linux, under Proton",
       "claimed": "ingame", "gpu": "RTX 3080 Ti",
       "fps": "19.5 fps rendered in play on an RTX 3080 Ti 12 GB with DLSS Performance, under Proton on Linux; 35.8–37.4 shown with FSR 3 frame generation",
-      "note": "Loads into the 3D world and stays there: its runs last 6–9 minutes, one 20. Every shader translates; ray tracing is off on purpose. NVIDIA's Linux driver can crash the desktop or the kernel during a run. Uses 14–16.5 GB of RAM.",
-      "checked": "2026-12-03T21:18:00Z"
+      "note": "No longer developed since 7 December: it points to larp, which it says runs 37–39.5 fps in play on the same PC under Linux, against 17.8–19.1 for its own best build. Loads into the 3D world and stays there: its runs last 6–9 minutes, one 20. Every shader translates; ray tracing is off on purpose. NVIDIA's Linux driver can crash the desktop or the kernel during a run. Uses 14–16.5 GB of RAM.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "Lesloo/longroad", "name": "longroad", "approach": "Compatibility layer with ray tracing on NVIDIA, AMD and Intel cards",
@@ -351,11 +350,10 @@
       "checked": "2026-12-03T21:35:00Z"
     },
     {
-      "repo": "linkoovosh/LinkoArts-build", "name": "LinkoArts build", "approach": "Darner build for 8 GB NVIDIA cards, with a launcher that picks settings for your PC",
-      "claimed": "ingame", "gpu": "RTX 4060",
-      "fps": "24.4 fps rendered on a busy street from one save on an RTX 4060 8 GB with DLSS Balanced and the game's Medium graphics, 48.7 shown with 2x frame generation (build 0.21); 35.7 rendered at Low, 19.2 at the game's own settings",
-      "note": "Measured on one PC with a Ryzen 5 7500F and 32 GB of RAM, 5 minutes a run. Build 0.21 (5 December) sets the game's own quality levels; at Low it passes 30 real frames in the open world for the first time, with nearer model pop-in and plainer shadows. New shaders can freeze it for up to 20 seconds in the first minutes. AMD and Intel cards get memory settings of their own from 0.21, not yet tried: its first AMD player's RX 6600 XT 8 GB ran out of video memory on 0.20 and fell to 6–12 fps. Wants 32 GB of RAM, or 16 GB with a 40 GB page file. Prebuilt download. README in English and Russian.",
-      "checked": "2026-12-05T15:13:00Z"
+      "repo": "linkoovosh/LinkoArts-build", "name": "LinkoArts build", "approach": "LarpCity's larp with LinkoArts' fixes and a launcher that picks settings for your PC",
+      "claimed": "ingame",
+      "note": "Rebuilt on LarpCity's larp; build 0.41 and launcher 0.7.1 (10 December). Its README no longer gives a frame rate; build 0.21 had claimed 24.4 fps on an RTX 4060 at the game's Medium graphics. Needs an RTX 20, RX 6000 or Intel Arc card or newer (GTX 16 works too) and 16 GB of RAM, 32 better. Its launcher installs mods and adds online play through MurCHAT. README in Russian with an English summary.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "Kiloutre/kilo-nvidia", "name": "kilo-nvidia", "approach": "VIctory on NVIDIA's code under a new name, tuned on one RTX 5070 Ti",
@@ -387,8 +385,8 @@
     {
       "repo": "iceboerg00/larp-amd", "name": "larp-amd", "approach": "larp build for AMD Radeon cards",
       "claimed": "ingame",
-      "note": "Its README is an older copy of larp's and gives no frame rate or says how far the story plays; AMD's shader-compiler crash fixes are the only AMD part it names. Releases ship larp.exe alone, to drop into a larp folder (fix 4.5.1, 6 December).",
-      "checked": "2026-12-07T13:06:00Z"
+      "note": "Its README is its own now: it says larp-amd runs well on AMD Radeon RX 6000, 7000 and 9000 cards and works on NVIDIA and Intel too, but gives no frame rate or says how far the story plays. One zip download with a launcher that picks Series X on cards with 12 GB or more and Series S on 8–10 GB; the first start builds the shaders for 10–30 minutes.",
+      "checked": "2026-12-10T15:45:00Z"
     },
     {
       "repo": "skuza-oss/vodka", "name": "VODKA", "pin": 2, "approach": "larp fork for NVIDIA RTX cards, tuned for frame rate",
