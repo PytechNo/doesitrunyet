@@ -687,6 +687,8 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniXS": [
+  {"at":1796922000000,"gpu":"RX 7800 XT","cpu":"Ryzen 5 7600","rt":"off","reached":"loads","fps":null,"low":null},
+  {"at":1796922000000,"gpu":"RX 7800 XT","cpu":"Ryzen 5 7600","rt":"on","reached":"playable","fps":33,"low":22},
   {"at":1796918400000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 7500F","rt":"on","reached":"playable","fps":27.3,"low":19.7},
   {"at":1796918400000,"gpu":"RX 9070 XT","cpu":"Ryzen 5 7600X3D","rt":"on","reached":"playable","fps":35.6,"low":17.6},
   {"at":1796918400000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":37.3,"low":24.3},
@@ -2145,6 +2147,8 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1796922000000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":28,"low":24},
+  {"at":1796922000000,"gpu":"RTX 5060","cpu":"Ryzen 5 5600G","rt":"off","reached":"playable","fps":25,"low":15},
   {"at":1796918400000,"gpu":"RTX 4070 Ti Super","cpu":"Ryzen 5 7600X","rt":"on","reached":"playable","fps":34.9,"low":29.8},
   {"at":1796918400000,"gpu":"RTX 4070 Laptop","cpu":"Core i7-14700HX","rt":"off","reached":"playable","fps":3,"low":1},
   {"at":1796918400000,"gpu":"RTX 5070","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":32,"low":17},
@@ -2851,6 +2855,7 @@
   {"at":1796871600000,"gpu":"RTX 4070 Ti","cpu":"Core i7-13700KF","rt":"on","reached":"playable","fps":18.1,"low":6.1}
  ],
  "JustNowaa/JustCity": [
+  {"at":1796922000000,"gpu":"RTX 3050","cpu":"Core i5-14600K","rt":"off","reached":"playable","fps":15,"low":10},
   {"at":1796878800000,"gpu":"RTX 3070","cpu":"Ryzen 5 3600","rt":"on","reached":"playable","fps":16,"low":8},
   {"at":1796875200000,"gpu":"RTX 5060 Ti 8GB","cpu":"Core i5-11400","rt":"off","reached":"playable","fps":16,"low":9},
   {"at":1796868000000,"gpu":"RTX 5080","cpu":"Ryzen 9 9950X3D","rt":"on","reached":"playable","fps":28,"low":1.3},
