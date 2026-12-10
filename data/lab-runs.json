@@ -689,6 +689,7 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniXS": [
+  {"at":1796940000000,"gpu":"RTX 5080","cpu":"Ryzen 9 9900X","rt":"on","reached":"playable","fps":38.6,"low":12.7},
   {"at":1796936400000,"gpu":"RX 7800 XT","cpu":"Ryzen 5 7500F","rt":"on","reached":"playable","fps":26.8,"low":13.7},
   {"at":1796936400000,"gpu":"RTX 4070","cpu":"Ryzen 7 7700X","rt":"on","reached":"playable","fps":19.3,"low":14.4},
   {"at":1796936400000,"gpu":"RX 7600","cpu":"Ryzen 5 5600X","rt":"off","reached":"playable","fps":17.1,"low":10},
@@ -2907,6 +2908,7 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1796940000000,"gpu":"RTX 3070","cpu":"Core i5-12400F","rt":"off","reached":"playable","fps":50,"low":24},
   {"at":1796940000000,"gpu":"RTX 4080 Super","cpu":"Ryzen 5 9600X","rt":"on","reached":"playable","fps":30,"low":21},
   {"at":1796940000000,"gpu":"RTX 4060 Laptop","cpu":"Core Ultra 7 155H","rt":"on","reached":"playable","fps":30,"low":29},
   {"at":1796936400000,"gpu":"RTX 3060 12GB","cpu":"Core i5-12400F","rt":"off","reached":"playable","fps":15,"low":12},
