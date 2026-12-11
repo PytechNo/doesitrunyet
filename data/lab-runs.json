@@ -1875,6 +1875,7 @@
   {"at":1796612400000,"gpu":"Arc A770","cpu":"Ryzen 5 5600X","rt":"off","reached":"world","fps":2,"low":0.2}
  ],
  "iceboerg00/larp-amd": [
+  {"at":1797030000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":35,"low":17},
   {"at":1797026400000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":29,"low":29},
   {"at":1797026400000,"gpu":"RX 9070","cpu":"Ryzen 5 9600X","rt":"on","reached":"playable","fps":32.3,"low":20.1},
   {"at":1797019200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":31.4,"low":18.9},
@@ -3059,6 +3060,14 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797030000000,"gpu":"RTX 5060","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":20,"low":4},
+  {"at":1797030000000,"gpu":"RTX 4060 Ti 8GB","cpu":"Ryzen 5 7600","rt":"off","reached":"playable","fps":20,"low":13},
+  {"at":1797030000000,"gpu":"RTX 3070","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":30,"low":22},
+  {"at":1797030000000,"gpu":"RTX 5050 Laptop","cpu":"Core i5-13600K","rt":"off","reached":"playable","fps":19,"low":17},
+  {"at":1797030000000,"gpu":"RTX 5090","cpu":"Ryzen 9 9950X3D","rt":"on","reached":"playable","fps":60,"low":null},
+  {"at":1797030000000,"gpu":"RTX PRO 6000","cpu":"Threadripper Pro 9995WX","rt":"on","reached":"playable","fps":59,"low":57},
+  {"at":1797030000000,"gpu":"RTX 3060 Ti","cpu":"Core i5-12400F","rt":"off","reached":"playable","fps":27,"low":22},
+  {"at":1797030000000,"gpu":"RTX 5060 Ti 16GB","cpu":"Ryzen 5 7600X","rt":"off","reached":"playable","fps":25,"low":11},
   {"at":1797030000000,"gpu":"RTX 3050","cpu":"Core i5-13400F","rt":"off","reached":"playable","fps":16,"low":5},
   {"at":1797030000000,"gpu":"RTX 5070","cpu":"Ryzen 5 7500F","rt":"on","reached":"playable","fps":40,"low":35},
   {"at":1797026400000,"gpu":"RTX 3090","cpu":"Core i7-12700K","rt":"on","reached":"playable","fps":44.9,"low":17.6},
