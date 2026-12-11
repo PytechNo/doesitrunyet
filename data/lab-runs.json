@@ -2971,6 +2971,13 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1796990400000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"loads","fps":null,"low":null},
+  {"at":1796990400000,"gpu":"RTX 4080 Super","cpu":"Ryzen 5 9600X","rt":"off","reached":"playable","fps":38.3,"low":18},
+  {"at":1796990400000,"gpu":"RTX 3080 Ti","cpu":"Core i7-13700K","rt":"on","reached":"playable","fps":20,"low":13},
+  {"at":1796990400000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":35,"low":7},
+  {"at":1796990400000,"gpu":"RTX 3050 Laptop","cpu":"Ryzen 7 5800H","rt":"off","reached":"playable","fps":8,"low":1},
+  {"at":1796990400000,"gpu":"RTX 4070 Ti","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":32,"low":25},
+  {"at":1796990400000,"gpu":"RTX 4070 Laptop","cpu":"Core i9-13900HX","rt":"on","reached":"playable","fps":7,"low":4},
   {"at":1796990400000,"gpu":"RTX 5060 Ti 16GB","cpu":"Ryzen 7 9700X","rt":"on","reached":"playable","fps":30,"low":24},
   {"at":1796990400000,"gpu":"RTX 4060","cpu":"Core i5-14400F","rt":"on","reached":"playable","fps":22,"low":11},
   {"at":1796990400000,"gpu":"RTX 4060 Laptop","cpu":"Ryzen 7 8700G","rt":"off","reached":"playable","fps":24,"low":19},
