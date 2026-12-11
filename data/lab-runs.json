@@ -693,6 +693,8 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniXS": [
+  {"at":1797012000000,"gpu":"RX 9070 XT","cpu":"Ryzen 9 7900X","rt":"on","reached":"playable","fps":55,"low":45},
+  {"at":1797012000000,"gpu":"RX 7900 XTX","cpu":"Ryzen 9 9950X3D","rt":"on","reached":"playable","fps":35,"low":30},
   {"at":1797008400000,"gpu":"RTX 3060 Ti","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":17.1,"low":6.7},
   {"at":1797008400000,"gpu":"RTX 4080","cpu":"Ryzen 7 5800X","rt":"off","reached":"loads","fps":null,"low":null},
   {"at":1797008400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7700","rt":"on","reached":"playable","fps":47.7,"low":15.7},
@@ -2229,6 +2231,7 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1797012000000,"gpu":"RX 6600","cpu":"Ryzen 5 4500","rt":"off","reached":"playable","fps":12,"low":9},
   {"at":1797008400000,"gpu":"RTX 5070","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":32,"low":17},
   {"at":1797008400000,"gpu":"RTX 5070","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":27,"low":21},
   {"at":1797008400000,"gpu":"RX 6800","cpu":"Core i5-11400","rt":"on","reached":"world","fps":30,"low":20},
@@ -3016,6 +3019,9 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797012000000,"gpu":"RTX 5070","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":28,"low":18},
+  {"at":1797012000000,"gpu":"RTX 4060 Ti 8GB","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":27,"low":22},
+  {"at":1797012000000,"gpu":"RTX 3080","cpu":"Ryzen 7 9800X3D","rt":"off","reached":"playable","fps":30,"low":29},
   {"at":1797012000000,"gpu":"RTX 3050 Laptop","cpu":"Core i5-12450H","rt":"off","reached":"playable","fps":14,"low":11},
   {"at":1797012000000,"gpu":"RTX 3090","cpu":"Core i9-13900K","rt":"off","reached":"playable","fps":38,"low":32},
   {"at":1797012000000,"gpu":"RTX 4070 Super","cpu":"Ryzen 7 5800X3D","rt":"on","reached":"playable","fps":29.3,"low":13.3},
