@@ -694,6 +694,7 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniXS": [
+  {"at":1797026400000,"gpu":"RX 7900 GRE","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":36.6,"low":20.7},
   {"at":1797022800000,"gpu":"RX 7900 GRE","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":32,"low":17.2},
   {"at":1797022800000,"gpu":"RTX 5060 Ti 8GB","cpu":"Ryzen 7 8700F","rt":"off","reached":"playable","fps":30,"low":14},
   {"at":1797022800000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 7 5700X","rt":"on","reached":"world","fps":25,"low":23},
@@ -3057,6 +3058,12 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797026400000,"gpu":"RTX 4060","cpu":"Core i5-12400F","rt":"off","reached":"playable","fps":28,"low":14},
+  {"at":1797026400000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":42,"low":27},
+  {"at":1797026400000,"gpu":"RTX 3050","cpu":"Ryzen 5 5500","rt":"off","reached":"playable","fps":21,"low":2},
+  {"at":1797026400000,"gpu":"RTX 5060","cpu":"Ryzen 5 4600G","rt":"off","reached":"playable","fps":28,"low":6},
+  {"at":1797026400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":22,"low":7},
+  {"at":1797026400000,"gpu":"RTX 3070","cpu":"Ryzen 5 5600X","rt":"off","reached":"playable","fps":25,"low":18},
   {"at":1797026400000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 5700X3D","rt":"off","reached":"playable","fps":31,"low":4},
   {"at":1797026400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 7600","rt":"off","reached":"playable","fps":22,"low":10},
   {"at":1797026400000,"gpu":"RTX 4080 Super","cpu":"Ryzen 9 7950X3D","rt":"off","reached":"playable","fps":30.2,"low":13.6},
