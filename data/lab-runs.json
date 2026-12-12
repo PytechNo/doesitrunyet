@@ -1362,6 +1362,7 @@
   {"at":1796306400000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":18.6,"low":5.9}
  ],
  "ByBogdy/victory-bogdy": [
+  {"at":1797062400000,"gpu":"RTX 5060 Ti 8GB","cpu":"Ryzen 7 8700F","rt":"off","reached":"playable","fps":27,"low":14},
   {"at":1797022800000,"gpu":"GTX 1080","cpu":"Ryzen 7 3800X","rt":"off","reached":"world","fps":15,"low":10},
   {"at":1797015600000,"gpu":"RX 7900 XTX","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":32.2,"low":5},
   {"at":1797001200000,"gpu":"RX 7800 XT","cpu":"Ryzen 9 9950X3D","rt":"off","reached":"playable","fps":40,"low":36},
@@ -3079,6 +3080,13 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797062400000,"gpu":"RTX 4060","cpu":"Ryzen 5 5600X","rt":"on","reached":"playable","fps":23,"low":20},
+  {"at":1797062400000,"gpu":"RTX 5090","cpu":"Ryzen 9 9950X3D","rt":"on","reached":"playable","fps":40,"low":17},
+  {"at":1797062400000,"gpu":"RTX 4070 Super","cpu":"Ryzen 7 7700","rt":"on","reached":"playable","fps":32,"low":28},
+  {"at":1797062400000,"gpu":"RTX 2060","cpu":"Core i7-10700K","rt":"off","reached":"playable","fps":30,"low":23},
+  {"at":1797062400000,"gpu":"RTX 5090","cpu":"Ryzen 9 7950X","rt":"on","reached":"playable","fps":55,"low":46},
+  {"at":1797062400000,"gpu":"RTX 3080","cpu":"Ryzen 7 7700X","rt":"on","reached":"playable","fps":26,"low":20},
+  {"at":1797062400000,"gpu":"RTX 3060 Laptop","cpu":"Core i7-12700H","rt":"off","reached":"playable","fps":17,"low":6},
   {"at":1797062400000,"gpu":"RTX 5080","cpu":"Ryzen 9 5900X","rt":"on","reached":"playable","fps":33,"low":11},
   {"at":1797062400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":29.4,"low":3.6},
   {"at":1797062400000,"gpu":"RTX 5070","cpu":"Core i5-14400F","rt":"off","reached":"playable","fps":40,"low":25},
@@ -3485,6 +3493,7 @@
   {"at":1796871600000,"gpu":"RTX 4070 Ti","cpu":"Core i7-13700KF","rt":"on","reached":"playable","fps":18.1,"low":6.1}
  ],
  "JustNowaa/JustCity": [
+  {"at":1797062400000,"gpu":"RTX 5060 Ti 8GB","cpu":"Ryzen 7 8700F","rt":"off","reached":"playable","fps":22,"low":17},
   {"at":1797001200000,"gpu":"RTX 5080","cpu":"Ryzen 9 5950X","rt":"on","reached":"playable","fps":21.5,"low":2},
   {"at":1796997600000,"gpu":"RTX 2070 Super","cpu":"Core i7-9700K","rt":"off","reached":"none","fps":null,"low":null},
   {"at":1796994000000,"gpu":"RTX 5080","cpu":"Ryzen 9 5950X","rt":"off","reached":"playable","fps":27.1,"low":6.3},
