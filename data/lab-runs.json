@@ -705,6 +705,7 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniXS": [
+  {"at":1797235200000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7700","rt":"on","reached":"playable","fps":31.8,"low":12.5},
   {"at":1797231600000,"gpu":"RX 7900 XTX","cpu":"Core i7-12700K","rt":"on","reached":"playable","fps":47.9,"low":24.9},
   {"at":1797231600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":23.6,"low":19.3},
   {"at":1797231600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":25.2,"low":22.7},
@@ -2365,6 +2366,7 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1797231600000,"gpu":"RTX 3080","cpu":"Ryzen 7 5800X3D","rt":"off","reached":"playable","fps":29,"low":11},
   {"at":1797231600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":27,"low":25.1},
   {"at":1797231600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":27.3,"low":24.1},
   {"at":1797231600000,"gpu":"RTX 4080","cpu":"Core i9-12900K","rt":"on","reached":"playable","fps":24.5,"low":10.5},
