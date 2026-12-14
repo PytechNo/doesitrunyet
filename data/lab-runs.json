@@ -705,6 +705,7 @@
   {"at":1796227200000,"gpu":"RTX 5080","cpu":"Core i7-13700KF","rt":"off","reached":"none","fps":null,"low":null}
  ],
  "Androtim/MiniXS": [
+  {"at":1797231600000,"gpu":"RX 7900 XTX","cpu":"Core i7-12700K","rt":"on","reached":"playable","fps":47.9,"low":24.9},
   {"at":1797231600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":23.6,"low":19.3},
   {"at":1797231600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":25.2,"low":22.7},
   {"at":1797217200000,"gpu":"RX 7800 XT","cpu":"Ryzen 7 5800X3D","rt":"off","reached":"playable","fps":25,"low":15},
@@ -3255,6 +3256,9 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797231600000,"gpu":"RX 7900 XT","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":33,"low":28},
+  {"at":1797231600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5800X","rt":"off","reached":"playable","fps":29.7,"low":26.5},
+  {"at":1797231600000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":32.9,"low":26.6},
   {"at":1797231600000,"gpu":"RTX 4070 Super","cpu":"Core Ultra 5 245K","rt":"off","reached":"world","fps":30,"low":20},
   {"at":1797231600000,"gpu":"RTX 3090","cpu":"Ryzen 5 5600","rt":"off","reached":"playable","fps":99,"low":50},
   {"at":1797231600000,"gpu":"RTX 4060 Ti 8GB","cpu":"Ryzen 7 7445HS","rt":"off","reached":"playable","fps":30,"low":22},
