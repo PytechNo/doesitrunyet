@@ -1419,6 +1419,10 @@
   {"at":1796306400000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":18.6,"low":5.9}
  ],
  "ByBogdy/victory-bogdy": [
+  {"at":1797368400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":40,"low":30},
+  {"at":1797368400000,"gpu":"RX 7900 XTX","cpu":"Ryzen 9 7950X3D","rt":"on","reached":"playable","fps":52.9,"low":51.3},
+  {"at":1797368400000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 3800X","rt":"off","reached":"playable","fps":40,"low":27},
+  {"at":1797368400000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 3800X","rt":"on","reached":"playable","fps":33.2,"low":27},
   {"at":1797368400000,"gpu":"RTX 5070","cpu":"Ryzen 5 7600X","rt":"on","reached":"playable","fps":27.7,"low":14.9},
   {"at":1797368400000,"gpu":"RX 7800 XT","cpu":"Ryzen 9 9950X3D","rt":"on","reached":"playable","fps":44.6,"low":38},
   {"at":1797364800000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 5 7500F","rt":"on","reached":"playable","fps":37,"low":19},
@@ -3388,6 +3392,9 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797372000000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 5600X","rt":"on","reached":"playable","fps":45,"low":22},
+  {"at":1797368400000,"gpu":"RTX 4060 Laptop","cpu":"Core i5-12500H","rt":"off","reached":"playable","fps":29,"low":12},
+  {"at":1797368400000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 9850X3D","rt":"off","reached":"playable","fps":37,"low":26},
   {"at":1797368400000,"gpu":"RX 9070 XT","cpu":"Ryzen 5 5500X3D","rt":"off","reached":"boots","fps":null,"low":null},
   {"at":1797368400000,"gpu":"RTX 2070","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":22,"low":15},
   {"at":1797368400000,"gpu":"RX 9070","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":33.8,"low":19.8},
