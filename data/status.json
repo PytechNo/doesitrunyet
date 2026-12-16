@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:26:44.911Z",
+ "updated": "2026-12-16T18:26:41.101Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 213,
+   "stars": 214,
    "pushedAt": "2026-12-16T15:11:54.000Z",
    "license": null,
    "readmeHash": "838967b2406a2864",
@@ -44,7 +44,7 @@
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 316,
+   "stars": 315,
    "pushedAt": "2026-12-09T19:39:04Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1693,
+   "stars": 1692,
    "pushedAt": "2026-12-16T12:45:31Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 808,
+   "stars": 809,
    "pushedAt": "2026-12-10T22:52:32Z",
    "license": "GPL-3.0",
    "readmeHash": "6879aabf0725ae79",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 190,
+   "stars": 192,
    "pushedAt": "2026-12-14T05:19:05Z",
    "license": "NOASSERTION",
    "readmeHash": "14839dd5d5890480",
@@ -335,7 +335,7 @@
   },
   "vix0e0e/VIctory-LITE": {
    "state": "ok",
-   "stars": 480,
+   "stars": 479,
    "pushedAt": "2026-12-01T06:14:43Z",
    "license": "GPL-3.0",
    "readmeHash": "28df589c8797b7f1",
@@ -375,7 +375,7 @@
   },
   "srmooon/sixmoon": {
    "state": "ok",
-   "stars": 90,
+   "stars": 91,
    "pushedAt": "2026-12-14T19:34:57Z",
    "license": "GPL-3.0",
    "readmeHash": "98780d83e777dd61",
@@ -575,7 +575,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 12090,
+   "stars": 12242,
    "pushedAt": "2026-12-16T01:10:41Z",
    "license": "GPL-3.0",
    "readmeHash": "b9f0c94903677f1d",
@@ -585,7 +585,7 @@
   },
   "JustNowaa/JustCity": {
    "state": "ok",
-   "stars": 139,
+   "stars": 138,
    "pushedAt": "2026-12-07T17:23:29Z",
    "license": "GPL-3.0",
    "readmeHash": "0e2bf3faa57855de",
@@ -595,7 +595,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 418,
+   "stars": 417,
    "pushedAt": "2026-12-14T18:34:55Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -616,6 +616,11 @@
   }
  },
  "candidates": [
+  {
+   "repo": "fablinoo/kelvaroq",
+   "name": "Kelvaroq",
+   "lab": "kelvaroq"
+  },
   {
    "repo": "Alekesiii/JLVI",
    "name": "JLVI",
@@ -645,6 +650,11 @@
    "repo": "DismalWraps/Palmline",
    "name": "Palmline",
    "lab": "palmline"
+  },
+  {
+   "repo": "cgz12345/larp-nomesh-patch",
+   "name": "larp-nomesh-patch",
+   "lab": "larp-nomesh-patch"
   },
   {
    "repo": "VGLALALA/vodka-rdna",
@@ -803,7 +813,7 @@
   },
   {
    "repo": "ACDevkit/Kerosene",
-   "stars": 683,
+   "stars": 692,
    "pushedAt": "2026-12-16T11:24:03Z",
    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka"
   },
@@ -852,7 +862,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 102,
-   "pushedAt": "2026-12-16T05:46:43Z",
+   "pushedAt": "2026-12-16T17:52:41Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -881,7 +891,7 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 62,
+   "stars": 63,
    "pushedAt": "2026-12-15T17:08:30Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
@@ -899,8 +909,8 @@
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 54,
-   "pushedAt": "2026-12-15T20:40:01Z",
+   "stars": 55,
+   "pushedAt": "2026-12-16T15:47:38Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
@@ -911,7 +921,7 @@
   },
   {
    "repo": "vampiiblood/scarlett-layer",
-   "stars": 47,
+   "stars": 48,
    "pushedAt": "2026-11-24T00:30:36Z",
    "description": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables"
   },
@@ -924,7 +934,7 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 42,
-   "pushedAt": "2026-12-16T15:25:56Z",
+   "pushedAt": "2026-12-16T18:25:57Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -964,16 +974,16 @@
    "description": "VIctory fork: an Xbox Series title (your own dump) on Windows. Based on codec-d/cool_fox at f4b48ad, with work taken in from avatarmanz/VIctory-7900XTX one comm"
   },
   {
-   "repo": "luannzin/port-gellhorn",
-   "stars": 26,
-   "pushedAt": "2026-12-13T22:03:23Z",
-   "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
-  },
-  {
    "repo": "mazenelnahal11/betterVIctory-Nvidia",
    "stars": 25,
    "pushedAt": "2026-11-27T15:06:23Z",
    "description": "Enhanced fork of VIctory-NVIDIA: 3x/4x/6x GPU Optical-Flow Multi-Frame Gen on RTX 40, NVIDIA Reflex Low Latency + Boost, lit interiors, native GTA PC controls, "
+  },
+  {
+   "repo": "luannzin/port-gellhorn",
+   "stars": 25,
+   "pushedAt": "2026-12-13T22:03:23Z",
+   "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
   },
   {
    "repo": "xSavunBeyHD/Nextena",
@@ -1202,12 +1212,12 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-16T15:26:44.778Z",
+  "updated": "2026-12-16T18:26:40.949Z",
   "ports": [
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 558,
+    "total": 573,
     "cards": {}
    },
    {
@@ -1237,7 +1247,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-16T15:22:05.709Z",
+  "updated": "2026-12-16T18:22:04.404Z",
   "ports": []
  }
 }
