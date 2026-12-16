@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:28:05.034Z",
+ "updated": "2026-12-16T06:33:38.178Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 211,
-   "pushedAt": "2026-12-15T16:37:32.000Z",
+   "stars": 212,
+   "pushedAt": "2026-12-16T05:20:26.000Z",
    "license": null,
    "readmeHash": "838967b2406a2864",
    "readmeRawHash": "838967b2406a2864",
@@ -65,7 +65,7 @@
   "eikkapine/victory-amd": {
    "from": "git.gtahub.st/MrEikka/jaxe",
    "state": "ok",
-   "stars": 25,
+   "stars": 26,
    "pushedAt": "2026-12-15T21:12:13.000Z",
    "license": null,
    "readmeHash": "15597f890eeb3fb6",
@@ -235,8 +235,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1692,
-   "pushedAt": "2026-12-15T12:28:20Z",
+   "stars": 1693,
+   "pushedAt": "2026-12-16T04:28:23Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -575,7 +575,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 11558,
+   "stars": 11683,
    "pushedAt": "2026-12-16T01:10:41Z",
    "license": "GPL-3.0",
    "readmeHash": "b9f0c94903677f1d",
@@ -595,7 +595,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 416,
+   "stars": 417,
    "pushedAt": "2026-12-14T18:34:55Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -727,11 +727,6 @@
    "lab": "port-live"
   },
   {
-   "repo": "DekompileDisDih/larp-xmem",
-   "name": "larp-xmem",
-   "lab": "larp-xmem"
-  },
-  {
    "repo": "srmooon/sixmoon2",
    "name": "sixmoon2",
    "lab": "sixmoon2"
@@ -808,7 +803,7 @@
   },
   {
    "repo": "ACDevkit/Kerosene",
-   "stars": 656,
+   "stars": 662,
    "pushedAt": "2026-12-15T19:38:14Z",
    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka"
   },
@@ -862,8 +857,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 96,
-   "pushedAt": "2026-12-16T03:18:59Z",
+   "stars": 97,
+   "pushedAt": "2026-12-16T05:46:43Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -880,13 +875,13 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 73,
+   "stars": 74,
    "pushedAt": "2026-12-15T03:41:06Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 61,
+   "stars": 62,
    "pushedAt": "2026-12-15T17:08:30Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
@@ -904,7 +899,7 @@
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 50,
+   "stars": 51,
    "pushedAt": "2026-12-15T20:40:01Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
@@ -933,16 +928,16 @@
    "description": "Unofficial proof-of-concept port of the RPCS3 PS3 emulator to Xbox Series X|S (UWP, Dev Mode)"
   },
   {
+   "repo": "VI-MP/VI-MP",
+   "stars": 36,
+   "pushedAt": "2026-12-16T06:13:54Z",
+   "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
+  },
+  {
    "repo": "Linox-IDK/LNX-xsp",
    "stars": 36,
    "pushedAt": "2026-12-15T23:33:07Z",
    "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files."
-  },
-  {
-   "repo": "VI-MP/VI-MP",
-   "stars": 35,
-   "pushedAt": "2026-12-16T03:23:34Z",
-   "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
    "repo": "IAmNotSiob/leonida-ce",
@@ -1207,12 +1202,12 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-16T03:28:04.886Z",
+  "updated": "2026-12-16T06:33:38.009Z",
   "ports": [
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 512,
+    "total": 525,
     "cards": {}
    },
    {
@@ -1242,7 +1237,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-16T03:22:04.348Z",
+  "updated": "2026-12-16T06:22:08.309Z",
   "ports": []
  }
 }
