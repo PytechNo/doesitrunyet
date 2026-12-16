@@ -1419,6 +1419,10 @@
   {"at":1796306400000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":18.6,"low":5.9}
  ],
  "ByBogdy/victory-bogdy": [
+  {"at":1797379200000,"gpu":"RTX 4080 Super","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":32,"low":26},
+  {"at":1797379200000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 3800X","rt":"on","reached":"playable","fps":28.8,"low":22},
+  {"at":1797375600000,"gpu":"RX 7900 XT","cpu":"Core i7-13700KF","rt":"on","reached":"playable","fps":35,"low":16},
+  {"at":1797375600000,"gpu":"RX 7800 XT","cpu":"Ryzen 9 9950X3D","rt":"on","reached":"playable","fps":35.5,"low":25},
   {"at":1797375600000,"gpu":"RX 9070 XT","cpu":"Core i5-12600K","rt":"on","reached":"playable","fps":35,"low":22},
   {"at":1797375600000,"gpu":"RX 9070","cpu":"Ryzen 7 8700G","rt":"on","reached":"playable","fps":34,"low":27},
   {"at":1797375600000,"gpu":"RX 9070 GRE","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":43,"low":38},
@@ -4577,6 +4581,13 @@
   {"at":1796806800000,"gpu":"RTX 4070 Super","cpu":"Ryzen 9 7900X","rt":"off","reached":"world","fps":25,"low":17},
   {"at":1796792400000,"gpu":"RTX 3060 Ti","cpu":"Core i5-12400","rt":"off","reached":"playable","fps":25,"low":18},
   {"at":1796781600000,"gpu":"RTX 2080 Super","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"boots","fps":null,"low":null},
-  {"at":1796778000000,"gpu":"RTX 4050 Laptop","cpu":"Core i7-13650HX","rt":"off","reached":"playable","fps":15,"low":10}
+  {"at":1796778000000,"gpu":"RTX 4050 Laptop","cpu":"Core i7-13650HX","rt":"off","reached":"playable","fps":15,"low":10},
+  {"at":1796774400000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"world","fps":19,"low":2},
+  {"at":1796763600000,"gpu":"RX 7700 XT","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":25,"low":3},
+  {"at":1796752800000,"gpu":"RX 9070 XT","cpu":"Core i5-13400F","rt":"on","reached":"world","fps":3.5,"low":0},
+  {"at":1796745600000,"gpu":"RTX 3070","cpu":"Ryzen 7 5700G","rt":"on","reached":"world","fps":11,"low":2},
+  {"at":1796727600000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 5500","rt":"on","reached":"playable","fps":12,"low":2},
+  {"at":1796716800000,"gpu":"RTX 4080","cpu":"Core i9-12900K","rt":"on","reached":"playable","fps":28,"low":25},
+  {"at":1796659200000,"gpu":"RTX 5060 Ti 16GB","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":8.8,"low":0.5}
  ]
 }
