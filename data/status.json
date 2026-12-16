@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:26:41.101Z",
+ "updated": "2026-12-16T21:28:01.001Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -135,7 +135,7 @@
   },
   "KyleS98/VIctory-Neo": {
    "state": "ok",
-   "stars": 3,
+   "stars": 4,
    "pushedAt": "2026-12-10T06:03:54Z",
    "license": "GPL-3.0",
    "readmeHash": "8de173598ee993b7",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1692,
+   "stars": 1693,
    "pushedAt": "2026-12-16T12:45:31Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 809,
+   "stars": 808,
    "pushedAt": "2026-12-10T22:52:32Z",
    "license": "GPL-3.0",
    "readmeHash": "6879aabf0725ae79",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 192,
+   "stars": 191,
    "pushedAt": "2026-12-14T05:19:05Z",
    "license": "NOASSERTION",
    "readmeHash": "14839dd5d5890480",
@@ -434,7 +434,7 @@
    "readmeChangedAt": "2026-12-04T01:15:29.785Z"
   },
   "Zetsukae/Northstar": {
-   "state": "ok",
+   "state": "gone",
    "stars": 7,
    "pushedAt": "2026-12-06T12:46:20Z",
    "license": "GPL-3.0",
@@ -575,7 +575,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 12242,
+   "stars": 12366,
    "pushedAt": "2026-12-16T01:10:41Z",
    "license": "GPL-3.0",
    "readmeHash": "b9f0c94903677f1d",
@@ -813,7 +813,7 @@
   },
   {
    "repo": "ACDevkit/Kerosene",
-   "stars": 692,
+   "stars": 696,
    "pushedAt": "2026-12-16T11:24:03Z",
    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka"
   },
@@ -862,7 +862,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 102,
-   "pushedAt": "2026-12-16T17:52:41Z",
+   "pushedAt": "2026-12-16T20:23:03Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -885,13 +885,13 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 76,
+   "stars": 77,
    "pushedAt": "2026-12-15T03:41:06Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 63,
+   "stars": 62,
    "pushedAt": "2026-12-15T17:08:30Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
@@ -902,16 +902,16 @@
    "description": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)"
   },
   {
+   "repo": "dliedke/gta6master-vodka",
+   "stars": 59,
+   "pushedAt": "2026-12-16T15:47:38Z",
+   "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
+  },
+  {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
    "pushedAt": "2026-12-16T12:15:45Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
-  },
-  {
-   "repo": "dliedke/gta6master-vodka",
-   "stars": 55,
-   "pushedAt": "2026-12-16T15:47:38Z",
-   "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "AntiDajjal/m0-mod-menu",
@@ -926,16 +926,16 @@
    "description": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables"
   },
   {
+   "repo": "VI-MP/VI-MP",
+   "stars": 44,
+   "pushedAt": "2026-12-16T21:21:20Z",
+   "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
+  },
+  {
    "repo": "bonemeld/El1xr",
    "stars": 43,
    "pushedAt": "2026-12-01T06:29:41Z",
    "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on V"
-  },
-  {
-   "repo": "VI-MP/VI-MP",
-   "stars": 42,
-   "pushedAt": "2026-12-16T18:25:57Z",
-   "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
    "repo": "emelin2004/rpcs3-xbox",
@@ -1030,7 +1030,7 @@
   {
    "repo": "MahanYTT/VIctory-MA",
    "stars": 19,
-   "pushedAt": "2026-12-15T20:56:29Z",
+   "pushedAt": "2026-12-16T18:57:47Z",
    "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
   },
   {
@@ -1212,12 +1212,12 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-16T18:26:40.949Z",
+  "updated": "2026-12-16T21:28:00.839Z",
   "ports": [
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 573,
+    "total": 591,
     "cards": {}
    },
    {
@@ -1247,7 +1247,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-16T18:22:04.404Z",
+  "updated": "2026-12-16T21:22:06.494Z",
   "ports": []
  }
 }
