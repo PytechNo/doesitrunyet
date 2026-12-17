@@ -3428,6 +3428,9 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797544800000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7800X3D","rt":"on","reached":"playable","fps":39,"low":24},
+  {"at":1797544800000,"gpu":"RX 580","cpu":"Xeon E5-2697 v3","rt":"on","reached":"world","fps":1,"low":1},
+  {"at":1797541200000,"gpu":"RX 9070 XT","cpu":"Core i7-12700KF","rt":"on","reached":"playable","fps":60,"low":40},
   {"at":1797537600000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":20.3,"low":15.4},
   {"at":1797537600000,"gpu":"RX 6700 XT","cpu":"Ryzen 7 3800X","rt":"on","reached":"playable","fps":19.5,"low":12},
   {"at":1797537600000,"gpu":"RTX 2080 Super","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":31,"low":20},
@@ -4829,6 +4832,7 @@
   {"at":1796659200000,"gpu":"RTX 5060 Ti 16GB","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":8.8,"low":0.5}
  ],
  "VGLALALA/vodka-rdna": [
+  {"at":1797541200000,"gpu":"RX 7700 XT","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":30,"low":9},
   {"at":1797534000000,"gpu":"RX 9070","cpu":"Ryzen 7 9700X","rt":"on","reached":"playable","fps":41,"low":25},
   {"at":1797526800000,"gpu":"RTX 4060","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":25,"low":16},
   {"at":1797526800000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":23,"low":7},
