@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:41:03.380Z",
+ "updated": "2026-12-17T03:27:01.549Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 806,
+   "stars": 807,
    "pushedAt": "2026-12-10T22:52:32Z",
    "license": "GPL-3.0",
    "readmeHash": "6879aabf0725ae79",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 193,
+   "stars": 194,
    "pushedAt": "2026-12-14T05:19:05Z",
    "license": "NOASSERTION",
    "readmeHash": "14839dd5d5890480",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 331,
+   "stars": 332,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -575,13 +575,13 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 12465,
-   "pushedAt": "2026-12-16T01:10:41Z",
+   "stars": 12550,
+   "pushedAt": "2026-12-17T02:01:30Z",
    "license": "GPL-3.0",
-   "readmeHash": "b9f0c94903677f1d",
-   "readmeRawHash": "b9f0c94903677f1d",
+   "readmeHash": "eb8731062d015cfb",
+   "readmeRawHash": "eb8731062d015cfb",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-16T03:27:53.383Z"
+   "readmeChangedAt": "2026-12-17T03:26:48.421Z"
   },
   "JustNowaa/JustCity": {
    "state": "ok",
@@ -595,7 +595,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 418,
+   "stars": 417,
    "pushedAt": "2026-12-14T18:34:55Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -818,7 +818,7 @@
   },
   {
    "repo": "ACDevkit/Kerosene",
-   "stars": 702,
+   "stars": 705,
    "pushedAt": "2026-12-16T11:24:03Z",
    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka"
   },
@@ -836,7 +836,7 @@
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 193,
+   "stars": 194,
    "pushedAt": "2026-12-14T07:34:43Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -866,8 +866,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 106,
-   "pushedAt": "2026-12-17T00:39:32Z",
+   "stars": 109,
+   "pushedAt": "2026-12-17T03:23:35Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -903,7 +903,7 @@
   {
    "repo": "dliedke/gta6master-vodka",
    "stars": 60,
-   "pushedAt": "2026-12-16T15:47:38Z",
+   "pushedAt": "2026-12-17T01:20:39Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
@@ -921,13 +921,13 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-16T21:37:22Z",
+   "pushedAt": "2026-12-17T02:08:16Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
    "repo": "AntiDajjal/m0-mod-menu",
    "stars": 48,
-   "pushedAt": "2026-12-15T20:00:36Z",
+   "pushedAt": "2026-12-17T00:51:45Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
@@ -939,7 +939,7 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 44,
-   "pushedAt": "2026-12-17T00:36:54Z",
+   "pushedAt": "2026-12-17T02:36:42Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -1223,12 +1223,12 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-17T00:41:03.199Z",
+  "updated": "2026-12-17T03:27:01.368Z",
   "ports": [
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 604,
+    "total": 610,
     "cards": {}
    },
    {
@@ -1258,7 +1258,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-17T00:37:32.286Z",
+  "updated": "2026-12-17T03:22:31.146Z",
   "ports": []
  }
 }
