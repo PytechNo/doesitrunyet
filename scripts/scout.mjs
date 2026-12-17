@@ -196,9 +196,11 @@ async function findReports(sources, known, tracked) {
 
 // PortWatch Lab: every tester there plays at 1440p upscaled to 4K without frame generation,
 // so one card's frame rates compare across ports. Only tracked, live projects are kept.
+// Since 16 December the Lab keeps ray tracing on only ("modes.on"): its ray-tracing-off mode is gone.
 const LAB = 'https://portwatch-vi.xyz/api/lab/';
+export const LAB_MODE = 'on';
 
-// [{ card, n, median }] from the Lab's stats (frame rates in the game world, ray tracing off) → { "RTX 3060": { n, fps } }.
+// [{ card, n, median }] from the Lab's stats (frame rates in the game world, ray tracing on) → { "RTX 3060": { n, fps } }.
 export function labCards(byCard) {
   const cards = {};
   for (const x of byCard) {
@@ -231,13 +233,31 @@ export const labCandidates = (builds, all, skip) => builds
   .filter(b => b.status === 'testing' && b.repo && !labProject(b, all) && !skip.has(String(b.repo).toLowerCase()))
   .map(b => ({ repo: b.repo, name: b.name, lab: b.id }));
 
-// PortWatch's static scores file: per build, one frame rate with ray tracing off, its estimate for an RTX 4070-class PC.
-// It's served even while the Lab's API is down.
+// PortWatch's static scores file: per build, one frame rate with ray tracing on, its estimate for an RTX 4070-class PC,
+// and the Lab score its homepage race ranks by. It's served even while the Lab's API is down.
 const LAB_SCORES = 'https://portwatch-vi.xyz/data/community.json';
-// { id: build } from that file → [{ repo, n, fps }] for the tracked ports it names, the way labProject matches them.
+
+// PortWatch's race (its homepage, modeCounts in its lab-engine.js): a build counts once RACE_TESTERS testers ran it,
+// every part of a Playable build's score is measured (frame rate, picture, memory), and its reports aren't under review
+// for coming mostly from new accounts ("burst"). Counted builds rank by score, more testers first on a tie.
+export const RACE_TESTERS = 25;
+const RACE_PARTS = { perf: ['fps'], render: ['render'], memory: ['vramGb', 'ramGb'] };
+export function labRace(b) {
+  const m = b?.modes?.[LAB_MODE], main = b?.rt === LAB_MODE;
+  const e = m?.lab ? m : main ? b : null;
+  const score = Number(e?.lab?.score ?? m?.score), testers = Number(m?.testers ?? (main ? b.testers : 0)) || 0;
+  if (!(score >= 0 && score <= 100)) return null;
+  const has = v => v != null && v !== '' && Number.isFinite(+v);
+  const missing = e?.lab?.playable && Object.entries(RACE_PARTS).some(([k, fields]) => !fields.some(f => has(e.gta?.[f])) && e.need?.[k] !== 0);
+  return { score, testers, counts: testers >= RACE_TESTERS && !missing && !(m ? m.burst : main && b.burst) };
+}
+
+// { id: build } from that file → [{ repo, n, fps, score, testers, counts }] for the tracked ports it names, the way
+// labProject matches them. fps is null when the Lab has no frame rate for a build yet; a build with neither is left out.
 export const labEstimates = (builds, tracked) => Object.entries(builds ?? {}).flatMap(([id, b]) => {
-  const p = labProject({ ...b, id }, tracked), n = Number(b?.modes?.off?.reports), fps = Number(b?.modes?.off?.fps);
-  return p && n > 0 && fps > 0 && fps < 1000 ? [{ repo: p.repo, n, fps }] : [];
+  const p = labProject({ ...b, id }, tracked), m = b?.modes?.[LAB_MODE], n = Number(m?.reports) || 0, fps = Number(m?.fps);
+  const ok = n > 0 && fps > 0 && fps < 1000, race = p && labRace(b);
+  return p && (ok || race?.counts) ? [{ repo: p.repo, n, fps: ok ? fps : null, ...race }] : [];
 });
 
 // builds collects the Lab's whole list, for labCandidates.
@@ -250,8 +270,8 @@ async function findLab(tracked, runs = {}, builds = []) {
     const p = labProject(b, tracked);
     if (!p) continue;
     const stats = await lab(`stats/${encodeURIComponent(b.id)}`);
-    // total: every report on this build there (30 days, any card, ray tracing on or off), shown beside its medians.
-    ports.push({ repo: p.repo, name: p.name, total: stats.totals?.reports, cards: labCards(stats.modes?.off?.fps?.byCard ?? []) });
+    // total: every report on this build there (30 days, any card), shown beside its medians.
+    ports.push({ repo: p.repo, name: p.name, total: stats.totals?.reports, cards: labCards(stats.modes?.[LAB_MODE]?.fps?.byCard ?? []) });
     runs[p.repo] = addRuns(runs[p.repo], stats.recent);
   }
   return { updated: new Date().toISOString(), ports };

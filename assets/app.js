@@ -1,4 +1,4 @@
-import { WANTED, WORDS, MIN_RAM, alive, repoUrl, wanted, verdict, byPinned, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows, runUrl } from './board.js';
+import { WANTED, WORDS, MIN_RAM, alive, repoUrl, wanted, verdict, byPinned, byOptimized, optimized, measuredFps, raceOf, gpuKey, pcVerdict, portsOn, cardSlug, cardRows, runUrl } from './board.js';
 
 const $ = id => document.getElementById(id);
 const h = (tag, attrs = {}, ...kids) => {
@@ -129,7 +129,7 @@ function pcAnswer(v, port) {
     fps: num(v.fps),
     basis: v.early ? `Early answer: ${count}` : `Median of ${count}`,
     line: (v.early ? `Only ${count} so far, so the real answer could be a step higher or lower. Add yours to firm it up.`
-      : lab ? 'From PortWatch Lab, another site whose testers use the same fixed test, 1440p upscaled to 4K.'
+      : lab ? 'From PortWatch Lab, another site whose testers use the same fixed test, 1440p upscaled to 4K, but with ray tracing on.'
       : `The typical frame rate in the open world. The runs went from ${fps[0]} to ${fps.at(-1)} fps.`) + ours,
   };
 }
@@ -274,7 +274,7 @@ Promise.all([reportsLoad, statusLoad, projectsLoad]).then(([d, s, pr]) => {
 try {
   // Without reports the board still ranks, on PortWatch Lab's numbers alone.
   const [data, status, { reports }] = await Promise.all([projectsLoad, statusLoad, reportsLoad.catch(() => ({ reports: [] }))]);
-  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo], measured: measuredFps(reports, status.lab, p.repo, status.labEstimates) }));
+  const list = data.projects.map(p => ({ ...p, ...status.repos?.[p.repo], measured: measuredFps(reports, status.lab, p.repo, status.labEstimates), race: raceOf(status.labEstimates, p.repo) }));
   showVerdict(list, status.updated);
   // Taken-down ports sort last: show the first 3, the rest behind a button, once opened for either sort.
   let allDown = false;

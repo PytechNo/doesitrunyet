@@ -15,7 +15,9 @@ const an = key => `${/^(RTX|RX|Arc)/.test(key) ? 'an' : 'a'} ${key}`; // an RTX 
 const day = iso => new Intl.DateTimeFormat('en', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
 const WHO = { ours: ['report', 'here'], lab: ['test', 'at PortWatch Lab, another site'] };
 const who = ({ n, source }) => `${n > 1 ? 'median of ' : ''}${n} ${WHO[source][0]}${n > 1 ? 's' : ''} ${WHO[source][1]}`;
-const FIXED = '1440p upscaled to 4K, without frame generation or ray tracing';
+const FIXED = '1440p upscaled to 4K without frame generation';
+// Ours run with ray tracing off; PortWatch Lab's testers have played with it on since 16 December.
+const RT = { ours: 'without ray tracing', lab: 'with ray tracing on' };
 const tone = level => (level === 5 ? 'yes' : level >= 3 ? 'sortof' : 'no');
 const MAKER = { RTX: 'NVIDIA GeForce', GTX: 'NVIDIA GeForce', RX: 'AMD Radeon', Arc: 'Intel Arc' };
 
@@ -118,10 +120,10 @@ export function cardPage({ key, rows, all = rows, runs }, pages, updated) {
   const question = `Can ${an(key)} run GTA VI on PC?`;
   const description = `What frame rate GTA VI's PC ports get on ${an(key)}: ${list.slice(0, 3).map(r => `${r.name} ${num(r.fps)} fps`).join(', ')}. Medians from testers, not README claims. No ads.`;
   const lede = !top ? `Only ${plural(runs, 'run')} so far. A verdict needs ${MIN_REPORTS} on one port, so take ${runs === 1 ? 'it' : 'these'} as a hint.`
-    : top.fixed ? `On the fixed test, the fastest port is ${top.name}: ${num(top.fps)} fps, the ${who(top)}. That's ${FIXED}.`
+    : top.fixed ? `On the fixed test, the fastest port is ${top.name}: ${num(top.fps)} fps, the ${who(top)}. That's ${FIXED}, ${RT[top.source]}.`
     : `The fastest port is ${top.name}: ${num(top.fps)} fps, the median of ${top.n} reports here at the testers' own settings.`;
   const intro = top
-    ? `Each row is one port's median frame rate in the game world on ${esc(an(key))}, without frame generation. Fixed-test rows come first, fastest first: everyone ran ${FIXED}, so they compare across ports. Rows at testers' own settings link to every report behind them. PortWatch Lab publishes its medians but only its last 15 runs per port, so its rows link to no tests. A port's other tests there are on other cards, with ray tracing on, or without a frame rate.`
+    ? `Each row is one port's median frame rate in the game world on ${esc(an(key))}, without frame generation. Fixed-test rows come first, fastest first: everyone ran ${FIXED}, so they compare across ports, though PortWatch Lab's testers play with ray tracing on and ours with it off, so its rows run a little low. Rows at testers' own settings link to every report behind them. PortWatch Lab publishes its medians but only its last 15 runs per port, so its rows link to no tests. A port's other tests there are on other cards or without a frame rate.`
     : `Each row is one port's frame rate in the game world on ${esc(an(key))}, without frame generation, from fewer than ${MIN_REPORTS} testers. Rows link to the reports behind them.`;
   const others = pages.filter(p => p.key !== key).map(p => `<a href="../${cardSlug(p.key)}/" data-find="${esc(findText(p.key))}" data-umami-event="card-other">${esc(p.key)}</a>`).join('\n          ');
   return shell({

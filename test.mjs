@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { REACH, POWER, REF_CARDS, EST_PC, repoUrl, wanted, verdict, byProgress, byPinned, byOptimized, optimized, measuredFps, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
-import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName, labProject, labCandidates, labEstimates } from './scripts/scout.mjs';
+import { REACH, POWER, REF_CARDS, EST_PC, repoUrl, wanted, verdict, byProgress, byPinned, byOptimized, optimized, measuredFps, raceOf, gpuKey, pcVerdict, portsOn, cardSlug, cardRows } from './assets/board.js';
+import { looksLikeSpam, parseReport, cpuKey, labCards, addRuns, normalizeReadme, readmeFields, refreshForge, byName, labProject, labCandidates, labEstimates, labRace } from './scripts/scout.mjs';
 import { cardPage, cardPages, cardIndex, sitemap } from './scripts/build.mjs';
 import worker, { runIssue } from './worker/index.js';
 
@@ -28,6 +28,10 @@ assert.equal(verdict([p('a', 'ingame', '', m(26)), p('b', 'mission', '2 fps')]).
 assert.equal(verdict([p('a', 'mission', '', m(31))]).word, 'Yes');
 // A taken-down repo can't carry the verdict.
 assert.equal(verdict([p('a', 'mission', '', { state: 'dmca', ...m(31) })]).word, 'Not yet');
+// Among the projects with the most stars, it names PortWatch's race leader, even if another measures faster; never one with fewer stars.
+const leader = [p('fast', 'ingame', '', m(29)), p('raced', 'ingame', '', { ...m(26), race: { score: 92.5, testers: 644 } }), p('raced-slow', 'ingame', '', { ...m(20), race: { score: 99, testers: 9 } })];
+assert.deepEqual([verdict(leader).top.repo, verdict(leader).word], ['raced', 'Almost']);
+assert.equal(verdict([p('none', null), p('also-none', null)]).word, 'Not yet');
 
 // Gone repos sink; the wanted level beats GitHub stars; a tie goes to GitHub stars, not fps.
 const order = [
@@ -58,6 +62,22 @@ const pinnedOrder = [
   p('first', 'ingame', '', { pin: 1, ...m(15) }), p('gone-pin', 'ingame', '', { pin: 3, state: 'gone' }),
 ].sort(byPinned).map(x => x.repo);
 assert.deepEqual(pinnedOrder, ['first', 'second', 'fast-measured', 'gone-pin']);
+// The board follows PortWatch's race: the ports it counts first, best score first, more testers on a tie, then the rest by
+// byProgress. A taken-down port still sinks, and a pin still goes above the race.
+const race = (score, testers) => ({ race: { score, testers } });
+const raceOrder = [
+  p('fast-measured', 'mission', '', { stars: 900, ...m(31) }),
+  p('third', 'ingame', '', race(86.5, 837)),
+  p('second', 'ingame', '', race(92.5, 127)),
+  p('first', 'ingame', '', race(92.5, 644)),
+  p('gone', 'ingame', '', { state: 'dmca', ...race(99, 999) }),
+].sort(byPinned).map(x => x.repo);
+assert.deepEqual(raceOrder, ['first', 'second', 'third', 'fast-measured', 'gone']);
+assert.equal([p('raced', 'ingame', '', race(99, 99)), p('pinned', 'ingame', '', { pin: 1 })].sort(byPinned)[0].repo, 'pinned');
+const raceEst = { ports: [{ repo: 'a/x', n: 30, fps: 23, score: 88, testers: 30, counts: true }, { repo: 'b/y', n: 9, fps: 20, score: 95, testers: 9, counts: false }] };
+assert.deepEqual(raceOf(raceEst, 'a/x'), { score: 88, testers: 30 });
+assert.equal(raceOf(raceEst, 'b/y'), null); // not counted yet
+assert.equal(raceOf(undefined, 'a/x'), null);
 // The Lab median on a reference card counts from 3 testers up.
 const [NV, AMD] = REF_CARDS;
 const labRef = { ports: [{ repo: 'a/x', total: 50, cards: { [NV]: { n: 3, fps: 15 } } }, { repo: 'b/y', cards: { [NV]: { n: 2, fps: 30 } } }] };
@@ -85,6 +105,7 @@ const est = { ports: [{ repo: 'a/x', n: 352, fps: 26.7 }, { repo: 'c/z', n: 352,
 assert.deepEqual(measuredFps([], undefined, 'c/z', est), { n: 352, fps: 26.7, card: EST_PC, source: 'estimate' });
 assert.equal(measuredFps([], labRef, 'a/x', est).source, 'lab');
 assert.equal(measuredFps([], undefined, 'd/w', est), null);
+assert.equal(measuredFps([], undefined, 'n/f', { ports: [{ repo: 'n/f', n: 30, fps: null, score: 18, testers: 30, counts: true }] }), null); // raced, no frame rate yet
 assert.equal(wanted({ claimed: 'ingame', fps: '20 fps', measured: measuredFps([], undefined, 'c/z', est) }), 4);
 
 // The optimized score: fps scaled up to an RTX 5090, so a weaker test card counts for more.
@@ -366,14 +387,33 @@ assert.deepEqual(labCandidates([
   { id: 'darner-2', repo: 'TrustNo1/Darner', status: 'testing' }, { id: 'whiplash-amd', repo: null, status: 'testing' },
   { id: 'n', repo: 'n/n', status: 'nominated' }, { id: 'i', repo: 'I/Ignored', status: 'testing' },
 ], labTracked, new Set(['i/ignored'])), [{ repo: 'New/Larp', name: 'CNF', lab: 'larp' }]);
-// The scores file, keyed by Lab id: ray tracing off only, tracked builds in testing only, junk numbers dropped.
+// The scores file, keyed by Lab id: ray tracing on only (the Lab dropped "off" on 16 December), tracked builds in testing
+// only, junk numbers dropped.
 assert.deepEqual(labEstimates({
   x: { repo: 'A/X', status: 'testing', modes: { off: { fps: 26.7, reports: 352 }, on: { fps: 23, reports: 400 } } },
-  darner: { repo: null, status: 'testing', modes: { off: { fps: 20, reports: 9 } } },
-  other: { repo: 'o/o', status: 'testing', modes: { off: { fps: 30, reports: 9 } } },
-  bad: { repo: 'a/x', status: 'testing', modes: { off: { fps: '<b>', reports: 9 } } },
+  darner: { repo: null, status: 'testing', modes: { on: { fps: 20, reports: 9 } } },
+  other: { repo: 'o/o', status: 'testing', modes: { on: { fps: 30, reports: 9 } } },
+  bad: { repo: 'a/x', status: 'testing', modes: { on: { fps: '<b>', reports: 9 } } },
+  old: { repo: 'trustno1-coder/VIctory-NVIDIA', status: 'testing', modes: { off: { fps: 20, reports: 9 } } },
   gone: null,
-}, labTracked), [{ repo: 'a/x', n: 352, fps: 26.7 }, { repo: 'trustno1-coder/VIctory-NVIDIA', n: 9, fps: 20 }]);
+}, labTracked), [{ repo: 'a/x', n: 400, fps: 23 }, { repo: 'trustno1-coder/VIctory-NVIDIA', n: 9, fps: 20 }]);
+// PortWatch's race counts a build from 25 testers, once every part of a Playable build's score is measured and its reports
+// aren't under review for coming from new accounts.
+const raceBuild = (testers, extra = {}) => ({ repo: 'A/X', status: 'testing', rt: 'on', testers: 999, modes: { on: {
+  testers, reports: testers, fps: 23.3, score: 80, burst: false, lab: { score: 86.5, playable: true }, gta: { fps: 23.3, render: 0.7, vramGb: 9 }, need: {}, ...extra,
+} } });
+assert.deepEqual(labRace(raceBuild(25)), { score: 86.5, testers: 25, counts: true });
+assert.equal(labRace(raceBuild(24)).counts, false); // too few testers
+assert.equal(labRace(raceBuild(40, { burst: true })).counts, false); // under review
+assert.equal(labRace(raceBuild(40, { gta: { fps: 23, render: 0.7 } })).counts, false); // memory not measured yet
+assert.equal(labRace(raceBuild(40, { gta: { fps: 23, render: 0.7 }, need: { memory: 0 } })).counts, true); // nothing left to measure
+assert.deepEqual(labRace(raceBuild(30, { lab: { score: 18, playable: false }, gta: {} })), { score: 18, testers: 30, counts: true }); // parts only count once Playable
+assert.equal(labRace({ status: 'testing', modes: {} }), null);
+// A counted build keeps its race fields, even before the Lab has a frame rate for it; an uncounted one with no frame rate is left out.
+assert.deepEqual(labEstimates({ x: raceBuild(30) }, labTracked), [{ repo: 'a/x', n: 30, fps: 23.3, score: 86.5, testers: 30, counts: true }]);
+assert.deepEqual(labEstimates({ x: raceBuild(30, { fps: null, reports: 0, lab: { score: 18, playable: false }, gta: {} }) }, labTracked),
+  [{ repo: 'a/x', n: 0, fps: null, score: 18, testers: 30, counts: true }]);
+assert.deepEqual(labEstimates({ x: raceBuild(3, { fps: null, gta: {} }) }, labTracked), []);
 const lab = { ports: [
   { repo: 'a/slow', name: 'Slow', total: 80, cards: { 'RTX 5070': { n: 31, fps: 15 } } },
   { repo: 'b/fast', name: 'Fast', cards: { 'RTX 5070': { n: 18, fps: 18 }, 'RTX 4060': { n: 2, fps: 12 } } },

@@ -26,7 +26,8 @@ export const fpsOf = p => Number(/(\d+(?:\.\d+)?)(?:[–-]\d+(?:\.\d+)?)?\s*fps/
 export const fpsLevel = fps => (fps >= 30 ? 5 : fps >= 25 ? 4 : fps >= 15 ? 3 : 2);
 
 // The cards the board measures ports on: PortWatch Lab's most-tested NVIDIA and AMD cards. Our "Submit a run" form and the Lab
-// use the same fixed test (1440p upscaled to 4K, no frame generation, no ray tracing), so one card's medians compare across ports.
+// use the same fixed test (1440p upscaled to 4K, no frame generation), so one card's medians compare across ports. Since
+// 16 December the Lab's testers play with ray tracing on and ours with it off, so the Lab's medians run a little low.
 // shortcut: an RX 9070 XT is faster than an RTX 5070, so ports measured on it reach a star a little sooner;
 // scale by POWER if that ever decides a star.
 export const REF_CARDS = ['RTX 5070', 'RX 9070 XT'];
@@ -47,7 +48,14 @@ export function measuredFps(reports, lab, repo, estimates) {
     if (c?.n >= MIN_REPORTS) return { ...c, total: l.total, card, source: 'lab' };
   }
   const e = estimates?.ports?.find(p => p.repo === repo);
-  return e?.n >= MIN_REPORTS ? { n: e.n, fps: e.fps, card: EST_PC, source: 'estimate' } : null;
+  return e?.n >= MIN_REPORTS && e.fps > 0 ? { n: e.n, fps: e.fps, card: EST_PC, source: 'estimate' } : null;
+}
+
+// Where a port stands in PortWatch's race, the order its homepage ranks builds in (status.json → labEstimates, scout.mjs
+// labRace): its Lab score (0–100: how far it gets, then frame rate, picture and memory) and testers, once the race counts it.
+export function raceOf(estimates, repo) {
+  const e = estimates?.ports?.find(p => p.repo === repo && p.counts);
+  return e ? { score: e.score, testers: e.testers } : null;
 }
 
 // Measured beats claimed: the stars read the testers' frame rate when there is one, else the README's.
@@ -70,13 +78,22 @@ export const byProgress = (a, b) =>
   (b.measured?.fps ?? -1) - (a.measured?.fps ?? -1) ||
   (b.stars ?? 0) - (a.stars ?? 0);
 
-// The board's order: projects.json "pin" (1, 2, ...) places a live project by hand above the ranked rest.
+// The board follows PortWatch's race: live ports it ranks (p.race, from raceOf) go first in its order, best Lab score first,
+// more testers on a tie, as PortWatch breaks them. The rest follow byProgress.
+export const byRace = (a, b) =>
+  alive(b) - alive(a) ||
+  (b.race != null) - (a.race != null) ||
+  (b.race?.score ?? 0) - (a.race?.score ?? 0) ||
+  (b.race?.testers ?? 0) - (a.race?.testers ?? 0) ||
+  byProgress(a, b);
+
+// The board's order: projects.json "pin" (1, 2, ...) places a live project by hand above the race and the rest.
 // Only the board uses it; the stars and the answer at the top (verdict) still follow byProgress.
 export const byPinned = (a, b) =>
   alive(b) - alive(a) ||
   (b.pin != null) - (a.pin != null) ||
   (a.pin ?? 0) - (b.pin ?? 0) ||
-  byProgress(a, b);
+  byRace(a, b);
 
 // How fast each test card is, as a percentage of an RTX 5090: Tom's Hardware GPU Benchmarks Hierarchy,
 // "Rasterization GPU Benchmarks Rankings 2026", 1440p Ultra (updated 18 Nov 2026); 8 GB rows where it splits a card.
@@ -101,10 +118,11 @@ export const byOptimized = (a, b) =>
 
 export const WORDS = ['Not yet', 'Not yet', 'Barely', 'Sort of', 'Almost', 'Yes'];
 
-// The answer at the top comes from the best live project.
+// The answer at the top comes from the most stars a live project has; of the projects with that many, it names the first
+// in the board's order (byRace), so PortWatch's leader when it's among them.
 export function verdict(list) {
-  const top = list.filter(alive).sort(byProgress)[0] ?? null;
-  const level = top ? wanted(top) : 0;
+  const live = list.filter(alive), level = Math.max(0, ...live.map(wanted));
+  const top = live.filter(p => wanted(p) === level).sort(byRace)[0] ?? null;
   return { word: WORDS[level], level, top };
 }
 

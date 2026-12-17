@@ -376,7 +376,7 @@
       "checked": "2026-12-04T20:16:00Z"
     },
     {
-      "repo": "larpcity/larp", "forge": "git.larpcity.xyz/larpcity/larp", "aka": ["gamingwithhomie/larp"], "name": "LarpCity (larp)", "pin": 1, "approach": "Community fork of larp, the CNF build of VIctory, with fixes from Darner",
+      "repo": "larpcity/larp", "forge": "git.larpcity.xyz/larpcity/larp", "aka": ["gamingwithhomie/larp"], "name": "LarpCity (larp)", "approach": "Community fork of larp, the CNF build of VIctory, with fixes from Darner",
       "claimed": "ingame",
       "note": "Its GitHub repo was taken down on 15 December; it carries on at git.larpcity.xyz, where its releases have come from since 10 December, with a Radicle mirror. Its README there no longer gives a frame rate; it had claimed 23.4 fps median on an RTX 3070 Ti in its version 1.1.9 A/B test. Moved from gamingwithhomie/larp to larpcity/larp; CNF's original source is kept on a branch, and its README now says LarpCity is its own project, not CNF's larp. Windows on NVIDIA is its stable channel, with Linux under Proton; AMD Radeon cards get test pre-releases. Its README doesn't say how far the story plays, but covers driving, saves and phone calls. Series S profile for 8–12 GB cards, Series X for 16 GB or more; input waits until its shaders finish compiling. The latest stable release is 1.3.1 (11 December), and test releases are at 1.4-rc.2 (16 December). Prebuilt download.",
       "checked": "2026-12-17T16:50:00Z"
@@ -388,7 +388,7 @@
       "checked": "2026-12-10T15:45:00Z"
     },
     {
-      "repo": "skuza-oss/vodka", "name": "VODKA", "pin": 2, "approach": "larp fork tuned for frame rate, for NVIDIA RTX cards and, experimentally, AMD",
+      "repo": "skuza-oss/vodka", "name": "VODKA", "approach": "larp fork tuned for frame rate, for NVIDIA RTX cards and, experimentally, AMD",
       "claimed": "ingame", "gpu": "RTX 3070",
       "fps": "30.4 fps median over 120 seconds in the open-world city on an RTX 3070 8 GB at the Series S preset, 1080p with DLSS Quality and ray tracing on, no frame generation; 25.4 for LarpCity 1.2.6-rc.2 in the same back-to-back test",
       "note": "NVIDIA RTX cards are its tested setup; its README now also takes AMD RX 6000 or newer, experimentally, warning that even fast Radeon cards may crash, miss textures or fail to start. 8 GB of video memory or more on either. 47.0 fps median in the prologue at the same settings. Its launcher sets up DLSS frame generation on RTX 20, 30 and 40 cards, keyboard and mouse, ultrawide and mods, and checks the PC for common causes of crashes. Builds on larp, with parts from Darner, Ocean Drive and GIMZZY. Version 0.5.2 (10 December) always runs hardware ray tracing; its 0.5.0 release notes claim 27% more frames in the CPU-limited city on a 6-core CPU. Its README is at version 0.7.7, and its launcher can go back to any stable release from 0.4.15.",
@@ -415,6 +415,34 @@
       "checked": "2026-12-10T15:20:00Z"
     },
     {
+      "repo": "VGLALALA/vodka-rdna", "name": "vodka-rdna", "approach": "VODKA fork for AMD Radeon cards",
+      "claimed": "ingame", "gpu": "RX 7900 XTX",
+      "fps": "41.6 fps average over three 120-second rounds in the opening scene with the camera turning, on an RX 7900 XTX at the Series X profile, 1920x1080 with no upscaler, ray tracing on, no frame generation, capped at 60",
+      "note": "Early, and tested on one card: on an RX 7900 XTX (Ryzen 7 9800X3D, 32 GB) it loads into the world, renders correctly and ran seven minutes without a fault; its README says RX 6000 and RX 9000 cards may need more work. Needs an AMD card with hardware ray tracing; on NVIDIA it points to VODKA itself. Ships VODKA's launcher, set to update from this fork's releases.",
+      "checked": "2026-12-17T17:13:00Z"
+    },
+    {
+      "repo": "Praisser/DarlingLucia", "name": "DarlingLucia", "approach": "Runtime and launcher tuned for frame pacing and 16 GB PCs, with larp's and VODKA's fixes",
+      "claimed": "ingame", "gpu": "RTX 3070 Laptop",
+      "fps": "30 fps median driving, at its 30 fps cap, on an RTX 3070 Laptop 8 GB at 1080p with DLSS Balanced and ray tracing on, Series S profile (version 2.4.18); 20.1–23.0 on its earlier baseline",
+      "note": "Its numbers are from one laptop (Ryzen 7 6800H, 16 GB of RAM) with a warm cache, and vary about 2 fps between sessions, its README says; the first launch compiles shaders and isn't representative. Needs a CPU with AVX2 from version 2.4.6. Its launcher updates the runtime and keeps its saves and shader cache apart from other builds'. Its README doesn't say how far the story plays.",
+      "checked": "2026-12-17T17:13:00Z"
+    },
+    {
+      "repo": "ka1qux/clancy-larp", "name": "Clancy (clancy-larp)", "approach": "Compatibility layer with its own launcher, for any DirectX 12 Ultimate card",
+      "claimed": "ingame", "gpu": "RX 7800 XT",
+      "fps": "29.5 fps average over the first two minutes in the world at 2560x1440 on an RX 7800 XT with a Core i5-13600KF (version 1.7.1); 42.3 at 1280x720",
+      "note": "Needs an RX 6000, GTX 16 or RTX 20, Intel Arc or newer card with 8 GB or more. On NVIDIA cards a one-time script raises the driver's shader memory, without which the game closes with Device Lost. Mouse and keyboard, pads, HDR, FSR, DLSS and frame generation; a guide in Portuguese too. Its README doesn't say how far the story plays.",
+      "checked": "2026-12-17T17:13:00Z"
+    },
+    {
+      "repo": "VictoryX-dev/Revive", "name": "ReVIve (VictoryX)", "approach": "Its own runtime, made for AMD Radeon cards first, with a launcher",
+      "claimed": "ingame", "gpu": "RX 9070 XT",
+      "fps": "38.4 fps average over seven fixed scenes standing, shooting, driving and flying, at 4K with FSR 4 Quality and ray tracing on, no frame generation, on an RX 9070 XT (build 2026.12.08-r6); 49.8 at 1440p with FSR Quality",
+      "note": "Its benchmark ran on one PC (Ryzen 7 7800X3D, 32 GB). NVIDIA and Intel cards aren't validated yet, nor are Intel CPUs, where the console's AMD-only instructions are emulated. Needs an AVX2 CPU and 16 GB of RAM, 32 recommended. Ships as an installer with a launcher that updates itself; saves from builds before 2026.12.06-r4 don't load. Renamed from VictoryX. Its README doesn't say how far the story plays.",
+      "checked": "2026-12-17T17:13:00Z"
+    },
+    {
       "name": "Gulfstream", "link": "https://www.reddit.com/r/FitGirlRepack/comments/1yadyh7/im_building_a_fromscratch_translation_layer_to/",
       "approach": "Its own translation layer, written from scratch, not based on VIctory",
       "claimed": "menu",
@@ -424,7 +452,7 @@
   ],
   "ignore": [
     "4lwayz/portwatch-vi", "vuyp/gta6-pc-race", "LuckyHead11/ViceLauncher", "Guernica4u/GTA6-PC-Port-Archive",
-    "omonkeyz/xbox-emulator", "Freminet/ScarlettX", "tyr0nsur/Darner"
+    "omonkeyz/xbox-emulator", "Freminet/ScarlettX", "tyr0nsur/Darner", "fablinoo/kelvaroq"
   ],
   "queries": [
     "gta vi pc", "gta 6 pc port", "gta6 recomp", "gta vi xbox pc", "victory gta vi",
