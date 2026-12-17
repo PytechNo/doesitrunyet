@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:27:06.969Z",
+ "updated": "2026-12-17T16:57:15.670Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,7 +35,7 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 216,
-   "pushedAt": "2026-12-17T13:48:26.000Z",
+   "pushedAt": "2026-12-17T16:41:23.000Z",
    "license": null,
    "readmeHash": "252705a23cb4fc26",
    "readmeRawHash": "252705a23cb4fc26",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 198,
+   "stars": 199,
    "pushedAt": "2026-12-14T05:19:05Z",
    "license": "NOASSERTION",
    "readmeHash": "14839dd5d5890480",
@@ -554,14 +554,15 @@
    "readmeChangedAt": null
   },
   "larpcity/larp": {
-   "state": "dmca",
-   "stars": 17094,
-   "pushedAt": "2026-12-15T15:19:22Z",
-   "license": "GPL-3.0",
-   "readmeHash": "5db0e34bfedbe2b9",
-   "readmeRawHash": "5db0e34bfedbe2b9",
+   "from": "git.larpcity.xyz/larpcity/larp",
+   "state": "ok",
+   "stars": 106,
+   "pushedAt": "2026-12-17T06:48:11.000Z",
+   "license": null,
+   "readmeHash": "c583975c2dac2358",
+   "readmeRawHash": "c583975c2dac2358",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-12T12:35:34.188Z"
+   "readmeChangedAt": null
   },
   "iceboerg00/larp-amd": {
    "state": "dmca",
@@ -575,7 +576,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 12993,
+   "stars": 13056,
    "pushedAt": "2026-12-17T02:01:30Z",
    "license": "GPL-3.0",
    "readmeHash": "eb8731062d015cfb",
@@ -616,6 +617,11 @@
   }
  },
  "candidates": [
+  {
+   "repo": "RedLightDOWN/VIvidia",
+   "name": "VIvidia",
+   "lab": "vividia"
+  },
   {
    "repo": "larp-more-better/larp-more-better",
    "name": "larp-more-better",
@@ -828,16 +834,16 @@
    "description": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux"
   },
   {
+   "repo": "pixl27/ProjectReCity",
+   "stars": 233,
+   "pushedAt": "2026-12-14T07:34:43Z",
+   "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
+  },
+  {
    "repo": "JulianDr14/jadyx",
    "stars": 226,
    "pushedAt": "2026-12-01T17:46:04Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
-  },
-  {
-   "repo": "pixl27/ProjectReCity",
-   "stars": 212,
-   "pushedAt": "2026-12-14T07:34:43Z",
-   "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "rockstche/rockstche",
@@ -860,7 +866,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 117,
-   "pushedAt": "2026-12-17T15:26:31Z",
+   "pushedAt": "2026-12-17T16:47:22Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -894,16 +900,16 @@
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
-   "repo": "dliedke/gta6master-vodka",
-   "stars": 63,
-   "pushedAt": "2026-12-17T01:20:39Z",
-   "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
-  },
-  {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 62,
+   "stars": 63,
    "pushedAt": "2026-12-15T17:08:30Z",
    "description": "GTA VI PC - Türkçe Yama"
+  },
+  {
+   "repo": "dliedke/gta6master-vodka",
+   "stars": 63,
+   "pushedAt": "2026-12-17T15:30:04Z",
+   "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "viper-community/viper",
@@ -920,7 +926,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-17T09:31:04Z",
+   "pushedAt": "2026-12-17T16:23:52Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -932,7 +938,7 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 48,
-   "pushedAt": "2026-12-17T14:52:39Z",
+   "pushedAt": "2026-12-17T16:53:05Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -1136,110 +1142,38 @@
  ],
  "reportCandidates": [
   {
-   "url": "https://github.com/PytechNo/doesitrunyet/issues/18",
+   "url": "https://github.com/PytechNo/doesitrunyet/issues/11",
    "by": "PytechNo",
-   "title": "Run: VODKA on RTX 5060",
-   "port": "skuza-oss/vodka",
-   "gpu": "RTX 5060",
-   "cpu": "Core i7-14650HX",
-   "ram": 24,
-   "fps": 29,
-   "build": null,
-   "date": "2026-12-14",
-   "standard": false
-  },
-  {
-   "url": "https://github.com/PytechNo/doesitrunyet/issues/15",
-   "by": "PytechNo",
-   "title": "Run: Darner (VIctory on NVIDIA) on RTX 3060 Ti",
-   "port": "trustno1-coder/VIctory-NVIDIA",
-   "gpu": "RTX 3060 Ti",
-   "cpu": "Ryzen 5 5600",
-   "ram": 16,
-   "fps": 17.4,
-   "build": null,
-   "date": "2026-12-13",
-   "standard": false
-  },
-  {
-   "url": "https://github.com/PytechNo/doesitrunyet/issues/14",
-   "by": "PytechNo",
-   "title": "Run: Darner (VIctory on NVIDIA) on RTX 2060",
-   "port": "trustno1-coder/VIctory-NVIDIA",
-   "gpu": "RTX 2060",
-   "cpu": "Ryzen 5 1600",
-   "ram": 16,
-   "fps": 17.4,
-   "build": null,
-   "date": "2026-12-13",
-   "standard": false
-  },
-  {
-   "url": "https://github.com/PytechNo/doesitrunyet/issues/13",
-   "by": "PytechNo",
-   "title": "Run: VODKA on RX 580",
-   "port": "skuza-oss/vodka",
-   "gpu": "RX 580",
-   "cpu": null,
-   "ram": 16,
-   "fps": 20,
-   "build": null,
-   "date": "2026-12-12",
-   "standard": false
-  },
-  {
-   "url": "https://github.com/PytechNo/doesitrunyet/issues/10",
-   "by": "krossven01",
-   "title": "Run: VIctory-NVIDIA-Lite on RTX 3060",
-   "port": "Dipuuu111/VIctory-NVIDIA-Lite",
+   "title": "Run: larp (CNF) on RTX 3060",
+   "port": "larpcity/larp",
    "gpu": "RTX 3060",
-   "cpu": "Ryzen 5 3600",
-   "ram": null,
-   "fps": 60,
-   "build": "v2026.11.03",
-   "date": "2026-12-05",
-   "standard": false
-  },
-  {
-   "url": "https://github.com/PytechNo/doesitrunyet/issues/9",
-   "by": "PytechNo",
-   "title": "Run: Old Wolf (victory-rx580) on RTX 3060",
-   "port": "bymsec/victory-rx580",
-   "gpu": "RTX 3060",
-   "cpu": null,
-   "ram": null,
-   "fps": 60,
+   "cpu": "Ryzen 5 5600X",
+   "ram": 16,
+   "fps": 50,
    "build": null,
-   "date": "2026-12-05",
-   "standard": false
-  },
-  {
-   "url": "https://github.com/PytechNo/doesitrunyet/issues/8",
-   "by": "PytechNo",
-   "title": "Run: Old Wolf (victory-rx580) on RTX 3060",
-   "port": "bymsec/victory-rx580",
-   "gpu": "RTX 3060",
-   "cpu": null,
-   "ram": null,
-   "fps": 60,
-   "build": null,
-   "date": "2026-12-05",
+   "date": "2026-12-08",
    "standard": false
   }
  ],
  "lab": {
-  "updated": "2026-12-17T15:27:06.846Z",
+  "updated": "2026-12-17T16:57:15.548Z",
   "ports": [
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 641,
+    "total": 651,
     "cards": {}
    },
    {
     "repo": "SandBar-developer/VIctory-SandBar",
     "name": "VIctory-SandBar",
     "total": 5,
+    "cards": {}
+   },
+   {
+    "repo": "larpcity/larp",
+    "name": "LarpCity (larp)",
+    "total": 842,
     "cards": {}
    },
    {
@@ -1263,7 +1197,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-17T15:22:05.152Z",
+  "updated": "2026-12-17T16:52:32.288Z",
   "ports": []
  }
 }
