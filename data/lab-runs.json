@@ -3409,6 +3409,9 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797469200000,"gpu":"RTX 4060","cpu":"Core i5-13400F","rt":"on","reached":"playable","fps":15,"low":10},
+  {"at":1797469200000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":21,"low":19},
+  {"at":1797469200000,"gpu":"RTX 5060","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":14,"low":3.9},
   {"at":1797465600000,"gpu":"RX 6600","cpu":"Core i5-12400F","rt":"on","reached":"playable","fps":4,"low":1},
   {"at":1797465600000,"gpu":"RX 9070 XT","cpu":"Core i7-13700K","rt":"on","reached":"playable","fps":40,"low":32},
   {"at":1797465600000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":27.3,"low":12.7},
