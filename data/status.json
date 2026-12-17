@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:27:01.549Z",
+ "updated": "2026-12-17T06:33:54.637Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -44,7 +44,7 @@
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 315,
+   "stars": 314,
    "pushedAt": "2026-12-09T19:39:04Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -66,7 +66,7 @@
    "from": "git.gtahub.st/MrEikka/jaxe",
    "state": "ok",
    "stars": 27,
-   "pushedAt": "2026-12-16T11:13:03.000Z",
+   "pushedAt": "2026-12-17T03:57:37.000Z",
    "license": null,
    "readmeHash": "4acd61ebba5709ed",
    "readmeRawHash": "4acd61ebba5709ed",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1692,
-   "pushedAt": "2026-12-16T12:45:31Z",
+   "pushedAt": "2026-12-17T04:29:22Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 807,
+   "stars": 808,
    "pushedAt": "2026-12-10T22:52:32Z",
    "license": "GPL-3.0",
    "readmeHash": "6879aabf0725ae79",
@@ -575,7 +575,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 12550,
+   "stars": 12644,
    "pushedAt": "2026-12-17T02:01:30Z",
    "license": "GPL-3.0",
    "readmeHash": "eb8731062d015cfb",
@@ -596,7 +596,7 @@
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
    "stars": 417,
-   "pushedAt": "2026-12-14T18:34:55Z",
+   "pushedAt": "2026-12-17T05:52:40Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
    "readmeRawHash": "e13f279917cfe790",
@@ -818,7 +818,7 @@
   },
   {
    "repo": "ACDevkit/Kerosene",
-   "stars": 705,
+   "stars": 708,
    "pushedAt": "2026-12-16T11:24:03Z",
    "description": "GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and Vodka"
   },
@@ -843,7 +843,7 @@
   {
    "repo": "rockstche/rockstche",
    "stars": 158,
-   "pushedAt": "2026-12-16T02:14:44Z",
+   "pushedAt": "2026-12-17T04:09:58Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
   {
@@ -866,8 +866,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 109,
-   "pushedAt": "2026-12-17T03:23:35Z",
+   "stars": 111,
+   "pushedAt": "2026-12-17T06:31:52Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -902,7 +902,7 @@
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 60,
+   "stars": 61,
    "pushedAt": "2026-12-17T01:20:39Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
@@ -926,7 +926,7 @@
   },
   {
    "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 48,
+   "stars": 49,
    "pushedAt": "2026-12-17T00:51:45Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
@@ -986,7 +986,7 @@
   },
   {
    "repo": "mazenelnahal11/betterVIctory-Nvidia",
-   "stars": 25,
+   "stars": 26,
    "pushedAt": "2026-11-27T15:06:23Z",
    "description": "Enhanced fork of VIctory-NVIDIA: 3x/4x/6x GPU Optical-Flow Multi-Frame Gen on RTX 40, NVIDIA Reflex Low Latency + Boost, lit interiors, native GTA PC controls, "
   },
@@ -1223,12 +1223,12 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-17T03:27:01.368Z",
+  "updated": "2026-12-17T06:33:54.514Z",
   "ports": [
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 610,
+    "total": 616,
     "cards": {}
    },
    {
@@ -1258,7 +1258,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-17T03:22:31.146Z",
+  "updated": "2026-12-17T06:22:04.810Z",
   "ports": []
  }
 }
