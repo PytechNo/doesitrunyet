@@ -2491,6 +2491,7 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1797570000000,"gpu":"RX 9070 XT","cpu":"Core i7-14700KF","rt":"on","reached":"playable","fps":45,"low":20},
   {"at":1797548400000,"gpu":"RX 6800 XT","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":22,"low":15},
   {"at":1797530400000,"gpu":"RTX 3060 12GB","cpu":"Core i5-12400F","rt":"on","reached":"playable","fps":15,"low":8},
   {"at":1797530400000,"gpu":"RTX 4080 Super","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":39.5,"low":17.5},
@@ -4876,6 +4877,7 @@
   {"at":1797472800000,"gpu":"RTX 5070","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"world","fps":30,"low":19}
  ],
  "ka1qux/clancy-larp": [
+  {"at":1797570000000,"gpu":"RX 6600","cpu":"Ryzen 5 7600","rt":"on","reached":"playable","fps":30,"low":18},
   {"at":1797555600000,"gpu":"RX 7600","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":27,"low":20},
   {"at":1797552000000,"gpu":"RX 6600","cpu":"Ryzen 7 5700G","rt":"on","reached":"playable","fps":24,"low":16},
   {"at":1797544800000,"gpu":"RX 7600","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":30,"low":24},
