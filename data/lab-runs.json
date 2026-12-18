@@ -4842,6 +4842,8 @@
   {"at":1796659200000,"gpu":"RTX 5060 Ti 16GB","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":8.8,"low":0.5}
  ],
  "VGLALALA/vodka-rdna": [
+  {"at":1797555600000,"gpu":"RX 6800 XT","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":28,"low":18},
+  {"at":1797555600000,"gpu":"RX 7800 XT","cpu":"Ryzen 5 7600","rt":"on","reached":"playable","fps":29,"low":26},
   {"at":1797544800000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 7500F","rt":"on","reached":"playable","fps":35,"low":25},
   {"at":1797541200000,"gpu":"RX 7700 XT","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":30,"low":9},
   {"at":1797534000000,"gpu":"RX 9070","cpu":"Ryzen 7 9700X","rt":"on","reached":"playable","fps":41,"low":25},
