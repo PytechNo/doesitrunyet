@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:34:06.916Z",
+ "updated": "2026-12-18T09:27:30.440Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,7 +35,7 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 216,
-   "pushedAt": "2026-12-18T01:59:54.000Z",
+   "pushedAt": "2026-12-18T07:49:55.000Z",
    "license": null,
    "readmeHash": "252705a23cb4fc26",
    "readmeRawHash": "252705a23cb4fc26",
@@ -66,7 +66,7 @@
    "from": "git.gtahub.st/MrEikka/jaxe",
    "state": "ok",
    "stars": 29,
-   "pushedAt": "2026-12-18T06:20:25.000Z",
+   "pushedAt": "2026-12-18T07:05:35.000Z",
    "license": null,
    "readmeHash": "2073768503c8016e",
    "readmeRawHash": "2073768503c8016e",
@@ -135,7 +135,7 @@
   },
   "KyleS98/VIctory-Neo": {
    "state": "ok",
-   "stars": 4,
+   "stars": 5,
    "pushedAt": "2026-12-10T06:03:54Z",
    "license": "GPL-3.0",
    "readmeHash": "8de173598ee993b7",
@@ -165,7 +165,7 @@
   },
   "ToLIManl/VIctory-Hydra": {
    "state": "ok",
-   "stars": 199,
+   "stars": 200,
    "pushedAt": "2026-12-07T20:50:11Z",
    "license": "GPL-3.0",
    "readmeHash": "442e8e82861a2904",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1692,
-   "pushedAt": "2026-12-18T06:32:51Z",
+   "pushedAt": "2026-12-18T09:21:08Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -557,7 +557,7 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-17T18:48:20.000Z",
+   "pushedAt": "2026-12-18T06:48:02.000Z",
    "license": null,
    "readmeHash": "c583975c2dac2358",
    "readmeRawHash": "c583975c2dac2358",
@@ -576,7 +576,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 13468,
+   "stars": 13557,
    "pushedAt": "2026-12-17T02:01:30Z",
    "license": "GPL-3.0",
    "readmeHash": "eb8731062d015cfb",
@@ -617,8 +617,8 @@
   },
   "VGLALALA/vodka-rdna": {
    "state": "ok",
-   "stars": 555,
-   "pushedAt": "2026-12-18T02:10:41Z",
+   "stars": 562,
+   "pushedAt": "2026-12-18T08:49:41Z",
    "license": "GPL-3.0",
    "readmeHash": "46fe3a58dfdc482a",
    "readmeRawHash": "46fe3a58dfdc482a",
@@ -627,7 +627,7 @@
   },
   "Praisser/DarlingLucia": {
    "state": "ok",
-   "stars": 38,
+   "stars": 41,
    "pushedAt": "2026-12-17T17:20:27Z",
    "license": "GPL-3.0",
    "readmeHash": "8d8489ad59b9ffe3",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 464,
+   "stars": 469,
    "pushedAt": "2026-12-18T04:04:30Z",
    "license": "GPL-3.0",
    "readmeHash": "8976f67b98a9bb03",
@@ -854,7 +854,7 @@
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 308,
+   "stars": 316,
    "pushedAt": "2026-12-18T05:48:20Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -890,8 +890,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 119,
-   "pushedAt": "2026-12-18T05:23:55Z",
+   "stars": 120,
+   "pushedAt": "2026-12-18T09:24:04Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -951,7 +951,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-18T01:19:36Z",
+   "pushedAt": "2026-12-18T07:57:11Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -992,7 +992,7 @@
   },
   {
    "repo": "IAmNotSiob/leonida-ce",
-   "stars": 32,
+   "stars": 31,
    "pushedAt": "2026-12-09T07:45:02Z",
    "description": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3."
   },
@@ -1003,16 +1003,16 @@
    "description": "XBOXSERIESish is a Theme for Playnite that emulates the XBOX Series UI"
   },
   {
-   "repo": "shadany7824/LowVI",
-   "stars": 29,
-   "pushedAt": "2026-11-24T08:51:05Z",
-   "description": "A project that targeting GTA VI running on low end PC. Based entirely on VIctory."
-  },
-  {
    "repo": "Pavl3000/cgbj-fork",
    "stars": 29,
    "pushedAt": "2026-11-26T10:00:18Z",
    "description": "VIctory fork: an Xbox Series title (your own dump) on Windows. Based on codec-d/cool_fox at f4b48ad, with work taken in from avatarmanz/VIctory-7900XTX one comm"
+  },
+  {
+   "repo": "shadany7824/LowVI",
+   "stars": 28,
+   "pushedAt": "2026-11-24T08:51:05Z",
+   "description": "A project that targeting GTA VI running on low end PC. Based entirely on VIctory."
   },
   {
    "repo": "mazenelnahal11/betterVIctory-Nvidia",
@@ -1117,16 +1117,16 @@
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows: VIctory and its forks. Same save, same spot, timed with PresentMon, every run broken down."
   },
   {
+   "repo": "13flixzy12/Scarlett16",
+   "stars": 13,
+   "pushedAt": "2026-12-18T01:00:34Z",
+   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 cards"
+  },
+  {
    "repo": "TeoAra/ArcLab",
    "stars": 12,
    "pushedAt": "2026-12-05T13:54:33Z",
    "description": "Xbox Series (GDK) compatibility layer for Windows, written from scratch for the Intel Arc B580 and low-end PCs: PE loader, HLE system services, the console's D3"
-  },
-  {
-   "repo": "13flixzy12/Scarlett16",
-   "stars": 12,
-   "pushedAt": "2026-12-18T01:00:34Z",
-   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 cards"
   },
   {
    "repo": "shadshuvo/GanduTheftAutoVi",
@@ -1173,12 +1173,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-18T06:34:06.738Z",
+  "updated": "2026-12-18T09:27:30.265Z",
   "ports": [
    {
     "repo": "VGLALALA/vodka-rdna",
     "name": "vodka-rdna",
-    "total": 92,
+    "total": 93,
     "cards": {
      "RX 9070 XT": {
       "n": 19,
@@ -1192,13 +1192,13 @@
       "n": 6,
       "fps": 30.5
      },
+     "RX 6800 XT": {
+      "n": 6,
+      "fps": 24.2
+     },
      "RX 9060 XT": {
       "n": 5,
       "fps": 30
-     },
-     "RX 6800 XT": {
-      "n": 5,
-      "fps": 24.3
      },
      "RX 7900 XTX": {
       "n": 3,
@@ -1288,7 +1288,7 @@
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 695,
+    "total": 697,
     "cards": {
      "RTX 5070": {
       "n": 58,
@@ -1322,6 +1322,10 @@
       "n": 23,
       "fps": 20
      },
+     "RTX 4090": {
+      "n": 22,
+      "fps": 40
+     },
      "RTX 5060 Ti": {
       "n": 22,
       "fps": 29.3
@@ -1329,10 +1333,6 @@
      "RTX 4070 Super": {
       "n": 22,
       "fps": 29.2
-     },
-     "RTX 4090": {
-      "n": 21,
-      "fps": 40
      },
      "RTX 3060 Ti": {
       "n": 19,
@@ -1632,7 +1632,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-18T06:22:05.090Z",
+  "updated": "2026-12-18T09:22:04.509Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
@@ -1645,8 +1645,8 @@
    {
     "repo": "Praisser/DarlingLucia",
     "n": 39,
-    "fps": 26.5,
-    "score": 89.7,
+    "fps": 26.7,
+    "score": 90.2,
     "testers": 34,
     "counts": true
    },
@@ -1660,24 +1660,24 @@
    },
    {
     "repo": "skuza-oss/vodka",
-    "n": 692,
-    "fps": 28.8,
-    "score": 92.5,
-    "testers": 685,
+    "n": 694,
+    "fps": 28.9,
+    "score": 92.6,
+    "testers": 687,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
     "n": 43,
-    "fps": 22.6,
-    "score": 87.8,
+    "fps": 22.4,
+    "score": 88,
     "testers": 38,
     "counts": true
    },
    {
     "repo": "VGLALALA/vodka-rdna",
-    "n": 95,
-    "fps": 31,
+    "n": 96,
+    "fps": 30.8,
     "score": 91.8,
     "testers": 92,
     "counts": true
