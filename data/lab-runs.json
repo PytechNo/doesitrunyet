@@ -3437,6 +3437,10 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797710400000,"gpu":"RTX 4060","cpu":"Ryzen 5 7600","rt":"on","reached":"playable","fps":50,"low":40},
+  {"at":1797710400000,"gpu":"RTX 5070","cpu":"Core i7-10700K","rt":"on","reached":"playable","fps":29.7,"low":26},
+  {"at":1797710400000,"gpu":"RTX 4050 Laptop","cpu":"Core i7-13650HX","rt":"on","reached":"playable","fps":25,"low":15},
+  {"at":1797710400000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":60,"low":31},
   {"at":1797710400000,"gpu":"RTX 3070","cpu":"Ryzen 7 5800X","rt":"on","reached":"playable","fps":30,"low":20},
   {"at":1797710400000,"gpu":"RTX 4060","cpu":"Core i5-12400F","rt":"on","reached":"playable","fps":22,"low":14},
   {"at":1797710400000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":142,"low":120},
