@@ -3434,6 +3434,10 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797685200000,"gpu":"RX 9070 XT","cpu":"Core i7-13700K","rt":"on","reached":"playable","fps":28,"low":23},
+  {"at":1797685200000,"gpu":"RTX 5070","cpu":"Ryzen 5 7600X3D","rt":"on","reached":"playable","fps":32,"low":24},
+  {"at":1797685200000,"gpu":"RTX 5060 Ti 16GB","cpu":"Core i5-14400F","rt":"on","reached":"playable","fps":30,"low":17},
+  {"at":1797685200000,"gpu":"RX 7800 XT","cpu":"Ryzen 9 9950X3D","rt":"on","reached":"playable","fps":12.7,"low":4},
   {"at":1797681600000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 4600G","rt":"on","reached":"playable","fps":40,"low":12},
   {"at":1797681600000,"gpu":"RTX 3070","cpu":"Ryzen 5 5600X","rt":"on","reached":"playable","fps":25,"low":20},
   {"at":1797681600000,"gpu":"RTX 3080","cpu":"Ryzen 5 5500X3D","rt":"on","reached":"playable","fps":28.2,"low":20.9},
@@ -4970,6 +4974,7 @@
   {"at":1796659200000,"gpu":"RTX 5060 Ti 16GB","cpu":"Ryzen 7 5700X","rt":"on","reached":"playable","fps":8.8,"low":0.5}
  ],
  "VGLALALA/vodka-rdna": [
+  {"at":1797685200000,"gpu":"RTX 3090 Ti","cpu":"Core i5-12600KF","rt":"on","reached":"playable","fps":30,"low":15},
   {"at":1797681600000,"gpu":"RX 7800 XT","cpu":"Ryzen 9 9950X3D","rt":"on","reached":"loads","fps":null,"low":null},
   {"at":1797670800000,"gpu":"RX 9070","cpu":"Core i7-10700K","rt":"on","reached":"playable","fps":46,"low":37},
   {"at":1797663600000,"gpu":"RX 6700 XT","cpu":"Ryzen 5 5600X","rt":"on","reached":"playable","fps":30,"low":24},
@@ -5016,6 +5021,7 @@
   {"at":1797472800000,"gpu":"RTX 5070","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"world","fps":30,"low":19}
  ],
  "ka1qux/clancy-larp": [
+  {"at":1797685200000,"gpu":"RX 7600","cpu":"Core i5-12400F","rt":"on","reached":"playable","fps":25,"low":17},
   {"at":1797634800000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":43,"low":16.1},
   {"at":1797613200000,"gpu":"RX 6650 XT","cpu":"Ryzen 5 5600","rt":"on","reached":"playable","fps":26,"low":20},
   {"at":1797613200000,"gpu":"Arc B580","cpu":"Ryzen 5 5500","rt":"on","reached":"none","fps":null,"low":null},
