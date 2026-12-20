@@ -2497,6 +2497,7 @@
   {"at":1796630400000,"gpu":"RX 6700 XT","cpu":"Core i3-12100F","rt":"on","reached":"playable","fps":24,"low":16}
  ],
  "larpcity/larp": [
+  {"at":1797724800000,"gpu":"RTX 3060 12GB","cpu":"Core i5-12400F","rt":"on","reached":"world","fps":22,"low":8},
   {"at":1797714000000,"gpu":"RTX 5080","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":30,"low":20},
   {"at":1797710400000,"gpu":"RTX 5070 Ti","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":55,"low":45},
   {"at":1797656400000,"gpu":"RTX 5090","cpu":"Ryzen 7 9800X3D","rt":"on","reached":"playable","fps":37.3,"low":17},
@@ -3440,6 +3441,8 @@
   {"at":1796630400000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"off","reached":"playable","fps":18,"low":18}
  ],
  "skuza-oss/vodka": [
+  {"at":1797724800000,"gpu":"RTX 5060 Ti 16GB","cpu":"Core i7-14700F","rt":"on","reached":"playable","fps":14,"low":11},
+  {"at":1797721200000,"gpu":"RTX 3060 12GB","cpu":"Core i5-12400F","rt":"on","reached":"playable","fps":28,"low":14},
   {"at":1797721200000,"gpu":"RX 9060 XT 16GB","cpu":"Ryzen 5 7600","rt":"on","reached":"playable","fps":30,"low":30},
   {"at":1797717600000,"gpu":"RTX 3060 12GB","cpu":"Ryzen 5 3600","rt":"on","reached":"playable","fps":20,"low":17},
   {"at":1797717600000,"gpu":"RTX 5070","cpu":"Core i5-12400F","rt":"on","reached":"playable","fps":30,"low":25},
