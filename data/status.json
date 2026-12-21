@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:27:10.188Z",
+ "updated": "2026-12-21T18:30:05.717Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,7 +35,7 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 218,
-   "pushedAt": "2026-12-21T03:38:28.000Z",
+   "pushedAt": "2026-12-21T17:43:37.000Z",
    "license": null,
    "readmeHash": "252705a23cb4fc26",
    "readmeRawHash": "252705a23cb4fc26",
@@ -155,7 +155,7 @@
   },
   "Slaktarn700/SlaktarnVI": {
    "state": "ok",
-   "stars": 325,
+   "stars": 324,
    "pushedAt": "2026-12-08T20:16:00Z",
    "license": "GPL-3.0",
    "readmeHash": "ec009472af6001ca",
@@ -516,12 +516,12 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 24,
-   "pushedAt": "2026-12-21T15:22:39Z",
+   "pushedAt": "2026-12-21T18:21:34Z",
    "license": "GPL-3.0",
-   "readmeHash": "d815a0546edda09a",
-   "readmeRawHash": "d815a0546edda09a",
+   "readmeHash": "b1478cac7e2c4324",
+   "readmeRawHash": "b1478cac7e2c4324",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-21T15:26:50.736Z"
+   "readmeChangedAt": "2026-12-21T18:29:45.582Z"
   },
   "Kiloutre/kilo-nvidia": {
    "state": "ok",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 341,
+   "stars": 340,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -576,7 +576,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 16873,
+   "stars": 17042,
    "pushedAt": "2026-12-21T09:47:15Z",
    "license": "GPL-3.0",
    "readmeHash": "86b2dacc683767a5",
@@ -617,7 +617,7 @@
   },
   "VGLALALA/vodka-rdna": {
    "state": "ok",
-   "stars": 689,
+   "stars": 694,
    "pushedAt": "2026-12-21T03:52:13Z",
    "license": "GPL-3.0",
    "readmeHash": "895f03ec78a84df0",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 528,
+   "stars": 530,
    "pushedAt": "2026-12-21T14:19:26Z",
    "license": "GPL-3.0",
    "readmeHash": "b243a5cc5800150c",
@@ -869,7 +869,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 587,
+   "stars": 590,
    "pushedAt": "2026-12-21T12:24:41Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -892,20 +892,20 @@
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
+   "repo": "0x000NULL/vicehook",
+   "stars": 158,
+   "pushedAt": "2026-12-21T18:25:21Z",
+   "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
+  },
+  {
    "repo": "rockstche/rockstche",
    "stars": 158,
    "pushedAt": "2026-12-19T22:02:00Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
   {
-   "repo": "0x000NULL/vicehook",
-   "stars": 157,
-   "pushedAt": "2026-12-21T15:24:15Z",
-   "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
-  },
-  {
    "repo": "XboxEmulationHub/XBSX2",
-   "stars": 143,
+   "stars": 144,
    "pushedAt": "2026-11-01T21:57:20Z",
    "description": "XBSX2 UWP/WinRT - The PlayStation 2 Emulator for Xbox Series/Xbox One"
   },
@@ -935,7 +935,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 92,
+   "stars": 93,
    "pushedAt": "2026-12-20T22:16:05Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -954,7 +954,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 72,
-   "pushedAt": "2026-12-21T06:22:17Z",
+   "pushedAt": "2026-12-21T16:16:48Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -978,13 +978,13 @@
   {
    "repo": "AntiDajjal/m0-mod-menu",
    "stars": 56,
-   "pushedAt": "2026-12-19T16:26:21Z",
+   "pushedAt": "2026-12-21T16:46:46Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
    "repo": "VI-MP/VI-MP",
    "stars": 56,
-   "pushedAt": "2026-12-21T14:45:19Z",
+   "pushedAt": "2026-12-21T18:10:38Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -1096,6 +1096,12 @@
    "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
   },
   {
+   "repo": "ZazaTsar/the-contractor",
+   "stars": 19,
+   "pushedAt": "2026-12-21T15:23:32Z",
+   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
+  },
+  {
    "repo": "Dathinel/victory-4gb",
    "stars": 19,
    "pushedAt": "2026-12-20T22:33:07Z",
@@ -1158,8 +1164,8 @@
   {
    "repo": "mikakod/MKTrainerVI",
    "stars": 11,
-   "pushedAt": "2026-12-20T21:47:06Z",
-   "description": "In-game Rust trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI with 7 themes, 11 languages, native gamepad/HID support, cu"
+   "pushedAt": "2026-12-21T18:17:31Z",
+   "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
   },
   {
    "repo": "Shiney-X/victory-rx580-noavx2",
@@ -1178,6 +1184,12 @@
    "stars": 10,
    "pushedAt": "2026-12-13T06:09:28Z",
    "description": "Field report and working configuration for VIctory (GTA VI Xbox build compatibility layer) on an Intel Arc B580: setup from scratch, switches that reach world f"
+  },
+  {
+   "repo": "Dev-gu/Riptide",
+   "stars": 10,
+   "pushedAt": "2026-12-18T23:02:58Z",
+   "description": "All-in-one GTA VI story-mode mod menu for LARP and darner: Builder Mode, spawner live previews, Superhuman, teleports, ESP and hitboxes, world effects."
   },
   {
    "repo": "samrat200626755/avatarmanz",
@@ -1221,12 +1233,12 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-21T15:27:10.038Z",
+  "updated": "2026-12-21T18:30:05.537Z",
   "ports": [
    {
     "repo": "VGLALALA/vodka-rdna",
     "name": "vodka-rdna",
-    "total": 121,
+    "total": 122,
     "cards": {
      "RX 9070 XT": {
       "n": 20,
@@ -1268,13 +1280,13 @@
       "n": 3,
       "fps": 28
      },
+     "RX 6600": {
+      "n": 3,
+      "fps": 26
+     },
      "RTX 4090": {
       "n": 3,
       "fps": 25
-     },
-     "RX 6800": {
-      "n": 3,
-      "fps": 23
      }
     }
    },
@@ -1336,7 +1348,7 @@
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 876,
+    "total": 882,
     "cards": {
      "RTX 5070": {
       "n": 73,
@@ -1351,16 +1363,16 @@
       "fps": 34.5
      },
      "RX 9070 XT": {
-      "n": 42,
+      "n": 44,
       "fps": 40.8
+     },
+     "RTX 4070": {
+      "n": 33,
+      "fps": 28
      },
      "RTX 5090": {
       "n": 32,
       "fps": 49
-     },
-     "RTX 4070": {
-      "n": 32,
-      "fps": 28.5
      },
      "RTX 3060": {
       "n": 32,
@@ -1371,27 +1383,27 @@
       "fps": 25
      },
      "RTX 5060 Ti": {
-      "n": 29,
+      "n": 30,
       "fps": 29
      },
      "RTX 4070 Super": {
       "n": 27,
       "fps": 28
      },
+     "RTX 3060 Ti": {
+      "n": 25,
+      "fps": 24
+     },
      "RTX 4090": {
       "n": 24,
       "fps": 40.5
-     },
-     "RTX 3060 Ti": {
-      "n": 24,
-      "fps": 22.5
      }
     }
    },
    {
     "repo": "SandBar-developer/VIctory-SandBar",
     "name": "VIctory-SandBar",
-    "total": 6,
+    "total": 7,
     "cards": {
      "RX 7800 XT": {
       "n": 1,
@@ -1400,6 +1412,10 @@
      "RTX 5080": {
       "n": 1,
       "fps": 21.4
+     },
+     "RTX 4070": {
+      "n": 1,
+      "fps": 14
      },
      "RX 9070 XT": {
       "n": 1,
@@ -1410,10 +1426,10 @@
    {
     "repo": "larpcity/larp",
     "name": "LarpCity (larp)",
-    "total": 857,
+    "total": 858,
     "cards": {
      "RTX 5080": {
-      "n": 85,
+      "n": 86,
       "fps": 32
      },
      "RTX 5070 Ti": {
@@ -1688,13 +1704,13 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-21T15:22:04.910Z",
+  "updated": "2026-12-21T18:22:05.015Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
     "n": 45,
-    "fps": 25.8,
-    "score": 86.4,
+    "fps": 25.9,
+    "score": 86.5,
     "testers": 42,
     "counts": true
    },
@@ -1716,18 +1732,18 @@
    },
    {
     "repo": "larpcity/larp",
-    "n": 854,
+    "n": 855,
     "fps": 23.4,
     "score": 87.1,
-    "testers": 852,
+    "testers": 853,
     "counts": true
    },
    {
     "repo": "skuza-oss/vodka",
-    "n": 891,
-    "fps": 30.3,
+    "n": 897,
+    "fps": 30.4,
     "score": 93.8,
-    "testers": 867,
+    "testers": 873,
     "counts": true
    },
    {
