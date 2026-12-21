@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:30:05.717Z",
+ "updated": "2026-12-21T21:26:53.232Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,7 +35,7 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 218,
-   "pushedAt": "2026-12-21T17:43:37.000Z",
+   "pushedAt": "2026-12-21T21:23:44.000Z",
    "license": null,
    "readmeHash": "252705a23cb4fc26",
    "readmeRawHash": "252705a23cb4fc26",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1692,
+   "stars": 1691,
    "pushedAt": "2026-12-21T06:57:12Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 803,
+   "stars": 805,
    "pushedAt": "2026-12-10T22:52:32Z",
    "license": "GPL-3.0",
    "readmeHash": "6879aabf0725ae79",
@@ -516,12 +516,12 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 24,
-   "pushedAt": "2026-12-21T18:21:34Z",
+   "pushedAt": "2026-12-21T20:22:23Z",
    "license": "GPL-3.0",
-   "readmeHash": "b1478cac7e2c4324",
-   "readmeRawHash": "b1478cac7e2c4324",
+   "readmeHash": "f965099e3a9487c9",
+   "readmeRawHash": "f965099e3a9487c9",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-21T18:29:45.582Z"
+   "readmeChangedAt": "2026-12-21T21:26:34.270Z"
   },
   "Kiloutre/kilo-nvidia": {
    "state": "ok",
@@ -557,12 +557,12 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-21T06:48:09.000Z",
+   "pushedAt": "2026-12-21T18:48:07.000Z",
    "license": null,
-   "readmeHash": "c583975c2dac2358",
-   "readmeRawHash": "c583975c2dac2358",
+   "readmeHash": "5b1652518a6bfe8b",
+   "readmeRawHash": "5b1652518a6bfe8b",
    "readmeRules": 2,
-   "readmeChangedAt": null
+   "readmeChangedAt": "2026-12-21T21:26:36.204Z"
   },
   "iceboerg00/larp-amd": {
    "state": "dmca",
@@ -576,7 +576,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 17042,
+   "stars": 17173,
    "pushedAt": "2026-12-21T09:47:15Z",
    "license": "GPL-3.0",
    "readmeHash": "86b2dacc683767a5",
@@ -617,7 +617,7 @@
   },
   "VGLALALA/vodka-rdna": {
    "state": "ok",
-   "stars": 694,
+   "stars": 697,
    "pushedAt": "2026-12-21T03:52:13Z",
    "license": "GPL-3.0",
    "readmeHash": "895f03ec78a84df0",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 54,
-   "pushedAt": "2026-12-21T12:31:32Z",
+   "pushedAt": "2026-12-21T19:24:34Z",
    "license": "GPL-3.0",
    "readmeHash": "8d8489ad59b9ffe3",
    "readmeRawHash": "8d8489ad59b9ffe3",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 530,
-   "pushedAt": "2026-12-21T14:19:26Z",
+   "stars": 535,
+   "pushedAt": "2026-12-21T21:11:28Z",
    "license": "GPL-3.0",
    "readmeHash": "b243a5cc5800150c",
    "readmeRawHash": "b243a5cc5800150c",
@@ -869,13 +869,13 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 590,
-   "pushedAt": "2026-12-21T12:24:41Z",
+   "stars": 592,
+   "pushedAt": "2026-12-21T20:45:41Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 328,
+   "stars": 329,
    "pushedAt": "2026-12-20T17:22:39Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -893,8 +893,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 158,
-   "pushedAt": "2026-12-21T18:25:21Z",
+   "stars": 159,
+   "pushedAt": "2026-12-21T21:25:32Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -929,8 +929,8 @@
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 95,
-   "pushedAt": "2026-12-21T14:51:04Z",
+   "stars": 97,
+   "pushedAt": "2026-12-21T20:09:32Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
@@ -953,7 +953,7 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 72,
+   "stars": 75,
    "pushedAt": "2026-12-21T16:16:48Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
@@ -970,22 +970,22 @@
    "description": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)"
   },
   {
-   "repo": "heeeet111/gta2-seuko-vice-edition",
-   "stars": 57,
-   "pushedAt": "2026-12-21T14:48:06Z",
-   "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
-  },
-  {
    "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 56,
+   "stars": 58,
    "pushedAt": "2026-12-21T16:46:46Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 56,
-   "pushedAt": "2026-12-21T18:10:38Z",
+   "stars": 58,
+   "pushedAt": "2026-12-21T21:25:16Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
+  },
+  {
+   "repo": "heeeet111/gta2-seuko-vice-edition",
+   "stars": 57,
+   "pushedAt": "2026-12-21T14:48:06Z",
+   "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
    "repo": "vampiiblood/scarlett-layer",
@@ -1122,7 +1122,7 @@
   {
    "repo": "13flixzy12/Scarlett16",
    "stars": 17,
-   "pushedAt": "2026-12-20T21:49:21Z",
+   "pushedAt": "2026-12-21T20:16:04Z",
    "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
   {
@@ -1164,7 +1164,7 @@
   {
    "repo": "mikakod/MKTrainerVI",
    "stars": 11,
-   "pushedAt": "2026-12-21T18:17:31Z",
+   "pushedAt": "2026-12-21T18:42:46Z",
    "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
   },
   {
@@ -1233,7 +1233,7 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-21T18:30:05.537Z",
+  "updated": "2026-12-21T21:26:53.057Z",
   "ports": [
    {
     "repo": "VGLALALA/vodka-rdna",
@@ -1293,7 +1293,7 @@
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 57,
+    "total": 58,
     "cards": {
      "RX 6600": {
       "n": 10,
@@ -1348,7 +1348,7 @@
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 882,
+    "total": 892,
     "cards": {
      "RTX 5070": {
       "n": 73,
@@ -1363,8 +1363,12 @@
       "fps": 34.5
      },
      "RX 9070 XT": {
-      "n": 44,
-      "fps": 40.8
+      "n": 45,
+      "fps": 40.5
+     },
+     "RTX 4060": {
+      "n": 34,
+      "fps": 25
      },
      "RTX 4070": {
       "n": 33,
@@ -1378,12 +1382,8 @@
       "n": 32,
       "fps": 20
      },
-     "RTX 4060": {
-      "n": 31,
-      "fps": 25
-     },
      "RTX 5060 Ti": {
-      "n": 30,
+      "n": 31,
       "fps": 29
      },
      "RTX 4070 Super": {
@@ -1391,8 +1391,8 @@
       "fps": 28
      },
      "RTX 3060 Ti": {
-      "n": 25,
-      "fps": 24
+      "n": 26,
+      "fps": 24.5
      },
      "RTX 4090": {
       "n": 24,
@@ -1704,13 +1704,13 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-21T18:22:05.015Z",
+  "updated": "2026-12-21T21:22:13.925Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
     "n": 45,
-    "fps": 25.9,
-    "score": 86.5,
+    "fps": 26.2,
+    "score": 86.7,
     "testers": 42,
     "counts": true
    },
@@ -1718,7 +1718,7 @@
     "repo": "Praisser/DarlingLucia",
     "n": 46,
     "fps": 26.6,
-    "score": 92,
+    "score": 92.5,
     "testers": 40,
     "counts": true
    },
@@ -1733,25 +1733,25 @@
    {
     "repo": "larpcity/larp",
     "n": 855,
-    "fps": 23.4,
-    "score": 87.1,
+    "fps": 23.7,
+    "score": 87.4,
     "testers": 853,
     "counts": true
    },
    {
     "repo": "skuza-oss/vodka",
-    "n": 897,
+    "n": 907,
     "fps": 30.4,
     "score": 93.8,
-    "testers": 873,
+    "testers": 883,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 61,
-    "fps": 21.7,
-    "score": 86.7,
-    "testers": 54,
+    "n": 62,
+    "fps": 21.6,
+    "score": 86.9,
+    "testers": 55,
     "counts": true
    },
    {
