@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:26:53.232Z",
+ "updated": "2026-12-22T00:41:42.847Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -44,7 +44,7 @@
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 307,
+   "stars": 308,
    "pushedAt": "2026-12-09T19:39:04Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -84,7 +84,7 @@
    "readmeChangedAt": "2026-12-01T09:35:28.589Z"
   },
   "ProjectLeonida/mandy": {
-   "state": "dmca",
+   "state": "gone",
    "stars": 5333,
    "pushedAt": "2026-12-03T15:34:44Z",
    "license": "GPL-3.0",
@@ -516,7 +516,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 24,
-   "pushedAt": "2026-12-21T20:22:23Z",
+   "pushedAt": "2026-12-21T22:12:11Z",
    "license": "GPL-3.0",
    "readmeHash": "f965099e3a9487c9",
    "readmeRawHash": "f965099e3a9487c9",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 340,
+   "stars": 341,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -576,7 +576,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 17173,
+   "stars": 17275,
    "pushedAt": "2026-12-21T09:47:15Z",
    "license": "GPL-3.0",
    "readmeHash": "86b2dacc683767a5",
@@ -617,17 +617,17 @@
   },
   "VGLALALA/vodka-rdna": {
    "state": "ok",
-   "stars": 697,
-   "pushedAt": "2026-12-21T03:52:13Z",
+   "stars": 700,
+   "pushedAt": "2026-12-22T00:18:44Z",
    "license": "GPL-3.0",
-   "readmeHash": "895f03ec78a84df0",
-   "readmeRawHash": "895f03ec78a84df0",
+   "readmeHash": "7f5c2c37b8ad01b7",
+   "readmeRawHash": "7f5c2c37b8ad01b7",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-21T06:43:20.835Z"
+   "readmeChangedAt": "2026-12-22T00:41:28.677Z"
   },
   "Praisser/DarlingLucia": {
    "state": "ok",
-   "stars": 54,
+   "stars": 55,
    "pushedAt": "2026-12-21T19:24:34Z",
    "license": "GPL-3.0",
    "readmeHash": "8d8489ad59b9ffe3",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 535,
-   "pushedAt": "2026-12-21T21:11:28Z",
+   "stars": 537,
+   "pushedAt": "2026-12-21T23:21:28Z",
    "license": "GPL-3.0",
    "readmeHash": "b243a5cc5800150c",
    "readmeRawHash": "b243a5cc5800150c",
@@ -647,7 +647,7 @@
   },
   "VictoryX-dev/Revive": {
    "state": "ok",
-   "stars": 64,
+   "stars": 63,
    "pushedAt": "2026-12-21T07:42:16Z",
    "license": "GPL-3.0",
    "readmeHash": "5eb327a48f16f9ed",
@@ -869,13 +869,13 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 592,
+   "stars": 593,
    "pushedAt": "2026-12-21T20:45:41Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 329,
+   "stars": 330,
    "pushedAt": "2026-12-20T17:22:39Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -893,8 +893,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 159,
-   "pushedAt": "2026-12-21T21:25:32Z",
+   "stars": 163,
+   "pushedAt": "2026-12-21T22:59:09Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -916,12 +916,6 @@
    "description": "Runs an Xbox Series title natively on Windows: a compatibility layer. Fork of VIctory and victory-fork, developed and measured on an AMD Radeon RX 7800 XT."
   },
   {
-   "repo": "ProjectLeonida/Mandy-MacOS",
-   "stars": 121,
-   "pushedAt": "2026-12-13T10:56:36Z",
-   "description": "VIctory-based MacOS port of GTA VI. Contains no game files."
-  },
-  {
    "repo": "drycheetah84/TomBox",
    "stars": 99,
    "pushedAt": "2026-11-22T22:42:07Z",
@@ -929,7 +923,7 @@
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 97,
+   "stars": 98,
    "pushedAt": "2026-12-21T20:09:32Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
@@ -946,16 +940,16 @@
    "description": "GTA VI (Xbox Series) native runtime for Windows - no game data included"
   },
   {
-   "repo": "DesertGamer/VIPort",
-   "stars": 80,
-   "pushedAt": "2026-11-26T15:39:59Z",
-   "description": "VIPort: independent, community-built project on the VIctory codebase. Runs GTA VI (Xbox) on Windows. Not playable yet, reaches the first cutscene. No game data."
-  },
-  {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 75,
-   "pushedAt": "2026-12-21T16:16:48Z",
+   "pushedAt": "2026-12-21T23:05:44Z",
    "description": "GTA VI PC - Türkçe Yama"
+  },
+  {
+   "repo": "DesertGamer/VIPort",
+   "stars": 69,
+   "pushedAt": "2026-11-26T15:39:59Z",
+   "description": "VIPort: independent, community-built project on the VIctory codebase. Runs GTA VI (Xbox) on Windows. Not playable yet, reaches the first cutscene. No game data."
   },
   {
    "repo": "viper-community/viper",
@@ -971,20 +965,20 @@
   },
   {
    "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 58,
+   "stars": 59,
    "pushedAt": "2026-12-21T16:46:46Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
    "repo": "VI-MP/VI-MP",
    "stars": 58,
-   "pushedAt": "2026-12-21T21:25:16Z",
+   "pushedAt": "2026-12-22T00:41:31Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-21T14:48:06Z",
+   "pushedAt": "2026-12-21T22:27:35Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1036,16 +1030,16 @@
    "description": "VIctory fork: an Xbox Series title (your own dump) on Windows. Based on codec-d/cool_fox at f4b48ad, with work taken in from avatarmanz/VIctory-7900XTX one comm"
   },
   {
+   "repo": "luannzin/port-gellhorn",
+   "stars": 29,
+   "pushedAt": "2026-12-13T22:03:23Z",
+   "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
+  },
+  {
    "repo": "shadany7824/LowVI",
    "stars": 28,
    "pushedAt": "2026-11-24T08:51:05Z",
    "description": "A project that targeting GTA VI running on low end PC. Based entirely on VIctory."
-  },
-  {
-   "repo": "luannzin/port-gellhorn",
-   "stars": 28,
-   "pushedAt": "2026-12-13T22:03:23Z",
-   "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
   },
   {
    "repo": "soldsawn/ps5-gta6-rawaim",
@@ -1091,15 +1085,9 @@
   },
   {
    "repo": "shitisix/native-victory-macos",
-   "stars": 22,
+   "stars": 23,
    "pushedAt": "2026-12-03T09:10:53Z",
    "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
-  },
-  {
-   "repo": "ZazaTsar/the-contractor",
-   "stars": 19,
-   "pushedAt": "2026-12-21T15:23:32Z",
-   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
   },
   {
    "repo": "Dathinel/victory-4gb",
@@ -1114,16 +1102,16 @@
    "description": "PlayStation Vita runtime for Xbox Series X|S (Vita3K core, UWP)"
   },
   {
+   "repo": "13flixzy12/Scarlett16",
+   "stars": 18,
+   "pushedAt": "2026-12-21T20:16:04Z",
+   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
+  },
+  {
    "repo": "MahanYTT/VIctory-MA",
    "stars": 18,
    "pushedAt": "2026-12-19T19:42:41Z",
    "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
-  },
-  {
-   "repo": "13flixzy12/Scarlett16",
-   "stars": 17,
-   "pushedAt": "2026-12-21T20:16:04Z",
-   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
   {
    "repo": "FQY55kai/ZJOU-VICTORY",
@@ -1233,7 +1221,7 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-21T21:26:53.057Z",
+  "updated": "2026-12-22T00:41:42.669Z",
   "ports": [
    {
     "repo": "VGLALALA/vodka-rdna",
@@ -1348,10 +1336,10 @@
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 892,
+    "total": 897,
     "cards": {
      "RTX 5070": {
-      "n": 73,
+      "n": 74,
       "fps": 30
      },
      "RTX 5080": {
@@ -1367,20 +1355,20 @@
       "fps": 40.5
      },
      "RTX 4060": {
-      "n": 34,
+      "n": 35,
       "fps": 25
      },
      "RTX 4070": {
       "n": 33,
       "fps": 28
      },
+     "RTX 3060": {
+      "n": 33,
+      "fps": 20
+     },
      "RTX 5090": {
       "n": 32,
       "fps": 49
-     },
-     "RTX 3060": {
-      "n": 32,
-      "fps": 20
      },
      "RTX 5060 Ti": {
       "n": 31,
@@ -1704,22 +1692,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-21T21:22:13.925Z",
+  "updated": "2026-12-22T00:37:31.443Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
     "n": 45,
-    "fps": 26.2,
-    "score": 86.7,
+    "fps": 26.3,
+    "score": 86.8,
     "testers": 42,
-    "counts": true
-   },
-   {
-    "repo": "Praisser/DarlingLucia",
-    "n": 46,
-    "fps": 26.6,
-    "score": 92.5,
-    "testers": 40,
     "counts": true
    },
    {
@@ -1733,17 +1713,17 @@
    {
     "repo": "larpcity/larp",
     "n": 855,
-    "fps": 23.7,
-    "score": 87.4,
+    "fps": 23.8,
+    "score": 87.5,
     "testers": 853,
     "counts": true
    },
    {
     "repo": "skuza-oss/vodka",
-    "n": 907,
-    "fps": 30.4,
+    "n": 912,
+    "fps": 30.6,
     "score": 93.8,
-    "testers": 883,
+    "testers": 888,
     "counts": true
    },
    {
