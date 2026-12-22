@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:32:30.695Z",
+ "updated": "2026-12-22T15:27:31.907Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,7 +35,7 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 218,
-   "pushedAt": "2026-12-22T11:14:35.000Z",
+   "pushedAt": "2026-12-22T15:12:38.000Z",
    "license": null,
    "readmeHash": "252705a23cb4fc26",
    "readmeRawHash": "252705a23cb4fc26",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1692,
+   "stars": 1693,
    "pushedAt": "2026-12-22T11:24:28Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 341,
+   "stars": 340,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -576,7 +576,7 @@
   },
   "skuza-oss/vodka": {
    "state": "ok",
-   "stars": 17687,
+   "stars": 17847,
    "pushedAt": "2026-12-22T07:04:43Z",
    "license": "GPL-3.0",
    "readmeHash": "c1e2c283e961d900",
@@ -597,7 +597,7 @@
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
    "stars": 412,
-   "pushedAt": "2026-12-21T08:46:12Z",
+   "pushedAt": "2026-12-22T13:00:48Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
    "readmeRawHash": "e13f279917cfe790",
@@ -617,7 +617,7 @@
   },
   "VGLALALA/vodka-rdna": {
    "state": "ok",
-   "stars": 719,
+   "stars": 722,
    "pushedAt": "2026-12-22T00:18:44Z",
    "license": "GPL-3.0",
    "readmeHash": "7f5c2c37b8ad01b7",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 55,
-   "pushedAt": "2026-12-21T19:24:34Z",
+   "pushedAt": "2026-12-22T12:40:54Z",
    "license": "GPL-3.0",
    "readmeHash": "8d8489ad59b9ffe3",
    "readmeRawHash": "8d8489ad59b9ffe3",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 538,
+   "stars": 539,
    "pushedAt": "2026-12-22T05:36:51Z",
    "license": "GPL-3.0",
    "readmeHash": "b243a5cc5800150c",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 63,
-   "pushedAt": "2026-12-22T12:03:01Z",
+   "pushedAt": "2026-12-22T12:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "5eb327a48f16f9ed",
    "readmeRawHash": "5eb327a48f16f9ed",
@@ -869,7 +869,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 597,
+   "stars": 598,
    "pushedAt": "2026-12-21T20:45:41Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -893,14 +893,14 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 172,
-   "pushedAt": "2026-12-22T12:27:37Z",
+   "stars": 173,
+   "pushedAt": "2026-12-22T15:23:48Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
    "repo": "rockstche/rockstche",
    "stars": 158,
-   "pushedAt": "2026-12-22T05:48:49Z",
+   "pushedAt": "2026-12-22T14:28:45Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
   {
@@ -917,21 +917,21 @@
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 100,
-   "pushedAt": "2026-12-22T11:58:04Z",
+   "stars": 99,
+   "pushedAt": "2026-12-22T15:24:17Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
+  },
+  {
+   "repo": "APOTHEKKER/GrandTheftMenu",
+   "stars": 99,
+   "pushedAt": "2026-12-20T22:16:05Z",
+   "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
    "repo": "drycheetah84/TomBox",
    "stars": 99,
    "pushedAt": "2026-11-22T22:42:07Z",
    "description": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly"
-  },
-  {
-   "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 98,
-   "pushedAt": "2026-12-20T22:16:05Z",
-   "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
    "repo": "rorodev6/victory",
@@ -966,7 +966,7 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 60,
-   "pushedAt": "2026-12-22T11:54:17Z",
+   "pushedAt": "2026-12-22T15:06:36Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -1008,7 +1008,7 @@
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 33,
-   "pushedAt": "2026-12-21T07:18:44Z",
+   "pushedAt": "2026-12-22T13:51:07Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
@@ -1055,7 +1055,7 @@
   },
   {
    "repo": "xSavunBeyHD/Nextena",
-   "stars": 25,
+   "stars": 26,
    "pushedAt": "2026-12-06T18:36:15Z",
    "description": "AMD Radeon & 8 GB VRAM / 16 GB RAM focused fork of the VIctory Xbox Series (Scarlett) D3D12 compatibility layer"
   },
@@ -1221,20 +1221,16 @@
   }
  ],
  "lab": {
-  "updated": "2026-12-22T12:32:30.528Z",
+  "updated": "2026-12-22T15:27:31.763Z",
   "ports": [
    {
     "repo": "VGLALALA/vodka-rdna",
     "name": "vodka-rdna",
-    "total": 119,
+    "total": 115,
     "cards": {
      "RX 9070 XT": {
       "n": 21,
       "fps": 38.7
-     },
-     "RX 6700 XT": {
-      "n": 11,
-      "fps": 28
      },
      "RX 7800 XT": {
       "n": 9,
@@ -1243,6 +1239,10 @@
      "RX 9060 XT": {
       "n": 8,
       "fps": 30
+     },
+     "RX 6700 XT": {
+      "n": 7,
+      "fps": 28
      },
      "RX 6800 XT": {
       "n": 6,
@@ -1281,15 +1281,15 @@
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 55,
+    "total": 52,
     "cards": {
      "RX 6600": {
       "n": 10,
       "fps": 22.5
      },
      "RX 7600": {
-      "n": 6,
-      "fps": 28.5
+      "n": 7,
+      "fps": 30
      },
      "RX 9060 XT": {
       "n": 4,
@@ -1323,20 +1323,20 @@
       "n": 2,
       "fps": 13.8
      },
-     "RTX 4060": {
-      "n": 2,
-      "fps": 13.5
-     },
      "RTX 5090": {
       "n": 1,
       "fps": 43
+     },
+     "RX 7900 GRE": {
+      "n": 1,
+      "fps": 38
      }
     }
    },
    {
     "repo": "skuza-oss/vodka",
     "name": "VODKA",
-    "total": 906,
+    "total": 901,
     "cards": {
      "RTX 5070": {
       "n": 75,
@@ -1351,20 +1351,16 @@
       "fps": 37
      },
      "RX 9070 XT": {
-      "n": 45,
-      "fps": 40.5
-     },
-     "RTX 4060": {
-      "n": 35,
-      "fps": 25
-     },
-     "RTX 4070": {
-      "n": 33,
-      "fps": 28
+      "n": 46,
+      "fps": 40.8
      },
      "RTX 3060": {
-      "n": 33,
+      "n": 34,
       "fps": 20
+     },
+     "RTX 4060": {
+      "n": 33,
+      "fps": 25
      },
      "RTX 5090": {
       "n": 32,
@@ -1374,32 +1370,32 @@
       "n": 32,
       "fps": 29
      },
+     "RTX 4070": {
+      "n": 32,
+      "fps": 28.5
+     },
      "RTX 4070 Super": {
       "n": 28,
       "fps": 28.2
      },
+     "RTX 3060 Ti": {
+      "n": 26,
+      "fps": 25.2
+     },
      "RTX 3080": {
       "n": 25,
       "fps": 28
-     },
-     "RTX 3060 Ti": {
-      "n": 25,
-      "fps": 25
      }
     }
    },
    {
     "repo": "SandBar-developer/VIctory-SandBar",
     "name": "VIctory-SandBar",
-    "total": 5,
+    "total": 4,
     "cards": {
      "RTX 5080": {
       "n": 1,
       "fps": 21.4
-     },
-     "RTX 4070": {
-      "n": 1,
-      "fps": 14
      },
      "RX 9070 XT": {
       "n": 1,
@@ -1410,7 +1406,7 @@
    {
     "repo": "larpcity/larp",
     "name": "LarpCity (larp)",
-    "total": 857,
+    "total": 856,
     "cards": {
      "RTX 5080": {
       "n": 86,
@@ -1445,7 +1441,7 @@
       "fps": 24
      },
      "RTX 3060": {
-      "n": 25,
+      "n": 26,
       "fps": 15
      },
      "RTX 4080 Super": {
@@ -1463,64 +1459,9 @@
     }
    },
    {
-    "repo": "JustNowaa/JustCity",
-    "name": "JustCity",
-    "total": 26,
-    "cards": {
-     "RTX 5080": {
-      "n": 4,
-      "fps": 26.2
-     },
-     "RTX 5070 Ti": {
-      "n": 3,
-      "fps": 19.4
-     },
-     "RTX 3070": {
-      "n": 2,
-      "fps": 13.5
-     },
-     "RX 9070 XT": {
-      "n": 2,
-      "fps": 9.4
-     },
-     "RTX 4070 Ti": {
-      "n": 1,
-      "fps": 50
-     },
-     "RTX 4080": {
-      "n": 1,
-      "fps": 28
-     },
-     "RX 7700 XT": {
-      "n": 1,
-      "fps": 25
-     },
-     "RX 9070": {
-      "n": 1,
-      "fps": 20
-     },
-     "RTX 5090": {
-      "n": 1,
-      "fps": 19
-     },
-     "RTX 3060": {
-      "n": 1,
-      "fps": 12
-     },
-     "RTX 3060 Ti": {
-      "n": 1,
-      "fps": 11.7
-     },
-     "RTX 5070": {
-      "n": 1,
-      "fps": 11.1
-     }
-    }
-   },
-   {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 36,
+    "total": 33,
     "cards": {
      "RTX 5080": {
       "n": 4,
@@ -1575,7 +1516,7 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 39,
+    "total": 38,
     "cards": {
      "RX 9070 XT": {
       "n": 17,
@@ -1630,7 +1571,7 @@
    {
     "repo": "bymsec/victory-rx580",
     "name": "Old Wolf (victory-rx580)",
-    "total": 12,
+    "total": 10,
     "cards": {
      "RX 9070 XT": {
       "n": 2,
@@ -1640,10 +1581,6 @@
       "n": 1,
       "fps": 300
      },
-     "RTX 5060": {
-      "n": 1,
-      "fps": 33
-     },
      "RX 9070": {
       "n": 1,
       "fps": 19
@@ -1651,17 +1588,13 @@
      "RX 7600": {
       "n": 1,
       "fps": 14
-     },
-     "RX 6700 XT": {
-      "n": 1,
-      "fps": 13
      }
     }
    },
    {
     "repo": "Kiloutre/kilo-nvidia",
     "name": "kilo-nvidia",
-    "total": 9,
+    "total": 8,
     "cards": {
      "RTX 5080": {
       "n": 2,
@@ -1684,54 +1617,46 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-22T12:22:05.574Z",
+  "updated": "2026-12-22T15:22:05.870Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
     "n": 45,
-    "fps": 25.3,
-    "score": 87.5,
-    "testers": 40,
-    "counts": true
-   },
-   {
-    "repo": "JustNowaa/JustCity",
-    "n": 29,
-    "fps": null,
-    "score": 0,
-    "testers": 26,
+    "fps": 25.4,
+    "score": 87.6,
+    "testers": 38,
     "counts": true
    },
    {
     "repo": "larpcity/larp",
     "n": 856,
-    "fps": 23.5,
-    "score": 87.2,
-    "testers": 852,
+    "fps": 23.2,
+    "score": 86.7,
+    "testers": 851,
     "counts": true
    },
    {
     "repo": "skuza-oss/vodka",
-    "n": 933,
-    "fps": 30,
+    "n": 936,
+    "fps": 30.2,
     "score": 94.1,
-    "testers": 902,
+    "testers": 892,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 64,
+    "n": 65,
     "fps": 21.4,
     "score": 86.4,
-    "testers": 55,
+    "testers": 51,
     "counts": true
    },
    {
     "repo": "VGLALALA/vodka-rdna",
     "n": 131,
     "fps": 32,
-    "score": 92.7,
-    "testers": 119,
+    "score": 92.4,
+    "testers": 114,
     "counts": true
    }
   ]
