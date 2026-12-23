@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:32:44.574Z",
+ "updated": "2026-12-23T15:27:07.012Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 820,
+   "stars": 824,
    "pushedAt": "2026-12-22T21:41:29Z",
    "license": "GPL-3.0",
    "readmeHash": "6dd82a49274f1e1f",
@@ -597,7 +597,7 @@
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
    "stars": 410,
-   "pushedAt": "2026-12-23T02:01:29Z",
+   "pushedAt": "2026-12-23T12:55:36Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
    "readmeRawHash": "e13f279917cfe790",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 56,
-   "pushedAt": "2026-12-23T11:10:36Z",
+   "pushedAt": "2026-12-23T14:36:01Z",
    "license": "GPL-3.0",
    "readmeHash": "e5c8f6bbc67f744b",
    "readmeRawHash": "e5c8f6bbc67f744b",
@@ -647,7 +647,7 @@
   },
   "VictoryX-dev/Revive": {
    "state": "ok",
-   "stars": 65,
+   "stars": 66,
    "pushedAt": "2026-12-22T12:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "5eb327a48f16f9ed",
@@ -918,12 +918,12 @@
   {
    "repo": "dliedke/gta6master-vodka",
    "stars": 112,
-   "pushedAt": "2026-12-22T22:22:51Z",
+   "pushedAt": "2026-12-23T15:07:31Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 105,
+   "stars": 106,
    "pushedAt": "2026-12-20T22:16:05Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -959,8 +959,8 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 62,
-   "pushedAt": "2026-12-23T12:25:50Z",
+   "stars": 63,
+   "pushedAt": "2026-12-23T14:41:59Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -978,7 +978,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-23T06:59:44Z",
+   "pushedAt": "2026-12-23T14:47:37Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -994,16 +994,16 @@
    "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on V"
   },
   {
+   "repo": "StuartVoid/dualsense-ps5-compatibility",
+   "stars": 43,
+   "pushedAt": "2026-12-23T01:28:21Z",
+   "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
+  },
+  {
    "repo": "emelin2004/rpcs3-xbox",
    "stars": 43,
    "pushedAt": "2026-11-18T14:52:36Z",
    "description": "Unofficial proof-of-concept port of the RPCS3 PS3 emulator to Xbox Series X|S (UWP, Dev Mode)"
-  },
-  {
-   "repo": "StuartVoid/dualsense-ps5-compatibility",
-   "stars": 41,
-   "pushedAt": "2026-12-23T01:28:21Z",
-   "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
   },
   {
    "repo": "Linox-IDK/LNX-xsp",
@@ -1014,7 +1014,7 @@
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 34,
-   "pushedAt": "2026-12-22T18:31:32Z",
+   "pushedAt": "2026-12-23T13:38:16Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
@@ -1074,7 +1074,7 @@
   {
    "repo": "Lanza17/VIctory-GTX1060-ES",
    "stars": 25,
-   "pushedAt": "2026-12-23T10:49:41Z",
+   "pushedAt": "2026-12-23T13:00:49Z",
    "description": "Modo ULTRA POTATO en espanol para VIctory (Xbox Series -> PC): resucitando la vieja GTX 1060 6 GB (2016), GTX 1660, RTX 2060 y 16 GB RAM (4x FPS, 0 crashes)"
   },
   {
@@ -1090,16 +1090,16 @@
    "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
   },
   {
+   "repo": "ZazaTsar/the-contractor",
+   "stars": 23,
+   "pushedAt": "2026-12-22T01:23:43Z",
+   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
+  },
+  {
    "repo": "shitisix/native-victory-macos",
    "stars": 23,
    "pushedAt": "2026-12-03T09:10:53Z",
    "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
-  },
-  {
-   "repo": "ZazaTsar/the-contractor",
-   "stars": 22,
-   "pushedAt": "2026-12-22T01:23:43Z",
-   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
   },
   {
    "repo": "Dathinel/victory-4gb",
@@ -1126,16 +1126,16 @@
    "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
   {
+   "repo": "mikakod/MKTrainerVI",
+   "stars": 16,
+   "pushedAt": "2026-12-21T18:42:46Z",
+   "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
+  },
+  {
    "repo": "FQY55kai/ZJOU-VICTORY",
    "stars": 15,
    "pushedAt": "2026-11-27T14:09:02Z",
    "description": "GTA VI Xbox Series on Windows - fxceless fork + ported shader fixes (permlanex16, interpolation halves)"
-  },
-  {
-   "repo": "mikakod/MKTrainerVI",
-   "stars": 15,
-   "pushedAt": "2026-12-21T18:42:46Z",
-   "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
   },
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
@@ -1150,6 +1150,12 @@
    "description": "Experimental Xbox Series X|S Emulator for macOS"
   },
   {
+   "repo": "noburuboer/gta6-no-honor",
+   "stars": 14,
+   "pushedAt": "2026-12-23T12:05:20Z",
+   "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
+  },
+  {
    "repo": "JozefDeTremmerie/CCS03",
    "stars": 14,
    "pushedAt": "2026-11-27T12:21:36Z",
@@ -1160,12 +1166,6 @@
    "stars": 14,
    "pushedAt": "2026-11-30T12:36:17Z",
    "description": "GTA VI Xbox emulator patches for AMD Polaris (RX 560 XT / GCN 4): mesh emulation, GFX10 shader translation, PresentX compositing, memory fixes. Source only - no"
-  },
-  {
-   "repo": "noburuboer/gta6-no-honor",
-   "stars": 13,
-   "pushedAt": "2026-12-23T12:05:20Z",
-   "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
   },
   {
    "repo": "TeoAra/ArcLab",
@@ -1212,7 +1212,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-23T12:32:44.395Z",
+  "updated": "2026-12-23T15:27:06.848Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1309,13 +1309,13 @@
       "n": 2,
       "fps": 25.3
      },
-     "RTX 3060": {
-      "n": 2,
-      "fps": 23.5
-     },
      "RTX 3080": {
       "n": 2,
       "fps": 22.5
+     },
+     "RTX 3060": {
+      "n": 2,
+      "fps": 22
      },
      "RTX 5070 Ti": {
       "n": 1,
@@ -1443,21 +1443,29 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-23T12:22:05.476Z",
+  "updated": "2026-12-23T15:22:04.921Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
-    "n": 46,
-    "fps": 25.6,
-    "score": 87.5,
-    "testers": 39,
+    "n": 47,
+    "fps": 25.7,
+    "score": 87.9,
+    "testers": 40,
+    "counts": true
+   },
+   {
+    "repo": "Praisser/DarlingLucia",
+    "n": 48,
+    "fps": 26.3,
+    "score": 93.3,
+    "testers": 36,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
     "n": 68,
-    "fps": 20.9,
-    "score": 85.7,
+    "fps": 21,
+    "score": 85.8,
     "testers": 55,
     "counts": true
    }
