@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:30:11.501Z",
+ "updated": "2026-12-23T06:35:30.393Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1692,
-   "pushedAt": "2026-12-22T23:27:50Z",
+   "pushedAt": "2026-12-23T06:29:41Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 807,
+   "stars": 808,
    "pushedAt": "2026-12-22T21:41:29Z",
    "license": "GPL-3.0",
    "readmeHash": "6dd82a49274f1e1f",
@@ -627,7 +627,7 @@
   },
   "Praisser/DarlingLucia": {
    "state": "ok",
-   "stars": 55,
+   "stars": 56,
    "pushedAt": "2026-12-22T18:37:53Z",
    "license": "GPL-3.0",
    "readmeHash": "e5c8f6bbc67f744b",
@@ -637,13 +637,13 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 545,
-   "pushedAt": "2026-12-23T01:48:23Z",
+   "stars": 547,
+   "pushedAt": "2026-12-23T06:26:55Z",
    "license": "GPL-3.0",
-   "readmeHash": "b243a5cc5800150c",
-   "readmeRawHash": "b243a5cc5800150c",
+   "readmeHash": "a51a232f499ee5ed",
+   "readmeRawHash": "a51a232f499ee5ed",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-20T03:28:44.594Z"
+   "readmeChangedAt": "2026-12-23T06:35:19.470Z"
   },
   "VictoryX-dev/Revive": {
    "state": "ok",
@@ -869,7 +869,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 602,
+   "stars": 603,
    "pushedAt": "2026-12-22T20:44:35Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -894,7 +894,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 180,
-   "pushedAt": "2026-12-23T01:46:55Z",
+   "pushedAt": "2026-12-23T05:27:57Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -905,7 +905,7 @@
   },
   {
    "repo": "XboxEmulationHub/XBSX2",
-   "stars": 144,
+   "stars": 145,
    "pushedAt": "2026-11-01T21:57:20Z",
    "description": "XBSX2 UWP/WinRT - The PlayStation 2 Emulator for Xbox Series/Xbox One"
   },
@@ -917,13 +917,13 @@
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 105,
+   "stars": 107,
    "pushedAt": "2026-12-22T22:22:51Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 102,
+   "stars": 104,
    "pushedAt": "2026-12-20T22:16:05Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -942,7 +942,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 77,
-   "pushedAt": "2026-12-22T23:34:24Z",
+   "pushedAt": "2026-12-23T03:40:20Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -960,7 +960,7 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 62,
-   "pushedAt": "2026-12-23T03:16:45Z",
+   "pushedAt": "2026-12-23T06:31:47Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -1000,6 +1000,12 @@
    "description": "Unofficial proof-of-concept port of the RPCS3 PS3 emulator to Xbox Series X|S (UWP, Dev Mode)"
   },
   {
+   "repo": "StuartVoid/dualsense-ps5-compatibility",
+   "stars": 37,
+   "pushedAt": "2026-12-23T01:28:21Z",
+   "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
+  },
+  {
    "repo": "Linox-IDK/LNX-xsp",
    "stars": 37,
    "pushedAt": "2026-12-17T22:06:55Z",
@@ -1010,12 +1016,6 @@
    "stars": 34,
    "pushedAt": "2026-12-22T18:31:32Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
-  },
-  {
-   "repo": "StuartVoid/dualsense-ps5-compatibility",
-   "stars": 33,
-   "pushedAt": "2026-12-23T01:28:21Z",
-   "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
   },
   {
    "repo": "IAmNotSiob/leonida-ce",
@@ -1140,7 +1140,7 @@
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 15,
-   "pushedAt": "2026-12-23T02:35:11Z",
+   "pushedAt": "2026-12-23T06:25:50Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1176,7 +1176,7 @@
   {
    "repo": "Dev-gu/Riptide",
    "stars": 11,
-   "pushedAt": "2026-12-23T01:53:02Z",
+   "pushedAt": "2026-12-23T04:51:06Z",
    "description": "All-in-one GTA VI story-mode mod menu for LARP and darner: Builder Mode, spawner live previews, Superhuman, teleports, ESP and hitboxes, world effects."
   },
   {
@@ -1212,12 +1212,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-23T03:30:11.354Z",
+  "updated": "2026-12-23T06:35:30.250Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 55,
+    "total": 56,
     "cards": {
      "RX 6600": {
       "n": 12,
@@ -1287,7 +1287,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 34,
+    "total": 35,
     "cards": {
      "RTX 5080": {
       "n": 4,
@@ -1309,6 +1309,10 @@
       "n": 2,
       "fps": 25.3
      },
+     "RTX 3060": {
+      "n": 2,
+      "fps": 23.5
+     },
      "RTX 3080": {
       "n": 2,
       "fps": 22.5
@@ -1329,10 +1333,6 @@
       "n": 1,
       "fps": 30.2
      },
-     "RTX 3060": {
-      "n": 1,
-      "fps": 30
-     },
      "RTX 4080 Super": {
       "n": 1,
       "fps": 29.9
@@ -1342,7 +1342,7 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 38,
+    "total": 39,
     "cards": {
      "RX 9070 XT": {
       "n": 17,
@@ -1372,6 +1372,10 @@
       "n": 1,
       "fps": 28.8
      },
+     "RTX 3060": {
+      "n": 1,
+      "fps": 28
+     },
      "RX 9060 XT": {
       "n": 1,
       "fps": 25
@@ -1387,10 +1391,6 @@
      "RTX 3090": {
       "n": 1,
       "fps": 22.8
-     },
-     "RTX 4070": {
-      "n": 1,
-      "fps": 22.1
      }
     }
    },
@@ -1443,22 +1443,22 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-23T03:22:31.440Z",
+  "updated": "2026-12-23T06:22:04.475Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
-    "n": 45,
-    "fps": 25.8,
-    "score": 88,
-    "testers": 38,
+    "n": 46,
+    "fps": 25.9,
+    "score": 88.1,
+    "testers": 39,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 67,
-    "fps": 20.8,
-    "score": 85.6,
-    "testers": 54,
+    "n": 68,
+    "fps": 20.7,
+    "score": 85.5,
+    "testers": 55,
     "counts": true
    }
   ]
