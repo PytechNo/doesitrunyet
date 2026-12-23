@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:27:07.012Z",
+ "updated": "2026-12-23T18:30:18.717Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -165,7 +165,7 @@
   },
   "ToLIManl/VIctory-Hydra": {
    "state": "ok",
-   "stars": 203,
+   "stars": 202,
    "pushedAt": "2026-12-07T20:50:11Z",
    "license": "GPL-3.0",
    "readmeHash": "442e8e82861a2904",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 824,
+   "stars": 825,
    "pushedAt": "2026-12-22T21:41:29Z",
    "license": "GPL-3.0",
    "readmeHash": "6dd82a49274f1e1f",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 203,
+   "stars": 204,
    "pushedAt": "2026-12-18T19:20:30Z",
    "license": "NOASSERTION",
    "readmeHash": "4aebf36e096da3df",
@@ -325,7 +325,7 @@
   },
   "Dipuuu111/VIctory-NVIDIA-Lite": {
    "state": "ok",
-   "stars": 56,
+   "stars": 55,
    "pushedAt": "2026-12-20T20:06:10Z",
    "license": "GPL-3.0",
    "readmeHash": "f53d0c02a0a689ee",
@@ -627,8 +627,8 @@
   },
   "Praisser/DarlingLucia": {
    "state": "ok",
-   "stars": 56,
-   "pushedAt": "2026-12-23T14:36:01Z",
+   "stars": 57,
+   "pushedAt": "2026-12-23T18:28:23Z",
    "license": "GPL-3.0",
    "readmeHash": "e5c8f6bbc67f744b",
    "readmeRawHash": "e5c8f6bbc67f744b",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 548,
+   "stars": 555,
    "pushedAt": "2026-12-23T12:25:55Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -875,7 +875,7 @@
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 331,
+   "stars": 332,
    "pushedAt": "2026-12-20T17:22:39Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -893,7 +893,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 184,
+   "stars": 186,
    "pushedAt": "2026-12-23T05:27:57Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -917,13 +917,13 @@
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 112,
-   "pushedAt": "2026-12-23T15:07:31Z",
+   "stars": 115,
+   "pushedAt": "2026-12-23T16:11:09Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 106,
+   "stars": 107,
    "pushedAt": "2026-12-20T22:16:05Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -942,7 +942,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 77,
-   "pushedAt": "2026-12-23T10:56:39Z",
+   "pushedAt": "2026-12-23T17:54:22Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -953,14 +953,14 @@
   },
   {
    "repo": "viper-community/viper",
-   "stars": 67,
+   "stars": 68,
    "pushedAt": "2026-12-17T00:09:27Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 63,
-   "pushedAt": "2026-12-23T14:41:59Z",
+   "stars": 65,
+   "pushedAt": "2026-12-23T17:38:11Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -982,6 +982,12 @@
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
+   "repo": "StuartVoid/dualsense-ps5-compatibility",
+   "stars": 48,
+   "pushedAt": "2026-12-23T01:28:21Z",
+   "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
+  },
+  {
    "repo": "vampiiblood/scarlett-layer",
    "stars": 48,
    "pushedAt": "2026-11-24T00:30:36Z",
@@ -992,12 +998,6 @@
    "stars": 43,
    "pushedAt": "2026-12-01T06:29:41Z",
    "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on V"
-  },
-  {
-   "repo": "StuartVoid/dualsense-ps5-compatibility",
-   "stars": 43,
-   "pushedAt": "2026-12-23T01:28:21Z",
-   "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
   },
   {
    "repo": "emelin2004/rpcs3-xbox",
@@ -1074,7 +1074,7 @@
   {
    "repo": "Lanza17/VIctory-GTX1060-ES",
    "stars": 25,
-   "pushedAt": "2026-12-23T13:00:49Z",
+   "pushedAt": "2026-12-23T17:11:35Z",
    "description": "Modo ULTRA POTATO en espanol para VIctory (Xbox Series -> PC): resucitando la vieja GTX 1060 6 GB (2016), GTX 1660, RTX 2060 y 16 GB RAM (4x FPS, 0 crashes)"
   },
   {
@@ -1140,7 +1140,7 @@
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 15,
-   "pushedAt": "2026-12-23T10:41:57Z",
+   "pushedAt": "2026-12-23T17:40:12Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1212,7 +1212,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-23T15:27:06.848Z",
+  "updated": "2026-12-23T18:30:18.614Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1287,11 +1287,11 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 36,
+    "total": 37,
     "cards": {
      "RTX 5080": {
-      "n": 4,
-      "fps": 33.4
+      "n": 5,
+      "fps": 30.5
      },
      "RX 9070 XT": {
       "n": 3,
@@ -1443,29 +1443,29 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-23T15:22:04.921Z",
+  "updated": "2026-12-23T18:22:05.405Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
     "n": 47,
-    "fps": 25.7,
+    "fps": 25.9,
     "score": 87.9,
     "testers": 40,
     "counts": true
    },
    {
     "repo": "Praisser/DarlingLucia",
-    "n": 48,
-    "fps": 26.3,
-    "score": 93.3,
-    "testers": 36,
+    "n": 49,
+    "fps": 25.6,
+    "score": 90.7,
+    "testers": 37,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
     "n": 68,
-    "fps": 21,
-    "score": 85.8,
+    "fps": 21.1,
+    "score": 85.9,
     "testers": 55,
     "counts": true
    }
