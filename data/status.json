@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:30:18.717Z",
+ "updated": "2026-12-23T21:26:27.285Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1692,
+   "stars": 1693,
    "pushedAt": "2026-12-23T07:39:01Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 825,
+   "stars": 826,
    "pushedAt": "2026-12-22T21:41:29Z",
    "license": "GPL-3.0",
    "readmeHash": "6dd82a49274f1e1f",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 57,
-   "pushedAt": "2026-12-23T18:28:23Z",
+   "pushedAt": "2026-12-23T19:31:57Z",
    "license": "GPL-3.0",
    "readmeHash": "e5c8f6bbc67f744b",
    "readmeRawHash": "e5c8f6bbc67f744b",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 555,
+   "stars": 560,
    "pushedAt": "2026-12-23T12:25:55Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -869,13 +869,13 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 604,
+   "stars": 605,
    "pushedAt": "2026-12-23T08:56:50Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 332,
+   "stars": 333,
    "pushedAt": "2026-12-20T17:22:39Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -923,8 +923,8 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 107,
-   "pushedAt": "2026-12-20T22:16:05Z",
+   "stars": 109,
+   "pushedAt": "2026-12-23T19:26:47Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
@@ -941,15 +941,9 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 77,
+   "stars": 79,
    "pushedAt": "2026-12-23T17:54:22Z",
    "description": "GTA VI PC - Türkçe Yama"
-  },
-  {
-   "repo": "DesertGamer/VIPort",
-   "stars": 69,
-   "pushedAt": "2026-11-26T15:39:59Z",
-   "description": "VIPort: independent, community-built project on the VIctory codebase. Runs GTA VI (Xbox) on Windows. Not playable yet, reaches the first cutscene. No game data."
   },
   {
    "repo": "viper-community/viper",
@@ -959,8 +953,8 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 65,
-   "pushedAt": "2026-12-23T17:38:11Z",
+   "stars": 66,
+   "pushedAt": "2026-12-23T21:26:05Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -978,13 +972,13 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-23T14:47:37Z",
+   "pushedAt": "2026-12-23T20:30:50Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
    "repo": "StuartVoid/dualsense-ps5-compatibility",
-   "stars": 48,
-   "pushedAt": "2026-12-23T01:28:21Z",
+   "stars": 55,
+   "pushedAt": "2026-12-23T21:12:45Z",
    "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
   },
   {
@@ -1006,15 +1000,9 @@
    "description": "Unofficial proof-of-concept port of the RPCS3 PS3 emulator to Xbox Series X|S (UWP, Dev Mode)"
   },
   {
-   "repo": "Linox-IDK/LNX-xsp",
-   "stars": 37,
-   "pushedAt": "2026-12-17T22:06:55Z",
-   "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files."
-  },
-  {
    "repo": "sunsetcomp/LarpX",
    "stars": 34,
-   "pushedAt": "2026-12-23T13:38:16Z",
+   "pushedAt": "2026-12-23T18:45:12Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
@@ -1028,6 +1016,12 @@
    "stars": 30,
    "pushedAt": "2026-12-13T22:03:23Z",
    "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
+  },
+  {
+   "repo": "DesertGamer/VIPort",
+   "stars": 30,
+   "pushedAt": "2026-11-26T15:39:59Z",
+   "description": "VIPort: independent, community-built project on the VIctory codebase. Runs GTA VI (Xbox) on Windows. Not playable yet, reaches the first cutscene. No game data."
   },
   {
    "repo": "davidkgriggs/XBOXSERIESish",
@@ -1114,21 +1108,21 @@
    "description": "PlayStation Vita runtime for Xbox Series X|S (Vita3K core, UWP)"
   },
   {
-   "repo": "MahanYTT/VIctory-MA",
-   "stars": 18,
-   "pushedAt": "2026-12-23T00:40:32Z",
-   "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
-  },
-  {
    "repo": "13flixzy12/Scarlett16",
    "stars": 17,
    "pushedAt": "2026-12-21T20:16:04Z",
    "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
   {
+   "repo": "MahanYTT/VIctory-MA",
+   "stars": 17,
+   "pushedAt": "2026-12-23T00:40:32Z",
+   "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
+  },
+  {
    "repo": "mikakod/MKTrainerVI",
    "stars": 16,
-   "pushedAt": "2026-12-21T18:42:46Z",
+   "pushedAt": "2026-12-23T19:33:45Z",
    "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
   },
   {
@@ -1140,7 +1134,7 @@
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 15,
-   "pushedAt": "2026-12-23T17:40:12Z",
+   "pushedAt": "2026-12-23T21:23:27Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1212,7 +1206,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-23T18:30:18.614Z",
+  "updated": "2026-12-23T21:26:27.136Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1443,13 +1437,13 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-23T18:22:05.405Z",
+  "updated": "2026-12-23T21:22:08.634Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
     "n": 47,
     "fps": 25.9,
-    "score": 87.9,
+    "score": 88.1,
     "testers": 40,
     "counts": true
    },
@@ -1457,7 +1451,7 @@
     "repo": "Praisser/DarlingLucia",
     "n": 49,
     "fps": 25.6,
-    "score": 90.7,
+    "score": 91.1,
     "testers": 37,
     "counts": true
    },
