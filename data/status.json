@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:32:15.118Z",
+ "updated": "2026-12-24T15:27:47.841Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 224,
+   "stars": 225,
    "pushedAt": "2026-12-24T05:37:43.000Z",
    "license": null,
    "readmeHash": "c9df2242853bb178",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 827,
+   "stars": 828,
    "pushedAt": "2026-12-22T21:41:29Z",
    "license": "GPL-3.0",
    "readmeHash": "6dd82a49274f1e1f",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 567,
-   "pushedAt": "2026-12-24T06:16:25Z",
+   "stars": 570,
+   "pushedAt": "2026-12-24T13:56:53Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -658,7 +658,7 @@
  },
  "candidates": [
   {
-   "repo": "EternalEXE/coroq",
+   "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
    "name": "coroq",
    "lab": "coroq"
   },
@@ -874,14 +874,14 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 611,
+   "stars": 613,
    "pushedAt": "2026-12-23T08:56:50Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
    "repo": "pixl27/ProjectReCity",
    "stars": 333,
-   "pushedAt": "2026-12-20T17:22:39Z",
+   "pushedAt": "2026-12-24T14:52:48Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
@@ -893,12 +893,12 @@
   {
    "repo": "JulianDr14/jadyx",
    "stars": 226,
-   "pushedAt": "2026-12-23T21:57:24Z",
+   "pushedAt": "2026-12-24T15:13:55Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 191,
+   "stars": 193,
    "pushedAt": "2026-12-24T03:55:15Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -921,15 +921,9 @@
    "description": "Runs an Xbox Series title natively on Windows: a compatibility layer. Fork of VIctory and victory-fork, developed and measured on an AMD Radeon RX 7800 XT."
   },
   {
-   "repo": "dliedke/gta6master-vodka",
-   "stars": 128,
-   "pushedAt": "2026-12-24T02:41:57Z",
-   "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
-  },
-  {
    "repo": "APOTHEKKER/GrandTheftMenu",
    "stars": 111,
-   "pushedAt": "2026-12-24T08:13:47Z",
+   "pushedAt": "2026-12-24T15:24:12Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
@@ -952,8 +946,8 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 71,
-   "pushedAt": "2026-12-24T12:30:50Z",
+   "stars": 72,
+   "pushedAt": "2026-12-24T15:14:05Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -963,20 +957,20 @@
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
   {
+   "repo": "AntiDajjal/m0-mod-menu",
+   "stars": 62,
+   "pushedAt": "2026-12-22T21:52:56Z",
+   "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
+  },
+  {
    "repo": "caiocpl/victory-low-end",
    "stars": 62,
    "pushedAt": "2026-12-16T22:57:16Z",
    "description": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)"
   },
   {
-   "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 61,
-   "pushedAt": "2026-12-22T21:52:56Z",
-   "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
-  },
-  {
    "repo": "StuartVoid/dualsense-ps5-compatibility",
-   "stars": 60,
+   "stars": 61,
    "pushedAt": "2026-12-23T21:12:45Z",
    "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
   },
@@ -1018,7 +1012,7 @@
   },
   {
    "repo": "luannzin/port-gellhorn",
-   "stars": 30,
+   "stars": 31,
    "pushedAt": "2026-12-13T22:03:23Z",
    "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
   },
@@ -1077,6 +1071,12 @@
    "description": "Eden (Nintendo Switch emulator) ported to UWP/WinRT for Xbox Series X|S Developer Mode. GPLv3. Fork of git.eden-emu.dev/eden-emu/eden."
   },
   {
+   "repo": "shitisix/native-victory-macos",
+   "stars": 24,
+   "pushedAt": "2026-12-03T09:10:53Z",
+   "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
+  },
+  {
    "repo": "real69xaros/victory-lowend-guide",
    "stars": 24,
    "pushedAt": "2026-12-02T11:46:27Z",
@@ -1089,10 +1089,10 @@
    "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
   },
   {
-   "repo": "shitisix/native-victory-macos",
-   "stars": 23,
-   "pushedAt": "2026-12-03T09:10:53Z",
-   "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
+   "repo": "Kindeeer/Local-Interactive",
+   "stars": 21,
+   "pushedAt": "2026-12-23T12:04:29Z",
+   "description": "Local-Interactive (formerly Local Achievements): 100% checklist, interactive map with GPS and achievements for GTA VI on PC (VODKA, LarpCity and other builds). "
   },
   {
    "repo": "Dathinel/victory-4gb",
@@ -1211,7 +1211,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-24T12:32:14.992Z",
+  "updated": "2026-12-24T15:27:47.717Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1224,7 +1224,7 @@
      },
      "RX 7600": {
       "n": 8,
-      "fps": 28.5
+      "fps": 31
      },
      "RX 9060 XT": {
       "n": 4,
@@ -1442,11 +1442,11 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 165,
+    "total": 166,
     "cards": {
      "RTX 5070 Ti": {
-      "n": 22,
-      "fps": 20.5
+      "n": 23,
+      "fps": 21
      },
      "RTX 5080": {
       "n": 17,
@@ -1497,14 +1497,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-24T12:22:06.674Z",
+  "updated": "2026-12-24T15:22:09.066Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 166,
+    "n": 167,
     "fps": null,
-    "score": 0,
-    "testers": 165,
+    "score": 3,
+    "testers": 166,
     "counts": true
    },
    {
@@ -1518,17 +1518,17 @@
    {
     "repo": "Praisser/DarlingLucia",
     "n": 50,
-    "fps": 25.2,
-    "score": 90.6,
+    "fps": 24.8,
+    "score": 90.5,
     "testers": 38,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 69,
-    "fps": 21.1,
-    "score": 85.9,
-    "testers": 56,
+    "n": 70,
+    "fps": 20.9,
+    "score": 85.4,
+    "testers": 57,
     "counts": true
    }
   ]
