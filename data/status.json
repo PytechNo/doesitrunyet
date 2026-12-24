@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:27:47.841Z",
+ "updated": "2026-12-24T18:29:12.554Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,7 +35,7 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 225,
-   "pushedAt": "2026-12-24T05:37:43.000Z",
+   "pushedAt": "2026-12-24T16:46:11.000Z",
    "license": null,
    "readmeHash": "c9df2242853bb178",
    "readmeRawHash": "c9df2242853bb178",
@@ -44,7 +44,7 @@
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 306,
+   "stars": 305,
    "pushedAt": "2026-12-09T19:39:04Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 409,
+   "stars": 408,
    "pushedAt": "2026-12-23T12:55:36Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 570,
-   "pushedAt": "2026-12-24T13:56:53Z",
+   "stars": 571,
+   "pushedAt": "2026-12-24T18:06:48Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -881,7 +881,7 @@
   {
    "repo": "pixl27/ProjectReCity",
    "stars": 333,
-   "pushedAt": "2026-12-24T14:52:48Z",
+   "pushedAt": "2026-12-24T16:03:23Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
@@ -893,13 +893,13 @@
   {
    "repo": "JulianDr14/jadyx",
    "stars": 226,
-   "pushedAt": "2026-12-24T15:13:55Z",
+   "pushedAt": "2026-12-24T16:31:18Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 193,
-   "pushedAt": "2026-12-24T03:55:15Z",
+   "stars": 194,
+   "pushedAt": "2026-12-24T18:23:32Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -911,7 +911,7 @@
   {
    "repo": "XboxEmulationHub/XBSX2",
    "stars": 145,
-   "pushedAt": "2026-11-01T21:57:20Z",
+   "pushedAt": "2026-12-24T16:24:15Z",
    "description": "XBSX2 UWP/WinRT - The PlayStation 2 Emulator for Xbox Series/Xbox One"
   },
   {
@@ -922,8 +922,8 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 111,
-   "pushedAt": "2026-12-24T15:24:12Z",
+   "stars": 113,
+   "pushedAt": "2026-12-24T15:34:18Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
@@ -941,13 +941,13 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 79,
-   "pushedAt": "2026-12-24T10:32:11Z",
+   "pushedAt": "2026-12-24T17:27:38Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 72,
-   "pushedAt": "2026-12-24T15:14:05Z",
+   "stars": 73,
+   "pushedAt": "2026-12-24T18:27:00Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -958,8 +958,8 @@
   },
   {
    "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 62,
-   "pushedAt": "2026-12-22T21:52:56Z",
+   "stars": 63,
+   "pushedAt": "2026-12-24T16:49:49Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
@@ -977,7 +977,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-24T08:36:10Z",
+   "pushedAt": "2026-12-24T16:16:43Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1001,7 +1001,7 @@
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 34,
-   "pushedAt": "2026-12-23T18:45:12Z",
+   "pushedAt": "2026-12-24T17:49:41Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
@@ -1107,12 +1107,6 @@
    "description": "PlayStation Vita runtime for Xbox Series X|S (Vita3K core, UWP)"
   },
   {
-   "repo": "13flixzy12/Scarlett16",
-   "stars": 17,
-   "pushedAt": "2026-12-21T20:16:04Z",
-   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
-  },
-  {
    "repo": "MahanYTT/VIctory-MA",
    "stars": 17,
    "pushedAt": "2026-12-23T22:47:58Z",
@@ -1129,6 +1123,12 @@
    "stars": 16,
    "pushedAt": "2026-12-23T21:32:12Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
+  },
+  {
+   "repo": "13flixzy12/Scarlett16",
+   "stars": 16,
+   "pushedAt": "2026-12-21T20:16:04Z",
+   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
   {
    "repo": "FQY55kai/ZJOU-VICTORY",
@@ -1175,7 +1175,7 @@
   {
    "repo": "Dev-gu/Riptide",
    "stars": 11,
-   "pushedAt": "2026-12-24T05:21:41Z",
+   "pushedAt": "2026-12-24T18:15:29Z",
    "description": "All-in-one GTA VI story-mode mod menu for LARP and darner: Builder Mode, spawner live previews, Superhuman, teleports, ESP and hitboxes, world effects."
   },
   {
@@ -1211,7 +1211,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-24T15:27:47.717Z",
+  "updated": "2026-12-24T18:29:12.430Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1497,7 +1497,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-24T15:22:09.066Z",
+  "updated": "2026-12-24T18:22:10.456Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -1518,7 +1518,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "n": 50,
-    "fps": 24.8,
+    "fps": 25.1,
     "score": 90.5,
     "testers": 38,
     "counts": true
@@ -1526,8 +1526,8 @@
    {
     "repo": "ka1qux/clancy-larp",
     "n": 70,
-    "fps": 20.9,
-    "score": 85.4,
+    "fps": 21.4,
+    "score": 86.1,
     "testers": 57,
     "counts": true
    }
