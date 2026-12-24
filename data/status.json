@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:29:12.554Z",
+ "updated": "2026-12-24T21:27:05.866Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 225,
-   "pushedAt": "2026-12-24T16:46:11.000Z",
+   "stars": 226,
+   "pushedAt": "2026-12-24T20:40:05.000Z",
    "license": null,
    "readmeHash": "c9df2242853bb178",
    "readmeRawHash": "c9df2242853bb178",
@@ -285,13 +285,13 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 828,
-   "pushedAt": "2026-12-22T21:41:29Z",
+   "stars": 829,
+   "pushedAt": "2026-12-24T18:33:48Z",
    "license": "GPL-3.0",
-   "readmeHash": "6dd82a49274f1e1f",
-   "readmeRawHash": "6dd82a49274f1e1f",
+   "readmeHash": "88b0919818c72876",
+   "readmeRawHash": "88b0919818c72876",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-23T00:42:04.681Z"
+   "readmeChangedAt": "2026-12-24T21:26:37.644Z"
   },
   "Androtim/MiniXS": {
    "state": "gone",
@@ -335,7 +335,7 @@
   },
   "vix0e0e/VIctory-LITE": {
    "state": "ok",
-   "stars": 472,
+   "stars": 471,
    "pushedAt": "2026-12-01T06:14:43Z",
    "license": "GPL-3.0",
    "readmeHash": "28df589c8797b7f1",
@@ -627,13 +627,13 @@
   },
   "Praisser/DarlingLucia": {
    "state": "ok",
-   "stars": 57,
-   "pushedAt": "2026-12-24T10:12:00Z",
+   "stars": 58,
+   "pushedAt": "2026-12-24T20:10:42Z",
    "license": "GPL-3.0",
-   "readmeHash": "e5c8f6bbc67f744b",
-   "readmeRawHash": "e5c8f6bbc67f744b",
+   "readmeHash": "7ab4d30ada7eeea6",
+   "readmeRawHash": "7ab4d30ada7eeea6",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-22T18:29:31.844Z"
+   "readmeChangedAt": "2026-12-24T21:26:51.887Z"
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
@@ -898,8 +898,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 194,
-   "pushedAt": "2026-12-24T18:23:32Z",
+   "stars": 195,
+   "pushedAt": "2026-12-24T21:23:15Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -940,14 +940,14 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 79,
+   "stars": 82,
    "pushedAt": "2026-12-24T17:27:38Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
    "stars": 73,
-   "pushedAt": "2026-12-24T18:27:00Z",
+   "pushedAt": "2026-12-24T21:06:23Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -963,16 +963,16 @@
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
+   "repo": "StuartVoid/dualsense-ps5-compatibility",
+   "stars": 62,
+   "pushedAt": "2026-12-23T21:12:45Z",
+   "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
+  },
+  {
    "repo": "caiocpl/victory-low-end",
    "stars": 62,
    "pushedAt": "2026-12-16T22:57:16Z",
    "description": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)"
-  },
-  {
-   "repo": "StuartVoid/dualsense-ps5-compatibility",
-   "stars": 61,
-   "pushedAt": "2026-12-23T21:12:45Z",
-   "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
   },
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
@@ -1065,6 +1065,12 @@
    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
   },
   {
+   "repo": "ZazaTsar/the-contractor",
+   "stars": 24,
+   "pushedAt": "2026-12-22T01:23:43Z",
+   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
+  },
+  {
    "repo": "juanresendiz813/eden-xbox",
    "stars": 24,
    "pushedAt": "2026-06-17T19:51:40Z",
@@ -1081,18 +1087,6 @@
    "stars": 24,
    "pushedAt": "2026-12-02T11:46:27Z",
    "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
-  },
-  {
-   "repo": "ZazaTsar/the-contractor",
-   "stars": 23,
-   "pushedAt": "2026-12-22T01:23:43Z",
-   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
-  },
-  {
-   "repo": "Kindeeer/Local-Interactive",
-   "stars": 21,
-   "pushedAt": "2026-12-23T12:04:29Z",
-   "description": "Local-Interactive (formerly Local Achievements): 100% checklist, interactive map with GPS and achievements for GTA VI on PC (VODKA, LarpCity and other builds). "
   },
   {
    "repo": "Dathinel/victory-4gb",
@@ -1211,7 +1205,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-24T18:29:12.430Z",
+  "updated": "2026-12-24T21:27:05.684Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1442,15 +1436,15 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 166,
+    "total": 168,
     "cards": {
      "RTX 5070 Ti": {
       "n": 23,
       "fps": 21
      },
      "RTX 5080": {
-      "n": 17,
-      "fps": 20.7
+      "n": 18,
+      "fps": 22
      },
      "RTX 5070": {
       "n": 17,
@@ -1497,14 +1491,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-24T18:22:10.456Z",
+  "updated": "2026-12-24T21:22:05.543Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 167,
+    "n": 169,
     "fps": null,
     "score": 3,
-    "testers": 166,
+    "testers": 168,
     "counts": true
    },
    {
