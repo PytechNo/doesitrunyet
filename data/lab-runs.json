@@ -5196,5 +5196,8 @@
   {"at":1797246000000,"gpu":"RTX 5070 Laptop","cpu":"Core i9-14900K","rt":"on","reached":"none","fps":null,"low":null},
   {"at":1797228000000,"gpu":"RX 9070 XT","cpu":"Ryzen 7 7700","rt":"on","reached":"playable","fps":42.7,"low":21.5},
   {"at":1797228000000,"gpu":"RX 7700 XT","cpu":"Core i5-12600KF","rt":"on","reached":"playable","fps":14.4,"low":5.8}
+ ],
+ "trustno1-coder/VIctory-NVIDIA": [
+
  ]
 }
