@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:29:47.839Z",
+ "updated": "2026-12-24T06:35:36.576Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,12 +35,12 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 222,
-   "pushedAt": "2026-12-24T02:47:59.000Z",
+   "pushedAt": "2026-12-24T05:37:43.000Z",
    "license": null,
-   "readmeHash": "40bbf638768c1b9a",
-   "readmeRawHash": "40bbf638768c1b9a",
+   "readmeHash": "c9df2242853bb178",
+   "readmeRawHash": "c9df2242853bb178",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-24T03:29:15.135Z"
+   "readmeChangedAt": "2026-12-24T06:34:58.879Z"
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1694,
-   "pushedAt": "2026-12-23T07:39:01Z",
+   "pushedAt": "2026-12-24T06:34:06Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -557,12 +557,12 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-23T06:48:19.000Z",
+   "pushedAt": "2026-12-24T04:40:32.000Z",
    "license": null,
-   "readmeHash": "8442ac23854411b8",
-   "readmeRawHash": "8442ac23854411b8",
+   "readmeHash": "a565cd92291d476b",
+   "readmeRawHash": "a565cd92291d476b",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-22T06:35:19.206Z"
+   "readmeChangedAt": "2026-12-24T06:35:19.747Z"
   },
   "iceboerg00/larp-amd": {
    "state": "dmca",
@@ -638,7 +638,7 @@
   "ka1qux/clancy-larp": {
    "state": "ok",
    "stars": 564,
-   "pushedAt": "2026-12-23T22:45:11Z",
+   "pushedAt": "2026-12-24T06:16:25Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -869,7 +869,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 607,
+   "stars": 609,
    "pushedAt": "2026-12-23T08:56:50Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -893,8 +893,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 188,
-   "pushedAt": "2026-12-23T05:27:57Z",
+   "stars": 189,
+   "pushedAt": "2026-12-24T03:55:15Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -917,13 +917,13 @@
   },
   {
    "repo": "dliedke/gta6master-vodka",
-   "stars": 115,
+   "stars": 119,
    "pushedAt": "2026-12-24T02:41:57Z",
    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port"
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 110,
+   "stars": 111,
    "pushedAt": "2026-12-23T19:26:47Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -948,7 +948,7 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 70,
-   "pushedAt": "2026-12-24T03:28:52Z",
+   "pushedAt": "2026-12-24T04:11:35Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -1170,7 +1170,7 @@
   {
    "repo": "Dev-gu/Riptide",
    "stars": 11,
-   "pushedAt": "2026-12-24T02:49:09Z",
+   "pushedAt": "2026-12-24T05:21:41Z",
    "description": "All-in-one GTA VI story-mode mod menu for LARP and darner: Builder Mode, spawner live previews, Superhuman, teleports, ESP and hitboxes, world effects."
   },
   {
@@ -1184,6 +1184,12 @@
    "stars": 10,
    "pushedAt": "2026-12-13T06:09:28Z",
    "description": "Field report and working configuration for VIctory (GTA VI Xbox build compatibility layer) on an Intel Arc B580: setup from scratch, switches that reach world f"
+  },
+  {
+   "repo": "EpicCrash05/victory-amd-6700xt",
+   "stars": 10,
+   "pushedAt": "2026-12-11T12:36:15Z",
+   "description": "VIctory, a compatibility layer for an Xbox Series title on Windows, tuned for the AMD RX 6700 XT: launcher, F1 settings menu, shaders made ahead. No game files."
   },
   {
    "repo": "samrat200626755/avatarmanz",
@@ -1200,20 +1206,20 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-24T03:29:47.711Z",
+  "updated": "2026-12-24T06:35:36.408Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 56,
+    "total": 57,
     "cards": {
      "RX 6600": {
       "n": 12,
       "fps": 22.5
      },
      "RX 7600": {
-      "n": 7,
-      "fps": 30
+      "n": 8,
+      "fps": 28.5
      },
      "RX 9060 XT": {
       "n": 4,
@@ -1275,11 +1281,11 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 37,
+    "total": 38,
     "cards": {
      "RTX 5080": {
-      "n": 5,
-      "fps": 30.5
+      "n": 6,
+      "fps": 30.3
      },
      "RX 9070 XT": {
       "n": 3,
@@ -1385,7 +1391,7 @@
    {
     "repo": "bymsec/victory-rx580",
     "name": "Old Wolf (victory-rx580)",
-    "total": 10,
+    "total": 11,
     "cards": {
      "RX 9070 XT": {
       "n": 2,
@@ -1486,7 +1492,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-24T03:22:07.099Z",
+  "updated": "2026-12-24T06:22:04.680Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -1499,25 +1505,25 @@
    {
     "repo": "VictoryX-dev/Revive",
     "n": 47,
-    "fps": 26.1,
-    "score": 88.1,
+    "fps": null,
+    "score": 27,
     "testers": 40,
     "counts": true
    },
    {
     "repo": "Praisser/DarlingLucia",
-    "n": 49,
-    "fps": 25.6,
-    "score": 90.2,
-    "testers": 37,
+    "n": 50,
+    "fps": 25.2,
+    "score": 90.6,
+    "testers": 38,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 68,
-    "fps": 21.1,
-    "score": 85.9,
-    "testers": 55,
+    "n": 69,
+    "fps": 21.2,
+    "score": 86,
+    "testers": 56,
     "counts": true
    }
   ]
