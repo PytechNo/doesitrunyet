@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:27:05.866Z",
+ "updated": "2026-12-25T00:42:28.855Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 226,
-   "pushedAt": "2026-12-24T20:40:05.000Z",
+   "stars": 228,
+   "pushedAt": "2026-12-24T22:35:47.000Z",
    "license": null,
    "readmeHash": "c9df2242853bb178",
    "readmeRawHash": "c9df2242853bb178",
@@ -44,7 +44,7 @@
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 305,
+   "stars": 304,
    "pushedAt": "2026-12-09T19:39:04Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 829,
+   "stars": 832,
    "pushedAt": "2026-12-24T18:33:48Z",
    "license": "GPL-3.0",
    "readmeHash": "88b0919818c72876",
@@ -516,7 +516,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 25,
-   "pushedAt": "2026-12-22T22:35:06Z",
+   "pushedAt": "2026-12-24T23:07:53Z",
    "license": "GPL-3.0",
    "readmeHash": "c270d4eb82e65a71",
    "readmeRawHash": "c270d4eb82e65a71",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 571,
+   "stars": 572,
    "pushedAt": "2026-12-24T18:06:48Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -741,11 +741,6 @@
    "repo": "cgz12345/larp-nomesh-patch",
    "name": "larp-nomesh-patch",
    "lab": "larp-nomesh-patch"
-  },
-  {
-   "repo": "neon-agi/tequila",
-   "name": "tequila",
-   "lab": "tequila"
   },
   {
    "repo": "arshiatxd/miamiVice",
@@ -892,14 +887,14 @@
   },
   {
    "repo": "JulianDr14/jadyx",
-   "stars": 226,
+   "stars": 227,
    "pushedAt": "2026-12-24T16:31:18Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 195,
-   "pushedAt": "2026-12-24T21:23:15Z",
+   "stars": 196,
+   "pushedAt": "2026-12-24T23:47:09Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -922,7 +917,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 113,
+   "stars": 114,
    "pushedAt": "2026-12-24T15:34:18Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -941,13 +936,13 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 82,
-   "pushedAt": "2026-12-24T17:27:38Z",
+   "pushedAt": "2026-12-24T22:12:39Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 73,
-   "pushedAt": "2026-12-24T21:06:23Z",
+   "stars": 74,
+   "pushedAt": "2026-12-25T00:16:07Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -964,7 +959,7 @@
   },
   {
    "repo": "StuartVoid/dualsense-ps5-compatibility",
-   "stars": 62,
+   "stars": 63,
    "pushedAt": "2026-12-23T21:12:45Z",
    "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
   },
@@ -977,7 +972,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-24T16:16:43Z",
+   "pushedAt": "2026-12-24T21:54:15Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1205,7 +1200,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-24T21:27:05.684Z",
+  "updated": "2026-12-25T00:42:28.734Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1436,7 +1431,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 168,
+    "total": 171,
     "cards": {
      "RTX 5070 Ti": {
       "n": 23,
@@ -1447,8 +1442,8 @@
       "fps": 22
      },
      "RTX 5070": {
-      "n": 17,
-      "fps": 15.4
+      "n": 18,
+      "fps": 17.2
      },
      "RTX 5090": {
       "n": 11,
@@ -1458,13 +1453,13 @@
       "n": 8,
       "fps": 27.5
      },
+     "RX 9070 XT": {
+      "n": 8,
+      "fps": 22.6
+     },
      "RTX 4070 Ti Super": {
       "n": 7,
       "fps": 27
-     },
-     "RX 9070 XT": {
-      "n": 7,
-      "fps": 21.2
      },
      "RTX 3090": {
       "n": 7,
@@ -1491,16 +1486,8 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-24T21:22:05.543Z",
+  "updated": "2026-12-25T00:37:10.490Z",
   "ports": [
-   {
-    "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 169,
-    "fps": null,
-    "score": 3,
-    "testers": 168,
-    "counts": true
-   },
    {
     "repo": "VictoryX-dev/Revive",
     "n": 47,
@@ -1512,16 +1499,16 @@
    {
     "repo": "Praisser/DarlingLucia",
     "n": 50,
-    "fps": 25.1,
-    "score": 90.5,
+    "fps": 24.9,
+    "score": 90.3,
     "testers": 38,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
     "n": 70,
-    "fps": 21.4,
-    "score": 86.1,
+    "fps": 22,
+    "score": 86.7,
     "testers": 57,
     "counts": true
    }
