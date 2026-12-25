@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:35:45.031Z",
+ "updated": "2026-12-25T09:28:18.130Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 232,
-   "pushedAt": "2026-12-25T03:38:04.000Z",
+   "stars": 237,
+   "pushedAt": "2026-12-25T08:56:27.000Z",
    "license": null,
    "readmeHash": "c9df2242853bb178",
    "readmeRawHash": "c9df2242853bb178",
@@ -235,8 +235,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1694,
-   "pushedAt": "2026-12-25T06:14:45Z",
+   "stars": 1695,
+   "pushedAt": "2026-12-25T07:47:25Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -335,7 +335,7 @@
   },
   "vix0e0e/VIctory-LITE": {
    "state": "ok",
-   "stars": 471,
+   "stars": 470,
    "pushedAt": "2026-12-01T06:14:43Z",
    "license": "GPL-3.0",
    "readmeHash": "28df589c8797b7f1",
@@ -627,7 +627,7 @@
   },
   "Praisser/DarlingLucia": {
    "state": "ok",
-   "stars": 59,
+   "stars": 60,
    "pushedAt": "2026-12-25T06:26:45Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 572,
+   "stars": 574,
    "pushedAt": "2026-12-24T18:06:48Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -886,7 +886,7 @@
   },
   {
    "repo": "sammwyy/xvalkyrie",
-   "stars": 254,
+   "stars": 255,
    "pushedAt": "2026-12-04T08:43:16Z",
    "description": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux"
   },
@@ -899,7 +899,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 200,
-   "pushedAt": "2026-12-25T06:33:31Z",
+   "pushedAt": "2026-12-25T09:14:59Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -940,20 +940,20 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 82,
+   "stars": 83,
    "pushedAt": "2026-12-25T02:35:22Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
    "stars": 74,
-   "pushedAt": "2026-12-25T05:02:26Z",
+   "pushedAt": "2026-12-25T07:10:48Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
    "repo": "viper-community/viper",
    "stars": 68,
-   "pushedAt": "2026-12-17T00:09:27Z",
+   "pushedAt": "2026-12-25T07:10:31Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
   {
@@ -1101,10 +1101,10 @@
    "description": "PlayStation Vita runtime for Xbox Series X|S (Vita3K core, UWP)"
   },
   {
-   "repo": "MahanYTT/VIctory-MA",
+   "repo": "13flixzy12/Scarlett16",
    "stars": 17,
-   "pushedAt": "2026-12-23T22:47:58Z",
-   "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
+   "pushedAt": "2026-12-21T20:16:04Z",
+   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
   {
    "repo": "mikakod/MKTrainerVI",
@@ -1119,10 +1119,16 @@
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
-   "repo": "13flixzy12/Scarlett16",
+   "repo": "MahanYTT/VIctory-MA",
    "stars": 16,
-   "pushedAt": "2026-12-21T20:16:04Z",
-   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
+   "pushedAt": "2026-12-23T22:47:58Z",
+   "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
+  },
+  {
+   "repo": "anachronic-build/anachronic",
+   "stars": 15,
+   "pushedAt": "2026-12-24T22:46:08Z",
+   "description": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibi"
   },
   {
    "repo": "FQY55kai/ZJOU-VICTORY",
@@ -1153,12 +1159,6 @@
    "stars": 14,
    "pushedAt": "2026-11-30T12:36:17Z",
    "description": "GTA VI Xbox emulator patches for AMD Polaris (RX 560 XT / GCN 4): mesh emulation, GFX10 shader translation, PresentX compositing, memory fixes. Source only - no"
-  },
-  {
-   "repo": "anachronic-build/anachronic",
-   "stars": 13,
-   "pushedAt": "2026-12-24T22:46:08Z",
-   "description": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibi"
   },
   {
    "repo": "TeoAra/ArcLab",
@@ -1211,7 +1211,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-25T06:35:44.880Z",
+  "updated": "2026-12-25T09:28:18.010Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1497,7 +1497,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-25T06:22:20.530Z",
+  "updated": "2026-12-25T09:22:11.446Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
@@ -1518,8 +1518,8 @@
    {
     "repo": "ka1qux/clancy-larp",
     "n": 71,
-    "fps": 21.8,
-    "score": 86.5,
+    "fps": 22.2,
+    "score": 87,
     "testers": 58,
     "counts": true
    }
