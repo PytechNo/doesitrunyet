@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:42:28.855Z",
+ "updated": "2026-12-25T03:30:10.667Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 228,
-   "pushedAt": "2026-12-24T22:35:47.000Z",
+   "stars": 229,
+   "pushedAt": "2026-12-25T01:32:43.000Z",
    "license": null,
    "readmeHash": "c9df2242853bb178",
    "readmeRawHash": "c9df2242853bb178",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 832,
+   "stars": 833,
    "pushedAt": "2026-12-24T18:33:48Z",
    "license": "GPL-3.0",
    "readmeHash": "88b0919818c72876",
@@ -597,7 +597,7 @@
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
    "stars": 408,
-   "pushedAt": "2026-12-23T12:55:36Z",
+   "pushedAt": "2026-12-25T02:54:43Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
    "readmeRawHash": "e13f279917cfe790",
@@ -627,8 +627,8 @@
   },
   "Praisser/DarlingLucia": {
    "state": "ok",
-   "stars": 58,
-   "pushedAt": "2026-12-24T20:10:42Z",
+   "stars": 59,
+   "pushedAt": "2026-12-25T03:28:40Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -868,8 +868,13 @@
    "lab": "victory-bogdy"
   },
   {
+   "repo": "MandyFR/mandy",
+   "name": "mandy",
+   "lab": "mandy"
+  },
+  {
    "repo": "crazyriddler/xbased",
-   "stars": 613,
+   "stars": 614,
    "pushedAt": "2026-12-23T08:56:50Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -887,14 +892,14 @@
   },
   {
    "repo": "JulianDr14/jadyx",
-   "stars": 227,
+   "stars": 228,
    "pushedAt": "2026-12-24T16:31:18Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 196,
-   "pushedAt": "2026-12-24T23:47:09Z",
+   "stars": 198,
+   "pushedAt": "2026-12-25T03:10:38Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -917,7 +922,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 114,
+   "stars": 115,
    "pushedAt": "2026-12-24T15:34:18Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -936,13 +941,13 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 82,
-   "pushedAt": "2026-12-24T22:12:39Z",
+   "pushedAt": "2026-12-25T02:35:22Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
    "stars": 74,
-   "pushedAt": "2026-12-25T00:16:07Z",
+   "pushedAt": "2026-12-25T02:38:36Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -958,12 +963,6 @@
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
-   "repo": "StuartVoid/dualsense-ps5-compatibility",
-   "stars": 63,
-   "pushedAt": "2026-12-23T21:12:45Z",
-   "description": "The PS5 version's DualSense haptics, speaker, rumble and Adaptive Speed Limiter for GTA VI (Xbox build 1.0.2.1) on PC. Works with or without VODKA."
-  },
-  {
    "repo": "caiocpl/victory-low-end",
    "stars": 62,
    "pushedAt": "2026-12-16T22:57:16Z",
@@ -972,7 +971,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-24T21:54:15Z",
+   "pushedAt": "2026-12-25T02:19:18Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -982,16 +981,16 @@
    "description": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables"
   },
   {
+   "repo": "emelin2004/rpcs3-xbox",
+   "stars": 44,
+   "pushedAt": "2026-11-18T14:52:36Z",
+   "description": "Unofficial proof-of-concept port of the RPCS3 PS3 emulator to Xbox Series X|S (UWP, Dev Mode)"
+  },
+  {
    "repo": "bonemeld/El1xr",
    "stars": 43,
    "pushedAt": "2026-12-01T06:29:41Z",
    "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on V"
-  },
-  {
-   "repo": "emelin2004/rpcs3-xbox",
-   "stars": 43,
-   "pushedAt": "2026-11-18T14:52:36Z",
-   "description": "Unofficial proof-of-concept port of the RPCS3 PS3 emulator to Xbox Series X|S (UWP, Dev Mode)"
   },
   {
    "repo": "sunsetcomp/LarpX",
@@ -1054,16 +1053,16 @@
    "description": "AMD Radeon & 8 GB VRAM / 16 GB RAM focused fork of the VIctory Xbox Series (Scarlett) D3D12 compatibility layer"
   },
   {
+   "repo": "ZazaTsar/the-contractor",
+   "stars": 25,
+   "pushedAt": "2026-12-22T01:23:43Z",
+   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
+  },
+  {
    "repo": "Corgansm/victory-corgi",
    "stars": 25,
    "pushedAt": "2026-12-03T00:05:11Z",
    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
-  },
-  {
-   "repo": "ZazaTsar/the-contractor",
-   "stars": 24,
-   "pushedAt": "2026-12-22T01:23:43Z",
-   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
   },
   {
    "repo": "juanresendiz813/eden-xbox",
@@ -1082,6 +1081,12 @@
    "stars": 24,
    "pushedAt": "2026-12-02T11:46:27Z",
    "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
+  },
+  {
+   "repo": "Kindeeer/Local-Interactive",
+   "stars": 21,
+   "pushedAt": "2026-12-24T22:14:56Z",
+   "description": "Local-Interactive (formerly Local Achievements): 100% checklist, interactive map with GPS and achievements for GTA VI on PC. No account, no internet."
   },
   {
    "repo": "Dathinel/victory-4gb",
@@ -1168,6 +1173,12 @@
    "description": "All-in-one GTA VI story-mode mod menu for LARP and darner: Builder Mode, spawner live previews, Superhuman, teleports, ESP and hitboxes, world effects."
   },
   {
+   "repo": "anachronic-build/anachronic",
+   "stars": 10,
+   "pushedAt": "2026-12-24T22:46:08Z",
+   "description": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibi"
+  },
+  {
    "repo": "shadshuvo/GanduTheftAutoVi",
    "stars": 10,
    "pushedAt": "2026-11-28T02:24:51Z",
@@ -1200,7 +1211,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-25T00:42:28.734Z",
+  "updated": "2026-12-25T03:30:10.530Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1486,7 +1497,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-25T00:37:10.490Z",
+  "updated": "2026-12-25T03:22:31.841Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
@@ -1507,8 +1518,8 @@
    {
     "repo": "ka1qux/clancy-larp",
     "n": 70,
-    "fps": 22,
-    "score": 86.7,
+    "fps": 21.9,
+    "score": 86.6,
     "testers": 57,
     "counts": true
    }
