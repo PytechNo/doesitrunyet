@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:30:10.667Z",
+ "updated": "2026-12-25T06:35:45.031Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 229,
-   "pushedAt": "2026-12-25T01:32:43.000Z",
+   "stars": 232,
+   "pushedAt": "2026-12-25T03:38:04.000Z",
    "license": null,
    "readmeHash": "c9df2242853bb178",
    "readmeRawHash": "c9df2242853bb178",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1694,
-   "pushedAt": "2026-12-24T07:35:16Z",
+   "pushedAt": "2026-12-25T06:14:45Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 59,
-   "pushedAt": "2026-12-25T03:28:40Z",
+   "pushedAt": "2026-12-25T06:26:45Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -874,7 +874,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 614,
+   "stars": 615,
    "pushedAt": "2026-12-23T08:56:50Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -898,8 +898,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 198,
-   "pushedAt": "2026-12-25T03:10:38Z",
+   "stars": 200,
+   "pushedAt": "2026-12-25T06:33:31Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -947,7 +947,7 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 74,
-   "pushedAt": "2026-12-25T02:38:36Z",
+   "pushedAt": "2026-12-25T05:02:26Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -1155,6 +1155,12 @@
    "description": "GTA VI Xbox emulator patches for AMD Polaris (RX 560 XT / GCN 4): mesh emulation, GFX10 shader translation, PresentX compositing, memory fixes. Source only - no"
   },
   {
+   "repo": "anachronic-build/anachronic",
+   "stars": 13,
+   "pushedAt": "2026-12-24T22:46:08Z",
+   "description": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibi"
+  },
+  {
    "repo": "TeoAra/ArcLab",
    "stars": 12,
    "pushedAt": "2026-12-05T13:54:33Z",
@@ -1169,14 +1175,8 @@
   {
    "repo": "Dev-gu/Riptide",
    "stars": 11,
-   "pushedAt": "2026-12-24T18:15:29Z",
+   "pushedAt": "2026-12-25T06:34:31Z",
    "description": "All-in-one GTA VI story-mode mod menu for LARP and darner: Builder Mode, spawner live previews, Superhuman, teleports, ESP and hitboxes, world effects."
-  },
-  {
-   "repo": "anachronic-build/anachronic",
-   "stars": 10,
-   "pushedAt": "2026-12-24T22:46:08Z",
-   "description": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibi"
   },
   {
    "repo": "shadshuvo/GanduTheftAutoVi",
@@ -1211,12 +1211,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-25T03:30:10.530Z",
+  "updated": "2026-12-25T06:35:44.880Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 58,
+    "total": 59,
     "cards": {
      "RX 6600": {
       "n": 12,
@@ -1497,7 +1497,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-25T03:22:31.841Z",
+  "updated": "2026-12-25T06:22:20.530Z",
   "ports": [
    {
     "repo": "VictoryX-dev/Revive",
@@ -1510,17 +1510,17 @@
    {
     "repo": "Praisser/DarlingLucia",
     "n": 50,
-    "fps": 24.9,
-    "score": 90.3,
+    "fps": 25,
+    "score": 90.4,
     "testers": 38,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 70,
-    "fps": 21.9,
-    "score": 86.6,
-    "testers": 57,
+    "n": 71,
+    "fps": 21.8,
+    "score": 86.5,
+    "testers": 58,
     "counts": true
    }
   ]
