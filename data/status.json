@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:26:49.394Z",
+ "updated": "2026-12-25T18:29:28.891Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 241,
+   "stars": 246,
    "pushedAt": "2026-12-25T14:28:22.000Z",
    "license": null,
    "readmeHash": "c9df2242853bb178",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 833,
+   "stars": 834,
    "pushedAt": "2026-12-24T18:33:48Z",
    "license": "GPL-3.0",
    "readmeHash": "88b0919818c72876",
@@ -597,7 +597,7 @@
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
    "stars": 407,
-   "pushedAt": "2026-12-25T02:54:43Z",
+   "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
    "readmeRawHash": "e13f279917cfe790",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-25T12:57:11Z",
+   "pushedAt": "2026-12-25T18:12:12Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 576,
-   "pushedAt": "2026-12-24T18:06:48Z",
+   "stars": 579,
+   "pushedAt": "2026-12-25T16:55:02Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -903,8 +903,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 208,
-   "pushedAt": "2026-12-25T14:02:54Z",
+   "stars": 210,
+   "pushedAt": "2026-12-25T18:21:06Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -916,7 +916,7 @@
   {
    "repo": "rockstche/rockstche",
    "stars": 159,
-   "pushedAt": "2026-12-23T00:03:58Z",
+   "pushedAt": "2026-12-25T16:27:50Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
   {
@@ -933,7 +933,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 117,
+   "stars": 119,
    "pushedAt": "2026-12-25T13:58:15Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -951,14 +951,14 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 84,
-   "pushedAt": "2026-12-25T09:31:58Z",
+   "stars": 85,
+   "pushedAt": "2026-12-25T16:51:56Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 75,
-   "pushedAt": "2026-12-25T15:24:07Z",
+   "stars": 76,
+   "pushedAt": "2026-12-25T18:12:14Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -969,8 +969,8 @@
   },
   {
    "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 63,
-   "pushedAt": "2026-12-24T16:49:49Z",
+   "stars": 65,
+   "pushedAt": "2026-12-25T18:14:43Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
@@ -982,7 +982,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-25T10:07:15Z",
+   "pushedAt": "2026-12-25T17:34:27Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1005,7 +1005,7 @@
   },
   {
    "repo": "sunsetcomp/LarpX",
-   "stars": 34,
+   "stars": 33,
    "pushedAt": "2026-12-25T10:41:42Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
@@ -1082,6 +1082,12 @@
    "description": "Put your own cars into GTA VI on a jailbroken PS5: a PC tool turns a 3D model into a small car patch, and players install it from a web page on their phone."
   },
   {
+   "repo": "anachronic-build/anachronic",
+   "stars": 24,
+   "pushedAt": "2026-12-24T22:46:08Z",
+   "description": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibi"
+  },
+  {
    "repo": "juanresendiz813/eden-xbox",
    "stars": 24,
    "pushedAt": "2026-06-17T19:51:40Z",
@@ -1100,12 +1106,6 @@
    "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
   },
   {
-   "repo": "anachronic-build/anachronic",
-   "stars": 23,
-   "pushedAt": "2026-12-24T22:46:08Z",
-   "description": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibi"
-  },
-  {
    "repo": "Dathinel/victory-4gb",
    "stars": 20,
    "pushedAt": "2026-12-20T22:33:07Z",
@@ -1116,12 +1116,6 @@
    "stars": 18,
    "pushedAt": "2026-12-03T17:37:17Z",
    "description": "PlayStation Vita runtime for Xbox Series X|S (Vita3K core, UWP)"
-  },
-  {
-   "repo": "13flixzy12/Scarlett16",
-   "stars": 17,
-   "pushedAt": "2026-12-21T20:16:04Z",
-   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
   {
    "repo": "mikakod/MKTrainerVI",
@@ -1158,6 +1152,12 @@
    "stars": 15,
    "pushedAt": "2026-11-27T17:36:19Z",
    "description": "Experimental Xbox Series X|S Emulator for macOS"
+  },
+  {
+   "repo": "13flixzy12/Scarlett16",
+   "stars": 15,
+   "pushedAt": "2026-12-21T20:16:04Z",
+   "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
   {
    "repo": "JozefDeTremmerie/CCS03",
@@ -1222,7 +1222,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-25T15:26:49.273Z",
+  "updated": "2026-12-25T18:29:28.727Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1253,6 +1253,10 @@
       "n": 3,
       "fps": 20
      },
+     "RTX 3060 Ti": {
+      "n": 3,
+      "fps": 12
+     },
      "RTX 5080": {
       "n": 2,
       "fps": 32.9
@@ -1264,10 +1268,6 @@
      "RTX 5060": {
       "n": 2,
       "fps": 17.5
-     },
-     "RTX 3060 Ti": {
-      "n": 2,
-      "fps": 13.8
      },
      "RTX 5090": {
       "n": 1,
@@ -1453,23 +1453,27 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 173,
+    "total": 180,
     "cards": {
      "RTX 5070 Ti": {
       "n": 23,
       "fps": 21
      },
-     "RTX 5080": {
-      "n": 18,
-      "fps": 22
-     },
      "RTX 5070": {
-      "n": 18,
-      "fps": 17.2
+      "n": 20,
+      "fps": 19.5
+     },
+     "RTX 5080": {
+      "n": 19,
+      "fps": 23.4
      },
      "RTX 5090": {
       "n": 11,
       "fps": 23
+     },
+     "RTX 4070 Ti Super": {
+      "n": 8,
+      "fps": 27.5
      },
      "RTX 4090": {
       "n": 8,
@@ -1479,17 +1483,13 @@
       "n": 8,
       "fps": 22.6
      },
-     "RTX 4070 Ti Super": {
+     "RTX 4070 Super": {
       "n": 7,
-      "fps": 27
+      "fps": 22
      },
      "RTX 3090": {
       "n": 7,
       "fps": 21
-     },
-     "RTX 4070 Super": {
-      "n": 6,
-      "fps": 19.9
      },
      "RTX 4070": {
       "n": 6,
@@ -1508,8 +1508,16 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-25T15:22:08.948Z",
+  "updated": "2026-12-25T18:22:07.756Z",
   "ports": [
+   {
+    "repo": "trustno1-coder/VIctory-NVIDIA",
+    "n": 180,
+    "fps": 29.4,
+    "score": 96.2,
+    "testers": 179,
+    "counts": true
+   },
    {
     "repo": "VictoryX-dev/Revive",
     "n": 47,
@@ -1530,7 +1538,7 @@
     "repo": "ka1qux/clancy-larp",
     "n": 71,
     "fps": 22.6,
-    "score": 87.7,
+    "score": 88.5,
     "testers": 58,
     "counts": true
    }
