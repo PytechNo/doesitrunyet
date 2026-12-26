@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:27:00.134Z",
+ "updated": "2026-12-26T00:41:53.493Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,13 +34,13 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 250,
-   "pushedAt": "2026-12-25T14:28:22.000Z",
+   "stars": 253,
+   "pushedAt": "2026-12-25T22:42:29.000Z",
    "license": null,
-   "readmeHash": "c9df2242853bb178",
-   "readmeRawHash": "c9df2242853bb178",
+   "readmeHash": "3199c93e4814a172",
+   "readmeRawHash": "3199c93e4814a172",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-24T06:34:58.879Z"
+   "readmeChangedAt": "2026-12-26T00:41:16.834Z"
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 204,
+   "stars": 205,
    "pushedAt": "2026-12-18T19:20:30Z",
    "license": "NOASSERTION",
    "readmeHash": "4aebf36e096da3df",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-25T19:26:26Z",
+   "pushedAt": "2026-12-25T22:49:22Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 580,
+   "stars": 581,
    "pushedAt": "2026-12-25T16:55:02Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -879,7 +879,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 614,
+   "stars": 615,
    "pushedAt": "2026-12-25T20:47:12Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -903,20 +903,20 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 211,
-   "pushedAt": "2026-12-25T19:28:40Z",
+   "stars": 216,
+   "pushedAt": "2026-12-26T00:38:00Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushedAt": "2026-12-25T19:58:07Z",
+   "pushedAt": "2026-12-25T23:47:24Z",
    "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
    "repo": "rockstche/rockstche",
    "stars": 159,
-   "pushedAt": "2026-12-25T19:34:29Z",
+   "pushedAt": "2026-12-25T22:22:02Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
   {
@@ -933,7 +933,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 122,
+   "stars": 121,
    "pushedAt": "2026-12-25T13:58:15Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -952,13 +952,13 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 85,
-   "pushedAt": "2026-12-25T16:51:56Z",
+   "pushedAt": "2026-12-25T21:57:27Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
    "stars": 75,
-   "pushedAt": "2026-12-25T21:02:19Z",
+   "pushedAt": "2026-12-26T00:38:39Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -982,7 +982,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-25T17:34:27Z",
+   "pushedAt": "2026-12-25T22:40:48Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1058,6 +1058,12 @@
    "description": "Enhanced fork of VIctory-NVIDIA: 3x/4x/6x GPU Optical-Flow Multi-Frame Gen on RTX 40, NVIDIA Reflex Low Latency + Boost, lit interiors, native GTA PC controls, "
   },
   {
+   "repo": "sainsaji/VI-VehicleMods",
+   "stars": 26,
+   "pushedAt": "2026-12-25T12:17:30Z",
+   "description": "Put your own cars into GTA VI on a jailbroken PS5: a PC tool turns a 3D model into a small car patch, and players install it from a web page on their phone."
+  },
+  {
    "repo": "xSavunBeyHD/Nextena",
    "stars": 26,
    "pushedAt": "2026-12-06T18:36:15Z",
@@ -1068,12 +1074,6 @@
    "stars": 25,
    "pushedAt": "2026-12-22T01:23:43Z",
    "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
-  },
-  {
-   "repo": "sainsaji/VI-VehicleMods",
-   "stars": 25,
-   "pushedAt": "2026-12-25T12:17:30Z",
-   "description": "Put your own cars into GTA VI on a jailbroken PS5: a PC tool turns a 3D model into a small car patch, and players install it from a web page on their phone."
   },
   {
    "repo": "anachronic-build/anachronic",
@@ -1124,6 +1124,12 @@
    "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
   },
   {
+   "repo": "noburuboer/gta6-no-honor",
+   "stars": 16,
+   "pushedAt": "2026-12-23T12:05:20Z",
+   "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
+  },
+  {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 16,
    "pushedAt": "2026-12-23T21:32:12Z",
@@ -1134,12 +1140,6 @@
    "stars": 16,
    "pushedAt": "2026-12-23T22:47:58Z",
    "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
-  },
-  {
-   "repo": "noburuboer/gta6-no-honor",
-   "stars": 15,
-   "pushedAt": "2026-12-23T12:05:20Z",
-   "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
   },
   {
    "repo": "FQY55kai/ZJOU-VICTORY",
@@ -1222,20 +1222,20 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-25T21:26:59.956Z",
+  "updated": "2026-12-26T00:41:53.350Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 59,
+    "total": 55,
     "cards": {
      "RX 6600": {
-      "n": 12,
-      "fps": 22.5
+      "n": 11,
+      "fps": 23
      },
      "RX 7600": {
-      "n": 8,
-      "fps": 32.5
+      "n": 7,
+      "fps": 35
      },
      "RX 9060 XT": {
       "n": 4,
@@ -1249,10 +1249,6 @@
       "n": 3,
       "fps": 25
      },
-     "RTX 5070": {
-      "n": 3,
-      "fps": 20
-     },
      "RTX 3060 Ti": {
       "n": 3,
       "fps": 12
@@ -1261,9 +1257,9 @@
       "n": 2,
       "fps": 32.9
      },
-     "RX 6700 XT": {
+     "RTX 5070": {
       "n": 2,
-      "fps": 20.2
+      "fps": 24.4
      },
      "RTX 5060": {
       "n": 2,
@@ -1276,36 +1272,27 @@
      "RX 7900 GRE": {
       "n": 1,
       "fps": 38
+     },
+     "RX 6600 XT": {
+      "n": 1,
+      "fps": 29
      }
     }
    },
    {
     "repo": "SandBar-developer/VIctory-SandBar",
     "name": "VIctory-SandBar",
-    "total": 4,
-    "cards": {
-     "RTX 5080": {
-      "n": 1,
-      "fps": 21.4
-     },
-     "RX 9070 XT": {
-      "n": 1,
-      "fps": 11.4
-     }
-    }
+    "total": 0,
+    "cards": {}
    },
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 38,
+    "total": 31,
     "cards": {
      "RTX 5080": {
-      "n": 6,
-      "fps": 30.3
-     },
-     "RX 9070 XT": {
-      "n": 3,
-      "fps": 40
+      "n": 4,
+      "fps": 33.7
      },
      "RTX 4090": {
       "n": 3,
@@ -1326,6 +1313,10 @@
      "RTX 3060": {
       "n": 2,
       "fps": 22
+     },
+     "RX 9070 XT": {
+      "n": 1,
+      "fps": 40
      },
      "RTX 5070 Ti": {
       "n": 1,
@@ -1352,33 +1343,25 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 40,
+    "total": 32,
     "cards": {
      "RX 9070 XT": {
-      "n": 17,
-      "fps": 40.4
+      "n": 14,
+      "fps": 40.2
      },
      "RX 7900 XTX": {
-      "n": 4,
-      "fps": 37.5
+      "n": 3,
+      "fps": 37
      },
      "RTX 5090": {
       "n": 1,
       "fps": 35.6
-     },
-     "RX 9070": {
-      "n": 1,
-      "fps": 32.4
      },
      "RX 6750 XT": {
       "n": 1,
       "fps": 30
      },
      "RX 7800 XT": {
-      "n": 1,
-      "fps": 30
-     },
-     "RTX 4070 Ti": {
       "n": 1,
       "fps": 30
      },
@@ -1401,145 +1384,137 @@
      "RX 6700 XT": {
       "n": 1,
       "fps": 25
+     },
+     "RTX 3090": {
+      "n": 1,
+      "fps": 22.8
+     },
+     "RTX 4070": {
+      "n": 1,
+      "fps": 22.1
      }
     }
    },
    {
     "repo": "bymsec/victory-rx580",
     "name": "Old Wolf (victory-rx580)",
-    "total": 11,
+    "total": 6,
     "cards": {
-     "RX 9070 XT": {
-      "n": 2,
-      "fps": 30.2
-     },
      "RX 580": {
       "n": 1,
       "fps": 300
      },
-     "RX 9070": {
+     "RX 9070 XT": {
       "n": 1,
-      "fps": 19
-     },
-     "RX 7600": {
-      "n": 1,
-      "fps": 14
+      "fps": 55.4
      }
     }
    },
    {
     "repo": "Kiloutre/kilo-nvidia",
     "name": "kilo-nvidia",
-    "total": 10,
+    "total": 4,
     "cards": {
      "RTX 3060": {
-      "n": 2,
-      "fps": 21.5
-     },
-     "RTX 5080": {
-      "n": 2,
-      "fps": 15.1
-     },
-     "RTX 5070 Ti": {
-      "n": 2,
-      "fps": 14.4
+      "n": 1,
+      "fps": 24
      },
      "RTX 4060": {
-      "n": 2,
-      "fps": 3.8
+      "n": 1,
+      "fps": 0.6
      }
     }
    },
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 194,
+    "total": 35,
     "cards": {
      "RTX 5070": {
-      "n": 23,
-      "fps": 24
-     },
-     "RTX 5070 Ti": {
-      "n": 23,
-      "fps": 21
+      "n": 7,
+      "fps": 35.8
      },
      "RTX 5080": {
-      "n": 19,
-      "fps": 25
-     },
-     "RTX 5090": {
-      "n": 11,
-      "fps": 23
-     },
-     "RX 9070 XT": {
-      "n": 9,
-      "fps": 23
-     },
-     "RTX 4070 Ti Super": {
-      "n": 8,
-      "fps": 27.5
-     },
-     "RTX 4090": {
-      "n": 8,
-      "fps": 27.5
-     },
-     "RTX 4070 Super": {
-      "n": 7,
-      "fps": 22
-     },
-     "RTX 3090": {
-      "n": 7,
-      "fps": 21
+      "n": 4,
+      "fps": 37.4
      },
      "RTX 3060": {
-      "n": 7,
-      "fps": 16
+      "n": 3,
+      "fps": 17
      },
-     "RTX 4070": {
-      "n": 7,
-      "fps": 14
+     "RTX 4080 Super": {
+      "n": 2,
+      "fps": 37.3
      },
-     "RTX 4070 Ti": {
-      "n": 4,
-      "fps": 12.5
+     "RX 9070 XT": {
+      "n": 2,
+      "fps": 26.5
+     },
+     "RTX 3060 Ti": {
+      "n": 2,
+      "fps": 14.4
+     },
+     "RTX 3050": {
+      "n": 2,
+      "fps": 6.5
+     },
+     "RTX 5070 Ti": {
+      "n": 1,
+      "fps": 46.3
+     },
+     "RTX 4070 Ti Super": {
+      "n": 1,
+      "fps": 36
+     },
+     "RTX 4060": {
+      "n": 1,
+      "fps": 30
+     },
+     "RTX 4070 Super": {
+      "n": 1,
+      "fps": 30
+     },
+     "RTX 3070": {
+      "n": 1,
+      "fps": 30
      }
     }
    }
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-25T21:22:28.805Z",
+  "updated": "2026-12-26T00:37:31.980Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 195,
+    "n": 35,
     "fps": 28,
     "score": 92.9,
-    "testers": 193,
+    "testers": 34,
     "counts": true
    },
    {
     "repo": "VictoryX-dev/Revive",
-    "n": 47,
+    "n": 38,
     "fps": null,
     "score": 3,
-    "testers": 40,
+    "testers": 32,
     "counts": true
    },
    {
     "repo": "Praisser/DarlingLucia",
-    "n": 50,
+    "n": 42,
     "fps": null,
-    "score": 3,
-    "testers": 38,
+    "score": 27,
+    "testers": 31,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 71,
-    "fps": 22.8,
-    "score": 88.8,
-    "testers": 58,
+    "n": 67,
+    "fps": 22.4,
+    "score": 88.1,
+    "testers": 54,
     "counts": true
    }
   ]
