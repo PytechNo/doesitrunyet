@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:41:53.493Z",
+ "updated": "2026-12-26T03:28:21.389Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 253,
+   "stars": 255,
    "pushedAt": "2026-12-25T22:42:29.000Z",
    "license": null,
    "readmeHash": "3199c93e4814a172",
@@ -65,7 +65,7 @@
   "eikkapine/victory-amd": {
    "from": "git.gtahub.st/MrEikka/jaxe",
    "state": "ok",
-   "stars": 30,
+   "stars": 29,
    "pushedAt": "2026-12-24T00:50:29.000Z",
    "license": null,
    "readmeHash": "09aeb75250fb703b",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1697,
+   "stars": 1696,
    "pushedAt": "2026-12-25T15:18:23Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 836,
+   "stars": 840,
    "pushedAt": "2026-12-24T18:33:48Z",
    "license": "GPL-3.0",
    "readmeHash": "88b0919818c72876",
@@ -557,7 +557,7 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-25T18:48:09.000Z",
+   "pushedAt": "2026-12-26T02:23:09.000Z",
    "license": null,
    "readmeHash": "0e233aa076a7d92a",
    "readmeRawHash": "0e233aa076a7d92a",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 581,
+   "stars": 584,
    "pushedAt": "2026-12-25T16:55:02Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -657,6 +657,11 @@
   }
  },
  "candidates": [
+  {
+   "repo": "recompdev/tequila",
+   "name": "tequila",
+   "lab": "recompdev-tequila"
+  },
   {
    "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
    "name": "coroq",
@@ -879,7 +884,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 615,
+   "stars": 616,
    "pushedAt": "2026-12-25T20:47:12Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -903,7 +908,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 216,
+   "stars": 217,
    "pushedAt": "2026-12-26T00:38:00Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -933,7 +938,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 121,
+   "stars": 122,
    "pushedAt": "2026-12-25T13:58:15Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -952,13 +957,13 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 85,
-   "pushedAt": "2026-12-25T21:57:27Z",
+   "pushedAt": "2026-12-26T02:20:58Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
    "stars": 75,
-   "pushedAt": "2026-12-26T00:38:39Z",
+   "pushedAt": "2026-12-26T03:22:45Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -982,7 +987,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-25T22:40:48Z",
+   "pushedAt": "2026-12-26T02:51:08Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1222,7 +1227,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-26T00:41:53.350Z",
+  "updated": "2026-12-26T03:28:21.251Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1428,7 +1433,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 35,
+    "total": 40,
     "cards": {
      "RTX 5070": {
       "n": 7,
@@ -1438,9 +1443,17 @@
       "n": 4,
       "fps": 37.4
      },
+     "RTX 5060": {
+      "n": 3,
+      "fps": 20.2
+     },
      "RTX 3060": {
       "n": 3,
       "fps": 17
+     },
+     "RTX 5070 Ti": {
+      "n": 2,
+      "fps": 39.7
      },
      "RTX 4080 Super": {
       "n": 2,
@@ -1458,39 +1471,31 @@
       "n": 2,
       "fps": 6.5
      },
-     "RTX 5070 Ti": {
-      "n": 1,
-      "fps": 46.3
-     },
      "RTX 4070 Ti Super": {
       "n": 1,
       "fps": 36
      },
-     "RTX 4060": {
-      "n": 1,
-      "fps": 30
-     },
      "RTX 4070 Super": {
       "n": 1,
-      "fps": 30
+      "fps": 35
      },
-     "RTX 3070": {
+     "RTX 3090 Ti": {
       "n": 1,
-      "fps": 30
+      "fps": 31
      }
     }
    }
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-26T00:37:31.980Z",
+  "updated": "2026-12-26T03:22:31.851Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 35,
-    "fps": 28,
-    "score": 92.9,
-    "testers": 34,
+    "n": 40,
+    "fps": 28.5,
+    "score": 93.4,
+    "testers": 39,
     "counts": true
    },
    {
@@ -1504,16 +1509,16 @@
    {
     "repo": "Praisser/DarlingLucia",
     "n": 42,
-    "fps": null,
-    "score": 27,
+    "fps": 24.1,
+    "score": 88.5,
     "testers": 31,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
     "n": 67,
-    "fps": 22.4,
-    "score": 88.1,
+    "fps": 22.6,
+    "score": 88.2,
     "testers": 54,
     "counts": true
    }
