@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:26:53.169Z",
+ "updated": "2026-12-26T18:27:25.507Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,17 +34,17 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 269,
-   "pushedAt": "2026-12-26T13:17:56.000Z",
+   "stars": 271,
+   "pushedAt": "2026-12-26T17:44:55.000Z",
    "license": null,
-   "readmeHash": "3199c93e4814a172",
-   "readmeRawHash": "3199c93e4814a172",
+   "readmeHash": "a78d9d90ca82489f",
+   "readmeRawHash": "a78d9d90ca82489f",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-26T00:41:16.834Z"
+   "readmeChangedAt": "2026-12-26T18:26:53.256Z"
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 304,
+   "stars": 303,
    "pushedAt": "2026-12-09T19:39:04Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1697,
+   "stars": 1698,
    "pushedAt": "2026-12-26T06:49:44Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -516,7 +516,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 25,
-   "pushedAt": "2026-12-24T23:07:53Z",
+   "pushedAt": "2026-12-26T16:47:47Z",
    "license": "GPL-3.0",
    "readmeHash": "c270d4eb82e65a71",
    "readmeRawHash": "c270d4eb82e65a71",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 340,
+   "stars": 341,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 606,
+   "stars": 608,
    "pushedAt": "2026-12-25T16:55:02Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -879,7 +879,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 619,
+   "stars": 621,
    "pushedAt": "2026-12-25T20:47:12Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -903,14 +903,14 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 223,
-   "pushedAt": "2026-12-26T00:38:00Z",
+   "stars": 226,
+   "pushedAt": "2026-12-26T18:25:10Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushedAt": "2026-12-26T12:42:23Z",
+   "pushedAt": "2026-12-26T17:57:23Z",
    "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
@@ -934,7 +934,7 @@
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
    "stars": 130,
-   "pushedAt": "2026-12-26T11:45:00Z",
+   "pushedAt": "2026-12-26T16:03:44Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
@@ -951,14 +951,20 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 85,
-   "pushedAt": "2026-12-26T09:06:21Z",
+   "stars": 86,
+   "pushedAt": "2026-12-26T15:42:40Z",
    "description": "GTA VI PC - Türkçe Yama"
+  },
+  {
+   "repo": "mrspade85/portwatch",
+   "stars": 79,
+   "pushedAt": "2026-12-25T20:01:40Z",
+   "description": "PortWatch tracks community GTA VI PC porting progress, build notes, and blockers."
   },
   {
    "repo": "VI-MP/VI-MP",
    "stars": 75,
-   "pushedAt": "2026-12-26T15:22:09Z",
+   "pushedAt": "2026-12-26T17:43:35Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -982,7 +988,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-26T09:39:07Z",
+   "pushedAt": "2026-12-26T16:10:09Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1053,7 +1059,7 @@
   },
   {
    "repo": "ZazaTsar/the-contractor",
-   "stars": 26,
+   "stars": 27,
    "pushedAt": "2026-12-22T01:23:43Z",
    "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
   },
@@ -1112,16 +1118,16 @@
    "description": "VIctory 4 GB · Dathi Build v9 | Windows Xbox Series compatibility layer and local performance monitor. RTX 3050 Laptop 4 GB, medium, 720p output. Best fixed-set"
   },
   {
+   "repo": "mikakod/MKTrainerVI",
+   "stars": 18,
+   "pushedAt": "2026-12-23T22:37:41Z",
+   "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
+  },
+  {
    "repo": "nirally/Vitox",
    "stars": 18,
    "pushedAt": "2026-12-26T14:13:16Z",
    "description": "PlayStation Vita runtime for Xbox Series X|S and Xbox One (experimental, only tested on One X)"
-  },
-  {
-   "repo": "mikakod/MKTrainerVI",
-   "stars": 17,
-   "pushedAt": "2026-12-23T22:37:41Z",
-   "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
   },
   {
    "repo": "noburuboer/gta6-no-honor",
@@ -1132,7 +1138,7 @@
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 16,
-   "pushedAt": "2026-12-23T21:32:12Z",
+   "pushedAt": "2026-12-26T15:50:36Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1202,12 +1208,6 @@
    "description": "Field report and working configuration for VIctory (GTA VI Xbox build compatibility layer) on an Intel Arc B580: setup from scratch, switches that reach world f"
   },
   {
-   "repo": "EpicCrash05/victory-amd-6700xt",
-   "stars": 10,
-   "pushedAt": "2026-12-11T12:36:15Z",
-   "description": "VIctory, a compatibility layer for an Xbox Series title on Windows, tuned for the AMD RX 6700 XT: launcher, F1 settings menu, shaders made ahead. No game files."
-  },
-  {
    "repo": "samrat200626755/avatarmanz",
    "stars": 10,
    "pushedAt": "2026-11-25T22:35:14Z",
@@ -1222,7 +1222,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-26T15:26:53.048Z",
+  "updated": "2026-12-26T18:27:25.361Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1343,25 +1343,21 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 30,
+    "total": 27,
     "cards": {
      "RX 9070 XT": {
       "n": 13,
       "fps": 40.5
      },
      "RX 7900 XTX": {
-      "n": 3,
-      "fps": 37
+      "n": 2,
+      "fps": 30.7
      },
      "RTX 5090": {
       "n": 1,
       "fps": 35.6
      },
      "RX 6750 XT": {
-      "n": 1,
-      "fps": 30
-     },
-     "RX 7800 XT": {
       "n": 1,
       "fps": 30
      },
@@ -1377,10 +1373,6 @@
       "n": 1,
       "fps": 25
      },
-     "RX 6700 XT": {
-      "n": 1,
-      "fps": 25
-     },
      "RTX 3090": {
       "n": 1,
       "fps": 22.8
@@ -1392,6 +1384,14 @@
      "RX 6800 XT": {
       "n": 1,
       "fps": 21
+     },
+     "RX 6800": {
+      "n": 1,
+      "fps": 15
+     },
+     "RX 7700 XT": {
+      "n": 1,
+      "fps": 14.4
      }
     }
    },
@@ -1432,11 +1432,11 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 44,
+    "total": 48,
     "cards": {
      "RTX 5070": {
-      "n": 8,
-      "fps": 35.4
+      "n": 9,
+      "fps": 35
      },
      "RTX 5080": {
       "n": 4,
@@ -1446,13 +1446,13 @@
       "n": 4,
       "fps": 21
      },
+     "RTX 5070 Ti": {
+      "n": 3,
+      "fps": 35.6
+     },
      "RTX 5060": {
       "n": 3,
       "fps": 20
-     },
-     "RTX 5070 Ti": {
-      "n": 2,
-      "fps": 41
      },
      "RTX 4080 Super": {
       "n": 2,
@@ -1466,6 +1466,10 @@
       "n": 2,
       "fps": 26.5
      },
+     "RTX 3070": {
+      "n": 2,
+      "fps": 25
+     },
      "RTX 3060 Ti": {
       "n": 2,
       "fps": 14.4
@@ -1477,32 +1481,28 @@
      "RTX 3090": {
       "n": 1,
       "fps": 36.1
-     },
-     "RTX 4070 Super": {
-      "n": 1,
-      "fps": 35
      }
     }
    }
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-26T15:22:32.824Z",
+  "updated": "2026-12-26T18:22:07.054Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 44,
-    "fps": 28.4,
-    "score": 93.8,
-    "testers": 43,
+    "n": 48,
+    "fps": 27.9,
+    "score": 92.5,
+    "testers": 47,
     "counts": true
    },
    {
     "repo": "VictoryX-dev/Revive",
-    "n": 36,
+    "n": 33,
     "fps": null,
     "score": 0,
-    "testers": 30,
+    "testers": 27,
     "counts": true
    }
   ]
