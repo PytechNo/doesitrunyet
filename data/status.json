@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:34:55.409Z",
+ "updated": "2026-12-26T09:27:17.983Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 257,
+   "stars": 261,
    "pushedAt": "2026-12-25T22:42:29.000Z",
    "license": null,
    "readmeHash": "3199c93e4814a172",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1696,
-   "pushedAt": "2026-12-26T06:29:47Z",
+   "pushedAt": "2026-12-26T06:49:44Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 840,
+   "stars": 839,
    "pushedAt": "2026-12-24T18:33:48Z",
    "license": "GPL-3.0",
    "readmeHash": "88b0919818c72876",
@@ -557,12 +557,12 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-26T02:23:09.000Z",
+   "pushedAt": "2026-12-26T06:48:06.000Z",
    "license": null,
-   "readmeHash": "0e233aa076a7d92a",
-   "readmeRawHash": "0e233aa076a7d92a",
+   "readmeHash": "4f3ce95f877e1083",
+   "readmeRawHash": "4f3ce95f877e1083",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-25T21:26:46.003Z"
+   "readmeChangedAt": "2026-12-26T09:27:05.723Z"
   },
   "iceboerg00/larp-amd": {
    "state": "dmca",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 585,
+   "stars": 598,
    "pushedAt": "2026-12-25T16:55:02Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -890,7 +890,7 @@
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 331,
+   "stars": 332,
    "pushedAt": "2026-12-25T10:41:30Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -938,7 +938,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 126,
+   "stars": 128,
    "pushedAt": "2026-12-25T13:58:15Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -957,18 +957,18 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 85,
-   "pushedAt": "2026-12-26T02:20:58Z",
+   "pushedAt": "2026-12-26T09:06:21Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
    "stars": 75,
-   "pushedAt": "2026-12-26T05:26:54Z",
+   "pushedAt": "2026-12-26T09:22:43Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
    "repo": "viper-community/viper",
-   "stars": 70,
+   "stars": 69,
    "pushedAt": "2026-12-25T07:10:31Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
@@ -1227,12 +1227,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-26T06:34:55.285Z",
+  "updated": "2026-12-26T09:27:17.880Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 53,
+    "total": 55,
     "cards": {
      "RX 6600": {
       "n": 11,
@@ -1262,6 +1262,14 @@
       "n": 2,
       "fps": 32.9
      },
+     "RX 6600 XT": {
+      "n": 2,
+      "fps": 28.5
+     },
+     "RX 6700 XT": {
+      "n": 2,
+      "fps": 25
+     },
      "RTX 5070": {
       "n": 2,
       "fps": 24.4
@@ -1273,14 +1281,6 @@
      "RTX 5090": {
       "n": 1,
       "fps": 43
-     },
-     "RX 7900 GRE": {
-      "n": 1,
-      "fps": 38
-     },
-     "RX 6600 XT": {
-      "n": 1,
-      "fps": 29
      }
     }
    },
@@ -1293,7 +1293,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 31,
+    "total": 32,
     "cards": {
      "RTX 5080": {
       "n": 4,
@@ -1403,7 +1403,7 @@
    {
     "repo": "bymsec/victory-rx580",
     "name": "Old Wolf (victory-rx580)",
-    "total": 6,
+    "total": 5,
     "cards": {
      "RX 580": {
       "n": 1,
@@ -1418,11 +1418,15 @@
    {
     "repo": "Kiloutre/kilo-nvidia",
     "name": "kilo-nvidia",
-    "total": 4,
+    "total": 5,
     "cards": {
      "RTX 3060": {
       "n": 1,
       "fps": 24
+     },
+     "RTX 5090": {
+      "n": 1,
+      "fps": 7.7
      },
      "RTX 4060": {
       "n": 1,
@@ -1488,13 +1492,13 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-26T06:22:26.466Z",
+  "updated": "2026-12-26T09:22:09.368Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 41,
-    "fps": 27.4,
-    "score": 92.3,
+    "fps": 27.9,
+    "score": 92.8,
     "testers": 40,
     "counts": true
    },
@@ -1508,10 +1512,10 @@
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 65,
-    "fps": null,
-    "score": 27,
-    "testers": 52,
+    "n": 67,
+    "fps": 45.8,
+    "score": 96.4,
+    "testers": 54,
     "counts": true
    }
   ]
