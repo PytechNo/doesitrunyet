@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:30:20.743Z",
+ "updated": "2026-12-26T15:26:53.169Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 263,
-   "pushedAt": "2026-12-26T11:24:48.000Z",
+   "stars": 269,
+   "pushedAt": "2026-12-26T13:17:56.000Z",
    "license": null,
    "readmeHash": "3199c93e4814a172",
    "readmeRawHash": "3199c93e4814a172",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 205,
+   "stars": 204,
    "pushedAt": "2026-12-26T09:37:36Z",
    "license": "NOASSERTION",
    "readmeHash": "4e8b2e4161bc29c2",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 604,
+   "stars": 606,
    "pushedAt": "2026-12-25T16:55:02Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -726,11 +726,6 @@
    "repo": "Andbal23/RadeonVI",
    "name": "RadeonVI",
    "lab": "radeonvi"
-  },
-  {
-   "repo": "mr-zetra/hyperport",
-   "name": "hyperport",
-   "lab": "hyperport"
   },
   {
    "repo": "ranunculoideae/delphinium",
@@ -884,7 +879,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 618,
+   "stars": 619,
    "pushedAt": "2026-12-25T20:47:12Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -903,19 +898,19 @@
   {
    "repo": "JulianDr14/jadyx",
    "stars": 228,
-   "pushedAt": "2026-12-24T16:31:18Z",
+   "pushedAt": "2026-12-26T15:01:17Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 220,
+   "stars": 223,
    "pushedAt": "2026-12-26T00:38:00Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushedAt": "2026-12-26T05:16:46Z",
+   "pushedAt": "2026-12-26T12:42:23Z",
    "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
@@ -944,7 +939,7 @@
   },
   {
    "repo": "drycheetah84/TomBox",
-   "stars": 98,
+   "stars": 97,
    "pushedAt": "2026-11-22T22:42:07Z",
    "description": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly"
   },
@@ -963,7 +958,7 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 75,
-   "pushedAt": "2026-12-26T09:22:43Z",
+   "pushedAt": "2026-12-26T15:22:09Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -1017,7 +1012,7 @@
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 32,
-   "pushedAt": "2026-12-25T10:41:42Z",
+   "pushedAt": "2026-12-26T13:14:05Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
@@ -1075,6 +1070,12 @@
    "description": "Put your own cars into GTA VI on a jailbroken PS5: a PC tool turns a 3D model into a small car patch, and players install it from a web page on their phone."
   },
   {
+   "repo": "anachronic-build/anachronic",
+   "stars": 26,
+   "pushedAt": "2026-12-24T22:46:08Z",
+   "description": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibi"
+  },
+  {
    "repo": "xSavunBeyHD/Nextena",
    "stars": 26,
    "pushedAt": "2026-12-06T18:36:15Z",
@@ -1085,12 +1086,6 @@
    "stars": 25,
    "pushedAt": "2026-12-03T00:05:11Z",
    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
-  },
-  {
-   "repo": "anachronic-build/anachronic",
-   "stars": 24,
-   "pushedAt": "2026-12-24T22:46:08Z",
-   "description": "Install Anachronic (by LITH) continues from VODKA 0.9.2 (by skuza) for the GTA VI PC port. It is a standalone Windows x64 fork of larp, an Xbox Series compatibi"
   },
   {
    "repo": "juanresendiz813/eden-xbox",
@@ -1119,8 +1114,8 @@
   {
    "repo": "nirally/Vitox",
    "stars": 18,
-   "pushedAt": "2026-12-03T17:37:17Z",
-   "description": "PlayStation Vita runtime for Xbox Series X|S (Vita3K core, UWP)"
+   "pushedAt": "2026-12-26T14:13:16Z",
+   "description": "PlayStation Vita runtime for Xbox Series X|S and Xbox One (experimental, only tested on One X)"
   },
   {
    "repo": "mikakod/MKTrainerVI",
@@ -1131,7 +1126,7 @@
   {
    "repo": "noburuboer/gta6-no-honor",
    "stars": 16,
-   "pushedAt": "2026-12-23T12:05:20Z",
+   "pushedAt": "2026-12-26T14:41:11Z",
    "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
   },
   {
@@ -1227,7 +1222,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-26T12:30:20.590Z",
+  "updated": "2026-12-26T15:26:53.048Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1293,15 +1288,15 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 32,
+    "total": 33,
     "cards": {
+     "RTX 4090": {
+      "n": 4,
+      "fps": 37
+     },
      "RTX 5080": {
       "n": 4,
       "fps": 33.7
-     },
-     "RTX 4090": {
-      "n": 3,
-      "fps": 36
      },
      "RTX 5090": {
       "n": 2,
@@ -1348,11 +1343,11 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 32,
+    "total": 30,
     "cards": {
      "RX 9070 XT": {
-      "n": 14,
-      "fps": 40.2
+      "n": 13,
+      "fps": 40.5
      },
      "RX 7900 XTX": {
       "n": 3,
@@ -1369,10 +1364,6 @@
      "RX 7800 XT": {
       "n": 1,
       "fps": 30
-     },
-     "RTX 4080": {
-      "n": 1,
-      "fps": 28.8
      },
      "RTX 3060": {
       "n": 1,
@@ -1397,6 +1388,10 @@
      "RTX 4070": {
       "n": 1,
       "fps": 22.1
+     },
+     "RX 6800 XT": {
+      "n": 1,
+      "fps": 21
      }
     }
    },
@@ -1437,7 +1432,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 42,
+    "total": 44,
     "cards": {
      "RTX 5070": {
       "n": 8,
@@ -1447,13 +1442,13 @@
       "n": 4,
       "fps": 37.4
      },
+     "RTX 3060": {
+      "n": 4,
+      "fps": 21
+     },
      "RTX 5060": {
       "n": 3,
-      "fps": 20.2
-     },
-     "RTX 3060": {
-      "n": 3,
-      "fps": 17
+      "fps": 20
      },
      "RTX 5070 Ti": {
       "n": 2,
@@ -1479,35 +1474,35 @@
       "n": 2,
       "fps": 6.5
      },
+     "RTX 3090": {
+      "n": 1,
+      "fps": 36.1
+     },
      "RTX 4070 Super": {
       "n": 1,
       "fps": 35
-     },
-     "RTX 3090 Ti": {
-      "n": 1,
-      "fps": 31
      }
     }
    }
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-26T12:22:18.509Z",
+  "updated": "2026-12-26T15:22:32.824Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 42,
-    "fps": 27.9,
-    "score": 92.8,
-    "testers": 41,
+    "n": 44,
+    "fps": 28.4,
+    "score": 93.8,
+    "testers": 43,
     "counts": true
    },
    {
     "repo": "VictoryX-dev/Revive",
-    "n": 38,
+    "n": 36,
     "fps": null,
     "score": 0,
-    "testers": 32,
+    "testers": 30,
     "counts": true
    }
   ]
