@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:27:17.983Z",
+ "updated": "2026-12-26T12:30:20.743Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 261,
-   "pushedAt": "2026-12-25T22:42:29.000Z",
+   "stars": 263,
+   "pushedAt": "2026-12-26T11:24:48.000Z",
    "license": null,
    "readmeHash": "3199c93e4814a172",
    "readmeRawHash": "3199c93e4814a172",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1696,
+   "stars": 1697,
    "pushedAt": "2026-12-26T06:49:44Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -306,7 +306,7 @@
   "monte-alt/vesper": {
    "state": "ok",
    "stars": 205,
-   "pushedAt": "2026-12-26T04:11:48Z",
+   "pushedAt": "2026-12-26T09:37:36Z",
    "license": "NOASSERTION",
    "readmeHash": "4e8b2e4161bc29c2",
    "readmeRawHash": "4e8b2e4161bc29c2",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 598,
+   "stars": 604,
    "pushedAt": "2026-12-25T16:55:02Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -896,7 +896,7 @@
   },
   {
    "repo": "sammwyy/xvalkyrie",
-   "stars": 254,
+   "stars": 255,
    "pushedAt": "2026-12-04T08:43:16Z",
    "description": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux"
   },
@@ -908,7 +908,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 219,
+   "stars": 220,
    "pushedAt": "2026-12-26T00:38:00Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -938,8 +938,8 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 128,
-   "pushedAt": "2026-12-25T13:58:15Z",
+   "stars": 130,
+   "pushedAt": "2026-12-26T11:45:00Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
@@ -987,7 +987,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-26T02:51:08Z",
+   "pushedAt": "2026-12-26T09:39:07Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1009,16 +1009,16 @@
    "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on V"
   },
   {
-   "repo": "sunsetcomp/LarpX",
-   "stars": 33,
-   "pushedAt": "2026-12-25T10:41:42Z",
-   "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
-  },
-  {
    "repo": "IAmNotSiob/leonida-ce",
    "stars": 32,
    "pushedAt": "2026-12-09T07:45:02Z",
    "description": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3."
+  },
+  {
+   "repo": "sunsetcomp/LarpX",
+   "stars": 32,
+   "pushedAt": "2026-12-25T10:41:42Z",
+   "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
    "repo": "luannzin/port-gellhorn",
@@ -1227,12 +1227,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-26T09:27:17.880Z",
+  "updated": "2026-12-26T12:30:20.590Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 55,
+    "total": 58,
     "cards": {
      "RX 6600": {
       "n": 11,
@@ -1258,6 +1258,10 @@
       "n": 3,
       "fps": 12
      },
+     "Arc B580": {
+      "n": 3,
+      "fps": 7.8
+     },
      "RTX 5080": {
       "n": 2,
       "fps": 32.9
@@ -1277,10 +1281,6 @@
      "RTX 5060": {
       "n": 2,
       "fps": 17.5
-     },
-     "RTX 5090": {
-      "n": 1,
-      "fps": 43
      }
     }
    },
@@ -1437,11 +1437,11 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 41,
+    "total": 42,
     "cards": {
      "RTX 5070": {
-      "n": 7,
-      "fps": 35.8
+      "n": 8,
+      "fps": 35.4
      },
      "RTX 5080": {
       "n": 4,
@@ -1492,14 +1492,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-26T09:22:09.368Z",
+  "updated": "2026-12-26T12:22:18.509Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 41,
+    "n": 42,
     "fps": 27.9,
     "score": 92.8,
-    "testers": 40,
+    "testers": 41,
     "counts": true
    },
    {
@@ -1508,14 +1508,6 @@
     "fps": null,
     "score": 0,
     "testers": 32,
-    "counts": true
-   },
-   {
-    "repo": "ka1qux/clancy-larp",
-    "n": 67,
-    "fps": 45.8,
-    "score": 96.4,
-    "testers": 54,
     "counts": true
    }
   ]
