@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:34:28.279Z",
+ "updated": "2026-12-27T09:26:50.691Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 280,
+   "stars": 281,
    "pushedAt": "2026-12-26T17:44:55.000Z",
    "license": null,
    "readmeHash": "a78d9d90ca82489f",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 843,
+   "stars": 845,
    "pushedAt": "2026-12-27T01:59:23Z",
    "license": "GPL-3.0",
    "readmeHash": "9e27a5bb47c648da",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 204,
+   "stars": 205,
    "pushedAt": "2026-12-26T09:37:36Z",
    "license": "NOASSERTION",
    "readmeHash": "4e8b2e4161bc29c2",
@@ -516,7 +516,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 25,
-   "pushedAt": "2026-12-26T16:47:47Z",
+   "pushedAt": "2026-12-27T08:53:38Z",
    "license": "GPL-3.0",
    "readmeHash": "c270d4eb82e65a71",
    "readmeRawHash": "c270d4eb82e65a71",
@@ -557,7 +557,7 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-26T18:48:06.000Z",
+   "pushedAt": "2026-12-27T06:48:05.000Z",
    "license": null,
    "readmeHash": "70cf6888290b585f",
    "readmeRawHash": "70cf6888290b585f",
@@ -884,8 +884,8 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 628,
-   "pushedAt": "2026-12-25T20:47:12Z",
+   "stars": 632,
+   "pushedAt": "2026-12-27T08:06:56Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
@@ -908,20 +908,20 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 232,
-   "pushedAt": "2026-12-27T06:20:24Z",
+   "stars": 233,
+   "pushedAt": "2026-12-27T07:19:08Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
    "repo": "JulianDr14/jadyx",
-   "stars": 228,
+   "stars": 229,
    "pushedAt": "2026-12-26T15:01:17Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushedAt": "2026-12-27T01:17:28Z",
+   "pushedAt": "2026-12-27T08:29:48Z",
    "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
@@ -938,7 +938,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 138,
+   "stars": 140,
    "pushedAt": "2026-12-27T00:27:30Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -969,7 +969,7 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 77,
-   "pushedAt": "2026-12-27T05:35:10Z",
+   "pushedAt": "2026-12-27T09:21:23Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -993,7 +993,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-27T00:29:52Z",
+   "pushedAt": "2026-12-27T06:58:22Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1087,16 +1087,16 @@
    "description": "AMD Radeon & 8 GB VRAM / 16 GB RAM focused fork of the VIctory Xbox Series (Scarlett) D3D12 compatibility layer"
   },
   {
+   "repo": "juanresendiz813/eden-xbox",
+   "stars": 25,
+   "pushedAt": "2026-06-17T19:51:40Z",
+   "description": "Eden (Nintendo Switch emulator) ported to UWP/WinRT for Xbox Series X|S Developer Mode. GPLv3. Fork of git.eden-emu.dev/eden-emu/eden."
+  },
+  {
    "repo": "Corgansm/victory-corgi",
    "stars": 25,
    "pushedAt": "2026-12-03T00:05:11Z",
    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
-  },
-  {
-   "repo": "juanresendiz813/eden-xbox",
-   "stars": 24,
-   "pushedAt": "2026-06-17T19:51:40Z",
-   "description": "Eden (Nintendo Switch emulator) ported to UWP/WinRT for Xbox Series X|S Developer Mode. GPLv3. Fork of git.eden-emu.dev/eden-emu/eden."
   },
   {
    "repo": "shitisix/native-victory-macos",
@@ -1117,16 +1117,16 @@
    "description": "VIctory 4 GB · Dathi Build v9 | Windows Xbox Series compatibility layer and local performance monitor. RTX 3050 Laptop 4 GB, medium, 720p output. Best fixed-set"
   },
   {
+   "repo": "nirally/Vitox",
+   "stars": 19,
+   "pushedAt": "2026-12-26T14:13:16Z",
+   "description": "PlayStation Vita runtime for Xbox Series X|S and Xbox One (experimental, only tested on One X)"
+  },
+  {
    "repo": "mikakod/MKTrainerVI",
    "stars": 18,
    "pushedAt": "2026-12-27T04:28:35Z",
    "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
-  },
-  {
-   "repo": "nirally/Vitox",
-   "stars": 18,
-   "pushedAt": "2026-12-26T14:13:16Z",
-   "description": "PlayStation Vita runtime for Xbox Series X|S and Xbox One (experimental, only tested on One X)"
   },
   {
    "repo": "noburuboer/gta6-no-honor",
@@ -1221,12 +1221,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-27T06:34:28.105Z",
+  "updated": "2026-12-27T09:26:50.535Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 59,
+    "total": 58,
     "cards": {
      "RX 6600": {
       "n": 11,
@@ -1247,10 +1247,6 @@
      "RX 9060 XT": {
       "n": 3,
       "fps": 20
-     },
-     "RTX 3060 Ti": {
-      "n": 3,
-      "fps": 12
      },
      "Arc B580": {
       "n": 3,
@@ -1275,6 +1271,10 @@
      "RTX 5060": {
       "n": 2,
       "fps": 17.5
+     },
+     "RTX 3060 Ti": {
+      "n": 2,
+      "fps": 8.8
      }
     }
    },
@@ -1342,11 +1342,11 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 23,
+    "total": 21,
     "cards": {
      "RX 9070 XT": {
-      "n": 12,
-      "fps": 40.2
+      "n": 11,
+      "fps": 39.8
      },
      "RX 7900 XTX": {
       "n": 1,
@@ -1383,10 +1383,6 @@
      "RX 7700 XT": {
       "n": 1,
       "fps": 14.4
-     },
-     "RX 6600 XT": {
-      "n": 1,
-      "fps": 14
      }
     }
    },
@@ -1482,7 +1478,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-27T06:22:32.095Z",
+  "updated": "2026-12-27T09:22:19.180Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
