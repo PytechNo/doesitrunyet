@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:27:58.667Z",
+ "updated": "2026-12-27T21:26:51.576Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,7 +35,7 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 285,
-   "pushedAt": "2026-12-27T16:52:36.000Z",
+   "pushedAt": "2026-12-27T19:21:39.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
    "readmeRawHash": "88ae66d1db2587cc",
@@ -235,8 +235,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1697,
-   "pushedAt": "2026-12-27T06:14:12Z",
+   "stars": 1698,
+   "pushedAt": "2026-12-27T21:10:40Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 855,
+   "stars": 856,
    "pushedAt": "2026-12-27T01:59:23Z",
    "license": "GPL-3.0",
    "readmeHash": "9e27a5bb47c648da",
@@ -557,7 +557,7 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-27T14:46:44.000Z",
+   "pushedAt": "2026-12-27T18:48:10.000Z",
    "license": null,
    "readmeHash": "70cf6888290b585f",
    "readmeRawHash": "70cf6888290b585f",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-27T16:23:00Z",
+   "pushedAt": "2026-12-27T21:25:28Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 609,
-   "pushedAt": "2026-12-27T17:56:07Z",
+   "stars": 611,
+   "pushedAt": "2026-12-27T18:33:00Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -657,6 +657,11 @@
   }
  },
  "candidates": [
+  {
+   "repo": "polka-port/polka",
+   "name": "polka",
+   "lab": "polka"
+  },
   {
    "repo": "codefloe.com/ClemEsBot1/vodka-continued",
    "name": "vodka-continued",
@@ -884,8 +889,8 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 633,
-   "pushedAt": "2026-12-27T10:13:58Z",
+   "stars": 635,
+   "pushedAt": "2026-12-27T18:32:29Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
@@ -908,8 +913,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 236,
-   "pushedAt": "2026-12-27T18:20:43Z",
+   "stars": 237,
+   "pushedAt": "2026-12-27T21:22:58Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -921,7 +926,7 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushedAt": "2026-12-27T15:57:47Z",
+   "pushedAt": "2026-12-27T20:32:09Z",
    "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
@@ -932,7 +937,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 149,
+   "stars": 150,
    "pushedAt": "2026-12-27T13:04:51Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -963,7 +968,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 90,
-   "pushedAt": "2026-12-27T16:39:09Z",
+   "pushedAt": "2026-12-27T21:02:41Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -993,7 +998,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-27T14:25:06Z",
+   "pushedAt": "2026-12-27T19:32:45Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1100,7 +1105,7 @@
   },
   {
    "repo": "real69xaros/victory-lowend-guide",
-   "stars": 24,
+   "stars": 23,
    "pushedAt": "2026-12-02T11:46:27Z",
    "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
   },
@@ -1124,7 +1129,7 @@
   },
   {
    "repo": "mikakod/MKTrainerVI",
-   "stars": 18,
+   "stars": 19,
    "pushedAt": "2026-12-27T04:28:35Z",
    "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
   },
@@ -1137,7 +1142,7 @@
   {
    "repo": "MahanYTT/VIctory-MA",
    "stars": 16,
-   "pushedAt": "2026-12-23T22:47:58Z",
+   "pushedAt": "2026-12-27T20:23:54Z",
    "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
   },
   {
@@ -1171,21 +1176,21 @@
    "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
   {
+   "repo": "Shiney-X/victory-rx580-noavx2",
+   "stars": 13,
+   "pushedAt": "2026-12-19T21:28:58Z",
+   "description": "Xbox Series compatibility runtime for Windows targeting AMD RX 580 (Polaris) and non-AVX2 CPUs (Ivy Bridge), based on Old Wolf (victory-rx580) and unlarp-ivybri"
+  },
+  {
    "repo": "TeoAra/ArcLab",
    "stars": 12,
    "pushedAt": "2026-12-05T13:54:33Z",
    "description": "Xbox Series (GDK) compatibility layer for Windows, written from scratch for the Intel Arc B580 and low-end PCs: PE loader, HLE system services, the console's D3"
   },
   {
-   "repo": "Shiney-X/victory-rx580-noavx2",
-   "stars": 12,
-   "pushedAt": "2026-12-19T21:28:58Z",
-   "description": "Xbox Series compatibility runtime for Windows targeting AMD RX 580 (Polaris) and non-AVX2 CPUs (Ivy Bridge), based on Old Wolf (victory-rx580) and unlarp-ivybri"
-  },
-  {
    "repo": "cipriansimion2584-cmyk/gta6-ro",
    "stars": 11,
-   "pushedAt": "2026-12-27T14:59:04Z",
+   "pushedAt": "2026-12-27T19:32:23Z",
    "description": "GTA VI (PC) - Traducere offline in limba romana (VODKA, VODKA-RDNA, VIctory-Bogdy, LarpCity & MiniXS)"
   },
   {
@@ -1221,12 +1226,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-27T18:27:58.518Z",
+  "updated": "2026-12-27T21:26:51.395Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 54,
+    "total": 53,
     "cards": {
      "RX 6600": {
       "n": 11,
@@ -1272,9 +1277,9 @@
       "n": 2,
       "fps": 17.5
      },
-     "RTX 5090": {
+     "RX 7900 GRE": {
       "n": 1,
-      "fps": 43
+      "fps": 38
      }
     }
    },
@@ -1287,7 +1292,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 28,
+    "total": 27,
     "cards": {
      "RTX 4090": {
       "n": 3,
@@ -1296,10 +1301,6 @@
      "RTX 5080": {
       "n": 3,
       "fps": 36.8
-     },
-     "RTX 5090": {
-      "n": 2,
-      "fps": 42.2
      },
      "RTX 4070": {
       "n": 2,
@@ -1324,6 +1325,10 @@
      "RTX 5070": {
       "n": 1,
       "fps": 30.2
+     },
+     "RTX 5090": {
+      "n": 1,
+      "fps": 30
      },
      "RTX 4080 Super": {
       "n": 1,
@@ -1400,15 +1405,11 @@
    {
     "repo": "Kiloutre/kilo-nvidia",
     "name": "kilo-nvidia",
-    "total": 5,
+    "total": 4,
     "cards": {
      "RTX 3060": {
       "n": 1,
       "fps": 24
-     },
-     "RTX 5090": {
-      "n": 1,
-      "fps": 7.7
      },
      "RTX 4060": {
       "n": 1,
@@ -1419,14 +1420,14 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 57,
+    "total": 58,
     "cards": {
      "RTX 5070": {
       "n": 10,
       "fps": 35.4
      },
      "RTX 5080": {
-      "n": 7,
+      "n": 6,
       "fps": 40
      },
      "RTX 5070 Ti": {
@@ -1437,13 +1438,13 @@
       "n": 4,
       "fps": 21
      },
+     "RTX 4070 Super": {
+      "n": 3,
+      "fps": 35
+     },
      "RTX 5060": {
       "n": 3,
       "fps": 20
-     },
-     "RTX 4070 Super": {
-      "n": 2,
-      "fps": 39
      },
      "RTX 4070 Ti Super": {
       "n": 2,
@@ -1474,14 +1475,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-27T18:22:17.816Z",
+  "updated": "2026-12-27T21:22:12.739Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 58,
-    "fps": 28.2,
-    "score": 93.3,
-    "testers": 56,
+    "n": 60,
+    "fps": 29.6,
+    "score": 94.6,
+    "testers": 57,
     "counts": true
    }
   ]
