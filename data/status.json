@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:30:41.956Z",
+ "updated": "2026-12-27T06:34:28.279Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 279,
+   "stars": 280,
    "pushedAt": "2026-12-26T17:44:55.000Z",
    "license": null,
    "readmeHash": "a78d9d90ca82489f",
@@ -235,8 +235,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1698,
-   "pushedAt": "2026-12-26T06:49:44Z",
+   "stars": 1697,
+   "pushedAt": "2026-12-27T06:14:12Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 840,
+   "stars": 843,
    "pushedAt": "2026-12-27T01:59:23Z",
    "license": "GPL-3.0",
    "readmeHash": "9e27a5bb47c648da",
@@ -326,12 +326,12 @@
   "Dipuuu111/VIctory-NVIDIA-Lite": {
    "state": "ok",
    "stars": 54,
-   "pushedAt": "2026-12-20T20:06:10Z",
+   "pushedAt": "2026-12-27T05:57:56Z",
    "license": "GPL-3.0",
-   "readmeHash": "f53d0c02a0a689ee",
-   "readmeRawHash": "f53d0c02a0a689ee",
+   "readmeHash": "ad92203d9b5a79b0",
+   "readmeRawHash": "ad92203d9b5a79b0",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-10T06:44:43.444Z"
+   "readmeChangedAt": "2026-12-27T06:34:04.191Z"
   },
   "vix0e0e/VIctory-LITE": {
    "state": "ok",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 405,
+   "stars": 404,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-26T19:46:48Z",
+   "pushedAt": "2026-12-27T05:26:53Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -884,7 +884,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 627,
+   "stars": 628,
    "pushedAt": "2026-12-25T20:47:12Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -908,8 +908,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 231,
-   "pushedAt": "2026-12-27T03:09:02Z",
+   "stars": 232,
+   "pushedAt": "2026-12-27T06:20:24Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -938,7 +938,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 137,
+   "stars": 138,
    "pushedAt": "2026-12-27T00:27:30Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -968,8 +968,8 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 76,
-   "pushedAt": "2026-12-27T03:25:57Z",
+   "stars": 77,
+   "pushedAt": "2026-12-27T05:35:10Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
@@ -1075,12 +1075,6 @@
    "description": "Put your own cars into GTA VI on a jailbroken PS5: a PC tool turns a 3D model into a small car patch, and players install it from a web page on their phone."
   },
   {
-   "repo": "ZazaTsar/the-contractor",
-   "stars": 26,
-   "pushedAt": "2026-12-22T01:23:43Z",
-   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
-  },
-  {
    "repo": "mazenelnahal11/betterVIctory-Nvidia",
    "stars": 26,
    "pushedAt": "2026-11-27T15:06:23Z",
@@ -1125,7 +1119,7 @@
   {
    "repo": "mikakod/MKTrainerVI",
    "stars": 18,
-   "pushedAt": "2026-12-27T03:10:55Z",
+   "pushedAt": "2026-12-27T04:28:35Z",
    "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
   },
   {
@@ -1227,20 +1221,20 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-27T03:30:41.802Z",
+  "updated": "2026-12-27T06:34:28.105Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 58,
+    "total": 59,
     "cards": {
      "RX 6600": {
       "n": 11,
       "fps": 23
      },
      "RX 7600": {
-      "n": 7,
-      "fps": 35
+      "n": 8,
+      "fps": 32.5
      },
      "RX 9070 XT": {
       "n": 3,
@@ -1293,7 +1287,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 34,
+    "total": 33,
     "cards": {
      "RTX 4090": {
       "n": 4,
@@ -1310,10 +1304,6 @@
      "RTX 4070": {
       "n": 2,
       "fps": 25.3
-     },
-     "RTX 3080": {
-      "n": 2,
-      "fps": 22.5
      },
      "RTX 3060": {
       "n": 2,
@@ -1342,17 +1332,21 @@
      "RTX 4080 Super": {
       "n": 1,
       "fps": 29.9
+     },
+     "RTX 5070 Ti Laptop": {
+      "n": 1,
+      "fps": 26.5
      }
     }
    },
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 25,
+    "total": 23,
     "cards": {
      "RX 9070 XT": {
-      "n": 13,
-      "fps": 40.5
+      "n": 12,
+      "fps": 40.2
      },
      "RX 7900 XTX": {
       "n": 1,
@@ -1385,10 +1379,6 @@
      "RX 6800 XT": {
       "n": 1,
       "fps": 21
-     },
-     "RX 6800": {
-      "n": 1,
-      "fps": 15
      },
      "RX 7700 XT": {
       "n": 1,
@@ -1437,11 +1427,11 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 55,
+    "total": 56,
     "cards": {
      "RTX 5070": {
-      "n": 9,
-      "fps": 35
+      "n": 10,
+      "fps": 35.4
      },
      "RTX 5080": {
       "n": 7,
@@ -1492,22 +1482,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-27T03:22:24.283Z",
+  "updated": "2026-12-27T06:22:32.095Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 55,
-    "fps": 26.6,
-    "score": 91.5,
-    "testers": 54,
-    "counts": true
-   },
-   {
-    "repo": "VictoryX-dev/Revive",
-    "n": 31,
-    "fps": null,
-    "score": 0,
-    "testers": 25,
+    "n": 56,
+    "fps": 27.8,
+    "score": 92.9,
+    "testers": 55,
     "counts": true
    }
   ]
