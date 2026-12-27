@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:31:29.333Z",
+ "updated": "2026-12-27T15:26:46.032Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 283,
-   "pushedAt": "2026-12-27T12:04:40.000Z",
+   "stars": 284,
+   "pushedAt": "2026-12-27T14:54:03.000Z",
    "license": null,
    "readmeHash": "a78d9d90ca82489f",
    "readmeRawHash": "a78d9d90ca82489f",
@@ -115,7 +115,7 @@
   },
   "OBERON-gg/miranda": {
    "state": "ok",
-   "stars": 73,
+   "stars": 72,
    "pushedAt": "2026-12-13T04:02:41Z",
    "license": "GPL-3.0",
    "readmeHash": "46f98db563bcbd9f",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 847,
+   "stars": 849,
    "pushedAt": "2026-12-27T01:59:23Z",
    "license": "GPL-3.0",
    "readmeHash": "9e27a5bb47c648da",
@@ -516,7 +516,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 25,
-   "pushedAt": "2026-12-27T08:53:38Z",
+   "pushedAt": "2026-12-27T14:02:04Z",
    "license": "GPL-3.0",
    "readmeHash": "c270d4eb82e65a71",
    "readmeRawHash": "c270d4eb82e65a71",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 341,
+   "stars": 342,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -557,7 +557,7 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-27T06:48:05.000Z",
+   "pushedAt": "2026-12-27T14:46:44.000Z",
    "license": null,
    "readmeHash": "70cf6888290b585f",
    "readmeRawHash": "70cf6888290b585f",
@@ -909,7 +909,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 236,
-   "pushedAt": "2026-12-27T11:43:52Z",
+   "pushedAt": "2026-12-27T12:42:41Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -931,16 +931,16 @@
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
   },
   {
+   "repo": "APOTHEKKER/GrandTheftMenu",
+   "stars": 146,
+   "pushedAt": "2026-12-27T13:04:51Z",
+   "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
+  },
+  {
    "repo": "XboxEmulationHub/XBSX2",
    "stars": 145,
    "pushedAt": "2026-12-24T16:24:15Z",
    "description": "XBSX2 UWP/WinRT - The PlayStation 2 Emulator for Xbox Series/Xbox One"
-  },
-  {
-   "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 141,
-   "pushedAt": "2026-12-27T12:28:46Z",
-   "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
    "repo": "ka1qux/BRVIctory-ka1qux",
@@ -962,13 +962,13 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 88,
+   "stars": 89,
    "pushedAt": "2026-12-27T09:28:09Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 78,
+   "stars": 79,
    "pushedAt": "2026-12-27T11:55:45Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
@@ -993,7 +993,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-27T06:58:22Z",
+   "pushedAt": "2026-12-27T14:25:06Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1069,12 +1069,6 @@
    "description": "A project that targeting GTA VI running on low end PC. Based entirely on VIctory."
   },
   {
-   "repo": "sainsaji/VI-VehicleMods",
-   "stars": 27,
-   "pushedAt": "2026-12-25T12:17:30Z",
-   "description": "Put your own cars into GTA VI on a jailbroken PS5: a PC tool turns a 3D model into a small car patch, and players install it from a web page on their phone."
-  },
-  {
    "repo": "mazenelnahal11/betterVIctory-Nvidia",
    "stars": 26,
    "pushedAt": "2026-11-27T15:06:23Z",
@@ -1100,7 +1094,7 @@
   },
   {
    "repo": "shitisix/native-victory-macos",
-   "stars": 24,
+   "stars": 25,
    "pushedAt": "2026-12-03T09:10:53Z",
    "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
   },
@@ -1111,16 +1105,16 @@
    "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
   },
   {
+   "repo": "nirally/Vitox",
+   "stars": 20,
+   "pushedAt": "2026-12-26T14:13:16Z",
+   "description": "PlayStation Vita runtime for Xbox Series X|S and Xbox One (experimental, only tested on One X)"
+  },
+  {
    "repo": "Dathinel/victory-4gb",
    "stars": 20,
    "pushedAt": "2026-12-20T22:33:07Z",
    "description": "VIctory 4 GB · Dathi Build v9 | Windows Xbox Series compatibility layer and local performance monitor. RTX 3050 Laptop 4 GB, medium, 720p output. Best fixed-set"
-  },
-  {
-   "repo": "nirally/Vitox",
-   "stars": 19,
-   "pushedAt": "2026-12-26T14:13:16Z",
-   "description": "PlayStation Vita runtime for Xbox Series X|S and Xbox One (experimental, only tested on One X)"
   },
   {
    "repo": "mikakod/MKTrainerVI",
@@ -1221,12 +1215,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-27T12:31:29.158Z",
+  "updated": "2026-12-27T15:26:45.889Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 57,
+    "total": 55,
     "cards": {
      "RX 6600": {
       "n": 11,
@@ -1272,9 +1266,9 @@
       "n": 2,
       "fps": 17.5
      },
-     "RTX 3060 Ti": {
-      "n": 2,
-      "fps": 8.8
+     "RTX 5090": {
+      "n": 1,
+      "fps": 43
      }
     }
    },
@@ -1287,15 +1281,15 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 31,
+    "total": 30,
     "cards": {
      "RTX 4090": {
       "n": 4,
       "fps": 37
      },
      "RTX 5080": {
-      "n": 4,
-      "fps": 33.7
+      "n": 3,
+      "fps": 36.8
      },
      "RTX 5090": {
       "n": 2,
@@ -1342,15 +1336,11 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 21,
+    "total": 18,
     "cards": {
      "RX 9070 XT": {
-      "n": 11,
-      "fps": 39.8
-     },
-     "RX 7900 XTX": {
-      "n": 1,
-      "fps": 37
+      "n": 9,
+      "fps": 39.3
      },
      "RTX 5090": {
       "n": 1,
@@ -1423,14 +1413,14 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 56,
+    "total": 55,
     "cards": {
      "RTX 5070": {
       "n": 10,
       "fps": 35.4
      },
      "RTX 5080": {
-      "n": 7,
+      "n": 6,
       "fps": 40
      },
      "RTX 5070 Ti": {
@@ -1478,14 +1468,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-27T12:22:21.517Z",
+  "updated": "2026-12-27T15:22:31.786Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 56,
     "fps": 27.8,
     "score": 92.9,
-    "testers": 55,
+    "testers": 54,
     "counts": true
    }
   ]
