@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:27:45.345Z",
+ "updated": "2026-12-28T18:29:54.735Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 298,
+   "stars": 300,
    "pushedAt": "2026-12-28T10:38:40.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1698,
+   "stars": 1697,
    "pushedAt": "2026-12-28T11:30:06Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 856,
+   "stars": 855,
    "pushedAt": "2026-12-27T01:59:23Z",
    "license": "GPL-3.0",
    "readmeHash": "9e27a5bb47c648da",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 204,
+   "stars": 203,
    "pushedAt": "2026-12-26T09:37:36Z",
    "license": "NOASSERTION",
    "readmeHash": "4e8b2e4161bc29c2",
@@ -638,7 +638,7 @@
   "ka1qux/clancy-larp": {
    "state": "ok",
    "stars": 620,
-   "pushedAt": "2026-12-28T12:57:32Z",
+   "pushedAt": "2026-12-28T16:31:12Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -884,7 +884,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 644,
+   "stars": 645,
    "pushedAt": "2026-12-28T02:09:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -909,13 +909,13 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 246,
-   "pushedAt": "2026-12-27T23:37:09Z",
+   "pushedAt": "2026-12-28T18:28:38Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
    "repo": "JulianDr14/jadyx",
    "stars": 230,
-   "pushedAt": "2026-12-28T14:54:47Z",
+   "pushedAt": "2026-12-28T16:42:49Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
@@ -933,7 +933,7 @@
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
    "stars": 154,
-   "pushedAt": "2026-12-27T13:04:51Z",
+   "pushedAt": "2026-12-28T17:49:36Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
@@ -993,7 +993,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-28T08:54:37Z",
+   "pushedAt": "2026-12-28T16:06:03Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1013,6 +1013,12 @@
    "stars": 43,
    "pushedAt": "2026-12-01T06:29:41Z",
    "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on V"
+  },
+  {
+   "repo": "flashierpeak/VIModLoader",
+   "stars": 34,
+   "pushedAt": "2026-12-28T14:32:24Z",
+   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
   {
    "repo": "IAmNotSiob/leonida-ce",
@@ -1112,7 +1118,7 @@
   },
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
-   "stars": 17,
+   "stars": 16,
    "pushedAt": "2026-12-26T15:50:36Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
@@ -1129,6 +1135,12 @@
    "description": "GTA VI Xbox Series on Windows - fxceless fork + ported shader fixes (permlanex16, interpolation halves)"
   },
   {
+   "repo": "kalinizer/victory-polaris",
+   "stars": 15,
+   "pushedAt": "2026-11-30T12:36:17Z",
+   "description": "GTA VI Xbox emulator patches for AMD Polaris (RX 560 XT / GCN 4): mesh emulation, GFX10 shader translation, PresentX compositing, memory fixes. Source only - no"
+  },
+  {
    "repo": "daeken/XSXEmu",
    "stars": 15,
    "pushedAt": "2026-11-27T17:36:19Z",
@@ -1139,12 +1151,6 @@
    "stars": 14,
    "pushedAt": "2026-11-27T12:21:36Z",
    "description": "GTA VI's Xbox Series build running on Windows PC (NVIDIA, 8 GB, laptops), built on victory-fork"
-  },
-  {
-   "repo": "kalinizer/victory-polaris",
-   "stars": 14,
-   "pushedAt": "2026-11-30T12:36:17Z",
-   "description": "GTA VI Xbox emulator patches for AMD Polaris (RX 560 XT / GCN 4): mesh emulation, GFX10 shader translation, PresentX compositing, memory fixes. Source only - no"
   },
   {
    "repo": "13flixzy12/Scarlett16",
@@ -1203,30 +1209,34 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-28T15:27:45.179Z",
+  "updated": "2026-12-28T18:29:54.541Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 56,
+    "total": 60,
     "cards": {
+     "RX 7600": {
+      "n": 11,
+      "fps": 33
+     },
      "RX 6600": {
       "n": 11,
       "fps": 23
      },
-     "RX 7600": {
-      "n": 10,
-      "fps": 31.5
-     },
      "RX 6650 XT": {
+      "n": 5,
+      "fps": 24
+     },
+     "RX 9060 XT": {
       "n": 4,
-      "fps": 24.5
+      "fps": 23.5
      },
      "RX 9070 XT": {
       "n": 3,
-      "fps": 29.1
+      "fps": 42
      },
-     "RX 9060 XT": {
+     "RTX 5060": {
       "n": 3,
       "fps": 20
      },
@@ -1250,10 +1260,6 @@
       "n": 2,
       "fps": 20
      },
-     "RTX 5060": {
-      "n": 2,
-      "fps": 17.5
-     },
      "RTX 3060": {
       "n": 2,
       "fps": 16
@@ -1269,11 +1275,11 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 23,
+    "total": 24,
     "cards": {
      "RTX 5080": {
-      "n": 3,
-      "fps": 36.8
+      "n": 4,
+      "fps": 34.3
      },
      "RTX 4090": {
       "n": 2,
@@ -1393,7 +1399,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 66,
+    "total": 67,
     "cards": {
      "RTX 5070": {
       "n": 9,
@@ -1439,23 +1445,23 @@
       "n": 2,
       "fps": 35.9
      },
-     "RX 9070 XT": {
+     "RTX 4060": {
       "n": 2,
-      "fps": 26.5
+      "fps": 29
      }
     }
    }
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-28T15:22:33.466Z",
+  "updated": "2026-12-28T18:22:07.370Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 70,
-    "fps": 29.9,
-    "score": 94.6,
-    "testers": 65,
+    "n": 71,
+    "fps": 30.1,
+    "score": 94.5,
+    "testers": 66,
     "counts": true
    }
   ]
