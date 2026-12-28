@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:26:51.576Z",
+ "updated": "2026-12-28T00:45:44.166Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 285,
+   "stars": 288,
    "pushedAt": "2026-12-27T19:21:39.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 205,
+   "stars": 204,
    "pushedAt": "2026-12-26T09:37:36Z",
    "license": "NOASSERTION",
    "readmeHash": "4e8b2e4161bc29c2",
@@ -525,7 +525,7 @@
   },
   "Kiloutre/kilo-nvidia": {
    "state": "ok",
-   "stars": 2,
+   "stars": 3,
    "pushedAt": "2026-12-03T07:07:35Z",
    "license": "GPL-3.0",
    "readmeHash": "ae7ef7cedc570a84",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 342,
+   "stars": 343,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -627,8 +627,8 @@
   },
   "Praisser/DarlingLucia": {
    "state": "ok",
-   "stars": 60,
-   "pushedAt": "2026-12-27T21:25:28Z",
+   "stars": 61,
+   "pushedAt": "2026-12-27T22:18:27Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 611,
+   "stars": 615,
    "pushedAt": "2026-12-27T18:33:00Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -647,7 +647,7 @@
   },
   "VictoryX-dev/Revive": {
    "state": "ok",
-   "stars": 66,
+   "stars": 67,
    "pushedAt": "2026-12-22T12:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "5eb327a48f16f9ed",
@@ -746,11 +746,6 @@
    "repo": "sh4rron/vcrr",
    "name": "vcrr",
    "lab": "vcrr"
-  },
-  {
-   "repo": "DismalWraps/Palmline",
-   "name": "Palmline",
-   "lab": "palmline"
   },
   {
    "repo": "cgz12345/larp-nomesh-patch",
@@ -889,8 +884,8 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 635,
-   "pushedAt": "2026-12-27T18:32:29Z",
+   "stars": 638,
+   "pushedAt": "2026-12-28T00:36:27Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
@@ -913,8 +908,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 237,
-   "pushedAt": "2026-12-27T21:22:58Z",
+   "stars": 240,
+   "pushedAt": "2026-12-27T23:37:09Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -937,7 +932,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 150,
+   "stars": 151,
    "pushedAt": "2026-12-27T13:04:51Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -998,7 +993,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-27T19:32:45Z",
+   "pushedAt": "2026-12-27T23:38:17Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1028,7 +1023,7 @@
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 32,
-   "pushedAt": "2026-12-26T13:14:05Z",
+   "pushedAt": "2026-12-27T22:55:52Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
@@ -1128,12 +1123,6 @@
    "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
   },
   {
-   "repo": "mikakod/MKTrainerVI",
-   "stars": 19,
-   "pushedAt": "2026-12-27T04:28:35Z",
-   "description": "Single-DLL Rust in-game trainer & script-thread mod menu for Larp, VIctory, Vodka, and Darner — glassmorphic UI (7 themes, 17 languages), DualSense/Xbox/Switch "
-  },
-  {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 16,
    "pushedAt": "2026-12-26T15:50:36Z",
@@ -1222,16 +1211,22 @@
    "stars": 10,
    "pushedAt": "2026-12-05T19:57:19Z",
    "description": "An experimental, VIctory-based compatibility layer for running Xbox Series X|S titles on Windows and exploring their graphics requirements on Intel Arc (Xe) GPU"
+  },
+  {
+   "repo": "DismalWraps/Palmline",
+   "stars": 10,
+   "pushedAt": "2026-12-21T15:45:55Z",
+   "description": "Palmline runs Xbox Series titles natively on Windows and Linux: D3D12 with ray tracing, settings inside the game, a built-in mod menu, a mod SDK and multiplayer"
   }
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-27T21:26:51.395Z",
+  "updated": "2026-12-28T00:45:43.990Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 53,
+    "total": 54,
     "cards": {
      "RX 6600": {
       "n": 11,
@@ -1241,13 +1236,13 @@
       "n": 8,
       "fps": 32.5
      },
+     "RX 6650 XT": {
+      "n": 4,
+      "fps": 24.5
+     },
      "RX 9070 XT": {
       "n": 3,
       "fps": 29.1
-     },
-     "RX 6650 XT": {
-      "n": 3,
-      "fps": 25
      },
      "RX 9060 XT": {
       "n": 3,
@@ -1420,14 +1415,14 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 58,
+    "total": 59,
     "cards": {
      "RTX 5070": {
       "n": 10,
       "fps": 35.4
      },
      "RTX 5080": {
-      "n": 6,
+      "n": 7,
       "fps": 40
      },
      "RTX 5070 Ti": {
@@ -1475,14 +1470,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-27T21:22:12.739Z",
+  "updated": "2026-12-28T00:37:19.039Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 60,
-    "fps": 29.6,
-    "score": 94.6,
-    "testers": 57,
+    "n": 61,
+    "fps": 29.4,
+    "score": 95,
+    "testers": 58,
     "counts": true
    }
   ]
