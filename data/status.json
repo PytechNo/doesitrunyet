@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:33:07.888Z",
+ "updated": "2026-12-28T06:46:02.133Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1697,
-   "pushedAt": "2026-12-27T21:10:40Z",
+   "pushedAt": "2026-12-28T06:25:44Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 856,
+   "stars": 858,
    "pushedAt": "2026-12-27T01:59:23Z",
    "license": "GPL-3.0",
    "readmeHash": "9e27a5bb47c648da",
@@ -516,7 +516,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 25,
-   "pushedAt": "2026-12-27T18:06:07Z",
+   "pushedAt": "2026-12-28T06:23:09Z",
    "license": "GPL-3.0",
    "readmeHash": "c270d4eb82e65a71",
    "readmeRawHash": "c270d4eb82e65a71",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 61,
-   "pushedAt": "2026-12-27T22:18:27Z",
+   "pushedAt": "2026-12-28T06:11:23Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 615,
-   "pushedAt": "2026-12-28T02:57:04Z",
+   "stars": 616,
+   "pushedAt": "2026-12-28T06:11:05Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -914,7 +914,7 @@
   },
   {
    "repo": "JulianDr14/jadyx",
-   "stars": 229,
+   "stars": 230,
    "pushedAt": "2026-12-26T15:01:17Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
@@ -968,7 +968,7 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 80,
+   "stars": 79,
    "pushedAt": "2026-12-27T18:11:32Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
@@ -993,7 +993,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-27T23:38:17Z",
+   "pushedAt": "2026-12-28T05:48:28Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1221,12 +1221,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-28T03:33:07.733Z",
+  "updated": "2026-12-28T06:46:01.960Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 54,
+    "total": 53,
     "cards": {
      "RX 6600": {
       "n": 11,
@@ -1287,15 +1287,15 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 26,
+    "total": 25,
     "cards": {
-     "RTX 4090": {
-      "n": 3,
-      "fps": 37.9
-     },
      "RTX 5080": {
       "n": 3,
       "fps": 36.8
+     },
+     "RTX 4090": {
+      "n": 2,
+      "fps": 41.6
      },
      "RTX 4070": {
       "n": 2,
@@ -1342,11 +1342,11 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 16,
+    "total": 14,
     "cards": {
      "RX 9070 XT": {
-      "n": 7,
-      "fps": 39.3
+      "n": 6,
+      "fps": 38.9
      },
      "RTX 5090": {
       "n": 1,
@@ -1375,10 +1375,6 @@
      "RX 6800 XT": {
       "n": 1,
       "fps": 21
-     },
-     "RX 7700 XT": {
-      "n": 1,
-      "fps": 14.4
      }
     }
    },
@@ -1417,13 +1413,13 @@
     "name": "Darner (VIctory on NVIDIA)",
     "total": 60,
     "cards": {
-     "RTX 5070": {
-      "n": 10,
-      "fps": 35.4
-     },
      "RTX 5080": {
-      "n": 7,
-      "fps": 40
+      "n": 8,
+      "fps": 39
+     },
+     "RTX 5070": {
+      "n": 8,
+      "fps": 35.4
      },
      "RTX 5070 Ti": {
       "n": 4,
@@ -1445,9 +1441,9 @@
       "n": 3,
       "fps": 20
      },
-     "RTX 4070 Ti Super": {
+     "RTX 4090": {
       "n": 2,
-      "fps": 43.5
+      "fps": 50.4
      },
      "RTX 4080 Super": {
       "n": 2,
@@ -1470,13 +1466,13 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-28T03:22:26.347Z",
+  "updated": "2026-12-28T06:37:23.284Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 62,
-    "fps": 29.7,
-    "score": 95.3,
+    "n": 65,
+    "fps": 27.9,
+    "score": 92.4,
     "testers": 59,
     "counts": true
    }
