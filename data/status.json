@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:30:48.964Z",
+ "updated": "2026-12-28T12:33:05.325Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 291,
-   "pushedAt": "2026-12-28T08:46:14.000Z",
+   "stars": 295,
+   "pushedAt": "2026-12-28T10:38:40.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
    "readmeRawHash": "88ae66d1db2587cc",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1698,
-   "pushedAt": "2026-12-28T06:45:51Z",
+   "pushedAt": "2026-12-28T11:30:06Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 404,
+   "stars": 405,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 61,
-   "pushedAt": "2026-12-28T07:11:33Z",
+   "pushedAt": "2026-12-28T12:23:35Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 616,
+   "stars": 617,
    "pushedAt": "2026-12-28T08:50:40Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
@@ -884,7 +884,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 640,
+   "stars": 641,
    "pushedAt": "2026-12-28T02:09:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -908,7 +908,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 244,
+   "stars": 245,
    "pushedAt": "2026-12-27T23:37:09Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -932,7 +932,7 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 151,
+   "stars": 152,
    "pushedAt": "2026-12-27T13:04:51Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
@@ -968,7 +968,7 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 80,
+   "stars": 81,
    "pushedAt": "2026-12-27T18:11:32Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
@@ -1118,7 +1118,7 @@
   },
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
-   "stars": 16,
+   "stars": 17,
    "pushedAt": "2026-12-26T15:50:36Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
@@ -1215,7 +1215,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-28T09:30:48.841Z",
+  "updated": "2026-12-28T12:33:05.199Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1405,15 +1405,15 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 64,
+    "total": 65,
     "cards": {
+     "RTX 5080": {
+      "n": 9,
+      "fps": 38
+     },
      "RTX 5070": {
       "n": 9,
       "fps": 35
-     },
-     "RTX 5080": {
-      "n": 8,
-      "fps": 39
      },
      "RTX 5070 Ti": {
       "n": 4,
@@ -1460,14 +1460,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-28T09:22:13.921Z",
+  "updated": "2026-12-28T12:22:08.885Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 68,
-    "fps": 29.3,
-    "score": 94,
-    "testers": 63,
+    "n": 69,
+    "fps": 29.4,
+    "score": 94.1,
+    "testers": 64,
     "counts": true
    }
   ]
