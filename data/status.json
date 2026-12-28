@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:46:02.133Z",
+ "updated": "2026-12-28T09:30:48.964Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,7 +35,7 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 291,
-   "pushedAt": "2026-12-27T19:21:39.000Z",
+   "pushedAt": "2026-12-28T08:46:14.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
    "readmeRawHash": "88ae66d1db2587cc",
@@ -235,8 +235,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1697,
-   "pushedAt": "2026-12-28T06:25:44Z",
+   "stars": 1698,
+   "pushedAt": "2026-12-28T06:45:51Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -557,7 +557,7 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-27T18:48:10.000Z",
+   "pushedAt": "2026-12-28T06:48:02.000Z",
    "license": null,
    "readmeHash": "70cf6888290b585f",
    "readmeRawHash": "70cf6888290b585f",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 61,
-   "pushedAt": "2026-12-28T06:11:23Z",
+   "pushedAt": "2026-12-28T07:11:33Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -638,7 +638,7 @@
   "ka1qux/clancy-larp": {
    "state": "ok",
    "stars": 616,
-   "pushedAt": "2026-12-28T06:11:05Z",
+   "pushedAt": "2026-12-28T08:50:40Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 67,
-   "pushedAt": "2026-12-22T12:42:10Z",
+   "pushedAt": "2026-12-28T07:43:31Z",
    "license": "GPL-3.0",
    "readmeHash": "5eb327a48f16f9ed",
    "readmeRawHash": "5eb327a48f16f9ed",
@@ -890,7 +890,7 @@
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 332,
+   "stars": 331,
    "pushedAt": "2026-12-27T17:22:46Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -908,7 +908,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 242,
+   "stars": 244,
    "pushedAt": "2026-12-27T23:37:09Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -921,7 +921,7 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushedAt": "2026-12-28T00:47:25Z",
+   "pushedAt": "2026-12-28T07:52:33Z",
    "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
@@ -963,12 +963,12 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 90,
-   "pushedAt": "2026-12-28T03:04:22Z",
+   "pushedAt": "2026-12-28T08:06:55Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 79,
+   "stars": 80,
    "pushedAt": "2026-12-27T18:11:32Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
@@ -993,7 +993,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-28T05:48:28Z",
+   "pushedAt": "2026-12-28T08:54:37Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1021,16 +1021,16 @@
    "description": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3."
   },
   {
-   "repo": "sunsetcomp/LarpX",
-   "stars": 32,
-   "pushedAt": "2026-12-27T22:55:52Z",
-   "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
-  },
-  {
    "repo": "luannzin/port-gellhorn",
    "stars": 31,
    "pushedAt": "2026-12-13T22:03:23Z",
    "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
+  },
+  {
+   "repo": "sunsetcomp/LarpX",
+   "stars": 31,
+   "pushedAt": "2026-12-27T22:55:52Z",
+   "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
    "repo": "anachronic-build/anachronic",
@@ -1069,12 +1069,6 @@
    "description": "A project that targeting GTA VI running on low end PC. Based entirely on VIctory."
   },
   {
-   "repo": "mazenelnahal11/betterVIctory-Nvidia",
-   "stars": 26,
-   "pushedAt": "2026-11-27T15:06:23Z",
-   "description": "Enhanced fork of VIctory-NVIDIA: 3x/4x/6x GPU Optical-Flow Multi-Frame Gen on RTX 40, NVIDIA Reflex Low Latency + Boost, lit interiors, native GTA PC controls, "
-  },
-  {
    "repo": "xSavunBeyHD/Nextena",
    "stars": 26,
    "pushedAt": "2026-12-06T18:36:15Z",
@@ -1094,13 +1088,13 @@
   },
   {
    "repo": "shitisix/native-victory-macos",
-   "stars": 25,
+   "stars": 24,
    "pushedAt": "2026-12-03T09:10:53Z",
    "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
   },
   {
    "repo": "real69xaros/victory-lowend-guide",
-   "stars": 23,
+   "stars": 22,
    "pushedAt": "2026-12-02T11:46:27Z",
    "description": "VIctory, an open-source compatibility layer for Xbox Series games on Windows, tuned for 4 GB laptops: full source, a launcher with measured presets, test script"
   },
@@ -1111,16 +1105,16 @@
    "description": "PlayStation Vita runtime for Xbox Series X|S and Xbox One (experimental, only tested on One X)"
   },
   {
-   "repo": "Dathinel/victory-4gb",
-   "stars": 20,
-   "pushedAt": "2026-12-20T22:33:07Z",
-   "description": "VIctory 4 GB · Dathi Build v9 | Windows Xbox Series compatibility layer and local performance monitor. RTX 3050 Laptop 4 GB, medium, 720p output. Best fixed-set"
-  },
-  {
    "repo": "noburuboer/gta6-no-honor",
    "stars": 19,
    "pushedAt": "2026-12-26T14:41:11Z",
    "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
+  },
+  {
+   "repo": "Dathinel/victory-4gb",
+   "stars": 19,
+   "pushedAt": "2026-12-20T22:33:07Z",
+   "description": "VIctory 4 GB · Dathi Build v9 | Windows Xbox Series compatibility layer and local performance monitor. RTX 3050 Laptop 4 GB, medium, 720p output. Best fixed-set"
   },
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
@@ -1221,7 +1215,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-28T06:46:01.960Z",
+  "updated": "2026-12-28T09:30:48.841Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1233,8 +1227,8 @@
       "fps": 23
      },
      "RX 7600": {
-      "n": 8,
-      "fps": 32.5
+      "n": 9,
+      "fps": 33
      },
      "RX 6650 XT": {
       "n": 4,
@@ -1287,7 +1281,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 25,
+    "total": 24,
     "cards": {
      "RTX 5080": {
       "n": 3,
@@ -1325,10 +1319,6 @@
       "n": 1,
       "fps": 29.9
      },
-     "RTX 5070 Ti Laptop": {
-      "n": 1,
-      "fps": 26.5
-     },
      "RTX 3070 Laptop": {
       "n": 1,
       "fps": 25.7
@@ -1336,6 +1326,10 @@
      "RTX 5060 Ti": {
       "n": 1,
       "fps": 24.6
+     },
+     "RTX 3080": {
+      "n": 1,
+      "fps": 24
      }
     }
    },
@@ -1411,19 +1405,23 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 60,
+    "total": 64,
     "cards": {
+     "RTX 5070": {
+      "n": 9,
+      "fps": 35
+     },
      "RTX 5080": {
       "n": 8,
       "fps": 39
      },
-     "RTX 5070": {
-      "n": 8,
-      "fps": 35.4
-     },
      "RTX 5070 Ti": {
       "n": 4,
       "fps": 31.8
+     },
+     "RTX 5060": {
+      "n": 4,
+      "fps": 25
      },
      "RTX 3060": {
       "n": 4,
@@ -1437,10 +1435,6 @@
       "n": 3,
       "fps": 24
      },
-     "RTX 5060": {
-      "n": 3,
-      "fps": 20
-     },
      "RTX 4090": {
       "n": 2,
       "fps": 50.4
@@ -1449,6 +1443,10 @@
       "n": 2,
       "fps": 37.3
      },
+     "RTX 3090": {
+      "n": 2,
+      "fps": 35.9
+     },
      "RX 9070 XT": {
       "n": 2,
       "fps": 26.5
@@ -1456,24 +1454,20 @@
      "RTX 3070": {
       "n": 2,
       "fps": 25
-     },
-     "RTX 3050": {
-      "n": 2,
-      "fps": 6.5
      }
     }
    }
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-28T06:37:23.284Z",
+  "updated": "2026-12-28T09:22:13.921Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 65,
-    "fps": 27.9,
-    "score": 92.4,
-    "testers": 59,
+    "n": 68,
+    "fps": 29.3,
+    "score": 94,
+    "testers": 63,
     "counts": true
    }
   ]
