@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:45:44.166Z",
+ "updated": "2026-12-28T03:33:07.888Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 288,
+   "stars": 291,
    "pushedAt": "2026-12-27T19:21:39.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1698,
+   "stars": 1697,
    "pushedAt": "2026-12-27T21:10:40Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -638,7 +638,7 @@
   "ka1qux/clancy-larp": {
    "state": "ok",
    "stars": 615,
-   "pushedAt": "2026-12-27T18:33:00Z",
+   "pushedAt": "2026-12-28T02:57:04Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -884,8 +884,8 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 638,
-   "pushedAt": "2026-12-28T00:36:27Z",
+   "stars": 640,
+   "pushedAt": "2026-12-28T02:09:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
@@ -908,7 +908,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 240,
+   "stars": 242,
    "pushedAt": "2026-12-27T23:37:09Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -921,7 +921,7 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushedAt": "2026-12-27T20:32:09Z",
+   "pushedAt": "2026-12-28T00:47:25Z",
    "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
@@ -963,12 +963,12 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 90,
-   "pushedAt": "2026-12-27T21:02:41Z",
+   "pushedAt": "2026-12-28T03:04:22Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 79,
+   "stars": 80,
    "pushedAt": "2026-12-27T18:11:32Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
@@ -1221,7 +1221,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-28T00:45:43.990Z",
+  "updated": "2026-12-28T03:33:07.733Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1287,7 +1287,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 27,
+    "total": 26,
     "cards": {
      "RTX 4090": {
       "n": 3,
@@ -1313,10 +1313,6 @@
       "n": 1,
       "fps": 33.6
      },
-     "RTX 4070 Ti": {
-      "n": 1,
-      "fps": 33
-     },
      "RTX 5070": {
       "n": 1,
       "fps": 30.2
@@ -1336,6 +1332,10 @@
      "RTX 3070 Laptop": {
       "n": 1,
       "fps": 25.7
+     },
+     "RTX 5060 Ti": {
+      "n": 1,
+      "fps": 24.6
      }
     }
    },
@@ -1415,7 +1415,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 59,
+    "total": 60,
     "cards": {
      "RTX 5070": {
       "n": 10,
@@ -1437,13 +1437,17 @@
       "n": 3,
       "fps": 35
      },
+     "RTX 3060 Ti": {
+      "n": 3,
+      "fps": 24
+     },
      "RTX 5060": {
       "n": 3,
       "fps": 20
      },
      "RTX 4070 Ti Super": {
       "n": 2,
-      "fps": 38.5
+      "fps": 43.5
      },
      "RTX 4080 Super": {
       "n": 2,
@@ -1457,10 +1461,6 @@
       "n": 2,
       "fps": 25
      },
-     "RTX 3060 Ti": {
-      "n": 2,
-      "fps": 14.4
-     },
      "RTX 3050": {
       "n": 2,
       "fps": 6.5
@@ -1470,14 +1470,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-28T00:37:19.039Z",
+  "updated": "2026-12-28T03:22:26.347Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 61,
-    "fps": 29.4,
-    "score": 95,
-    "testers": 58,
+    "n": 62,
+    "fps": 29.7,
+    "score": 95.3,
+    "testers": 59,
     "counts": true
    }
   ]
