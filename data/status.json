@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:28:23.249Z",
+ "updated": "2026-12-29T12:32:46.470Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 304,
+   "stars": 306,
    "pushedAt": "2026-12-28T22:15:59.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
@@ -305,7 +305,7 @@
   },
   "monte-alt/vesper": {
    "state": "ok",
-   "stars": 203,
+   "stars": 204,
    "pushedAt": "2026-12-26T09:37:36Z",
    "license": "NOASSERTION",
    "readmeHash": "4e8b2e4161bc29c2",
@@ -355,7 +355,7 @@
   },
   "Skrills68/Valhalla-xmem": {
    "state": "ok",
-   "stars": 79,
+   "stars": 78,
    "pushedAt": "2026-12-05T23:04:57Z",
    "license": "GPL-3.0",
    "readmeHash": "a57dbf95b8740874",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 61,
-   "pushedAt": "2026-12-28T20:54:21Z",
+   "pushedAt": "2026-12-29T12:23:21Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 643,
-   "pushedAt": "2026-12-29T09:12:05Z",
+   "stars": 660,
+   "pushedAt": "2026-12-29T12:14:51Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -884,13 +884,13 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 652,
+   "stars": 653,
    "pushedAt": "2026-12-28T02:09:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 332,
+   "stars": 331,
    "pushedAt": "2026-12-29T08:51:21Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -908,7 +908,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 252,
+   "stars": 253,
    "pushedAt": "2026-12-29T05:47:53Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -921,7 +921,7 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushedAt": "2026-12-29T06:53:37Z",
+   "pushedAt": "2026-12-29T10:38:42Z",
    "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
@@ -932,8 +932,8 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 158,
-   "pushedAt": "2026-12-29T04:47:05Z",
+   "stars": 157,
+   "pushedAt": "2026-12-29T09:35:55Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
@@ -949,21 +949,21 @@
    "description": "Runs an Xbox Series title natively on Windows: a compatibility layer. Fork of VIctory and victory-fork, developed and measured on an AMD Radeon RX 7800 XT."
   },
   {
+   "repo": "flashierpeak/VIModLoader",
+   "stars": 99,
+   "pushedAt": "2026-12-29T09:27:04Z",
+   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
+  },
+  {
    "repo": "drycheetah84/TomBox",
    "stars": 97,
    "pushedAt": "2026-11-22T22:42:07Z",
    "description": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly"
   },
   {
-   "repo": "flashierpeak/VIModLoader",
-   "stars": 93,
-   "pushedAt": "2026-12-29T09:27:04Z",
-   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
-  },
-  {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 92,
-   "pushedAt": "2026-12-29T02:24:21Z",
+   "pushedAt": "2026-12-29T10:02:01Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -1209,12 +1209,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-29T09:28:23.083Z",
+  "updated": "2026-12-29T12:32:46.319Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 60,
+    "total": 59,
     "cards": {
      "RX 7600": {
       "n": 12,
@@ -1228,17 +1228,13 @@
       "n": 5,
       "fps": 24
      },
+     "RX 9070 XT": {
+      "n": 4,
+      "fps": 40.5
+     },
      "RX 9060 XT": {
       "n": 4,
       "fps": 23.5
-     },
-     "RX 9070 XT": {
-      "n": 3,
-      "fps": 42
-     },
-     "RTX 5060": {
-      "n": 3,
-      "fps": 20
      },
      "RTX 5080": {
       "n": 2,
@@ -1251,6 +1247,10 @@
      "RX 7800 XT": {
       "n": 2,
       "fps": 28.4
+     },
+     "RTX 5060": {
+      "n": 2,
+      "fps": 25
      },
      "RX 6700 XT": {
       "n": 2,
@@ -1275,7 +1275,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 19,
+    "total": 18,
     "cards": {
      "RTX 4090": {
       "n": 2,
@@ -1387,11 +1387,11 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 64,
+    "total": 62,
     "cards": {
      "RTX 5070": {
-      "n": 9,
-      "fps": 35
+      "n": 8,
+      "fps": 34.5
      },
      "RTX 5080": {
       "n": 7,
@@ -1402,8 +1402,8 @@
       "fps": 35.6
      },
      "RTX 5060": {
-      "n": 5,
-      "fps": 20
+      "n": 4,
+      "fps": 25
      },
      "RTX 4070 Super": {
       "n": 3,
@@ -1442,28 +1442,33 @@
    {
     "repo": "tshadofr/Leila",
     "name": "Leila",
-    "total": 0,
-    "cards": {}
+    "total": 1,
+    "cards": {
+     "RX 6800": {
+      "n": 1,
+      "fps": 20
+     }
+    }
    }
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-29T09:22:04.313Z",
+  "updated": "2026-12-29T12:22:13.330Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 70,
-    "fps": 29,
-    "score": 96,
-    "testers": 63,
+    "fps": 30,
+    "score": 96.2,
+    "testers": 61,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 73,
-    "fps": 39.7,
-    "score": 99,
-    "testers": 59,
+    "n": 75,
+    "fps": 26.5,
+    "score": 92.4,
+    "testers": 58,
     "counts": true
    }
   ]
