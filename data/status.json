@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:32:46.470Z",
+ "updated": "2026-12-29T15:27:01.186Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 306,
-   "pushedAt": "2026-12-28T22:15:59.000Z",
+   "stars": 307,
+   "pushedAt": "2026-12-29T14:52:06.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
    "readmeRawHash": "88ae66d1db2587cc",
@@ -44,7 +44,7 @@
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 304,
+   "stars": 303,
    "pushedAt": "2026-12-09T19:39:04Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 856,
+   "stars": 855,
    "pushedAt": "2026-12-29T03:16:50Z",
    "license": "GPL-3.0",
    "readmeHash": "81e3892c6972424a",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 343,
+   "stars": 342,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -586,7 +586,7 @@
   },
   "JustNowaa/JustCity": {
    "state": "ok",
-   "stars": 136,
+   "stars": 135,
    "pushedAt": "2026-12-07T17:23:29Z",
    "license": "GPL-3.0",
    "readmeHash": "0e2bf3faa57855de",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 660,
-   "pushedAt": "2026-12-29T12:14:51Z",
+   "stars": 664,
+   "pushedAt": "2026-12-29T15:01:43Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -647,7 +647,7 @@
   },
   "VictoryX-dev/Revive": {
    "state": "ok",
-   "stars": 67,
+   "stars": 69,
    "pushedAt": "2026-12-28T07:43:31Z",
    "license": "GPL-3.0",
    "readmeHash": "5eb327a48f16f9ed",
@@ -884,7 +884,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 653,
+   "stars": 656,
    "pushedAt": "2026-12-28T02:09:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -919,12 +919,6 @@
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
-   "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
-   "stars": 168,
-   "pushedAt": "2026-12-29T10:38:42Z",
-   "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
-  },
-  {
    "repo": "rockstche/rockstche",
    "stars": 160,
    "pushedAt": "2026-12-27T00:03:04Z",
@@ -933,7 +927,7 @@
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
    "stars": 157,
-   "pushedAt": "2026-12-29T09:35:55Z",
+   "pushedAt": "2026-12-29T15:14:22Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
@@ -950,7 +944,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 99,
+   "stars": 101,
    "pushedAt": "2026-12-29T09:27:04Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -1063,10 +1057,22 @@
    "description": "PC-like Mouse & Keyboard support for GTA VI (PPSA38500) on jailbroken PS5 — true 1:1 raw mouse aim + automatic on-foot/vehicle/menu switching."
   },
   {
+   "repo": "signup098ezxs/Palm",
+   "stars": 29,
+   "pushedAt": "2026-12-29T09:54:03Z",
+   "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
+  },
+  {
    "repo": "shadany7824/LowVI",
    "stars": 28,
    "pushedAt": "2026-11-24T08:51:05Z",
    "description": "A project that targeting GTA VI running on low end PC. Based entirely on VIctory."
+  },
+  {
+   "repo": "ZazaTsar/the-contractor",
+   "stars": 27,
+   "pushedAt": "2026-12-22T01:23:43Z",
+   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
   },
   {
    "repo": "xSavunBeyHD/Nextena",
@@ -1111,21 +1117,21 @@
    "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
   },
   {
+   "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
+   "stars": 19,
+   "pushedAt": "2026-12-28T19:17:31Z",
+   "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
+  },
+  {
    "repo": "Dathinel/victory-4gb",
    "stars": 19,
    "pushedAt": "2026-12-20T22:33:07Z",
    "description": "VIctory 4 GB · Dathi Build v9 | Windows Xbox Series compatibility layer and local performance monitor. RTX 3050 Laptop 4 GB, medium, 720p output. Best fixed-set"
   },
   {
-   "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
-   "stars": 18,
-   "pushedAt": "2026-12-28T19:17:31Z",
-   "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
-  },
-  {
    "repo": "MahanYTT/VIctory-MA",
    "stars": 16,
-   "pushedAt": "2026-12-27T20:23:54Z",
+   "pushedAt": "2026-12-29T14:00:11Z",
    "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
   },
   {
@@ -1209,20 +1215,20 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-29T12:32:46.319Z",
+  "updated": "2026-12-29T15:27:01.037Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 59,
+    "total": 60,
     "cards": {
+     "RX 6600": {
+      "n": 13,
+      "fps": 23
+     },
      "RX 7600": {
       "n": 12,
       "fps": 30
-     },
-     "RX 6600": {
-      "n": 12,
-      "fps": 23
      },
      "RX 6650 XT": {
       "n": 5,
@@ -1387,19 +1393,19 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 62,
+    "total": 66,
     "cards": {
      "RTX 5070": {
-      "n": 8,
-      "fps": 34.5
+      "n": 9,
+      "fps": 34
      },
      "RTX 5080": {
       "n": 7,
       "fps": 38
      },
      "RTX 5070 Ti": {
-      "n": 5,
-      "fps": 35.6
+      "n": 6,
+      "fps": 32.3
      },
      "RTX 5060": {
       "n": 4,
@@ -1453,22 +1459,22 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-29T12:22:13.330Z",
+  "updated": "2026-12-29T15:22:04.881Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 70,
+    "n": 74,
     "fps": 30,
     "score": 96.2,
-    "testers": 61,
+    "testers": 65,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
     "n": 75,
-    "fps": 26.5,
-    "score": 92.4,
-    "testers": 58,
+    "fps": 26,
+    "score": 91.5,
+    "testers": 59,
     "counts": true
    }
   ]
