@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:51:53.485Z",
+ "updated": "2026-12-29T03:36:14.205Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 302,
+   "stars": 303,
    "pushedAt": "2026-12-28T22:15:59.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1697,
+   "stars": 1696,
    "pushedAt": "2026-12-28T11:30:06Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -286,12 +286,12 @@
   "tshadofr/Leila": {
    "state": "ok",
    "stars": 855,
-   "pushedAt": "2026-12-27T01:59:23Z",
+   "pushedAt": "2026-12-29T03:16:50Z",
    "license": "GPL-3.0",
-   "readmeHash": "9e27a5bb47c648da",
-   "readmeRawHash": "9e27a5bb47c648da",
+   "readmeHash": "81e3892c6972424a",
+   "readmeRawHash": "81e3892c6972424a",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-27T03:30:15.418Z"
+   "readmeChangedAt": "2026-12-29T03:35:50.669Z"
   },
   "Androtim/MiniXS": {
    "state": "gone",
@@ -638,7 +638,7 @@
   "ka1qux/clancy-larp": {
    "state": "ok",
    "stars": 623,
-   "pushedAt": "2026-12-28T16:31:12Z",
+   "pushedAt": "2026-12-29T03:33:29Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -658,6 +658,11 @@
  },
  "candidates": [
   {
+   "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
+   "name": "WingVIn",
+   "lab": "wingvin"
+  },
+  {
    "repo": "polka-port/polka",
    "name": "polka",
    "lab": "polka"
@@ -666,11 +671,6 @@
    "repo": "codefloe.com/ClemEsBot1/vodka-continued",
    "name": "vodka-continued",
    "lab": "vodka-continued"
-  },
-  {
-   "repo": "recompdev/tequila",
-   "name": "tequila",
-   "lab": "recompdev-tequila"
   },
   {
    "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
@@ -884,13 +884,13 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 648,
+   "stars": 649,
    "pushedAt": "2026-12-28T02:09:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 331,
+   "stars": 332,
    "pushedAt": "2026-12-27T17:22:46Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -908,7 +908,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 249,
+   "stars": 251,
    "pushedAt": "2026-12-29T00:28:06Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -921,7 +921,7 @@
   {
    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
    "stars": 168,
-   "pushedAt": "2026-12-28T18:46:46Z",
+   "pushedAt": "2026-12-29T02:15:15Z",
    "description": "Project Leonida GTA VI Port: Static Recompilation Brings Vice City to PC"
   },
   {
@@ -933,12 +933,12 @@
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
    "stars": 157,
-   "pushedAt": "2026-12-28T19:51:17Z",
+   "pushedAt": "2026-12-29T02:28:00Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
    "repo": "XboxEmulationHub/XBSX2",
-   "stars": 146,
+   "stars": 147,
    "pushedAt": "2026-12-24T16:24:15Z",
    "description": "XBSX2 UWP/WinRT - The PlayStation 2 Emulator for Xbox Series/Xbox One"
   },
@@ -957,7 +957,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 91,
-   "pushedAt": "2026-12-28T19:00:30Z",
+   "pushedAt": "2026-12-29T02:24:21Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -974,7 +974,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 71,
+   "stars": 78,
    "pushedAt": "2026-12-29T00:04:32Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -999,7 +999,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-28T21:10:53Z",
+   "pushedAt": "2026-12-29T00:54:28Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1209,12 +1209,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-29T00:51:53.367Z",
+  "updated": "2026-12-29T03:36:14.086Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 65,
+    "total": 66,
     "cards": {
      "RX 7600": {
       "n": 12,
@@ -1330,15 +1330,23 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 12,
+    "total": 16,
     "cards": {
      "RX 9070 XT": {
-      "n": 5,
-      "fps": 38.5
+      "n": 6,
+      "fps": 41.8
      },
      "RX 9060 XT": {
       "n": 2,
       "fps": 23.5
+     },
+     "RTX 5080": {
+      "n": 1,
+      "fps": 41.7
+     },
+     "RX 9070": {
+      "n": 1,
+      "fps": 36.9
      },
      "RTX 5090": {
       "n": 1,
@@ -1355,6 +1363,10 @@
      "RTX 3090": {
       "n": 1,
       "fps": 22.8
+     },
+     "RTX 3070": {
+      "n": 1,
+      "fps": 19
      }
     }
    },
@@ -1391,7 +1403,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 72,
+    "total": 74,
     "cards": {
      "RTX 5070": {
       "n": 9,
@@ -1401,6 +1413,10 @@
       "n": 8,
       "fps": 36.5
      },
+     "RTX 5070 Ti": {
+      "n": 5,
+      "fps": 35.6
+     },
      "RTX 5060": {
       "n": 5,
       "fps": 20
@@ -1408,10 +1424,6 @@
      "RTX 3060": {
       "n": 5,
       "fps": 17
-     },
-     "RTX 5070 Ti": {
-      "n": 4,
-      "fps": 31.8
      },
      "RTX 4070 Super": {
       "n": 3,
@@ -1452,14 +1464,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-29T00:37:27.468Z",
+  "updated": "2026-12-29T03:22:32.363Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 76,
-    "fps": 30.2,
-    "score": 94.7,
-    "testers": 71,
+    "n": 78,
+    "fps": 30.3,
+    "score": 93.5,
+    "testers": 73,
     "counts": true
    }
   ]
