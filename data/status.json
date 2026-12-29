@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:36:14.205Z",
+ "updated": "2026-12-29T06:36:42.792Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 303,
+   "stars": 304,
    "pushedAt": "2026-12-28T22:15:59.000Z",
    "license": null,
    "readmeHash": "88ae66d1db2587cc",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1696,
-   "pushedAt": "2026-12-28T11:30:06Z",
+   "pushedAt": "2026-12-29T06:28:10Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -638,7 +638,7 @@
   "ka1qux/clancy-larp": {
    "state": "ok",
    "stars": 623,
-   "pushedAt": "2026-12-29T03:33:29Z",
+   "pushedAt": "2026-12-29T06:20:38Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -884,7 +884,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 649,
+   "stars": 650,
    "pushedAt": "2026-12-28T02:09:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -909,7 +909,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 251,
-   "pushedAt": "2026-12-29T00:28:06Z",
+   "pushedAt": "2026-12-29T05:47:53Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -932,8 +932,8 @@
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 157,
-   "pushedAt": "2026-12-29T02:28:00Z",
+   "stars": 158,
+   "pushedAt": "2026-12-29T04:47:05Z",
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
@@ -956,7 +956,7 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 91,
+   "stars": 92,
    "pushedAt": "2026-12-29T02:24:21Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
@@ -967,16 +967,16 @@
    "description": "GTA VI (Xbox Series) native runtime for Windows - no game data included"
   },
   {
+   "repo": "flashierpeak/VIModLoader",
+   "stars": 82,
+   "pushedAt": "2026-12-29T00:04:32Z",
+   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
+  },
+  {
    "repo": "VI-MP/VI-MP",
    "stars": 81,
    "pushedAt": "2026-12-27T18:11:32Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
-  },
-  {
-   "repo": "flashierpeak/VIModLoader",
-   "stars": 78,
-   "pushedAt": "2026-12-29T00:04:32Z",
-   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
   {
    "repo": "viper-community/viper",
@@ -1034,7 +1034,7 @@
   },
   {
    "repo": "sunsetcomp/LarpX",
-   "stars": 31,
+   "stars": 30,
    "pushedAt": "2026-12-27T22:55:52Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
@@ -1154,7 +1154,7 @@
   },
   {
    "repo": "13flixzy12/Scarlett16",
-   "stars": 14,
+   "stars": 13,
    "pushedAt": "2026-12-21T20:16:04Z",
    "description": "Xbox Series compatibility layer for Windows, tuned for GTX 16 & all RTX cards, with software and hardware ray tracing"
   },
@@ -1209,16 +1209,16 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-29T03:36:14.086Z",
+  "updated": "2026-12-29T06:36:42.645Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 66,
+    "total": 67,
     "cards": {
      "RX 7600": {
-      "n": 12,
-      "fps": 31.5
+      "n": 13,
+      "fps": 30
      },
      "RX 6600": {
       "n": 12,
@@ -1275,12 +1275,8 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 24,
+    "total": 22,
     "cards": {
-     "RTX 5080": {
-      "n": 4,
-      "fps": 34.3
-     },
      "RTX 3060": {
       "n": 3,
       "fps": 17
@@ -1288,6 +1284,10 @@
      "RTX 4090": {
       "n": 2,
       "fps": 41.6
+     },
+     "RTX 5080": {
+      "n": 2,
+      "fps": 34.3
      },
      "RTX 5070": {
       "n": 2,
@@ -1330,11 +1330,11 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 16,
+    "total": 15,
     "cards": {
      "RX 9070 XT": {
-      "n": 6,
-      "fps": 41.8
+      "n": 5,
+      "fps": 45
      },
      "RX 9060 XT": {
       "n": 2,
@@ -1388,7 +1388,7 @@
    {
     "repo": "Kiloutre/kilo-nvidia",
     "name": "kilo-nvidia",
-    "total": 4,
+    "total": 3,
     "cards": {
      "RTX 3060": {
       "n": 1,
@@ -1403,15 +1403,15 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 74,
+    "total": 72,
     "cards": {
-     "RTX 5070": {
-      "n": 9,
-      "fps": 35
-     },
      "RTX 5080": {
       "n": 8,
       "fps": 36.5
+     },
+     "RTX 5070": {
+      "n": 8,
+      "fps": 34.5
      },
      "RTX 5070 Ti": {
       "n": 5,
@@ -1428,10 +1428,6 @@
      "RTX 4070 Super": {
       "n": 3,
       "fps": 35
-     },
-     "RX 9070 XT": {
-      "n": 3,
-      "fps": 30
      },
      "RTX 4060": {
       "n": 3,
@@ -1452,6 +1448,10 @@
      "RTX 4080 Super": {
       "n": 2,
       "fps": 37.3
+     },
+     "RTX 3090": {
+      "n": 2,
+      "fps": 35.9
      }
     }
    },
@@ -1464,14 +1464,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-29T03:22:32.363Z",
+  "updated": "2026-12-29T06:22:31.749Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 78,
-    "fps": 30.3,
-    "score": 93.5,
-    "testers": 73,
+    "fps": 30.4,
+    "score": 93.2,
+    "testers": 72,
     "counts": true
    }
   ]
