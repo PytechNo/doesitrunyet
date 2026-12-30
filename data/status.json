@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:36:23.099Z",
+ "updated": "2026-12-30T09:28:51.714Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -23,7 +23,7 @@
   },
   "kylepelham/El1xr": {
    "state": "ok",
-   "stars": 44,
+   "stars": 45,
    "pushedAt": "2026-12-01T06:29:41Z",
    "license": "GPL-3.0",
    "readmeHash": "e6d81a1cdde70e4c",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1695,
-   "pushedAt": "2026-12-30T06:34:16Z",
+   "pushedAt": "2026-12-30T07:42:04Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -335,7 +335,7 @@
   },
   "vix0e0e/VIctory-LITE": {
    "state": "ok",
-   "stars": 469,
+   "stars": 470,
    "pushedAt": "2026-12-01T06:14:43Z",
    "license": "GPL-3.0",
    "readmeHash": "28df589c8797b7f1",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 342,
+   "stars": 343,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -557,7 +557,7 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-30T04:24:46.000Z",
+   "pushedAt": "2026-12-30T06:48:25.000Z",
    "license": null,
    "readmeHash": "32c3c75c49984479",
    "readmeRawHash": "32c3c75c49984479",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-30T04:26:03Z",
+   "pushedAt": "2026-12-30T08:42:19Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -638,7 +638,7 @@
   "ka1qux/clancy-larp": {
    "state": "ok",
    "stars": 670,
-   "pushedAt": "2026-12-30T03:57:15Z",
+   "pushedAt": "2026-12-30T08:35:37Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -751,6 +751,11 @@
    "repo": "cgz12345/larp-nomesh-patch",
    "name": "larp-nomesh-patch",
    "lab": "larp-nomesh-patch"
+  },
+  {
+   "repo": "neon-agi/merlin",
+   "name": "tequila",
+   "lab": "tequila"
   },
   {
    "repo": "arshiatxd/miamiVice",
@@ -902,7 +907,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 258,
+   "stars": 262,
    "pushedAt": "2026-12-30T01:50:57Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -931,16 +936,16 @@
    "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
   },
   {
+   "repo": "flashierpeak/VIModLoader",
+   "stars": 149,
+   "pushedAt": "2026-12-29T09:27:04Z",
+   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
+  },
+  {
    "repo": "XboxEmulationHub/XBSX2",
    "stars": 147,
    "pushedAt": "2026-12-24T16:24:15Z",
    "description": "XBSX2 UWP/WinRT - The PlayStation 2 Emulator for Xbox Series/Xbox One"
-  },
-  {
-   "repo": "flashierpeak/VIModLoader",
-   "stars": 145,
-   "pushedAt": "2026-12-29T09:27:04Z",
-   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
   {
    "repo": "ka1qux/BRVIctory-ka1qux",
@@ -1003,16 +1008,16 @@
    "description": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables"
   },
   {
+   "repo": "bonemeld/El1xr",
+   "stars": 45,
+   "pushedAt": "2026-12-01T06:29:41Z",
+   "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on V"
+  },
+  {
    "repo": "emelin2004/rpcs3-xbox",
    "stars": 45,
    "pushedAt": "2026-11-18T14:52:36Z",
    "description": "Unofficial proof-of-concept port of the RPCS3 PS3 emulator to Xbox Series X|S (UWP, Dev Mode)"
-  },
-  {
-   "repo": "bonemeld/El1xr",
-   "stars": 44,
-   "pushedAt": "2026-12-01T06:29:41Z",
-   "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on V"
   },
   {
    "repo": "IAmNotSiob/leonida-ce",
@@ -1107,7 +1112,7 @@
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 19,
-   "pushedAt": "2026-12-30T02:38:44Z",
+   "pushedAt": "2026-12-30T08:54:13Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1203,7 +1208,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-30T06:36:22.997Z",
+  "updated": "2026-12-30T09:28:51.548Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1269,7 +1274,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 18,
+    "total": 17,
     "cards": {
      "RTX 4090": {
       "n": 2,
@@ -1299,10 +1304,6 @@
       "n": 1,
       "fps": 30
      },
-     "RTX 5090": {
-      "n": 1,
-      "fps": 30
-     },
      "RTX 4080 Super": {
       "n": 1,
       "fps": 29.9
@@ -1318,17 +1319,21 @@
      "RTX 4050 Laptop": {
       "n": 1,
       "fps": 11
+     },
+     "RTX 4060": {
+      "n": 1,
+      "fps": 0.8
      }
     }
    },
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 11,
+    "total": 10,
     "cards": {
      "RX 9070 XT": {
-      "n": 5,
-      "fps": 38.5
+      "n": 4,
+      "fps": 41.8
      },
      "RTX 5080": {
       "n": 1,
@@ -1443,7 +1448,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-30T06:22:06.342Z",
+  "updated": "2026-12-30T09:22:06.816Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
