@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:32:42.827Z",
+ "updated": "2026-12-30T15:27:46.549Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,13 +34,13 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 310,
-   "pushedAt": "2026-12-29T22:15:07.000Z",
+   "stars": 311,
+   "pushedAt": "2026-12-30T13:04:11.000Z",
    "license": null,
-   "readmeHash": "88ae66d1db2587cc",
-   "readmeRawHash": "88ae66d1db2587cc",
+   "readmeHash": "2b778184def9cd93",
+   "readmeRawHash": "2b778184def9cd93",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-27T18:27:26.006Z"
+   "readmeChangedAt": "2026-12-30T15:27:15.199Z"
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1695,
+   "stars": 1696,
    "pushedAt": "2026-12-30T10:54:13Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-30T11:00:10Z",
+   "pushedAt": "2026-12-30T13:08:22Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 671,
-   "pushedAt": "2026-12-30T12:22:50Z",
+   "stars": 672,
+   "pushedAt": "2026-12-30T15:20:07Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 69,
-   "pushedAt": "2026-12-30T10:43:37Z",
+   "pushedAt": "2026-12-30T15:13:12Z",
    "license": "GPL-3.0",
    "readmeHash": "43b908674bf4d562",
    "readmeRawHash": "43b908674bf4d562",
@@ -895,7 +895,7 @@
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 330,
+   "stars": 331,
    "pushedAt": "2026-12-29T08:51:21Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -908,7 +908,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 263,
-   "pushedAt": "2026-12-30T10:05:11Z",
+   "pushedAt": "2026-12-30T14:53:57Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -920,7 +920,7 @@
   {
    "repo": "JulianDr14/jadyx",
    "stars": 230,
-   "pushedAt": "2026-12-30T00:23:53Z",
+   "pushedAt": "2026-12-30T15:27:04Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
@@ -930,15 +930,9 @@
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. Funciona em AMD Radeon e já roda em NVIDIA RTX ("
   },
   {
-   "repo": "APOTHEKKER/GrandTheftMenu",
-   "stars": 159,
-   "pushedAt": "2026-12-29T18:03:36Z",
-   "description": "🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]"
-  },
-  {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 150,
-   "pushedAt": "2026-12-29T09:27:04Z",
+   "stars": 155,
+   "pushedAt": "2026-12-30T15:08:46Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
   {
@@ -1026,6 +1020,12 @@
    "description": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. One drivehud.dll for t"
   },
   {
+   "repo": "signup098ezxs/Palm",
+   "stars": 33,
+   "pushedAt": "2026-12-30T03:54:59Z",
+   "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
+  },
+  {
    "repo": "IAmNotSiob/leonida-ce",
    "stars": 32,
    "pushedAt": "2026-12-09T07:45:02Z",
@@ -1036,12 +1036,6 @@
    "stars": 32,
    "pushedAt": "2026-12-13T22:03:23Z",
    "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
-  },
-  {
-   "repo": "sunsetcomp/LarpX",
-   "stars": 30,
-   "pushedAt": "2026-12-27T22:55:52Z",
-   "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
    "repo": "DesertGamer/VIPort",
@@ -1060,6 +1054,12 @@
    "stars": 30,
    "pushedAt": "2026-11-26T10:00:18Z",
    "description": "VIctory fork: an Xbox Series title (your own dump) on Windows. Based on codec-d/cool_fox at f4b48ad, with work taken in from avatarmanz/VIctory-7900XTX one comm"
+  },
+  {
+   "repo": "sunsetcomp/LarpX",
+   "stars": 29,
+   "pushedAt": "2026-12-27T22:55:52Z",
+   "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
    "repo": "shadany7824/LowVI",
@@ -1208,7 +1208,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-30T12:32:42.705Z",
+  "updated": "2026-12-30T15:27:46.424Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1329,7 +1329,7 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 10,
+    "total": 9,
     "cards": {
      "RX 9070 XT": {
       "n": 4,
@@ -1382,7 +1382,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 71,
+    "total": 72,
     "cards": {
      "RTX 5070": {
       "n": 11,
@@ -1416,6 +1416,10 @@
       "n": 2,
       "fps": 50.4
      },
+     "RX 7900 XTX": {
+      "n": 2,
+      "fps": 46
+     },
      "RTX 4070": {
       "n": 2,
       "fps": 39.7
@@ -1427,10 +1431,6 @@
      "RX 9070 XT": {
       "n": 2,
       "fps": 26.5
-     },
-     "RTX 3070": {
-      "n": 2,
-      "fps": 25
      }
     }
    },
@@ -1448,14 +1448,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-30T12:22:24.273Z",
+  "updated": "2026-12-30T15:22:09.254Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 79,
+    "n": 80,
     "fps": 30,
     "score": 96.9,
-    "testers": 70,
+    "testers": 71,
     "counts": true
    },
    {
