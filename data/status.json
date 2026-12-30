@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:43:03.267Z",
+ "updated": "2026-12-30T03:31:38.045Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1695,
-   "pushedAt": "2026-12-30T00:33:50Z",
+   "pushedAt": "2026-12-30T02:02:47Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 854,
+   "stars": 853,
    "pushedAt": "2026-12-29T03:16:50Z",
    "license": "GPL-3.0",
    "readmeHash": "81e3892c6972424a",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 669,
-   "pushedAt": "2026-12-30T00:36:54Z",
+   "stars": 670,
+   "pushedAt": "2026-12-30T02:10:43Z",
    "license": "GPL-3.0",
    "readmeHash": "a51a232f499ee5ed",
    "readmeRawHash": "a51a232f499ee5ed",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 69,
-   "pushedAt": "2026-12-30T00:17:20Z",
+   "pushedAt": "2026-12-30T00:57:04Z",
    "license": "GPL-3.0",
    "readmeHash": "43b908674bf4d562",
    "readmeRawHash": "43b908674bf4d562",
@@ -890,7 +890,7 @@
   {
    "repo": "crazyriddler/xbased",
    "stars": 663,
-   "pushedAt": "2026-12-28T02:09:28Z",
+   "pushedAt": "2026-12-30T02:48:15Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
@@ -908,7 +908,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 257,
-   "pushedAt": "2026-12-30T00:35:25Z",
+   "pushedAt": "2026-12-30T01:50:57Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -926,8 +926,8 @@
   {
    "repo": "rockstche/rockstche",
    "stars": 160,
-   "pushedAt": "2026-12-27T00:03:04Z",
-   "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. No momento é só AMD Radeon, porém estou ajustand"
+   "pushedAt": "2026-12-30T01:13:24Z",
+   "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. Funciona em AMD Radeon e já roda em NVIDIA RTX ("
   },
   {
    "repo": "APOTHEKKER/GrandTheftMenu",
@@ -942,16 +942,16 @@
    "description": "XBSX2 UWP/WinRT - The PlayStation 2 Emulator for Xbox Series/Xbox One"
   },
   {
+   "repo": "flashierpeak/VIModLoader",
+   "stars": 142,
+   "pushedAt": "2026-12-29T09:27:04Z",
+   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
+  },
+  {
    "repo": "ka1qux/BRVIctory-ka1qux",
    "stars": 134,
    "pushedAt": "2026-11-26T15:17:36Z",
    "description": "Runs an Xbox Series title natively on Windows: a compatibility layer. Fork of VIctory and victory-fork, developed and measured on an AMD Radeon RX 7800 XT."
-  },
-  {
-   "repo": "flashierpeak/VIModLoader",
-   "stars": 130,
-   "pushedAt": "2026-12-29T09:27:04Z",
-   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
   {
    "repo": "drycheetah84/TomBox",
@@ -998,7 +998,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-29T22:38:55Z",
+   "pushedAt": "2026-12-30T03:22:51Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1027,13 +1027,13 @@
   },
   {
    "repo": "luannzin/port-gellhorn",
-   "stars": 31,
+   "stars": 32,
    "pushedAt": "2026-12-13T22:03:23Z",
    "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
   },
   {
    "repo": "signup098ezxs/Palm",
-   "stars": 30,
+   "stars": 31,
    "pushedAt": "2026-12-30T00:01:21Z",
    "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
   },
@@ -1118,7 +1118,7 @@
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 19,
-   "pushedAt": "2026-12-29T18:17:03Z",
+   "pushedAt": "2026-12-30T02:38:44Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1214,12 +1214,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-30T00:43:03.095Z",
+  "updated": "2026-12-30T03:31:37.874Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 65,
+    "total": 63,
     "cards": {
      "RX 7600": {
       "n": 13,
@@ -1237,13 +1237,13 @@
       "n": 5,
       "fps": 24
      },
-     "RX 9060 XT": {
-      "n": 4,
-      "fps": 23.5
-     },
      "RX 7800 XT": {
       "n": 3,
       "fps": 30
+     },
+     "RX 9060 XT": {
+      "n": 3,
+      "fps": 20
      },
      "RTX 5080": {
       "n": 2,
@@ -1252,10 +1252,6 @@
      "RX 6600 XT": {
       "n": 2,
       "fps": 28.5
-     },
-     "RTX 5060": {
-      "n": 2,
-      "fps": 25
      },
      "RX 6700 XT": {
       "n": 2,
@@ -1268,6 +1264,10 @@
      "RX 6700": {
       "n": 2,
       "fps": 20
+     },
+     "RX 9070": {
+      "n": 1,
+      "fps": 43.3
      }
     }
    },
@@ -1335,11 +1335,11 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 12,
+    "total": 11,
     "cards": {
      "RX 9070 XT": {
-      "n": 6,
-      "fps": 41.8
+      "n": 5,
+      "fps": 38.5
      },
      "RTX 5080": {
       "n": 1,
@@ -1357,9 +1357,9 @@
       "n": 1,
       "fps": 30
      },
-     "RX 9060 XT": {
+     "RX 7600": {
       "n": 1,
-      "fps": 25
+      "fps": 22
      }
     }
    },
@@ -1388,7 +1388,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 71,
+    "total": 70,
     "cards": {
      "RTX 5070": {
       "n": 11,
@@ -1454,22 +1454,22 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-30T00:37:10.213Z",
+  "updated": "2026-12-30T03:22:22.320Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 79,
+    "n": 78,
     "fps": 30,
     "score": 96.9,
-    "testers": 70,
+    "testers": 69,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 80,
+    "n": 77,
     "fps": 26.5,
     "score": 91,
-    "testers": 64,
+    "testers": 62,
     "counts": true
    }
   ]
