@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:27:46.549Z",
+ "updated": "2026-12-30T18:30:40.771Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 311,
+   "stars": 314,
    "pushedAt": "2026-12-30T13:04:11.000Z",
    "license": null,
    "readmeHash": "2b778184def9cd93",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1696,
+   "stars": 1697,
    "pushedAt": "2026-12-30T10:54:13Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -557,12 +557,12 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-30T06:48:25.000Z",
+   "pushedAt": "2026-12-30T17:22:28.000Z",
    "license": null,
-   "readmeHash": "32c3c75c49984479",
-   "readmeRawHash": "32c3c75c49984479",
+   "readmeHash": "8a73b3f90260419f",
+   "readmeRawHash": "8a73b3f90260419f",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-29T21:27:15.500Z"
+   "readmeChangedAt": "2026-12-30T18:30:25.627Z"
   },
   "iceboerg00/larp-amd": {
    "state": "dmca",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 403,
+   "stars": 402,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 672,
-   "pushedAt": "2026-12-30T15:20:07Z",
+   "stars": 679,
+   "pushedAt": "2026-12-30T17:52:43Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 69,
-   "pushedAt": "2026-12-30T15:13:12Z",
+   "pushedAt": "2026-12-30T16:19:53Z",
    "license": "GPL-3.0",
    "readmeHash": "43b908674bf4d562",
    "readmeRawHash": "43b908674bf4d562",
@@ -889,7 +889,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 666,
+   "stars": 668,
    "pushedAt": "2026-12-30T02:48:15Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -907,7 +907,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 263,
+   "stars": 265,
    "pushedAt": "2026-12-30T14:53:57Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -920,7 +920,7 @@
   {
    "repo": "JulianDr14/jadyx",
    "stars": 230,
-   "pushedAt": "2026-12-30T15:27:04Z",
+   "pushedAt": "2026-12-30T16:50:03Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
@@ -931,8 +931,8 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 155,
-   "pushedAt": "2026-12-30T15:08:46Z",
+   "stars": 158,
+   "pushedAt": "2026-12-30T15:54:45Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
   {
@@ -955,7 +955,7 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 92,
+   "stars": 93,
    "pushedAt": "2026-12-30T11:19:23Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
@@ -968,13 +968,13 @@
   {
    "repo": "VI-MP/VI-MP",
    "stars": 81,
-   "pushedAt": "2026-12-27T18:11:32Z",
+   "pushedAt": "2026-12-30T15:59:08Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
    "repo": "viper-community/viper",
    "stars": 69,
-   "pushedAt": "2026-12-30T10:54:22Z",
+   "pushedAt": "2026-12-30T16:12:52Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
   {
@@ -1021,7 +1021,7 @@
   },
   {
    "repo": "signup098ezxs/Palm",
-   "stars": 33,
+   "stars": 34,
    "pushedAt": "2026-12-30T03:54:59Z",
    "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
   },
@@ -1208,7 +1208,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-30T15:27:46.424Z",
+  "updated": "2026-12-30T18:30:40.608Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1223,13 +1223,13 @@
       "n": 12,
       "fps": 23
      },
-     "RX 9070 XT": {
-      "n": 5,
-      "fps": 39
-     },
      "RX 6650 XT": {
       "n": 5,
       "fps": 25
+     },
+     "RX 9070 XT": {
+      "n": 4,
+      "fps": 36.8
      },
      "RX 7800 XT": {
       "n": 3,
@@ -1448,7 +1448,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-30T15:22:09.254Z",
+  "updated": "2026-12-30T18:22:10.816Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -1460,10 +1460,10 @@
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 73,
-    "fps": 26.5,
-    "score": 91,
-    "testers": 61,
+    "n": 72,
+    "fps": 26,
+    "score": 90.4,
+    "testers": 60,
     "counts": true
    }
   ]
