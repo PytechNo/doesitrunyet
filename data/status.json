@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:30:40.771Z",
+ "updated": "2026-12-30T21:27:19.434Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -235,7 +235,7 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1697,
+   "stars": 1693,
    "pushedAt": "2026-12-30T10:54:13Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-30T13:08:22Z",
+   "pushedAt": "2026-12-30T19:08:46Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 679,
-   "pushedAt": "2026-12-30T17:52:43Z",
+   "stars": 682,
+   "pushedAt": "2026-12-30T19:58:16Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -647,13 +647,13 @@
   },
   "VictoryX-dev/Revive": {
    "state": "ok",
-   "stars": 69,
-   "pushedAt": "2026-12-30T16:19:53Z",
+   "stars": 70,
+   "pushedAt": "2026-12-30T21:23:16Z",
    "license": "GPL-3.0",
-   "readmeHash": "43b908674bf4d562",
-   "readmeRawHash": "43b908674bf4d562",
+   "readmeHash": "841343c678917d49",
+   "readmeRawHash": "841343c678917d49",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-29T18:31:28.885Z"
+   "readmeChangedAt": "2026-12-30T21:27:09.115Z"
   }
  },
  "candidates": [
@@ -889,7 +889,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 668,
+   "stars": 669,
    "pushedAt": "2026-12-30T02:48:15Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -907,8 +907,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 265,
-   "pushedAt": "2026-12-30T14:53:57Z",
+   "stars": 268,
+   "pushedAt": "2026-12-30T21:09:45Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -924,16 +924,16 @@
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
+   "repo": "flashierpeak/VIModLoader",
+   "stars": 161,
+   "pushedAt": "2026-12-30T15:54:45Z",
+   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
+  },
+  {
    "repo": "rockstche/rockstche",
    "stars": 160,
    "pushedAt": "2026-12-30T01:13:24Z",
    "description": "ROCKSTCHE: motor e launcher para rodar a sua própria cópia de um jogo de Xbox Series no PC, baseado no VIctory. Funciona em AMD Radeon e já roda em NVIDIA RTX ("
-  },
-  {
-   "repo": "flashierpeak/VIModLoader",
-   "stars": 158,
-   "pushedAt": "2026-12-30T15:54:45Z",
-   "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
   {
    "repo": "XboxEmulationHub/XBSX2",
@@ -956,7 +956,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 93,
-   "pushedAt": "2026-12-30T11:19:23Z",
+   "pushedAt": "2026-12-30T18:43:18Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -992,7 +992,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-30T11:42:20Z",
+   "pushedAt": "2026-12-30T19:18:48Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1105,14 +1105,14 @@
   },
   {
    "repo": "noburuboer/gta6-no-honor",
-   "stars": 20,
+   "stars": 21,
    "pushedAt": "2026-12-26T14:41:11Z",
    "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
   },
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
-   "stars": 19,
-   "pushedAt": "2026-12-30T10:31:10Z",
+   "stars": 20,
+   "pushedAt": "2026-12-30T19:01:01Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1208,19 +1208,19 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-30T18:30:40.608Z",
+  "updated": "2026-12-30T21:27:19.290Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 61,
+    "total": 60,
     "cards": {
      "RX 7600": {
       "n": 13,
       "fps": 30
      },
      "RX 6600": {
-      "n": 12,
+      "n": 11,
       "fps": 23
      },
      "RX 6650 XT": {
@@ -1274,15 +1274,11 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 17,
+    "total": 16,
     "cards": {
      "RTX 4090": {
       "n": 2,
       "fps": 41.6
-     },
-     "RTX 5080": {
-      "n": 2,
-      "fps": 34.3
      },
      "RTX 3060": {
       "n": 2,
@@ -1295,6 +1291,10 @@
      "RTX 5070 Ti": {
       "n": 1,
       "fps": 33.6
+     },
+     "RTX 5080": {
+      "n": 1,
+      "fps": 31.8
      },
      "RTX 5070": {
       "n": 1,
@@ -1448,22 +1448,22 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-30T18:22:10.816Z",
+  "updated": "2026-12-30T21:22:31.310Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 80,
     "fps": 30,
-    "score": 96.9,
+    "score": 97.2,
     "testers": 71,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 72,
-    "fps": 26,
-    "score": 90.4,
-    "testers": 60,
+    "n": 70,
+    "fps": 26.5,
+    "score": 91,
+    "testers": 59,
     "counts": true
    }
   ]
