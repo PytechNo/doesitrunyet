@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:32:08.446Z",
+ "updated": "2026-12-31T15:27:09.062Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 316,
+   "stars": 318,
    "pushedAt": "2026-12-30T13:04:11.000Z",
    "license": null,
    "readmeHash": "2b778184def9cd93",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1692,
-   "pushedAt": "2026-12-31T12:20:04Z",
+   "pushedAt": "2026-12-31T12:49:56Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 399,
+   "stars": 398,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-31T11:34:19Z",
+   "pushedAt": "2026-12-31T15:26:21Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 687,
+   "stars": 689,
    "pushedAt": "2026-12-31T07:55:16Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
@@ -648,12 +648,12 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 70,
-   "pushedAt": "2026-12-31T11:46:15Z",
+   "pushedAt": "2026-12-31T15:26:18Z",
    "license": "GPL-3.0",
-   "readmeHash": "841343c678917d49",
-   "readmeRawHash": "841343c678917d49",
+   "readmeHash": "ed82a6573f78bedc",
+   "readmeRawHash": "ed82a6573f78bedc",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-30T21:27:09.115Z"
+   "readmeChangedAt": "2026-12-31T15:26:58.183Z"
   }
  },
  "candidates": [
@@ -774,7 +774,7 @@
   },
   {
    "repo": "rad:z34m8KP95dmnnc4vqAYsKDMaKjzjt@rosa.radicle.network",
-   "name": "VI-AIO",
+   "name": "VI-Engine",
    "lab": "vi-aio"
   },
   {
@@ -899,7 +899,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 674,
+   "stars": 675,
    "pushedAt": "2026-12-31T03:13:26Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -912,7 +912,7 @@
   {
    "repo": "0x000NULL/vicehook",
    "stars": 282,
-   "pushedAt": "2026-12-31T00:42:22Z",
+   "pushedAt": "2026-12-31T15:06:42Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -935,7 +935,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 171,
+   "stars": 176,
    "pushedAt": "2026-12-31T11:14:46Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -966,7 +966,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 92,
-   "pushedAt": "2026-12-31T06:21:14Z",
+   "pushedAt": "2026-12-31T14:54:53Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -977,20 +977,20 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 82,
+   "stars": 83,
    "pushedAt": "2026-12-30T15:59:08Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
    "repo": "viper-community/viper",
    "stars": 69,
-   "pushedAt": "2026-12-31T11:37:30Z",
+   "pushedAt": "2026-12-31T14:07:46Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
   {
    "repo": "AntiDajjal/m0-mod-menu",
    "stars": 62,
-   "pushedAt": "2026-12-25T18:14:43Z",
+   "pushedAt": "2026-12-31T14:09:05Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
@@ -1025,13 +1025,13 @@
   },
   {
    "repo": "evaildev/DriveHUD",
-   "stars": 42,
+   "stars": 43,
    "pushedAt": "2026-12-30T09:52:37Z",
    "description": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. One drivehud.dll for t"
   },
   {
    "repo": "signup098ezxs/Palm",
-   "stars": 34,
+   "stars": 35,
    "pushedAt": "2026-12-31T01:55:12Z",
    "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
   },
@@ -1218,12 +1218,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-31T12:32:08.265Z",
+  "updated": "2026-12-31T15:27:08.931Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 58,
+    "total": 56,
     "cards": {
      "RX 7600": {
       "n": 13,
@@ -1234,8 +1234,8 @@
       "fps": 23.5
      },
      "RX 6650 XT": {
-      "n": 5,
-      "fps": 25
+      "n": 4,
+      "fps": 25.5
      },
      "RX 9070 XT": {
       "n": 3,
@@ -1245,13 +1245,13 @@
       "n": 3,
       "fps": 30
      },
-     "RX 9060 XT": {
-      "n": 3,
-      "fps": 20
-     },
      "RX 6600 XT": {
       "n": 2,
       "fps": 28.5
+     },
+     "RX 9060 XT": {
+      "n": 2,
+      "fps": 25
      },
      "RX 6700 XT": {
       "n": 2,
@@ -1284,7 +1284,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 15,
+    "total": 14,
     "cards": {
      "RTX 4090": {
       "n": 2,
@@ -1313,10 +1313,6 @@
      "RTX 3070 Laptop": {
       "n": 1,
       "fps": 22
-     },
-     "RTX 3060 Ti": {
-      "n": 1,
-      "fps": 13
      },
      "RTX 4050 Laptop": {
       "n": 1,
@@ -1379,7 +1375,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 73,
+    "total": 74,
     "cards": {
      "RTX 5070": {
       "n": 12,
@@ -1445,7 +1441,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-31T12:22:06.710Z",
+  "updated": "2026-12-31T15:22:28.717Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -1457,10 +1453,10 @@
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 67,
-    "fps": 26.5,
-    "score": 91.7,
-    "testers": 57,
+    "n": 65,
+    "fps": 27,
+    "score": 92.3,
+    "testers": 55,
     "counts": true
    }
   ]
