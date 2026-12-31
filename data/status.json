@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:28:11.733Z",
+ "updated": "2026-12-31T12:32:08.446Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1692,
-   "pushedAt": "2026-12-31T06:52:07Z",
+   "pushedAt": "2026-12-31T12:20:04Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 401,
+   "stars": 399,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-31T08:24:42Z",
+   "pushedAt": "2026-12-31T11:34:19Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 70,
-   "pushedAt": "2026-12-31T09:16:52Z",
+   "pushedAt": "2026-12-31T11:46:15Z",
    "license": "GPL-3.0",
    "readmeHash": "841343c678917d49",
    "readmeRawHash": "841343c678917d49",
@@ -716,6 +716,11 @@
    "repo": "larp-more-better/larp-more-better",
    "name": "larp-more-better",
    "lab": "larp-more-better"
+  },
+  {
+   "repo": "rad:z2nvNqdyYH5xcH1zYiBKDdUS7C2cn@iris.radicle.network",
+   "name": "larpcity",
+   "lab": "larpcity"
   },
   {
    "repo": "baddaybiscuit/vodka-biscuit",
@@ -894,7 +899,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 673,
+   "stars": 674,
    "pushedAt": "2026-12-31T03:13:26Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -905,16 +910,16 @@
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
+   "repo": "0x000NULL/vicehook",
+   "stars": 282,
+   "pushedAt": "2026-12-31T00:42:22Z",
+   "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
+  },
+  {
    "repo": "mrspade85/portwatch",
    "stars": 282,
    "pushedAt": "2026-12-29T19:34:18Z",
    "description": "PortWatch tracks community GTA VI PC porting progress, build notes, and blockers."
-  },
-  {
-   "repo": "0x000NULL/vicehook",
-   "stars": 281,
-   "pushedAt": "2026-12-31T00:42:22Z",
-   "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
    "repo": "sammwyy/xvalkyrie",
@@ -930,8 +935,8 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 170,
-   "pushedAt": "2026-12-30T15:54:45Z",
+   "stars": 171,
+   "pushedAt": "2026-12-31T11:14:46Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
   {
@@ -979,7 +984,7 @@
   {
    "repo": "viper-community/viper",
    "stars": 69,
-   "pushedAt": "2026-12-31T01:17:49Z",
+   "pushedAt": "2026-12-31T11:37:30Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
   {
@@ -1020,7 +1025,7 @@
   },
   {
    "repo": "evaildev/DriveHUD",
-   "stars": 41,
+   "stars": 42,
    "pushedAt": "2026-12-30T09:52:37Z",
    "description": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. One drivehud.dll for t"
   },
@@ -1097,16 +1102,16 @@
    "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
   },
   {
+   "repo": "noburuboer/gta6-no-honor",
+   "stars": 23,
+   "pushedAt": "2026-12-26T14:41:11Z",
+   "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
+  },
+  {
    "repo": "nirally/Vitox",
    "stars": 22,
    "pushedAt": "2026-12-26T14:13:16Z",
    "description": "PlayStation Vita runtime for Xbox Series X|S and Xbox One (experimental, only tested on One X)"
-  },
-  {
-   "repo": "noburuboer/gta6-no-honor",
-   "stars": 21,
-   "pushedAt": "2026-12-26T14:41:11Z",
-   "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
   },
   {
    "repo": "real69xaros/victory-lowend-guide",
@@ -1117,7 +1122,7 @@
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 20,
-   "pushedAt": "2026-12-30T22:07:49Z",
+   "pushedAt": "2026-12-31T11:56:14Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1213,7 +1218,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-31T09:28:11.582Z",
+  "updated": "2026-12-31T12:32:08.265Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1279,7 +1284,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 14,
+    "total": 15,
     "cards": {
      "RTX 4090": {
       "n": 2,
@@ -1357,13 +1362,8 @@
    {
     "repo": "bymsec/victory-rx580",
     "name": "Old Wolf (victory-rx580)",
-    "total": 1,
-    "cards": {
-     "RX 580": {
-      "n": 1,
-      "fps": 300
-     }
-    }
+    "total": 0,
+    "cards": {}
    },
    {
     "repo": "Kiloutre/kilo-nvidia",
@@ -1379,10 +1379,10 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 72,
+    "total": 73,
     "cards": {
      "RTX 5070": {
-      "n": 11,
+      "n": 12,
       "fps": 33
      },
      "RTX 5080": {
@@ -1445,14 +1445,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-31T09:22:17.318Z",
+  "updated": "2026-12-31T12:22:06.710Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 80,
     "fps": 30,
-    "score": 96.5,
-    "testers": 71,
+    "score": 96.9,
+    "testers": 72,
     "counts": true
    },
    {
