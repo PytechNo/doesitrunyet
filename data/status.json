@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:30:12.048Z",
+ "updated": "2026-12-31T06:37:34.751Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 315,
+   "stars": 316,
    "pushedAt": "2026-12-30T13:04:11.000Z",
    "license": null,
    "readmeHash": "2b778184def9cd93",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1692,
-   "pushedAt": "2026-12-30T10:54:13Z",
+   "pushedAt": "2026-12-31T06:31:27Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -285,13 +285,13 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 854,
-   "pushedAt": "2026-12-31T00:54:50Z",
+   "stars": 855,
+   "pushedAt": "2026-12-31T05:41:13Z",
    "license": "GPL-3.0",
-   "readmeHash": "58f976490cacebb5",
-   "readmeRawHash": "58f976490cacebb5",
+   "readmeHash": "bd6473dca16b1fdc",
+   "readmeRawHash": "bd6473dca16b1fdc",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-31T03:29:46.661Z"
+   "readmeChangedAt": "2026-12-31T06:37:11.935Z"
   },
   "Androtim/MiniXS": {
    "state": "gone",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-30T21:44:24Z",
+   "pushedAt": "2026-12-31T06:23:31Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -638,7 +638,7 @@
   "ka1qux/clancy-larp": {
    "state": "ok",
    "stars": 686,
-   "pushedAt": "2026-12-31T02:25:07Z",
+   "pushedAt": "2026-12-31T05:04:12Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -894,13 +894,13 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 671,
+   "stars": 673,
    "pushedAt": "2026-12-31T03:13:26Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 330,
+   "stars": 329,
    "pushedAt": "2026-12-29T08:51:21Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
@@ -912,13 +912,13 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 276,
+   "stars": 280,
    "pushedAt": "2026-12-31T00:42:22Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
    "repo": "sammwyy/xvalkyrie",
-   "stars": 255,
+   "stars": 256,
    "pushedAt": "2026-12-04T08:43:16Z",
    "description": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux"
   },
@@ -930,7 +930,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 166,
+   "stars": 169,
    "pushedAt": "2026-12-30T15:54:45Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -961,7 +961,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 92,
-   "pushedAt": "2026-12-31T00:05:23Z",
+   "pushedAt": "2026-12-31T06:21:14Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -1059,6 +1059,12 @@
    "stars": 30,
    "pushedAt": "2026-11-26T10:00:18Z",
    "description": "VIctory fork: an Xbox Series title (your own dump) on Windows. Based on codec-d/cool_fox at f4b48ad, with work taken in from avatarmanz/VIctory-7900XTX one comm"
+  },
+  {
+   "repo": "soldsawn/ps5-gta6-rawaim",
+   "stars": 29,
+   "pushedAt": "2026-12-30T20:48:07Z",
+   "description": "PC-like Mouse & Keyboard support for GTA VI (PPSA38500) on jailbroken PS5 — true 1:1 raw mouse aim + automatic on-foot/vehicle/menu switching."
   },
   {
    "repo": "sunsetcomp/LarpX",
@@ -1213,12 +1219,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-31T03:30:11.917Z",
+  "updated": "2026-12-31T06:37:34.632Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 58,
+    "total": 57,
     "cards": {
      "RX 7600": {
       "n": 13,
@@ -1233,8 +1239,8 @@
       "fps": 25
      },
      "RX 9070 XT": {
-      "n": 4,
-      "fps": 36.8
+      "n": 3,
+      "fps": 39
      },
      "RX 7800 XT": {
       "n": 3,
@@ -1279,7 +1285,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 15,
+    "total": 14,
     "cards": {
      "RTX 4090": {
       "n": 2,
@@ -1288,10 +1294,6 @@
      "RTX 3060": {
       "n": 2,
       "fps": 21.5
-     },
-     "RX 9070 XT": {
-      "n": 1,
-      "fps": 40
      },
      "RTX 5070 Ti": {
       "n": 1,
@@ -1330,11 +1332,11 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 9,
+    "total": 8,
     "cards": {
      "RX 9070 XT": {
-      "n": 4,
-      "fps": 43
+      "n": 3,
+      "fps": 47.4
      },
      "RTX 5080": {
       "n": 1,
@@ -1449,7 +1451,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-31T03:22:20.193Z",
+  "updated": "2026-12-31T06:37:18.251Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -1461,10 +1463,10 @@
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 67,
+    "n": 66,
     "fps": 27,
     "score": 92.3,
-    "testers": 57,
+    "testers": 56,
     "counts": true
    }
   ]
