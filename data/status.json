@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:27:19.434Z",
+ "updated": "2026-12-31T00:40:45.225Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 343,
+   "stars": 344,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-30T19:08:46Z",
+   "pushedAt": "2026-12-30T21:44:24Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 682,
-   "pushedAt": "2026-12-30T19:58:16Z",
+   "stars": 686,
+   "pushedAt": "2026-12-31T00:02:36Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 70,
-   "pushedAt": "2026-12-30T21:23:16Z",
+   "pushedAt": "2026-12-31T00:00:43Z",
    "license": "GPL-3.0",
    "readmeHash": "841343c678917d49",
    "readmeRawHash": "841343c678917d49",
@@ -661,6 +661,11 @@
    "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
    "name": "WingVIn",
    "lab": "wingvin"
+  },
+  {
+   "repo": "faernn/beddie-port",
+   "name": "beddie-port",
+   "lab": "beddie-port"
   },
   {
    "repo": "polka-port/polka",
@@ -889,7 +894,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 669,
+   "stars": 670,
    "pushedAt": "2026-12-30T02:48:15Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -907,8 +912,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 268,
-   "pushedAt": "2026-12-30T21:09:45Z",
+   "stars": 272,
+   "pushedAt": "2026-12-30T22:03:08Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -925,7 +930,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 161,
+   "stars": 165,
    "pushedAt": "2026-12-30T15:54:45Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -956,7 +961,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 93,
-   "pushedAt": "2026-12-30T18:43:18Z",
+   "pushedAt": "2026-12-31T00:05:23Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -974,7 +979,7 @@
   {
    "repo": "viper-community/viper",
    "stars": 69,
-   "pushedAt": "2026-12-30T16:12:52Z",
+   "pushedAt": "2026-12-31T00:20:58Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
   {
@@ -1015,14 +1020,14 @@
   },
   {
    "repo": "evaildev/DriveHUD",
-   "stars": 42,
+   "stars": 41,
    "pushedAt": "2026-12-30T09:52:37Z",
    "description": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. One drivehud.dll for t"
   },
   {
    "repo": "signup098ezxs/Palm",
    "stars": 34,
-   "pushedAt": "2026-12-30T03:54:59Z",
+   "pushedAt": "2026-12-30T23:56:58Z",
    "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
   },
   {
@@ -1112,7 +1117,7 @@
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 20,
-   "pushedAt": "2026-12-30T19:01:01Z",
+   "pushedAt": "2026-12-30T22:07:49Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1124,7 +1129,7 @@
   {
    "repo": "MahanYTT/VIctory-MA",
    "stars": 16,
-   "pushedAt": "2026-12-29T21:38:52Z",
+   "pushedAt": "2026-12-31T00:07:18Z",
    "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
   },
   {
@@ -1208,12 +1213,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-30T21:27:19.290Z",
+  "updated": "2026-12-31T00:40:45.043Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 60,
+    "total": 59,
     "cards": {
      "RX 7600": {
       "n": 13,
@@ -1247,10 +1252,6 @@
       "n": 2,
       "fps": 25
      },
-     "RTX 5060 Ti": {
-      "n": 2,
-      "fps": 22.9
-     },
      "RX 6700": {
       "n": 2,
       "fps": 20
@@ -1258,6 +1259,10 @@
      "RX 9070": {
       "n": 1,
       "fps": 43.3
+     },
+     "RX 7900 XTX": {
+      "n": 1,
+      "fps": 41.8
      },
      "RX 7900 GRE": {
       "n": 1,
@@ -1274,7 +1279,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 16,
+    "total": 15,
     "cards": {
      "RTX 4090": {
       "n": 2,
@@ -1304,10 +1309,6 @@
       "n": 1,
       "fps": 30
      },
-     "RTX 5060 Ti": {
-      "n": 1,
-      "fps": 24.6
-     },
      "RTX 3070 Laptop": {
       "n": 1,
       "fps": 22
@@ -1333,7 +1334,7 @@
     "cards": {
      "RX 9070 XT": {
       "n": 4,
-      "fps": 41.8
+      "fps": 42.3
      },
      "RTX 5080": {
       "n": 1,
@@ -1408,6 +1409,10 @@
       "n": 4,
       "fps": 28.5
      },
+     "RX 9070 XT": {
+      "n": 3,
+      "fps": 30
+     },
      "RTX 3060": {
       "n": 3,
       "fps": 16.1
@@ -1427,10 +1432,6 @@
      "RTX 4080 Super": {
       "n": 2,
       "fps": 37.3
-     },
-     "RX 9070 XT": {
-      "n": 2,
-      "fps": 26.5
      }
     }
    },
@@ -1448,22 +1449,22 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-30T21:22:31.310Z",
+  "updated": "2026-12-31T00:37:31.564Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 80,
     "fps": 30,
-    "score": 97.2,
+    "score": 96.5,
     "testers": 71,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 70,
-    "fps": 26.5,
-    "score": 91,
-    "testers": 59,
+    "n": 69,
+    "fps": 27,
+    "score": 92.3,
+    "testers": 58,
     "counts": true
    }
   ]
