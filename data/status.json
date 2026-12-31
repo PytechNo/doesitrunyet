@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:37:34.751Z",
+ "updated": "2026-12-31T09:28:11.733Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1692,
-   "pushedAt": "2026-12-31T06:31:27Z",
+   "pushedAt": "2026-12-31T06:52:07Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 855,
+   "stars": 856,
    "pushedAt": "2026-12-31T05:41:13Z",
    "license": "GPL-3.0",
    "readmeHash": "bd6473dca16b1fdc",
@@ -557,7 +557,7 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2026-12-30T17:22:28.000Z",
+   "pushedAt": "2026-12-31T06:48:02.000Z",
    "license": null,
    "readmeHash": "8a73b3f90260419f",
    "readmeRawHash": "8a73b3f90260419f",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 402,
+   "stars": 401,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -628,7 +628,7 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-31T06:23:31Z",
+   "pushedAt": "2026-12-31T08:24:42Z",
    "license": "GPL-3.0",
    "readmeHash": "7ab4d30ada7eeea6",
    "readmeRawHash": "7ab4d30ada7eeea6",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 686,
-   "pushedAt": "2026-12-31T05:04:12Z",
+   "stars": 687,
+   "pushedAt": "2026-12-31T07:55:16Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 70,
-   "pushedAt": "2026-12-31T00:00:43Z",
+   "pushedAt": "2026-12-31T09:16:52Z",
    "license": "GPL-3.0",
    "readmeHash": "841343c678917d49",
    "readmeRawHash": "841343c678917d49",
@@ -912,7 +912,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 280,
+   "stars": 281,
    "pushedAt": "2026-12-31T00:42:22Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -930,7 +930,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 169,
+   "stars": 170,
    "pushedAt": "2026-12-30T15:54:45Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -997,7 +997,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-31T00:57:33Z",
+   "pushedAt": "2026-12-31T07:52:49Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1059,12 +1059,6 @@
    "stars": 30,
    "pushedAt": "2026-11-26T10:00:18Z",
    "description": "VIctory fork: an Xbox Series title (your own dump) on Windows. Based on codec-d/cool_fox at f4b48ad, with work taken in from avatarmanz/VIctory-7900XTX one comm"
-  },
-  {
-   "repo": "soldsawn/ps5-gta6-rawaim",
-   "stars": 29,
-   "pushedAt": "2026-12-30T20:48:07Z",
-   "description": "PC-like Mouse & Keyboard support for GTA VI (PPSA38500) on jailbroken PS5 — true 1:1 raw mouse aim + automatic on-foot/vehicle/menu switching."
   },
   {
    "repo": "sunsetcomp/LarpX",
@@ -1219,12 +1213,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-31T06:37:34.632Z",
+  "updated": "2026-12-31T09:28:11.582Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 57,
+    "total": 58,
     "cards": {
      "RX 7600": {
       "n": 13,
@@ -1262,6 +1256,10 @@
       "n": 2,
       "fps": 20
      },
+     "RTX 4060": {
+      "n": 2,
+      "fps": 5.3
+     },
      "RX 9070": {
       "n": 1,
       "fps": 43.3
@@ -1269,10 +1267,6 @@
      "RX 7900 XTX": {
       "n": 1,
       "fps": 41.8
-     },
-     "RX 7900 GRE": {
-      "n": 1,
-      "fps": 38
      }
     }
    },
@@ -1451,7 +1445,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-31T06:37:18.251Z",
+  "updated": "2026-12-31T09:22:17.318Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -1463,10 +1457,10 @@
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 66,
-    "fps": 27,
-    "score": 92.3,
-    "testers": 56,
+    "n": 67,
+    "fps": 26.5,
+    "score": 91.7,
+    "testers": 57,
     "counts": true
    }
   ]
