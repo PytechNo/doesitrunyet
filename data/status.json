@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:29:18.154Z",
+ "updated": "2026-12-31T21:26:29.172Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 856,
+   "stars": 857,
    "pushedAt": "2026-12-31T05:41:13Z",
    "license": "GPL-3.0",
    "readmeHash": "bd6473dca16b1fdc",
@@ -355,7 +355,7 @@
   },
   "Skrills68/Valhalla-xmem": {
    "state": "ok",
-   "stars": 78,
+   "stars": 77,
    "pushedAt": "2026-12-05T23:04:57Z",
    "license": "GPL-3.0",
    "readmeHash": "a57dbf95b8740874",
@@ -535,7 +535,7 @@
   },
   "bymsec/victory-rx580": {
    "state": "ok",
-   "stars": 344,
+   "stars": 343,
    "pushedAt": "2026-12-09T23:42:10Z",
    "license": "GPL-3.0",
    "readmeHash": "82b4afa34822733a",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 398,
+   "stars": 397,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -628,17 +628,17 @@
   "Praisser/DarlingLucia": {
    "state": "ok",
    "stars": 60,
-   "pushedAt": "2026-12-31T15:26:21Z",
+   "pushedAt": "2026-12-31T20:19:44Z",
    "license": "GPL-3.0",
-   "readmeHash": "7ab4d30ada7eeea6",
-   "readmeRawHash": "7ab4d30ada7eeea6",
+   "readmeHash": "489ae048f1c1eb01",
+   "readmeRawHash": "489ae048f1c1eb01",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-24T21:26:51.887Z"
+   "readmeChangedAt": "2026-12-31T21:26:18.215Z"
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 690,
-   "pushedAt": "2026-12-31T18:00:22Z",
+   "stars": 693,
+   "pushedAt": "2026-12-31T19:50:00Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 70,
-   "pushedAt": "2026-12-31T18:08:18Z",
+   "pushedAt": "2026-12-31T20:56:51Z",
    "license": "GPL-3.0",
    "readmeHash": "ed82a6573f78bedc",
    "readmeRawHash": "ed82a6573f78bedc",
@@ -859,7 +859,7 @@
   },
   {
    "repo": "NitricAcidDev/Omega-VI",
-   "name": "Omega-VI",
+   "name": "Omega VI",
    "lab": "omega-vi"
   },
   {
@@ -899,7 +899,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 676,
+   "stars": 677,
    "pushedAt": "2026-12-31T18:09:06Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -911,8 +911,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 284,
-   "pushedAt": "2026-12-31T16:56:09Z",
+   "stars": 285,
+   "pushedAt": "2026-12-31T20:42:55Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -935,7 +935,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 179,
+   "stars": 181,
    "pushedAt": "2026-12-31T11:14:46Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -953,7 +953,7 @@
   },
   {
    "repo": "ka1qux/BRVIctory-ka1qux",
-   "stars": 134,
+   "stars": 133,
    "pushedAt": "2026-11-26T15:17:36Z",
    "description": "Runs an Xbox Series title natively on Windows: a compatibility layer. Fork of VIctory and victory-fork, developed and measured on an AMD Radeon RX 7800 XT."
   },
@@ -966,7 +966,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 93,
-   "pushedAt": "2026-12-31T14:54:53Z",
+   "pushedAt": "2026-12-31T21:24:18Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -983,7 +983,7 @@
   },
   {
    "repo": "viper-community/viper",
-   "stars": 69,
+   "stars": 70,
    "pushedAt": "2026-12-31T14:07:46Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
@@ -1230,7 +1230,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-31T18:29:18.013Z",
+  "updated": "2026-12-31T21:26:29.049Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1306,13 +1306,13 @@
       "n": 2,
       "fps": 21.5
      },
+     "RTX 5080": {
+      "n": 1,
+      "fps": 40.7
+     },
      "RTX 5070 Ti": {
       "n": 1,
       "fps": 33.6
-     },
-     "RTX 5080": {
-      "n": 1,
-      "fps": 31.8
      },
      "RTX 5070": {
       "n": 1,
@@ -1453,7 +1453,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-31T18:22:31.390Z",
+  "updated": "2026-12-31T21:22:31.580Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -1465,7 +1465,7 @@
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 65,
+    "n": 64,
     "fps": 27,
     "score": 92.3,
     "testers": 55,
