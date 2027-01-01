@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:32:00.938Z",
+ "updated": "2027-01-01T06:36:35.492Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -235,8 +235,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1693,
-   "pushedAt": "2026-12-31T12:49:56Z",
+   "stars": 1692,
+   "pushedAt": "2027-01-01T06:28:52Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 397,
+   "stars": 396,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 694,
-   "pushedAt": "2026-12-31T23:02:55Z",
+   "stars": 695,
+   "pushedAt": "2027-01-01T04:56:25Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -899,7 +899,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 677,
+   "stars": 678,
    "pushedAt": "2027-01-01T00:07:51Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -911,7 +911,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 289,
+   "stars": 290,
    "pushedAt": "2027-01-01T01:29:23Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -988,21 +988,21 @@
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
   {
-   "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 62,
-   "pushedAt": "2026-12-31T14:09:05Z",
-   "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
-  },
-  {
    "repo": "caiocpl/victory-low-end",
    "stars": 62,
    "pushedAt": "2026-12-16T22:57:16Z",
    "description": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)"
   },
   {
+   "repo": "AntiDajjal/m0-mod-menu",
+   "stars": 61,
+   "pushedAt": "2026-12-31T14:09:05Z",
+   "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
+  },
+  {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-31T22:34:12Z",
+   "pushedAt": "2027-01-01T03:40:37Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1026,7 +1026,7 @@
   {
    "repo": "evaildev/DriveHUD",
    "stars": 43,
-   "pushedAt": "2026-12-30T09:52:37Z",
+   "pushedAt": "2027-01-01T04:34:27Z",
    "description": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. One drivehud.dll for t"
   },
   {
@@ -1224,19 +1224,19 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2027-01-01T03:32:00.794Z",
+  "updated": "2027-01-01T06:36:35.344Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 54,
+    "total": 53,
     "cards": {
      "RX 7600": {
       "n": 12,
       "fps": 30
      },
      "RX 6600": {
-      "n": 9,
+      "n": 8,
       "fps": 23
      },
      "RX 6650 XT": {
@@ -1333,19 +1333,19 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 8,
+    "total": 9,
     "cards": {
      "RX 9070 XT": {
       "n": 3,
       "fps": 47.4
      },
+     "RX 9070": {
+      "n": 1,
+      "fps": 49.4
+     },
      "RTX 5080": {
       "n": 1,
       "fps": 41.7
-     },
-     "RX 9070": {
-      "n": 1,
-      "fps": 36.9
      },
      "RTX 5090": {
       "n": 1,
@@ -1381,7 +1381,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 74,
+    "total": 75,
     "cards": {
      "RTX 5070": {
       "n": 12,
@@ -1447,7 +1447,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2027-01-01T03:22:18.845Z",
+  "updated": "2027-01-01T06:22:21.320Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -1459,10 +1459,10 @@
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 62,
-    "fps": 27.5,
-    "score": 93.2,
-    "testers": 53,
+    "n": 61,
+    "fps": 27,
+    "score": 92.7,
+    "testers": 52,
     "counts": true
    }
   ]
