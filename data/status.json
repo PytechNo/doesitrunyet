@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:31:57.013Z",
+ "updated": "2027-01-01T15:27:37.781Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 321,
+   "stars": 324,
    "pushedAt": "2026-12-30T13:04:11.000Z",
    "license": null,
    "readmeHash": "2b778184def9cd93",
@@ -236,7 +236,7 @@
   "zortos293/XSEmu": {
    "state": "ok",
    "stars": 1692,
-   "pushedAt": "2027-01-01T07:44:53Z",
+   "pushedAt": "2027-01-01T14:43:56Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 396,
+   "stars": 394,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -637,7 +637,7 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 695,
+   "stars": 696,
    "pushedAt": "2027-01-01T04:56:25Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 70,
-   "pushedAt": "2027-01-01T00:35:08Z",
+   "pushedAt": "2027-01-01T14:49:07Z",
    "license": "GPL-3.0",
    "readmeHash": "ff932267035f03fe",
    "readmeRawHash": "ff932267035f03fe",
@@ -899,8 +899,8 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 681,
-   "pushedAt": "2027-01-01T00:07:51Z",
+   "stars": 682,
+   "pushedAt": "2027-01-01T15:08:03Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
@@ -911,8 +911,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 291,
-   "pushedAt": "2027-01-01T09:31:50Z",
+   "stars": 293,
+   "pushedAt": "2027-01-01T14:50:25Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -935,8 +935,8 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 192,
-   "pushedAt": "2027-01-01T11:54:03Z",
+   "stars": 195,
+   "pushedAt": "2027-01-01T13:46:56Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
   {
@@ -977,27 +977,27 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 84,
+   "stars": 85,
    "pushedAt": "2026-12-30T15:59:08Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
    "repo": "viper-community/viper",
    "stars": 70,
-   "pushedAt": "2026-12-31T14:07:46Z",
+   "pushedAt": "2027-01-01T15:24:40Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
+  },
+  {
+   "repo": "AntiDajjal/m0-mod-menu",
+   "stars": 63,
+   "pushedAt": "2027-01-01T11:05:28Z",
+   "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
    "repo": "caiocpl/victory-low-end",
    "stars": 62,
    "pushedAt": "2026-12-16T22:57:16Z",
    "description": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)"
-  },
-  {
-   "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 61,
-   "pushedAt": "2027-01-01T11:05:28Z",
-   "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
@@ -1032,7 +1032,7 @@
   {
    "repo": "signup098ezxs/Palm",
    "stars": 35,
-   "pushedAt": "2026-12-31T01:55:12Z",
+   "pushedAt": "2027-01-01T14:29:24Z",
    "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
   },
   {
@@ -1046,6 +1046,12 @@
    "stars": 32,
    "pushedAt": "2026-12-13T22:03:23Z",
    "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p m"
+  },
+  {
+   "repo": "Kindeeer/Local-Interactive",
+   "stars": 31,
+   "pushedAt": "2027-01-01T14:42:36Z",
+   "description": "Local-Interactive (formerly Local Achievements): 100% checklist, interactive map with GPS and achievements for GTA VI on PC. No account, no internet."
   },
   {
    "repo": "DesertGamer/VIPort",
@@ -1218,7 +1224,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2027-01-01T12:31:56.894Z",
+  "updated": "2027-01-01T15:27:37.659Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1441,7 +1447,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2027-01-01T12:22:04.410Z",
+  "updated": "2027-01-01T15:22:17.072Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -1455,7 +1461,7 @@
     "repo": "ka1qux/clancy-larp",
     "n": 59,
     "fps": 27,
-    "score": 92.7,
+    "score": 93,
     "testers": 50,
     "counts": true
    }
