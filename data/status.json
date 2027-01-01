@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:28:58.614Z",
+ "updated": "2027-01-01T21:27:04.337Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -557,12 +557,12 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2027-01-01T06:48:22.000Z",
+   "pushedAt": "2027-01-01T18:48:18.000Z",
    "license": null,
-   "readmeHash": "67f8d200866094c5",
-   "readmeRawHash": "67f8d200866094c5",
+   "readmeHash": "306d461986cfc93f",
+   "readmeRawHash": "306d461986cfc93f",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-31T18:29:03.848Z"
+   "readmeChangedAt": "2027-01-01T21:26:48.976Z"
   },
   "iceboerg00/larp-amd": {
    "state": "dmca",
@@ -596,7 +596,7 @@
   },
   "RicerBoy/DropItLikeItsHot": {
    "state": "ok",
-   "stars": 393,
+   "stars": 392,
    "pushedAt": "2026-12-25T16:15:10Z",
    "license": "GPL-3.0",
    "readmeHash": "e13f279917cfe790",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 697,
-   "pushedAt": "2027-01-01T04:56:25Z",
+   "stars": 699,
+   "pushedAt": "2027-01-01T21:20:15Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -648,7 +648,7 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 70,
-   "pushedAt": "2027-01-01T15:29:33Z",
+   "pushedAt": "2027-01-01T20:35:20Z",
    "license": "GPL-3.0",
    "readmeHash": "ff932267035f03fe",
    "readmeRawHash": "ff932267035f03fe",
@@ -899,7 +899,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 682,
+   "stars": 683,
    "pushedAt": "2027-01-01T15:51:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -911,8 +911,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 293,
-   "pushedAt": "2027-01-01T17:54:44Z",
+   "stars": 295,
+   "pushedAt": "2027-01-01T21:22:16Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -959,8 +959,8 @@
   },
   {
    "repo": "funkyraptorzz/funk-larp",
-   "stars": 108,
-   "pushedAt": "2027-01-01T18:10:20Z",
+   "stars": 109,
+   "pushedAt": "2027-01-01T20:24:55Z",
    "description": "FUNK 3 — Native PC D3D12 GTA VI renderer & launcher with DLSS 5 Neural Rendering, Ray Reconstruction, Reflex 2 Frame Warp, EngineHook CPU/RT optimizations, AMD "
   },
   {
@@ -972,7 +972,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 96,
-   "pushedAt": "2027-01-01T17:46:33Z",
+   "pushedAt": "2027-01-01T20:42:39Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -983,7 +983,7 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 85,
+   "stars": 86,
    "pushedAt": "2026-12-30T15:59:08Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
@@ -1008,7 +1008,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2027-01-01T12:27:17Z",
+   "pushedAt": "2027-01-01T20:45:44Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1043,13 +1043,13 @@
   },
   {
    "repo": "Kindeeer/Local-Interactive",
-   "stars": 33,
+   "stars": 35,
    "pushedAt": "2027-01-01T14:42:36Z",
    "description": "Local-Interactive (formerly Local Achievements): 100% checklist, interactive map with GPS and achievements for GTA VI on PC. No account, no internet."
   },
   {
    "repo": "IAmNotSiob/leonida-ce",
-   "stars": 32,
+   "stars": 33,
    "pushedAt": "2026-12-09T07:45:02Z",
    "description": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3."
   },
@@ -1146,7 +1146,7 @@
   {
    "repo": "MahanYTT/VIctory-MA",
    "stars": 16,
-   "pushedAt": "2026-12-31T00:07:18Z",
+   "pushedAt": "2027-01-01T20:02:29Z",
    "description": "VIctory-MA: Native x86-64 Xbox Series X|S compatibility layer for Windows — D3D12.X to DX12, RDNA2→DXIL shader recompiler, NVIDIA DLSS & 2x-6x Frame Gen, AMD FS"
   },
   {
@@ -1236,7 +1236,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2027-01-01T18:28:58.439Z",
+  "updated": "2027-01-01T21:27:04.172Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1376,7 +1376,7 @@
    {
     "repo": "bymsec/victory-rx580",
     "name": "Old Wolf (victory-rx580)",
-    "total": 0,
+    "total": 1,
     "cards": {}
    },
    {
@@ -1393,19 +1393,19 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 75,
+    "total": 76,
     "cards": {
      "RTX 5070": {
       "n": 12,
       "fps": 33
      },
+     "RTX 5070 Ti": {
+      "n": 8,
+      "fps": 35.2
+     },
      "RTX 5080": {
       "n": 7,
       "fps": 40
-     },
-     "RTX 5070 Ti": {
-      "n": 7,
-      "fps": 35.6
      },
      "RTX 5060": {
       "n": 5,
@@ -1459,14 +1459,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2027-01-01T18:22:28.682Z",
+  "updated": "2027-01-01T21:22:19.116Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 82,
     "fps": 30,
-    "score": 97.2,
-    "testers": 72,
+    "score": 96.9,
+    "testers": 73,
     "counts": true
    }
   ]
