@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:26:29.172Z",
+ "updated": "2027-01-01T00:46:19.284Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,7 +34,7 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 318,
+   "stars": 320,
    "pushedAt": "2026-12-30T13:04:11.000Z",
    "license": null,
    "readmeHash": "2b778184def9cd93",
@@ -285,7 +285,7 @@
   },
   "tshadofr/Leila": {
    "state": "ok",
-   "stars": 857,
+   "stars": 858,
    "pushedAt": "2026-12-31T05:41:13Z",
    "license": "GPL-3.0",
    "readmeHash": "bd6473dca16b1fdc",
@@ -627,7 +627,7 @@
   },
   "Praisser/DarlingLucia": {
    "state": "ok",
-   "stars": 60,
+   "stars": 61,
    "pushedAt": "2026-12-31T20:19:44Z",
    "license": "GPL-3.0",
    "readmeHash": "489ae048f1c1eb01",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 693,
-   "pushedAt": "2026-12-31T19:50:00Z",
+   "stars": 694,
+   "pushedAt": "2026-12-31T23:02:55Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -648,12 +648,12 @@
   "VictoryX-dev/Revive": {
    "state": "ok",
    "stars": 70,
-   "pushedAt": "2026-12-31T20:56:51Z",
+   "pushedAt": "2027-01-01T00:35:08Z",
    "license": "GPL-3.0",
-   "readmeHash": "ed82a6573f78bedc",
-   "readmeRawHash": "ed82a6573f78bedc",
+   "readmeHash": "ff932267035f03fe",
+   "readmeRawHash": "ff932267035f03fe",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-31T15:26:58.183Z"
+   "readmeChangedAt": "2027-01-01T00:46:08.773Z"
   }
  },
  "candidates": [
@@ -673,7 +673,7 @@
    "lab": "polka"
   },
   {
-   "repo": "codefloe.com/ClemEsBot1/vodka-continued",
+   "repo": "rad:z3jnQhPdrqGfy1WTBNJPwV5q1KvCt@oak.radicle.garden",
    "name": "vodka-continued",
    "lab": "vodka-continued"
   },
@@ -900,7 +900,7 @@
   {
    "repo": "crazyriddler/xbased",
    "stars": 677,
-   "pushedAt": "2026-12-31T18:09:06Z",
+   "pushedAt": "2027-01-01T00:07:51Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
@@ -911,8 +911,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 285,
-   "pushedAt": "2026-12-31T20:42:55Z",
+   "stars": 286,
+   "pushedAt": "2027-01-01T00:24:56Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -935,7 +935,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 181,
+   "stars": 182,
    "pushedAt": "2026-12-31T11:14:46Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -965,7 +965,7 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 93,
+   "stars": 94,
    "pushedAt": "2026-12-31T21:24:18Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
@@ -1002,7 +1002,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2026-12-31T16:12:38Z",
+   "pushedAt": "2026-12-31T22:34:12Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1070,12 +1070,6 @@
    "stars": 29,
    "pushedAt": "2026-12-30T20:48:07Z",
    "description": "PC-like Mouse & Keyboard support for GTA VI (PPSA38500) on jailbroken PS5 — true 1:1 raw mouse aim + automatic on-foot/vehicle/menu switching."
-  },
-  {
-   "repo": "ZazaTsar/the-contractor",
-   "stars": 29,
-   "pushedAt": "2026-12-22T01:23:43Z",
-   "description": "The Contractor by ZazaTsar: hit contracts, disguises and silent kills for GTA VI on PC (VODKA). Early beta."
   },
   {
    "repo": "sunsetcomp/LarpX",
@@ -1230,20 +1224,20 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2026-12-31T21:26:29.049Z",
+  "updated": "2027-01-01T00:46:19.146Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 56,
+    "total": 55,
     "cards": {
      "RX 7600": {
       "n": 13,
       "fps": 30
      },
      "RX 6600": {
-      "n": 10,
-      "fps": 23.5
+      "n": 9,
+      "fps": 23
      },
      "RX 6650 XT": {
       "n": 4,
@@ -1296,7 +1290,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 13,
+    "total": 14,
     "cards": {
      "RTX 4090": {
       "n": 2,
@@ -1453,22 +1447,22 @@
   ]
  },
  "labEstimates": {
-  "updated": "2026-12-31T21:22:31.580Z",
+  "updated": "2027-01-01T00:37:07.990Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 81,
     "fps": 30,
-    "score": 96.5,
+    "score": 96.9,
     "testers": 72,
     "counts": true
    },
    {
     "repo": "ka1qux/clancy-larp",
-    "n": 64,
+    "n": 63,
     "fps": 27,
-    "score": 92.3,
-    "testers": 55,
+    "score": 92.7,
+    "testers": 54,
     "counts": true
    }
   ]
