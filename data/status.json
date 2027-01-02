@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:29:33.774Z",
+ "updated": "2027-01-02T15:26:52.555Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 332,
-   "pushedAt": "2027-01-02T12:25:06.000Z",
+   "stars": 333,
+   "pushedAt": "2027-01-02T15:26:04.000Z",
    "license": null,
    "readmeHash": "3404403d94b526f2",
    "readmeRawHash": "3404403d94b526f2",
@@ -65,7 +65,7 @@
   "eikkapine/victory-amd": {
    "from": "git.gtahub.st/MrEikka/jaxe",
    "state": "ok",
-   "stars": 29,
+   "stars": 30,
    "pushedAt": "2026-12-24T00:50:29.000Z",
    "license": null,
    "readmeHash": "09aeb75250fb703b",
@@ -155,7 +155,7 @@
   },
   "Slaktarn700/SlaktarnVI": {
    "state": "ok",
-   "stars": 321,
+   "stars": 320,
    "pushedAt": "2026-12-08T20:16:00Z",
    "license": "GPL-3.0",
    "readmeHash": "ec009472af6001ca",
@@ -904,8 +904,8 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 688,
-   "pushedAt": "2027-01-01T15:51:28Z",
+   "stars": 691,
+   "pushedAt": "2027-01-02T14:26:17Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
@@ -916,8 +916,8 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 298,
-   "pushedAt": "2027-01-02T11:45:41Z",
+   "stars": 301,
+   "pushedAt": "2027-01-02T15:25:57Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -940,7 +940,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 210,
+   "stars": 213,
    "pushedAt": "2027-01-01T13:46:56Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -970,7 +970,7 @@
   },
   {
    "repo": "emretascii/gta6-tr-yama",
-   "stars": 99,
+   "stars": 100,
    "pushedAt": "2027-01-02T10:51:34Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
@@ -1001,7 +1001,7 @@
   {
    "repo": "AntiDajjal/m0-mod-menu",
    "stars": 63,
-   "pushedAt": "2027-01-01T11:05:28Z",
+   "pushedAt": "2027-01-02T14:03:56Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
   {
@@ -1036,13 +1036,13 @@
   },
   {
    "repo": "evaildev/DriveHUD",
-   "stars": 42,
+   "stars": 43,
    "pushedAt": "2027-01-01T04:34:27Z",
    "description": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. One drivehud.dll for t"
   },
   {
    "repo": "Kindeeer/Local-Interactive",
-   "stars": 38,
+   "stars": 39,
    "pushedAt": "2027-01-01T23:47:05Z",
    "description": "The map that ticks itself. A GTA VI PC mod: 10,800+ places, 100% checklist, GPS and achievements. Windows and Linux. No VISE or ViceHook required."
   },
@@ -1085,7 +1085,7 @@
   {
    "repo": "sunsetcomp/LarpX",
    "stars": 29,
-   "pushedAt": "2026-12-27T22:55:52Z",
+   "pushedAt": "2027-01-02T14:00:44Z",
    "description": "LarpX Next — GTA VI Recomp launcher built with Rust + Tauri 2 + TypeScript (WebView2): AI chat, general online chat, tweaks, overlay and auto-updates. Please su"
   },
   {
@@ -1205,7 +1205,7 @@
   {
    "repo": "Nicknrss/VIceStation",
    "stars": 10,
-   "pushedAt": "2027-01-02T08:42:12Z",
+   "pushedAt": "2027-01-02T15:15:58Z",
    "description": "The GTA 6 hub for your PC: ten ports in one app, plus the VIce Codex 100% guide, mods, multiplayer servers and saves. Unofficial fan project."
   },
   {
@@ -1241,7 +1241,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2027-01-02T12:29:33.628Z",
+  "updated": "2027-01-02T15:26:52.411Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1307,11 +1307,15 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 16,
+    "total": 17,
     "cards": {
      "RTX 3060": {
       "n": 2,
       "fps": 21.5
+     },
+     "RTX 5090": {
+      "n": 1,
+      "fps": 54
      },
      "RTX 5080": {
       "n": 1,
@@ -1460,7 +1464,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2027-01-02T12:22:23.499Z",
+  "updated": "2027-01-02T15:22:04.825Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
