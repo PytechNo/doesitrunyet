@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:30:10.904Z",
+ "updated": "2027-01-02T06:33:56.107Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,8 +34,8 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 328,
-   "pushedAt": "2027-01-02T03:19:01.000Z",
+   "stars": 330,
+   "pushedAt": "2027-01-02T06:25:11.000Z",
    "license": null,
    "readmeHash": "3404403d94b526f2",
    "readmeRawHash": "3404403d94b526f2",
@@ -235,8 +235,8 @@
   },
   "zortos293/XSEmu": {
    "state": "ok",
-   "stars": 1692,
-   "pushedAt": "2027-01-01T15:43:42Z",
+   "stars": 1693,
+   "pushedAt": "2027-01-02T06:29:44Z",
    "license": "GPL-3.0",
    "readmeHash": "30d2070128709b11",
    "readmeRawHash": "30d2070128709b11",
@@ -516,7 +516,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 24,
-   "pushedAt": "2027-01-01T22:31:19Z",
+   "pushedAt": "2027-01-02T05:29:58Z",
    "license": "GPL-3.0",
    "readmeHash": "c270d4eb82e65a71",
    "readmeRawHash": "c270d4eb82e65a71",
@@ -904,7 +904,7 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 685,
+   "stars": 686,
    "pushedAt": "2027-01-01T15:51:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
@@ -916,7 +916,7 @@
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 296,
+   "stars": 297,
    "pushedAt": "2027-01-01T23:35:27Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
@@ -940,7 +940,7 @@
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 204,
+   "stars": 208,
    "pushedAt": "2027-01-01T13:46:56Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -977,7 +977,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 96,
-   "pushedAt": "2027-01-01T22:55:29Z",
+   "pushedAt": "2027-01-02T03:30:02Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -1041,16 +1041,16 @@
    "description": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. One drivehud.dll for t"
   },
   {
+   "repo": "Kindeeer/Local-Interactive",
+   "stars": 37,
+   "pushedAt": "2027-01-01T23:47:05Z",
+   "description": "The map that ticks itself. A GTA VI PC mod: 10,800+ places, 100% checklist, GPS and achievements. Windows and Linux. No VISE or ViceHook required."
+  },
+  {
    "repo": "signup098ezxs/Palm",
    "stars": 37,
    "pushedAt": "2027-01-01T14:29:24Z",
    "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
-  },
-  {
-   "repo": "Kindeeer/Local-Interactive",
-   "stars": 36,
-   "pushedAt": "2027-01-01T23:47:05Z",
-   "description": "The map that ticks itself. A GTA VI PC mod: 10,800+ places, 100% checklist, GPS and achievements. Windows and Linux. No VISE or ViceHook required."
   },
   {
    "repo": "IAmNotSiob/leonida-ce",
@@ -1139,7 +1139,7 @@
   {
    "repo": "SuperPlasmaPanda/Leonida-Test-Lab",
    "stars": 20,
-   "pushedAt": "2026-12-31T11:56:14Z",
+   "pushedAt": "2027-01-02T04:00:31Z",
    "description": "Benchmark, analyse, compare and launch GTA VI builds on Windows and Linux. Same save, same spot, every frame timed, every run broken down."
   },
   {
@@ -1241,7 +1241,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2027-01-02T03:30:10.731Z",
+  "updated": "2027-01-02T06:33:55.959Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1350,7 +1350,7 @@
    {
     "repo": "VictoryX-dev/Revive",
     "name": "ReVIve (VictoryX)",
-    "total": 12,
+    "total": 11,
     "cards": {
      "RX 9070 XT": {
       "n": 3,
@@ -1363,10 +1363,6 @@
      "RTX 5080": {
       "n": 1,
       "fps": 41.7
-     },
-     "RTX 5090": {
-      "n": 1,
-      "fps": 35.6
      },
      "RX 6750 XT": {
       "n": 1,
@@ -1398,10 +1394,10 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 77,
+    "total": 78,
     "cards": {
      "RTX 5070": {
-      "n": 12,
+      "n": 13,
       "fps": 33
      },
      "RTX 5070 Ti": {
@@ -1464,14 +1460,14 @@
   ]
  },
  "labEstimates": {
-  "updated": "2027-01-02T03:22:17.017Z",
+  "updated": "2027-01-02T06:22:31.386Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
-    "n": 82,
+    "n": 83,
     "fps": 30,
-    "score": 97.2,
-    "testers": 73,
+    "score": 96.2,
+    "testers": 74,
     "counts": true
    }
   ]
