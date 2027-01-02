@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:40:55.809Z",
+ "updated": "2027-01-02T03:30:10.904Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -35,7 +35,7 @@
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
    "stars": 328,
-   "pushedAt": "2027-01-01T23:01:43.000Z",
+   "pushedAt": "2027-01-02T03:19:01.000Z",
    "license": null,
    "readmeHash": "3404403d94b526f2",
    "readmeRawHash": "3404403d94b526f2",
@@ -638,7 +638,7 @@
   "ka1qux/clancy-larp": {
    "state": "ok",
    "stars": 701,
-   "pushedAt": "2027-01-02T00:38:03Z",
+   "pushedAt": "2027-01-02T03:27:46Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -657,6 +657,11 @@
   }
  },
  "candidates": [
+  {
+   "repo": "codyrainy1/Engine-Hook-Enhanced",
+   "name": "Engine-Hook-Enhanced",
+   "lab": "engine-hook-enhanced"
+  },
   {
    "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
    "name": "WingVIn",
@@ -929,13 +934,13 @@
   },
   {
    "repo": "JulianDr14/jadyx",
-   "stars": 232,
+   "stars": 233,
    "pushedAt": "2026-12-30T16:50:03Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 199,
+   "stars": 204,
    "pushedAt": "2027-01-01T13:46:56Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -983,14 +988,14 @@
   },
   {
    "repo": "VI-MP/VI-MP",
-   "stars": 86,
+   "stars": 87,
    "pushedAt": "2026-12-30T15:59:08Z",
    "description": "A community multiplayer for GTA VI. Dedicated servers, Lua resources with the FiveM model and a launcher that updates itself. Works with any port: larp, Vodka, "
   },
   {
    "repo": "viper-community/viper",
    "stars": 70,
-   "pushedAt": "2027-01-01T15:24:40Z",
+   "pushedAt": "2027-01-02T02:21:57Z",
    "description": "VIper Framework: open-source GTA VI (GTA 6) mod loader, .asi / xinput1_4 / version.dll runtime, trainer & no_std Rust SDK for Xbox Series 1.0.2.1 on Windows & L"
   },
   {
@@ -1008,7 +1013,7 @@
   {
    "repo": "heeeet111/gta2-seuko-vice-edition",
    "stars": 57,
-   "pushedAt": "2027-01-01T20:45:44Z",
+   "pushedAt": "2027-01-02T01:53:51Z",
    "description": "Best Open Source GTA2 Mod Menu 2026: Ultimate Seuko Trainer and Cheat Suite for PC"
   },
   {
@@ -1036,16 +1041,16 @@
    "description": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. One drivehud.dll for t"
   },
   {
+   "repo": "signup098ezxs/Palm",
+   "stars": 37,
+   "pushedAt": "2027-01-01T14:29:24Z",
+   "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
+  },
+  {
    "repo": "Kindeeer/Local-Interactive",
    "stars": 36,
    "pushedAt": "2027-01-01T23:47:05Z",
    "description": "The map that ticks itself. A GTA VI PC mod: 10,800+ places, 100% checklist, GPS and achievements. Windows and Linux. No VISE or ViceHook required."
-  },
-  {
-   "repo": "signup098ezxs/Palm",
-   "stars": 36,
-   "pushedAt": "2027-01-01T14:29:24Z",
-   "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
   },
   {
    "repo": "IAmNotSiob/leonida-ce",
@@ -1236,7 +1241,7 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2027-01-02T00:40:55.622Z",
+  "updated": "2027-01-02T03:30:10.731Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
@@ -1393,7 +1398,7 @@
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "name": "Darner (VIctory on NVIDIA)",
-    "total": 76,
+    "total": 77,
     "cards": {
      "RTX 5070": {
       "n": 12,
@@ -1459,7 +1464,7 @@
   ]
  },
  "labEstimates": {
-  "updated": "2027-01-02T00:37:12.151Z",
+  "updated": "2027-01-02T03:22:17.017Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
