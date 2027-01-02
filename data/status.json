@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:27:04.337Z",
+ "updated": "2027-01-02T00:40:55.809Z",
  "repos": {
   "edsuuu/VI-BR-PORT": {
    "state": "dmca",
@@ -34,17 +34,17 @@
   "trustno1-coder/VIctory-NVIDIA": {
    "from": "git.gtahub.st/TrustNo1/Darner",
    "state": "ok",
-   "stars": 326,
-   "pushedAt": "2026-12-30T13:04:11.000Z",
+   "stars": 328,
+   "pushedAt": "2027-01-01T23:01:43.000Z",
    "license": null,
-   "readmeHash": "2b778184def9cd93",
-   "readmeRawHash": "2b778184def9cd93",
+   "readmeHash": "3404403d94b526f2",
+   "readmeRawHash": "3404403d94b526f2",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-30T15:27:15.199Z"
+   "readmeChangedAt": "2027-01-02T00:40:21.416Z"
   },
   "SandBar-developer/VIctory-SandBar": {
    "state": "ok",
-   "stars": 300,
+   "stars": 299,
    "pushedAt": "2026-12-09T19:39:04Z",
    "license": "GPL-3.0",
    "readmeHash": "7acdd545d5a8d1ca",
@@ -306,12 +306,12 @@
   "monte-alt/vesper": {
    "state": "ok",
    "stars": 205,
-   "pushedAt": "2026-12-26T09:37:36Z",
+   "pushedAt": "2027-01-02T00:32:08Z",
    "license": "NOASSERTION",
-   "readmeHash": "4e8b2e4161bc29c2",
-   "readmeRawHash": "4e8b2e4161bc29c2",
+   "readmeHash": "4c3c516be6cf5985",
+   "readmeRawHash": "4c3c516be6cf5985",
    "readmeRules": 2,
-   "readmeChangedAt": "2026-12-26T06:34:32.655Z"
+   "readmeChangedAt": "2027-01-02T00:40:29.862Z"
   },
   "n-romanovich/NVIctory": {
    "state": "ok",
@@ -516,7 +516,7 @@
   "linkoovosh/LinkoArts-build": {
    "state": "ok",
    "stars": 24,
-   "pushedAt": "2026-12-30T00:01:33Z",
+   "pushedAt": "2027-01-01T22:31:19Z",
    "license": "GPL-3.0",
    "readmeHash": "c270d4eb82e65a71",
    "readmeRawHash": "c270d4eb82e65a71",
@@ -557,7 +557,7 @@
    "from": "git.larpcity.xyz/larpcity/larp",
    "state": "ok",
    "stars": 106,
-   "pushedAt": "2027-01-01T18:48:18.000Z",
+   "pushedAt": "2027-01-01T23:35:28.000Z",
    "license": null,
    "readmeHash": "306d461986cfc93f",
    "readmeRawHash": "306d461986cfc93f",
@@ -637,8 +637,8 @@
   },
   "ka1qux/clancy-larp": {
    "state": "ok",
-   "stars": 699,
-   "pushedAt": "2027-01-01T21:20:15Z",
+   "stars": 701,
+   "pushedAt": "2027-01-02T00:38:03Z",
    "license": "GPL-3.0",
    "readmeHash": "4482c3595d006165",
    "readmeRawHash": "4482c3595d006165",
@@ -899,20 +899,20 @@
   },
   {
    "repo": "crazyriddler/xbased",
-   "stars": 683,
+   "stars": 685,
    "pushedAt": "2027-01-01T15:51:28Z",
    "description": "xbased is an original Xbox emulator for Windows, Linux, Mac, Android and Xbox Series X|S, developed by crazyriddler."
   },
   {
    "repo": "pixl27/ProjectReCity",
-   "stars": 329,
+   "stars": 328,
    "pushedAt": "2026-12-29T08:51:21Z",
    "description": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included."
   },
   {
    "repo": "0x000NULL/vicehook",
-   "stars": 295,
-   "pushedAt": "2027-01-01T21:22:16Z",
+   "stars": 296,
+   "pushedAt": "2027-01-01T23:35:27Z",
    "description": "ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu mod menu) for offline story mode on the Xbox Series build on PC. Lua mods, native"
   },
   {
@@ -929,13 +929,13 @@
   },
   {
    "repo": "JulianDr14/jadyx",
-   "stars": 230,
+   "stars": 232,
    "pushedAt": "2026-12-30T16:50:03Z",
    "description": "A Nintendo Switch emulator running natively on Xbox Series X|S: a UWP port of Eden with a native Direct3D 12 renderer, Xbox-focused frontend, controller support"
   },
   {
    "repo": "flashierpeak/VIModLoader",
-   "stars": 197,
+   "stars": 199,
    "pushedAt": "2027-01-01T13:46:56Z",
    "description": "Runs PC mods for GTA VI on PS5, as they are. Beta."
   },
@@ -972,7 +972,7 @@
   {
    "repo": "emretascii/gta6-tr-yama",
    "stars": 96,
-   "pushedAt": "2027-01-01T20:42:39Z",
+   "pushedAt": "2027-01-01T22:55:29Z",
    "description": "GTA VI PC - Türkçe Yama"
   },
   {
@@ -995,7 +995,7 @@
   },
   {
    "repo": "AntiDajjal/m0-mod-menu",
-   "stars": 63,
+   "stars": 64,
    "pushedAt": "2027-01-01T11:05:28Z",
    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & "
   },
@@ -1036,16 +1036,16 @@
    "description": "Evail's DriveHUD: a speedometer and GPS HUD mod for GTA VI on PC. Four styles, turn arrows in the world, a key panel and a small F3 menu. One drivehud.dll for t"
   },
   {
+   "repo": "Kindeeer/Local-Interactive",
+   "stars": 36,
+   "pushedAt": "2027-01-01T23:47:05Z",
+   "description": "The map that ticks itself. A GTA VI PC mod: 10,800+ places, 100% checklist, GPS and achievements. Windows and Linux. No VISE or ViceHook required."
+  },
+  {
    "repo": "signup098ezxs/Palm",
    "stars": 36,
    "pushedAt": "2027-01-01T14:29:24Z",
    "description": "Mod manager for GTA VI on PC. Finds mods, checks them against your setup, installs them with one click and keeps them up to date. Works with Shadder, LMB, Suspe"
-  },
-  {
-   "repo": "Kindeeer/Local-Interactive",
-   "stars": 35,
-   "pushedAt": "2027-01-01T14:42:36Z",
-   "description": "Local-Interactive (formerly Local Achievements): 100% checklist, interactive map with GPS and achievements for GTA VI on PC. No account, no internet."
   },
   {
    "repo": "IAmNotSiob/leonida-ce",
@@ -1108,16 +1108,16 @@
    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
   },
   {
+   "repo": "noburuboer/gta6-no-honor",
+   "stars": 24,
+   "pushedAt": "2026-12-26T14:41:11Z",
+   "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
+  },
+  {
    "repo": "shitisix/native-victory-macos",
    "stars": 24,
    "pushedAt": "2026-12-03T09:10:53Z",
    "description": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included."
-  },
-  {
-   "repo": "noburuboer/gta6-no-honor",
-   "stars": 23,
-   "pushedAt": "2026-12-26T14:41:11Z",
-   "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup."
   },
   {
    "repo": "nirally/Vitox",
@@ -1200,7 +1200,7 @@
   {
    "repo": "Nicknrss/VIceStation",
    "stars": 10,
-   "pushedAt": "2027-01-01T13:44:01Z",
+   "pushedAt": "2027-01-01T21:59:39Z",
    "description": "The GTA 6 hub for your PC: ten ports in one app, plus the VIce Codex 100% guide, mods, multiplayer servers and saves. Unofficial fan project."
   },
   {
@@ -1236,12 +1236,12 @@
  ],
  "reportCandidates": [],
  "lab": {
-  "updated": "2027-01-01T21:27:04.172Z",
+  "updated": "2027-01-02T00:40:55.622Z",
   "ports": [
    {
     "repo": "ka1qux/clancy-larp",
     "name": "Clancy (clancy-larp)",
-    "total": 53,
+    "total": 55,
     "cards": {
      "RX 7600": {
       "n": 11,
@@ -1279,6 +1279,10 @@
       "n": 2,
       "fps": 25
      },
+     "RTX 5060 Ti": {
+      "n": 2,
+      "fps": 22.9
+     },
      "RX 6700": {
       "n": 2,
       "fps": 20
@@ -1286,10 +1290,6 @@
      "RTX 4060": {
       "n": 2,
       "fps": 5.3
-     },
-     "RX 7900 XTX": {
-      "n": 1,
-      "fps": 41.8
      }
     }
    },
@@ -1302,7 +1302,7 @@
    {
     "repo": "Praisser/DarlingLucia",
     "name": "DarlingLucia",
-    "total": 15,
+    "total": 17,
     "cards": {
      "RTX 4090": {
       "n": 2,
@@ -1459,13 +1459,13 @@
   ]
  },
  "labEstimates": {
-  "updated": "2027-01-01T21:22:19.116Z",
+  "updated": "2027-01-02T00:37:12.151Z",
   "ports": [
    {
     "repo": "trustno1-coder/VIctory-NVIDIA",
     "n": 82,
     "fps": 30,
-    "score": 96.9,
+    "score": 97.2,
     "testers": 73,
     "counts": true
    }
